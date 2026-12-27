@@ -1,0 +1,259 @@
+=== A07最终专项与区服复验 ===
+test_cancel_refund_and_research (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_cancel_refund_and_research) ... ok
+test_concurrent_asset_and_fortress_same_revision (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_concurrent_asset_and_fortress_same_revision) ... ok
+test_existing_database_not_adopted (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_existing_database_not_adopted) ... ok
+test_http_routes_auth_and_no_grant (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_http_routes_auth_and_no_grant) ... ok
+test_isolation_and_explicit_mode (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_isolation_and_explicit_mode) ... ok
+test_legacy_resource_alias_and_unknown (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_legacy_resource_alias_and_unknown) ... ok
+test_locked_no_automatic_grant (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_locked_no_automatic_grant) ... ok
+test_mixed_single_revision_and_dual_audit (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_mixed_single_revision_and_dual_audit) ... ok
+test_orphan_resource_change_rejected (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_orphan_resource_change_rejected) ... ok
+test_parallel_replay_and_restart (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_parallel_replay_and_restart) ... ok
+test_production_server_clock_and_replay (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_production_server_clock_and_replay) ... ok
+test_reconcile_and_tamper_detection (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_reconcile_and_tamper_detection) ... ok
+test_recovery_preserves_mixed_receipt_and_queue (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_recovery_preserves_mixed_receipt_and_queue) ... ok
+test_resource_duplicate_and_overflow (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_resource_duplicate_and_overflow) ... ok
+test_server_clock_rollback_rejected (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_server_clock_rollback_rejected) ... ok
+test_spend_and_rollback (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_spend_and_rollback) ... ok
+test_upgrade_consumes_bridge_resources (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_upgrade_consumes_bridge_resources) ... ok
+test_backup_isolation_and_same_realm_restore (server.src.online.test_realm_boundary.BoundaryTest.test_backup_isolation_and_same_realm_restore) ... ok
+test_closed_modes_and_test_login_default_off (server.src.online.test_realm_boundary.BoundaryTest.test_closed_modes_and_test_login_default_off) ... ok
+test_concurrent_bootstrap_is_idempotent (server.src.online.test_realm_boundary.BoundaryTest.test_concurrent_bootstrap_is_idempotent) ... ok
+test_cross_token_and_expiry (server.src.online.test_realm_boundary.BoundaryTest.test_cross_token_and_expiry) ... ok
+test_database_rebind_and_wrong_secrets_denied (server.src.online.test_realm_boundary.BoundaryTest.test_database_rebind_and_wrong_secrets_denied) ... ok
+test_http_two_listeners_scope_and_routes (server.src.online.test_realm_boundary.BoundaryTest.test_http_two_listeners_scope_and_routes) ... ok
+test_legacy_nonempty_not_claimed (server.src.online.test_realm_boundary.BoundaryTest.test_legacy_nonempty_not_claimed) ... ok
+test_phone_hashes_and_refresh_isolation (server.src.online.test_realm_boundary.BoundaryTest.test_phone_hashes_and_refresh_isolation) ... ok
+test_same_subject_and_ids_independent (server.src.online.test_realm_boundary.BoundaryTest.test_same_subject_and_ids_independent) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 5.428s
+
+OK
+
+
+=== A07专项详细 ===
+test_cancel_refund_and_research (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_cancel_refund_and_research) ... ok
+test_concurrent_asset_and_fortress_same_revision (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_concurrent_asset_and_fortress_same_revision) ... ok
+test_existing_database_not_adopted (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_existing_database_not_adopted) ... ok
+test_http_routes_auth_and_no_grant (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_http_routes_auth_and_no_grant) ... ok
+test_isolation_and_explicit_mode (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_isolation_and_explicit_mode) ... ok
+test_legacy_resource_alias_and_unknown (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_legacy_resource_alias_and_unknown) ... ok
+test_locked_no_automatic_grant (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_locked_no_automatic_grant) ... ok
+test_mixed_single_revision_and_dual_audit (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_mixed_single_revision_and_dual_audit) ... ok
+test_orphan_resource_change_rejected (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_orphan_resource_change_rejected) ... ok
+test_parallel_replay_and_restart (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_parallel_replay_and_restart) ... ok
+test_production_server_clock_and_replay (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_production_server_clock_and_replay) ... ok
+test_reconcile_and_tamper_detection (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_reconcile_and_tamper_detection) ... ok
+test_recovery_preserves_mixed_receipt_and_queue (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_recovery_preserves_mixed_receipt_and_queue) ... ok
+test_resource_duplicate_and_overflow (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_resource_duplicate_and_overflow) ... ok
+test_server_clock_rollback_rejected (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_server_clock_rollback_rejected) ... ok
+test_spend_and_rollback (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_spend_and_rollback) ... ok
+test_upgrade_consumes_bridge_resources (server.src.fortress.test_economy_bridge.FortressBridgeTest.test_upgrade_consumes_bridge_resources) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 2.644s
+
+OK
+
+
+=== 账号资产经济数据库回归 ===
+test_batch_grant_and_existing_read_model (server.src.assets.test_ledger.LedgerTest.test_batch_grant_and_existing_read_model) ... ok
+test_business_source_duplicate_different_request_operation (server.src.assets.test_ledger.LedgerTest.test_business_source_duplicate_different_request_operation) ... ok
+test_concurrent_same_receipt (server.src.assets.test_ledger.LedgerTest.test_concurrent_same_receipt) ... ok
+test_concurrent_spend_no_overspend (server.src.assets.test_ledger.LedgerTest.test_concurrent_spend_no_overspend) ... ok
+test_disabled_account_and_legacy_writer (server.src.assets.test_ledger.LedgerTest.test_disabled_account_and_legacy_writer) ... ok
+test_domain_commit_together_and_unapproved_templates (server.src.assets.test_ledger.LedgerTest.test_domain_commit_together_and_unapproved_templates) ... ok
+test_duplicate_after_revision_and_catalog_change (server.src.assets.test_ledger.LedgerTest.test_duplicate_after_revision_and_catalog_change) ... ok
+test_equipment_spend_owner_template_and_tombstone (server.src.assets.test_ledger.LedgerTest.test_equipment_spend_owner_template_and_tombstone) ... ok
+test_install_idempotent_preserves_existing (server.src.assets.test_ledger.LedgerTest.test_install_idempotent_preserves_existing) ... ok
+test_insufficient_batch_atomic_and_retry (server.src.assets.test_ledger.LedgerTest.test_insufficient_batch_atomic_and_retry) ... ok
+test_no_mutation_endpoint (server.src.assets.test_ledger.LedgerTest.test_no_mutation_endpoint) ... ok
+test_outer_rollback_and_savepoint (server.src.assets.test_ledger.LedgerTest.test_outer_rollback_and_savepoint) ... ok
+test_overflow_invalid_and_unknown (server.src.assets.test_ledger.LedgerTest.test_overflow_invalid_and_unknown) ... ok
+test_partial_schema_and_legacy_equipment (server.src.assets.test_ledger.LedgerTest.test_partial_schema_and_legacy_equipment) ... ok
+test_realm_isolation (server.src.assets.test_ledger.LedgerTest.test_realm_isolation) ... ok
+test_restart_and_same_realm_wrong_database (server.src.assets.test_ledger.LedgerTest.test_restart_and_same_realm_wrong_database) ... ok
+test_active_battle_lock_and_receipt_retry (server.src.assets.test_growth.GrowthTest.test_active_battle_lock_and_receipt_retry) ... ok
+test_client_cannot_supply_award_or_cost (server.src.assets.test_growth.GrowthTest.test_client_cannot_supply_award_or_cost) ... ok
+test_cross_hero_requires_unequip (server.src.assets.test_growth.GrowthTest.test_cross_hero_requires_unequip) ... ok
+test_enhance_default_and_unimplemented (server.src.assets.test_growth.GrowthTest.test_enhance_default_and_unimplemented) ... ok
+test_enhance_insufficient_and_invalid_cost (server.src.assets.test_growth.GrowthTest.test_enhance_insufficient_and_invalid_cost) ... ok
+test_enhancement_cap_stats_and_cost (server.src.assets.test_growth.GrowthTest.test_enhancement_cap_stats_and_cost) ... ok
+test_equip_class_and_slot_replacement (server.src.assets.test_growth.GrowthTest.test_equip_class_and_slot_replacement) ... ok
+test_failure_after_cost_rolls_back_both_receipts (server.src.assets.test_growth.GrowthTest.test_failure_after_cost_rolls_back_both_receipts) ... ok
+test_foreign_ownership_and_realm (server.src.assets.test_growth.GrowthTest.test_foreign_ownership_and_realm) ... ok
+test_in_expedition_lock (server.src.assets.test_growth.GrowthTest.test_in_expedition_lock) ... ok
+test_install_idempotent_no_grants (server.src.assets.test_growth.GrowthTest.test_install_idempotent_no_grants) ... ok
+test_insufficient_rollback_even_if_outer_catches (server.src.assets.test_growth.GrowthTest.test_insufficient_rollback_even_if_outer_catches) ... ok
+test_outer_rollback_trusted_award (server.src.assets.test_growth.GrowthTest.test_outer_rollback_trusted_award) ... ok
+test_parallel_distinct_same_revision (server.src.assets.test_growth.GrowthTest.test_parallel_distinct_same_revision) ... ok
+test_parallel_same_request (server.src.assets.test_growth.GrowthTest.test_parallel_same_request) ... ok
+test_potion_level_and_receipt (server.src.assets.test_growth.GrowthTest.test_potion_level_and_receipt) ... ok
+test_recovery_preserves_equipment_and_idempotency (server.src.assets.test_growth.GrowthTest.test_recovery_preserves_equipment_and_idempotency) ... ok
+test_retry_and_changed_payload (server.src.assets.test_growth.GrowthTest.test_retry_and_changed_payload) ... ok
+test_schema_guard_and_worn_trigger (server.src.assets.test_growth.GrowthTest.test_schema_guard_and_worn_trigger) ... ok
+test_stale_revision (server.src.assets.test_growth.GrowthTest.test_stale_revision) ... ok
+test_star_insufficient (server.src.assets.test_growth.GrowthTest.test_star_insufficient) ... ok
+test_star_only_configured_existing_lorn (server.src.assets.test_growth.GrowthTest.test_star_only_configured_existing_lorn) ... ok
+test_trusted_xp_and_source_dedup (server.src.assets.test_growth.GrowthTest.test_trusted_xp_and_source_dedup) ... ok
+test_worn_equipment_cannot_be_consumed (server.src.assets.test_growth.GrowthTest.test_worn_equipment_cannot_be_consumed) ... ok
+test_actual_ledger_fixture (server.src.economy.test_economy.EconomyTest.test_actual_ledger_fixture) ... ok
+test_catalog_excludes_unapproved_categories (server.src.economy.test_economy.EconomyTest.test_catalog_excludes_unapproved_categories) ... ok
+test_deterministic_export (server.src.economy.test_economy.EconomyTest.test_deterministic_export) ... ok
+test_inventory_counts (server.src.economy.test_economy.EconomyTest.test_inventory_counts) ... ok
+test_no_grants_plan (server.src.economy.test_economy.EconomyTest.test_no_grants_plan) ... ok
+test_policy_tamper (server.src.economy.test_economy.EconomyTest.test_policy_tamper) ... ok
+test_reject_invalid_preview (server.src.economy.test_economy.EconomyTest.test_reject_invalid_preview) ... ok
+test_risk_flags (server.src.economy.test_economy.EconomyTest.test_risk_flags) ... ok
+test_simulation (server.src.economy.test_economy.EconomyTest.test_simulation) ... ok
+test_source_drift (server.src.economy.test_economy.EconomyTest.test_source_drift) ... ok
+test_stable_business_keys (server.src.economy.test_economy.EconomyTest.test_stable_business_keys) ... ok
+test_unknown_cost_resource (server.src.economy.test_economy.EconomyTest.test_unknown_cost_resource) ... ok
+test_xp_curve (server.src.economy.test_economy.EconomyTest.test_xp_curve) ... ok
+test_access_expiry_and_device_mismatch (server.src.online.test_account_service.AccountTest.test_access_expiry_and_device_mismatch) ... ok
+test_bind_phone_conflict_no_account_merge (server.src.online.test_account_service.AccountTest.test_bind_phone_conflict_no_account_merge) ... ok
+test_bind_requires_recent_verified_session_and_same_session (server.src.online.test_account_service.AccountTest.test_bind_requires_recent_verified_session_and_same_session) ... ok
+test_closure_request_cancel_idempotent_no_assets_deleted (server.src.online.test_account_service.AccountTest.test_closure_request_cancel_idempotent_no_assets_deleted) ... ok
+test_concurrent_proof_only_once (server.src.online.test_account_service.AccountTest.test_concurrent_proof_only_once) ... ok
+test_disabled_account_cannot_login (server.src.online.test_account_service.AccountTest.test_disabled_account_cannot_login) ... ok
+test_disabled_delivery_no_fake_auth_and_no_dev_login (server.src.online.test_account_service.AccountTest.test_disabled_delivery_no_fake_auth_and_no_dev_login) ... ok
+test_duplicate_registration_and_missing_login (server.src.online.test_account_service.AccountTest.test_duplicate_registration_and_missing_login) ... ok
+test_email_register_login_and_cross_device_state (server.src.online.test_account_service.AccountTest.test_email_register_login_and_cross_device_state) ... ok
+test_encrypted_email_and_digest_only (server.src.online.test_account_service.AccountTest.test_encrypted_email_and_digest_only) ... ok
+test_expiry_attempts_and_replay (server.src.online.test_account_service.AccountTest.test_expiry_attempts_and_replay) ... ok
+test_http_contract_and_legacy_bypass_blocked (server.src.online.test_account_service.AccountTest.test_http_contract_and_legacy_bypass_blocked) ... ok
+test_invalid_contacts (server.src.online.test_account_service.AccountTest.test_invalid_contacts) ... ok
+test_ip_rate_limit (server.src.online.test_account_service.AccountTest.test_ip_rate_limit) ... ok
+test_logout_all_revokes_both_and_refresh_does_not_renew_freshness (server.src.online.test_account_service.AccountTest.test_logout_all_revokes_both_and_refresh_does_not_renew_freshness) ... ok
+test_phone_register_bind_email_and_login (server.src.online.test_account_service.AccountTest.test_phone_register_bind_email_and_login) ... ok
+test_rate_and_purpose_isolation (server.src.online.test_account_service.AccountTest.test_rate_and_purpose_isolation) ... ok
+test_refresh_logout_devices_and_relogin (server.src.online.test_account_service.AccountTest.test_refresh_logout_devices_and_relogin) ... ok
+test_region_isolation (server.src.online.test_account_service.AccountTest.test_region_isolation) ... ok
+test_register_and_login_send_response_shape_same (server.src.online.test_account_service.AccountTest.test_register_and_login_send_response_shape_same) ... ok
+test_restart_and_legacy_phone_migration (server.src.online.test_account_service.AccountTest.test_restart_and_legacy_phone_migration) ... ok
+test_same_device_login_revokes_old_session (server.src.online.test_account_service.AccountTest.test_same_device_login_revokes_old_session) ... ok
+test_backup_isolation_and_same_realm_restore (server.src.online.test_realm_boundary.BoundaryTest.test_backup_isolation_and_same_realm_restore) ... ok
+test_closed_modes_and_test_login_default_off (server.src.online.test_realm_boundary.BoundaryTest.test_closed_modes_and_test_login_default_off) ... ok
+test_concurrent_bootstrap_is_idempotent (server.src.online.test_realm_boundary.BoundaryTest.test_concurrent_bootstrap_is_idempotent) ... ok
+test_cross_token_and_expiry (server.src.online.test_realm_boundary.BoundaryTest.test_cross_token_and_expiry) ... ok
+test_database_rebind_and_wrong_secrets_denied (server.src.online.test_realm_boundary.BoundaryTest.test_database_rebind_and_wrong_secrets_denied) ... ok
+test_http_two_listeners_scope_and_routes (server.src.online.test_realm_boundary.BoundaryTest.test_http_two_listeners_scope_and_routes) ... ok
+test_legacy_nonempty_not_claimed (server.src.online.test_realm_boundary.BoundaryTest.test_legacy_nonempty_not_claimed) ... ok
+test_phone_hashes_and_refresh_isolation (server.src.online.test_realm_boundary.BoundaryTest.test_phone_hashes_and_refresh_isolation) ... ok
+test_same_subject_and_ids_independent (server.src.online.test_realm_boundary.BoundaryTest.test_same_subject_and_ids_independent) ... ok
+test_cross_realm_and_wrong_key (server.src.db.test_recovery.RecoveryTest.test_cross_realm_and_wrong_key) ... ok
+test_full_asset_and_identity_restore (server.src.db.test_recovery.RecoveryTest.test_full_asset_and_identity_restore) ... ok
+test_incomplete_schema_and_foreign_keys (server.src.db.test_recovery.RecoveryTest.test_incomplete_schema_and_foreign_keys) ... ok
+test_no_overwrite_and_no_missing_source_creation (server.src.db.test_recovery.RecoveryTest.test_no_overwrite_and_no_missing_source_creation) ... ok
+test_old_schema_and_idempotent_migration (server.src.db.test_recovery.RecoveryTest.test_old_schema_and_idempotent_migration) ... ok
+test_partial_asset_schema_rejected (server.src.db.test_recovery.RecoveryTest.test_partial_asset_schema_rejected) ... ok
+test_pending_codes_invalidated (server.src.db.test_recovery.RecoveryTest.test_pending_codes_invalidated) ... ok
+test_production_mode_rejected (server.src.db.test_recovery.RecoveryTest.test_production_mode_rejected) ... ok
+test_rollback_after_failed_migration (server.src.db.test_recovery.RecoveryTest.test_rollback_after_failed_migration) ... ok
+test_row_types_and_order (server.src.db.test_recovery.RecoveryTest.test_row_types_and_order) ... ok
+test_tampered_database (server.src.db.test_recovery.RecoveryTest.test_tampered_database) ... ok
+test_tampered_manifest (server.src.db.test_recovery.RecoveryTest.test_tampered_manifest) ... ok
+test_unexpected_sidecar_rejected (server.src.db.test_recovery.RecoveryTest.test_unexpected_sidecar_rejected) ... ok
+test_unknown_migration_rejected (server.src.db.test_recovery.RecoveryTest.test_unknown_migration_rejected) ... ok
+test_wal_and_uncommitted_data (server.src.db.test_recovery.RecoveryTest.test_wal_and_uncommitted_data) ... ok
+test_generated_inventory_matches_checked_in_report (server.src.db.test_recovery.SchemaReviewTest.test_generated_inventory_matches_checked_in_report) ... ok
+test_proposal_coverage_does_not_unlock_production (server.src.db.test_recovery.SchemaReviewTest.test_proposal_coverage_does_not_unlock_production) ... ok
+
+----------------------------------------------------------------------
+Ran 101 tests in 12.679s
+
+OK
+
+
+=== 旧要塞回归 ===
+test_cancel_refund_and_provenance (test_p1b2_fortress.TestFortressTransactions.test_cancel_refund_and_provenance) ... ok
+test_collect_all_and_queue_origin_are_persisted (test_p1b2_fortress.TestFortressTransactions.test_collect_all_and_queue_origin_are_persisted) ... ok
+test_concurrent_two_devices_same_revision_only_one_commit (test_p1b2_fortress.TestFortressTransactions.test_concurrent_two_devices_same_revision_only_one_commit) ... ok
+test_conflicts_are_player_scoped (test_p1b2_fortress.TestFortressTransactions.test_conflicts_are_player_scoped) ... ok
+test_full_fingerprint_tech_id_and_path_and_revision (test_p1b2_fortress.TestFortressTransactions.test_full_fingerprint_tech_id_and_path_and_revision) ... ok
+test_global_queue_id_two_players_and_malformed_requests (test_p1b2_fortress.TestFortressTransactions.test_global_queue_id_two_players_and_malformed_requests) ... ok
+test_locked_and_no_implicit_dev_initial_snapshot (test_p1b2_fortress.TestFortressTransactions.test_locked_and_no_implicit_dev_initial_snapshot) ... ok
+test_read_does_not_commit_clock_advancement (test_p1b2_fortress.TestFortressTransactions.test_read_does_not_commit_clock_advancement) ... ok
+test_research_start_and_complete (test_p1b2_fortress.TestFortressTransactions.test_research_start_and_complete) ... ok
+test_state_and_server_restart_and_account_isolation (test_p1b2_fortress.TestFortressTransactions.test_state_and_server_restart_and_account_isolation) ... ok
+test_txn_rollback_after_forced_failure (test_p1b2_fortress.TestFortressTransactions.test_txn_rollback_after_forced_failure) ... ok
+test_upgrade_existing_p1b1_database_in_place (test_p1b2_fortress.TestFortressTransactions.test_upgrade_existing_p1b1_database_in_place) ... ok
+test_upgrade_ledger_queue_and_replay_after_restart (test_p1b2_fortress.TestFortressTransactions.test_upgrade_ledger_queue_and_replay_after_restart) ... ok
+test_http_auth_lock_mutations_replay (test_p1b2_http.TestHTTP.test_http_auth_lock_mutations_replay) ... ok
+test_approved_extension_building_auto_unlock (test_p1b2c_extensions.ExtensionTests.test_approved_extension_building_auto_unlock) ... ok
+test_catalog_additive_migration_state_and_replay_safety (test_p1b2c_extensions.ExtensionTests.test_catalog_additive_migration_state_and_replay_safety) ... ok
+test_fail_closed_non_additive_changes (test_p1b2c_extensions.ExtensionTests.test_fail_closed_non_additive_changes) ... ok
+test_catalog_authorized_even_when_player_locked (test_p1b2c_http.CatalogHttpTests.test_catalog_authorized_even_when_player_locked) ... ok
+test_cors_preflight_exact_local_origin (test_p1b2c_http.CatalogHttpTests.test_cors_preflight_exact_local_origin) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 3.292s
+
+OK
+
+
+=== 要塞内容和科技表 ===
+...........................                                              [100%]
+27 passed in 1.83s
+
+
+=== 奖励批次和经济工坊 ===
+test_assets_only (server.src.assets.test_reward_batch.BatchTests.test_assets_only) ... ok
+test_assets_only_closes_legacy_hero_source (server.src.assets.test_reward_batch.BatchTests.test_assets_only_closes_legacy_hero_source) ... ok
+test_default_listener_unchanged (server.src.assets.test_reward_batch.BatchTests.test_default_listener_unchanged) ... ok
+test_defeat_draw_and_unfinished_no_batch (server.src.assets.test_reward_batch.BatchTests.test_defeat_draw_and_unfinished_no_batch) ... ok
+test_expired_and_forfeited (server.src.assets.test_reward_batch.BatchTests.test_expired_and_forfeited) ... ok
+test_first_clear_fixture_repeat_has_no_assets (server.src.assets.test_reward_batch.BatchTests.test_first_clear_fixture_repeat_has_no_assets) ... ok
+test_growth_source_conflict (server.src.assets.test_reward_batch.BatchTests.test_growth_source_conflict) ... ok
+test_hero_xp_only (server.src.assets.test_reward_batch.BatchTests.test_hero_xp_only) ... ok
+test_inner_savepoint_rollback_even_caught (server.src.assets.test_reward_batch.BatchTests.test_inner_savepoint_rollback_even_caught) ... ok
+test_invalid_hero_and_version_and_nonvictory (server.src.assets.test_reward_batch.BatchTests.test_invalid_hero_and_version_and_nonvictory) ... ok
+test_legacy_asset_source_conflict (server.src.assets.test_reward_batch.BatchTests.test_legacy_asset_source_conflict) ... ok
+test_locked_hero_rejects_whole_batch (server.src.assets.test_reward_batch.BatchTests.test_locked_hero_rejects_whole_batch) ... ok
+test_max_hero_xp (server.src.assets.test_reward_batch.BatchTests.test_max_hero_xp) ... ok
+test_ordinary_growth_remains_locked (server.src.assets.test_reward_batch.BatchTests.test_ordinary_growth_remains_locked) ... ok
+test_other_player_and_region (server.src.assets.test_reward_batch.BatchTests.test_other_player_and_region) ... ok
+test_outer_rollback_includes_story_account_and_reward (server.src.assets.test_reward_batch.BatchTests.test_outer_rollback_includes_story_account_and_reward) ... ok
+test_parallel_same_session (server.src.assets.test_reward_batch.BatchTests.test_parallel_same_session) ... ok
+test_real_story_settlement_combines_everything (server.src.assets.test_reward_batch.BatchTests.test_real_story_settlement_combines_everything) ... ok
+test_recovery_preserves_batch_and_child_receipts (server.src.assets.test_reward_batch.BatchTests.test_recovery_preserves_batch_and_child_receipts) ... ok
+test_repeat_and_conflicting_payload (server.src.assets.test_reward_batch.BatchTests.test_repeat_and_conflicting_payload) ... ok
+test_unattached_batch_cannot_commit (server.src.assets.test_reward_batch.BatchTests.test_unattached_batch_cannot_commit) ... ok
+test_unregistered_or_negative_grants_rejected (server.src.assets.test_reward_batch.BatchTests.test_unregistered_or_negative_grants_rejected) ... ok
+test_wrong_database_and_policy (server.src.assets.test_reward_batch.BatchTests.test_wrong_database_and_policy) ... ok
+test_xp_only_closes_legacy_asset_source (server.src.assets.test_reward_batch.BatchTests.test_xp_only_closes_legacy_asset_source) ... ok
+test_bad_costs (server.src.battle.test_economy_studio.EconomyStudioTests.test_bad_costs) ... ok
+test_binding_and_audit_drift (server.src.battle.test_economy_studio.EconomyStudioTests.test_binding_and_audit_drift) ... ok
+test_bound_studio_versions_and_rollback (server.src.battle.test_economy_studio.EconomyStudioTests.test_bound_studio_versions_and_rollback) ... ok
+test_catalog_independent_of_validation_context (server.src.battle.test_economy_studio.EconomyStudioTests.test_catalog_independent_of_validation_context) ... ok
+test_compiled_reward_and_cost_with_a06_fixture (server.src.battle.test_economy_studio.EconomyStudioTests.test_compiled_reward_and_cost_with_a06_fixture) ... ok
+test_costs (server.src.battle.test_economy_studio.EconomyStudioTests.test_costs) ... ok
+test_determinism_and_copy (server.src.battle.test_economy_studio.EconomyStudioTests.test_determinism_and_copy) ... ok
+test_empty_default (server.src.battle.test_economy_studio.EconomyStudioTests.test_empty_default) ... ok
+test_fixed_rewards_merge_and_instances (server.src.battle.test_economy_studio.EconomyStudioTests.test_fixed_rewards_merge_and_instances) ... ok
+test_frozen_fields_and_approval_rejected (server.src.battle.test_economy_studio.EconomyStudioTests.test_frozen_fields_and_approval_rejected) ... ok
+test_immutable_artifact_and_tamper (server.src.battle.test_economy_studio.EconomyStudioTests.test_immutable_artifact_and_tamper) ... ok
+test_invalid_values (server.src.battle.test_economy_studio.EconomyStudioTests.test_invalid_values) ... ok
+test_pool_determinism_and_no_grant_loss (server.src.battle.test_economy_studio.EconomyStudioTests.test_pool_determinism_and_no_grant_loss) ... ok
+test_pool_exact_budget_and_repeat (server.src.battle.test_economy_studio.EconomyStudioTests.test_pool_exact_budget_and_repeat) ... ok
+test_pool_validation (server.src.battle.test_economy_studio.EconomyStudioTests.test_pool_validation) ... ok
+test_rehashed_forgery_not_valid (server.src.battle.test_economy_studio.EconomyStudioTests.test_rehashed_forgery_not_valid) ... ok
+test_strict_json (server.src.battle.test_economy_studio.EconomyStudioTests.test_strict_json) ... ok
+test_unknown_equipment_quality (server.src.battle.test_economy_studio.EconomyStudioTests.test_unknown_equipment_quality) ... ok
+test_unknown_item (server.src.battle.test_economy_studio.EconomyStudioTests.test_unknown_item) ... ok
+test_unknown_scenario (server.src.battle.test_economy_studio.EconomyStudioTests.test_unknown_scenario) ... ok
+test_worst_case_line_limit (server.src.battle.test_economy_studio.EconomyStudioTests.test_worst_case_line_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 15.471s
+
+OK
+
+
+=== 实际CLI测试档创建及对账 ===
+{"resources": [{"balance": 300, "ledgerEntries": 1, "resourceId": "gold"}, {"balance": 120, "ledgerEntries": 1, "resourceId": "material"}, {"balance": 60, "ledgerEntries": 1, "resourceId": "soul"}, {"balance": 0, "ledgerEntries": 0, "resourceId": "stone"}, {"balance": 0, "ledgerEntries": 0, "resourceId": "wood"}], "stateRevision": "2"}
+seed exit=0
+{"resources": [{"balance": 300, "ledgerEntries": 1, "resourceId": "gold"}, {"balance": 120, "ledgerEntries": 1, "resourceId": "material"}, {"balance": 60, "ledgerEntries": 1, "resourceId": "soul"}, {"balance": 0, "ledgerEntries": 0, "resourceId": "stone"}, {"balance": 0, "ledgerEntries": 0, "resourceId": "wood"}], "stateRevision": "2"}
+audit exit=0
+

@@ -1,0 +1,30 @@
+{
+  "taskId": "A08-02",
+  "status": "candidate_review_only",
+  "productionEnabled": false,
+  "mutationEnabled": false,
+  "frozenMechanisms": [
+    "formation",
+    "skillReplacement",
+    "formSwitch"
+  ],
+  "followupEnabled": false,
+  "outputs": [
+    "data/longitudinal.json",
+    "data/fortress.csv",
+    "data/resources.csv",
+    "data/story.csv",
+    "data/stamina.csv",
+    "risk-review.csv"
+  ],
+  "notProductionApproval": true,
+  "priorSimulationPreserved": true,
+  "modelScope": "A07 pure fortress commands + independent A08 story and stamina projections; explicit A05 example sensitivity",
+  "blockers": [
+    "unapproved initial funds",
+    "missing hero and material acquisition",
+    "cross-mode DB separation",
+    "unapproved production and pricing",
+    "existing release blockers"
+  ]
+}

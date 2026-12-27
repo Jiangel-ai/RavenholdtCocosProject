@@ -1,0 +1,11 @@
+PASS: actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+PASS: local activation, event journal, command isolation, server replay parity
+.PASS: 4 casts, 80 events, 6 commands
+PASS: 4 casts, 72 events, 5 commands
+.PASS: local activation, event journal, command isolation, server replay parity
+PASS: PVE transport, mode guard, durable audit retry and receipt
+.PASS: 3 casts, 62 events, 6 commands
+PASS: 4 casts, 92 events, 9 commands
+.PASS: local activation, event journal, command isolation, server replay parity
+.
+Earlier full suite: 8 tests OK (29.903s), before boss trigger fallback adjustment. Final stage test with trigger count and reserve activation assertions: 1 test OK (5.042s). Final full suite attempt interrupted by timeout; not claimed passing. TypeScript compilation completed before that run.

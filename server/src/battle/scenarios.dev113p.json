@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "scenarios": [
+    {
+      "scenarioId": "rh.dev9.original16.preview",
+      "mode": "dev_test",
+      "teamId": "blue",
+      "rewards": {},
+      "heroExperience": {}
+    }
+  ]
+}

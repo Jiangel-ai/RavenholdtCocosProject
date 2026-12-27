@@ -1,0 +1,14 @@
+{
+  "kind": "independent_generated_full_body",
+  "originalSize": [
+    1024,
+    1536
+  ],
+  "sourceSHA256": "70e742a51b0849e6466ccbeadae0cb743bac4ea557eae3a3ad0db56ff044db7f",
+  "originalSHA256": "2e42d4be66d7f35c41517006e16ba5a8f0993764beb4c7894264e812bb82bf4b",
+  "originalFile": "concept_original.png",
+  "workingAdjustment": "Separate upper-right sigil excluded via explicit alpha mask; original preserved.",
+  "artReview": "pending",
+  "roleApproval": "pending; temporary isolated validator eligibility only",
+  "description": "Burgundy robe, black bodice, bronze seal staff, red crystal. No new gameplay or FX track."
+}

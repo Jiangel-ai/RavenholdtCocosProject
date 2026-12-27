@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "baseline": "RH-A00-G1-INTEGRATED-002-CANDIDATE",
+  "productionApproved": false,
+  "productionStartupAllowed": false,
+  "regionalIsolation": ["cn", "global"],
+  "requiredIndependentRoles": ["network", "database", "applicationPrincipal", "migrationPrincipal", "identityProvider", "tls", "secretStore", "artifactRegistry", "ciRunner", "backupStore", "metricsCollector", "alertReceiver"],
+  "actualProvisioned": [],
+  "databaseCandidate": "MySQL 8; selection and DDL approval pending",
+  "migrationPolicy": "same-scope offline logical SQLite rehearsal only; no automatic rebind, promotion, cutover or cross-release migration",
+  "releasePolicy": "local CI evidence attestation only; external approval, runtime and signed mobile artifacts pending",
+  "userSchedule": {"deferredUntilLater": ["A13-02-R1", "A04-03"], "heroAcquisitionDirection": "draw hero-specific fragments, accumulate to unlock; exact threshold, odds, pity, currency and payment not approved"}
+}

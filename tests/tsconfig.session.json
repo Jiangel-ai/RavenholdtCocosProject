@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.core.json",
+  "compilerOptions": {
+    "outDir": ".build-session",
+    "rootDir": "..",
+    "noEmit": false
+  },
+  "include": [
+    "run-battle-session-v1-tests.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-session"
+  ]
+}

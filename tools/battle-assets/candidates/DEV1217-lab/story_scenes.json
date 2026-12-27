@@ -1,0 +1,248 @@
+{
+  "version": "DEV1217",
+  "releaseAllowed": false,
+  "scenes": [
+    {
+      "id": "serin",
+      "title": "瑟琳 · 单人展示",
+      "lines": [
+        {
+          "source": "dev_demo",
+          "speaker": "瑟琳",
+          "speakerCharacterId": "serin",
+          "text": "【开发演示】这是档案员立绘的展示测试，不属于正式剧情。",
+          "cast": [
+            {
+              "characterId": "serin",
+              "expression": "neutral",
+              "portrait": "ravenholdt/portraits/serin",
+              "position": {
+                "x": 0,
+                "y": 0,
+                "sizeMode": "viewportHeight",
+                "sizeRatio": 0.66,
+                "anchor": {
+                  "horizontal": "center",
+                  "vertical": "dialogueTop",
+                  "offsetX": 0,
+                  "offsetY": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "source": "dev_demo",
+          "speaker": "瑟琳",
+          "speakerCharacterId": "serin",
+          "text": "【开发演示】请检查高清立绘、透明边缘与对话框位置。",
+          "cast": [
+            {
+              "characterId": "serin",
+              "expression": "neutral",
+              "portrait": "ravenholdt/portraits/serin",
+              "position": {
+                "x": 0,
+                "y": 0,
+                "sizeMode": "viewportHeight",
+                "sizeRatio": 0.66,
+                "anchor": {
+                  "horizontal": "center",
+                  "vertical": "dialogueTop",
+                  "offsetX": 0,
+                  "offsetY": 4
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "severin",
+      "title": "塞弗林 · 单人展示",
+      "lines": [
+        {
+          "source": "dev_demo",
+          "speaker": "塞弗林·维斯",
+          "speakerCharacterId": "severin",
+          "text": "【开发演示】这是剧情人物的独立展示测试。",
+          "cast": [
+            {
+              "characterId": "severin",
+              "expression": "neutral",
+              "portrait": "ravenholdt/portraits/severin",
+              "position": {
+                "x": 0,
+                "y": 0,
+                "sizeMode": "viewportHeight",
+                "sizeRatio": 0.66,
+                "anchor": {
+                  "horizontal": "center",
+                  "vertical": "dialogueTop",
+                  "offsetX": 0,
+                  "offsetY": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "source": "dev_demo",
+          "speaker": "塞弗林·维斯",
+          "speakerCharacterId": "severin",
+          "text": "【开发演示】请检查立绘比例与对话推进。",
+          "cast": [
+            {
+              "characterId": "severin",
+              "expression": "neutral",
+              "portrait": "ravenholdt/portraits/severin",
+              "position": {
+                "x": 0,
+                "y": 0,
+                "sizeMode": "viewportHeight",
+                "sizeRatio": 0.66,
+                "anchor": {
+                  "horizontal": "center",
+                  "vertical": "dialogueTop",
+                  "offsetX": 0,
+                  "offsetY": 4
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair",
+      "title": "双人站位及说话人切换",
+      "lines": [
+        {
+          "source": "dev_demo",
+          "speaker": "瑟琳",
+          "speakerCharacterId": "serin",
+          "text": "【开发演示】请检查左侧说话人高亮。",
+          "cast": [
+            {
+              "characterId": "serin",
+              "expression": "neutral",
+              "portrait": "ravenholdt/portraits/serin",
+              "position": {
+                "x": -0.48,
+                "y": 0,
+                "sizeMode": "viewportHeight",
+                "sizeRatio": 0.66,
+                "anchor": {
+                  "horizontal": "center",
+                  "vertical": "dialogueTop",
+                  "offsetX": -192.0,
+                  "offsetY": 4
+                }
+              }
+            },
+            {
+              "characterId": "severin",
+              "expression": "neutral",
+              "portrait": "ravenholdt/portraits/severin",
+              "position": {
+                "x": 0.48,
+                "y": 0,
+                "sizeMode": "viewportHeight",
+                "sizeRatio": 0.66,
+                "anchor": {
+                  "horizontal": "center",
+                  "vertical": "dialogueTop",
+                  "offsetX": 192.0,
+                  "offsetY": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "source": "dev_demo",
+          "speaker": "塞弗林·维斯",
+          "speakerCharacterId": "severin",
+          "text": "【开发演示】请检查右侧说话人高亮。",
+          "cast": [
+            {
+              "characterId": "serin",
+              "expression": "neutral",
+              "portrait": "ravenholdt/portraits/serin",
+              "position": {
+                "x": -0.48,
+                "y": 0,
+                "sizeMode": "viewportHeight",
+                "sizeRatio": 0.66,
+                "anchor": {
+                  "horizontal": "center",
+                  "vertical": "dialogueTop",
+                  "offsetX": -192.0,
+                  "offsetY": 4
+                }
+              }
+            },
+            {
+              "characterId": "severin",
+              "expression": "neutral",
+              "portrait": "ravenholdt/portraits/severin",
+              "position": {
+                "x": 0.48,
+                "y": 0,
+                "sizeMode": "viewportHeight",
+                "sizeRatio": 0.66,
+                "anchor": {
+                  "horizontal": "center",
+                  "vertical": "dialogueTop",
+                  "offsetX": 192.0,
+                  "offsetY": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "source": "dev_demo",
+          "text": "【开发演示】双人同屏、无高亮说话人。",
+          "cast": [
+            {
+              "characterId": "serin",
+              "expression": "neutral",
+              "portrait": "ravenholdt/portraits/serin",
+              "position": {
+                "x": -0.48,
+                "y": 0,
+                "sizeMode": "viewportHeight",
+                "sizeRatio": 0.66,
+                "anchor": {
+                  "horizontal": "center",
+                  "vertical": "dialogueTop",
+                  "offsetX": -192.0,
+                  "offsetY": 4
+                }
+              }
+            },
+            {
+              "characterId": "severin",
+              "expression": "neutral",
+              "portrait": "ravenholdt/portraits/severin",
+              "position": {
+                "x": 0.48,
+                "y": 0,
+                "sizeMode": "viewportHeight",
+                "sizeRatio": 0.66,
+                "anchor": {
+                  "horizontal": "center",
+                  "vertical": "dialogueTop",
+                  "offsetX": 192.0,
+                  "offsetY": 4
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

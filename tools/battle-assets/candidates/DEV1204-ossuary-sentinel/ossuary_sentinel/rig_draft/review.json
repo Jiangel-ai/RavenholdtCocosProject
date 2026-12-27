@@ -1,0 +1,97 @@
+{
+  "status": "offline_draft",
+  "donor": "runtime:kai",
+  "donorAnimationSHA256": "3c884cbdf0c525d34b9a04cf8ede221688973b707a6e6d5f221b3fbd79e539d9",
+  "animationReuse": "exact",
+  "jointPairs": [
+    [
+      "torso",
+      "skirt"
+    ],
+    [
+      "torso",
+      "cape"
+    ],
+    [
+      "torso",
+      "head"
+    ],
+    [
+      "torso",
+      "upper_r"
+    ],
+    [
+      "upper_r",
+      "forearm_r"
+    ],
+    [
+      "forearm_r",
+      "hand_r"
+    ],
+    [
+      "torso",
+      "upper_l"
+    ],
+    [
+      "upper_l",
+      "forearm_l"
+    ],
+    [
+      "forearm_l",
+      "hand_l"
+    ],
+    [
+      "hand_r",
+      "axe"
+    ],
+    [
+      "skirt",
+      "thigh_l"
+    ],
+    [
+      "skirt",
+      "thigh_r"
+    ],
+    [
+      "thigh_l",
+      "shin_l"
+    ],
+    [
+      "thigh_r",
+      "shin_r"
+    ],
+    [
+      "shin_l",
+      "boot_l"
+    ],
+    [
+      "shin_r",
+      "boot_r"
+    ]
+  ],
+  "frames": 394,
+  "minimumJointOverlap": {
+    "torso+skirt": 304,
+    "torso+cape": 1880,
+    "torso+head": 201,
+    "torso+upper_r": 338,
+    "upper_r+forearm_r": 153,
+    "forearm_r+hand_r": 114,
+    "torso+upper_l": 615,
+    "upper_l+forearm_l": 159,
+    "forearm_l+hand_l": 106,
+    "hand_r+axe": 86,
+    "skirt+thigh_l": 512,
+    "skirt+thigh_r": 737,
+    "thigh_l+shin_l": 281,
+    "thigh_r+shin_r": 215,
+    "shin_l+boot_l": 144,
+    "shin_r+boot_r": 160
+  },
+  "sourceCoverage": "not_measured_external_parts",
+  "notes": [
+    "No new tracks; geometry/parts only.",
+    "Source coverage and visual acceptance still require review.",
+    "No runtime binding."
+  ]
+}

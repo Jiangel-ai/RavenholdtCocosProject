@@ -1,0 +1,37 @@
+{
+  "active_original_skill_ids": [
+    "rh.elia.candle_reflection",
+    "rh.elia.dispel",
+    "rh.elia.heal",
+    "rh.elia.travel_prayer",
+    "rh.kai.barrage",
+    "rh.kai.block_arrow",
+    "rh.kai.raven_pierce",
+    "rh.kai.shot",
+    "rh.lorn.bash",
+    "rh.lorn.guard",
+    "rh.lorn.guard_oath",
+    "rh.lorn.road_sunder",
+    "rh.veil.ash_melt",
+    "rh.veil.ember_fan",
+    "rh.veil.energy_blast",
+    "rh.veil.rust_weapon"
+  ],
+  "active_original_count": 16,
+  "profession_skill_count": 8,
+  "hero_skill_count": 8,
+  "reference_active_count": 0,
+  "reference_paused_count": 115,
+  "reference_frozen_count": 7,
+  "reference_excluded_count": 65,
+  "reference_held_count": 8,
+  "reference_database_policy": "preserve historical schema, effects and coverage without edits; latest scope overrides historical active labels in development_scope.dev4.csv; use development_scope.dev83p.csv",
+  "frozen": [
+    "formation",
+    "skill replacement",
+    "form switching"
+  ],
+  "disabled": [
+    "followup"
+  ]
+}

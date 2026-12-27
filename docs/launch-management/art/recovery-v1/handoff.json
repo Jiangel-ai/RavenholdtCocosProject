@@ -1,0 +1,28 @@
+{
+  "task": "A13-02",
+  "status": "candidate_partial",
+  "base": "A08-02-R2",
+  "requires": [
+    "A00 merge review",
+    "remaining source art recovery",
+    "Creator 3.8.8 import and actual device visuals"
+  ],
+  "restoredExactPngs": 331,
+  "unverifiedCacheCandidates": 108,
+  "remainingMissing": 421,
+  "fullActorsWithFiles": 0,
+  "crossOwnerReview": [
+    "A00",
+    "A03",
+    "A14"
+  ],
+  "rulesChanged": false,
+  "productionApproved": false,
+  "knownBlockers": [
+    "strict asset completeness",
+    "Phase4A motif missing",
+    "DEV1168 cutout textures missing",
+    "Elia/Lorn portrait references",
+    "historical QA and governance issues"
+  ]
+}

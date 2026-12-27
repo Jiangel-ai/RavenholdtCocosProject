@@ -1,0 +1,52 @@
+{
+  "taskId": "A06-03-R1",
+  "environment": "local-test",
+  "productionEnabled": false,
+  "explicitOptIn": [
+    "--test-auth",
+    "--story-settlement-preview",
+    "--story-reward-file",
+    "--story-reward-sha"
+  ],
+  "allowedBinding": "authority-default",
+  "databaseBinding": [
+    "realmId",
+    "rewardSha256"
+  ],
+  "ticketPrivate": [
+    "rewardParticipants",
+    "rewardSeed"
+  ],
+  "ticketPublic": [
+    "rewardReleaseSha256",
+    "rewardPreviewEnabled"
+  ],
+  "settlementMetadata": "rewardRelease",
+  "settlementFields": [
+    "rewardReleaseSha256",
+    "phase",
+    "poolChoices",
+    "assetLines",
+    "heroXp",
+    "participants"
+  ],
+  "seed": "secrets.token_hex(32); private per ticket; A05 SHA256 rejection sampling",
+  "mapping": "unique existing owned hero template, no automatic grants; fixed stats unchanged",
+  "schemaAdditions": [
+    "rh_story_reward_release_binding",
+    "rh_story_reward_roll"
+  ],
+  "defaultListener": "unchanged; reward-bound database rejected",
+  "frozen": [
+    "formation",
+    "skillReplacement",
+    "formSwitch"
+  ],
+  "pursuitAttackEnabled": false,
+  "limitations": [
+    "default A02 pack only",
+    "isolated fresh DB; no in-place version switch",
+    "no public hero grant, no cost activation",
+    "no client reward UI or production deployment"
+  ]
+}

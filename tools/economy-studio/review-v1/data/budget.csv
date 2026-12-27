@@ -1,0 +1,6 @@
+﻿combinedUpper,kind,quality,stageResourceMax,storyAssetMax,taskMax,templateId
+1,equipmentGrant,legendary,0,1,0,rh.equipment.sword_1h
+1725,fortressResource,,1725,0,0,gold
+120,fortressResource,,120,0,0,material
+135,fortressResource,,135,0,0,soul
+2,stack,,0,2,0,rh.consumable.ember_soul_essence_large

@@ -1,0 +1,86 @@
+{
+  "id": "ravenholdt_guard",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 535,
+  "files": [
+    {
+      "file": "ravenholdt_guard/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        24,
+        512,
+        512
+      ],
+      "transparent_pixels": 111200,
+      "sha256": "21e13326eebe3c12addc5bf4109b04dca65d053c6cf9742d18207b4c59c75967"
+    },
+    {
+      "file": "ravenholdt_guard/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        288,
+        31,
+        704,
+        931
+      ],
+      "transparent_pixels": 853847,
+      "sha256": "f53446984c38d10eeef41f81438123684af414ecabcc740fc4c2fff1dddeff5c"
+    },
+    {
+      "file": "ravenholdt_guard/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        76,
+        25,
+        172,
+        233
+      ],
+      "transparent_pixels": 53863,
+      "sha256": "3b30c49f1bd2a71a4ac252fb21444491ea9e1f04325e321b6c7c3d10ebbfd1d4"
+    },
+    {
+      "file": "ravenholdt_guard/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        152,
+        0,
+        862,
+        1536
+      ],
+      "transparent_pixels": 1019158,
+      "sha256": "c61531554833e9b3632e9699525779de7e8698d9638574396b62ed82dd8d4a65"
+    },
+    {
+      "file": "ravenholdt_guard/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        1018,
+        1536
+      ],
+      "transparent_pixels": 994113,
+      "sha256": "40724ece39a3f59d40715414fb3401143f521f600f5fc64bbb2ec0f1e0a2e4e9"
+    }
+  ]
+}

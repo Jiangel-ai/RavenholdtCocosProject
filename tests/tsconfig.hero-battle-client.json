@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.view-run.json",
+  "include": [
+    "cc-runtime-stub.ts",
+    "../assets/scripts/Entry/StoryPreviewClient.ts",
+    "../assets/scripts/Battle/Online/HeroBattleSessionAdapter.ts",
+    "../assets/scripts/Battle/Online/HeroPveLocalSession.ts"
+  ],
+  "compilerOptions": {
+    "outDir": ".build-hero-battle-client"
+  }
+}

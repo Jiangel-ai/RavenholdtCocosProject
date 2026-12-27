@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "official": {
+    "assets/scenes/Battle.scene": "ce29b53f-0af9-43b3-8856-4105e66a1db1",
+    "assets/scenes/BattlePreparation.scene": "607c4a60-4e21-4fce-b650-9e9348ea2724",
+    "assets/scenes/Fortress.scene": "ad21ca97-9eac-4284-ace3-0afe8e41b23c",
+    "assets/scenes/StoryDialogue.scene": "5e63226a-5199-4cfb-8309-8c598111fc87",
+    "assets/scenes/StorySelect.scene": "fe7dd915-841c-4ae1-a633-e6bfa8974cd0"
+  },
+  "developmentOnly": {
+    "assets/Boot.scene": "a50563fd-f493-4905-89ab-2a811ad0d1cd",
+    "assets/scenes/DEV1220.scene": "938763b0-ef91-4723-9f93-69cbbed38b74"
+  },
+  "productionApproved": false
+}

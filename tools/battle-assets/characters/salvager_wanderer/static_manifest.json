@@ -1,0 +1,86 @@
+{
+  "id": "salvager_wanderer",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 530,
+  "files": [
+    {
+      "file": "salvager_wanderer/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        14,
+        512,
+        512
+      ],
+      "transparent_pixels": 99389,
+      "sha256": "6494fb5b4c7f09d9d448484f93a658cec72eee98dd2e49df1718e2dc31f52fac"
+    },
+    {
+      "file": "salvager_wanderer/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        236,
+        31,
+        692,
+        931
+      ],
+      "transparent_pixels": 817150,
+      "sha256": "34f460df0ac0d83575d6903d6d29a5188598888d054d45bf6dee93c5b152d636"
+    },
+    {
+      "file": "salvager_wanderer/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        64,
+        25,
+        169,
+        233
+      ],
+      "transparent_pixels": 52149,
+      "sha256": "a99c868677da585b4fc2f0841f9afa5c84f94b6cc638028b75e35270c95ddada"
+    },
+    {
+      "file": "salvager_wanderer/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        65,
+        11,
+        834,
+        1529
+      ],
+      "transparent_pixels": 927298,
+      "sha256": "714376017663e02b8f37455c210289364d7921349f4c030e9629d857a296050c"
+    },
+    {
+      "file": "salvager_wanderer/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        1010,
+        1536
+      ],
+      "transparent_pixels": 897464,
+      "sha256": "104e17f93322e55aa3d48a4783a72fbb172b683c99a0399ec61e0237fb1a2234"
+    }
+  ]
+}

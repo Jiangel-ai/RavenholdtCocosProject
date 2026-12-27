@@ -1,0 +1,4016 @@
+{
+  "version": "story-2026-11-22-v2",
+  "scripts": {
+    "0-1": {
+      "id": "0-1",
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "phases": {
+        "scene": [
+          {
+            "speaker": "艾莉亚",
+            "text": "太好了！你们是来帮忙的吗？",
+            "music": null,
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "主角",
+            "text": "不是。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "那……现在可以是吗？",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "他们已经看见我们了。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "我知道。真会挑时候。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ],
+        "preBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "保护车夫，先挡住劫掠者。",
+            "source": "dev_demo"
+          }
+        ],
+        "inBattle": [
+          {
+            "speaker": "艾莉亚",
+            "text": "有人受伤了！我可以治疗。",
+            "source": "dev_demo"
+          }
+        ],
+        "postBattle": [
+          {
+            "speaker": "主角",
+            "text": "那个人刚才拿着刀要砍你。"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "可是他现在在流血呀。"
+          },
+          {
+            "speaker": "主角",
+            "text": "洛恩，先把刀拿走。你等一下，别又跑过去。"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "……哦。"
+          }
+        ]
+      },
+      "combatEvents": [
+        {
+          "id": "dev-round2-warning",
+          "when": {
+            "kind": "roundAtLeast",
+            "round": 2
+          },
+          "lines": [
+            {
+              "speaker": "洛恩",
+              "text": "别让他们靠近马车！",
+              "source": "dev_demo"
+            }
+          ]
+        },
+        {
+          "id": "presentation-1",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "",
+              "text": "受伤了"
+            }
+          ]
+        }
+      ]
+    },
+    "0-2": {
+      "id": "0-2",
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "phases": {
+        "scene": [
+          {
+            "speaker": "",
+            "text": "雨夜来临",
+            "acgEffects": [
+              {
+                "kind": "D01",
+                "target": "@screen",
+                "startMs": 0,
+                "durationMs": 3000,
+                "strength": 70,
+                "wait": false,
+                "scope": "phase"
+              },
+              {
+                "kind": "D04",
+                "target": "@screen",
+                "startMs": 0,
+                "durationMs": 3000,
+                "strength": 35,
+                "wait": false,
+                "scope": "phase"
+              },
+              {
+                "kind": "D11",
+                "target": "@screen",
+                "startMs": 0,
+                "durationMs": 1000,
+                "strength": 70,
+                "wait": false,
+                "tone": "night",
+                "scope": "phase"
+              }
+            ]
+          },
+          {
+            "speaker": "主角",
+            "text": "前面似乎有东西"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "是小狗狗耶",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          }
+        ],
+        "preBattle": [],
+        "inBattle": [],
+        "postBattle": [
+          {
+            "speaker": "主角",
+            "text": "城堡连自己的人都快养不活了。"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "那更需要祭司了呀！"
+          },
+          {
+            "speaker": "主角",
+            "text": "……你到底听懂了哪一句？"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "她能治疗。"
+          },
+          {
+            "speaker": "主角",
+            "text": "我知道。走吧。"
+          }
+        ]
+      },
+      "combatEvents": [
+        {
+          "id": "1-1",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "",
+              "text": "10回合了！！"
+            }
+          ]
+        },
+        {
+          "id": "victory-1",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "",
+              "text": "胜利条件1！！"
+            }
+          ]
+        },
+        {
+          "id": "supernear-1",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "",
+              "text": "我们快到了！"
+            }
+          ]
+        },
+        {
+          "id": "presentation-1",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "",
+              "text": "战斗开始！"
+            }
+          ]
+        },
+        {
+          "id": "presentation-2",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "",
+              "text": "战斗开始"
+            }
+          ]
+        }
+      ]
+    },
+    "1-1": {
+      "id": "1-1",
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "phases": {
+        "scene": [
+          {
+            "speaker": "",
+            "text": "驿站只剩半堵墙"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "有人吗——",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "主角",
+            "text": "别喊。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "火才灭不久。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "柴堆都在墙外。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "主角",
+            "text": "屋子先烧的。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "有人在里面翻。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "",
+            "text": "灰堆后面站起几个人",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "劫掠者",
+            "text": "……过路的。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "主角",
+            "text": "驿站是你们烧的？",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "劫掠者",
+            "text": "不是。我们只是等剩下的。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "那谁烧的？",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "劫掠者",
+            "text": "路上的人走空了，才好办事。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "他们拔刀了。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "问到这儿就够了。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ],
+        "preBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "三个在废墟里，一个在后头。"
+          }
+        ],
+        "inBattle": [
+          {
+            "speaker": "艾莉亚",
+            "text": "他们在等我们先过去。"
+          }
+        ],
+        "postBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "退回去。他们人比我们想的多。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "重来。这次别站在灰堆旁边。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ]
+      },
+      "postBattleResults": {
+        "victory": [
+          {
+            "speaker": "主角",
+            "text": "他们说不是他们烧的。"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "屋子先烧。柴堆在外头没动。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "有人先把人赶走，再把房子点了？",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "主角",
+            "text": "有人不想让这条路有人走。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "那前面的桥，也不一定还在。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "去看看。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ]
+      },
+      "combatEvents": [
+        {
+          "id": "s11-start",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "洛恩",
+              "text": "四个。有一个带头的。"
+            },
+            {
+              "speaker": "主角",
+              "text": "速战。"
+            }
+          ]
+        },
+        {
+          "id": "s11-ash",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "艾莉亚",
+              "text": "这里的灰还是温的。"
+            }
+          ]
+        },
+        {
+          "id": "s11-round3",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "洛恩",
+              "text": "别站在空地上。"
+            }
+          ]
+        }
+      ]
+    },
+    "1-2": {
+      "id": "1-2",
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "phases": {
+        "scene": [
+          {
+            "speaker": "",
+            "text": "桥只剩半截"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "桥断了——",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "断口是砍的。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "砍桥的人还在。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "柱子上插着羽毛。黑色的。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "留下的记号。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "劫掠者",
+            "text": "回去。这条路不通了。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "主角",
+            "text": "谁说不通？",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "劫掠者首领",
+            "text": "砍桥的人说的。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "主角",
+            "text": "砍桥的人在哪？",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "劫掠者首领",
+            "text": "拿钱的时候见过。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "桥面很窄。只能一个对一个。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "够了。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ],
+        "preBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "我上桥。你在桥头等我。"
+          }
+        ],
+        "inBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "桥上站满了，别并肩。"
+          }
+        ],
+        "postBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "桥面太窄。退。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "跟着我上桥。别抢前面。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ]
+      },
+      "postBattleResults": {
+        "victory": [
+          {
+            "speaker": "洛恩",
+            "text": "半截桥。过不去。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "那鸦巢堡怎么去？",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "主角",
+            "text": "绕关口。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "关口有人守闸门。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "他们会开门吗？",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "主角",
+            "text": "会开就过。不会开就推开。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ]
+      },
+      "combatEvents": [
+        {
+          "id": "s12-start",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "洛恩",
+              "text": "桥上两个。桥尾一个弓手。"
+            },
+            {
+              "speaker": "主角",
+              "text": "先清桥面。"
+            }
+          ]
+        },
+        {
+          "id": "s12-deck",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "艾莉亚",
+              "text": "桥板在响！"
+            }
+          ]
+        },
+        {
+          "id": "s12-round6",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "洛恩",
+              "text": "再拖，桥对面会来人。"
+            }
+          ]
+        }
+      ]
+    },
+    "1-3": {
+      "id": "1-3",
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "phases": {
+        "scene": [
+          {
+            "speaker": "",
+            "text": "雨压在关口上"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "闸门落了一半。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "关楼上有人。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "不是守军。守军不会从里头顶闸。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "劫掠者首领",
+            "text": "关口今天不开。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "主角",
+            "text": "谁让你守的？",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "劫掠者首领",
+            "text": "给钱的人说，不许有人进堡。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "堡里出事了？",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "劫掠者首领",
+            "text": "我们只管关门。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "闸门后两个。破口那边一个。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "分开打。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "劫掠者首领",
+            "text": "拿命来试。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ],
+        "preBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "闸门两个，破口一个。别都挤在闸门。"
+          }
+        ],
+        "inBattle": [
+          {
+            "speaker": "艾莉亚",
+            "text": "关楼上有弓手！"
+          }
+        ],
+        "postBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "闸门太窄。退回来。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "先打闸门两边，别硬顶。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ]
+      },
+      "postBattleResults": {
+        "victory": [
+          {
+            "speaker": "洛恩",
+            "text": "关口过了。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "前面有灯。好多人挤在门外。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "主角",
+            "text": "堡门关着。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "门外的人进不去。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "他们在淋雨。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "主角",
+            "text": "去看看。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ]
+      },
+      "combatEvents": [
+        {
+          "id": "s13-start",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "艾莉亚",
+              "text": "他们身上没有堡里的记号。"
+            },
+            {
+              "speaker": "主角",
+              "text": "先打带头的。"
+            }
+          ]
+        },
+        {
+          "id": "s13-leader",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "洛恩",
+              "text": "带头的倒了。剩下的站不住。"
+            }
+          ]
+        },
+        {
+          "id": "s13-gate",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "艾莉亚",
+              "text": "闸门推得开了！"
+            }
+          ]
+        }
+      ]
+    },
+    "2-1": {
+      "id": "2-1",
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "phases": {
+        "scene": [
+          {
+            "speaker": "",
+            "text": "雨没停。堡门关着。"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "好多人……都挤在门外。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "守军在门楼上看着。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "门不开。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "难民",
+            "text": "别过来！他们又回来了！",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "主角",
+            "text": "谁？",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "难民",
+            "text": "抢东西的。说要清干净门前的地。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "东边来了。两个快的，一个带头的。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "把人挡在身后。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "我去他们那边！",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          }
+        ],
+        "preBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "守住人群前面。别追出去。"
+          }
+        ],
+        "inBattle": [
+          {
+            "speaker": "艾莉亚",
+            "text": "他们从两边绕过来了！"
+          }
+        ],
+        "postBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "人群散了。退回去重来。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "先挡东边，别管弓手。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ]
+      },
+      "postBattleResults": {
+        "victory": [
+          {
+            "speaker": "难民",
+            "text": "……你们是堡里的人？"
+          },
+          {
+            "speaker": "主角",
+            "text": "不是。"
+          },
+          {
+            "speaker": "难民",
+            "text": "那你们也进不去。门上有印子，红的，夜里会亮。"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "印子会亮？",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "难民",
+            "text": "亮了就没人敢开。守军早不出来了。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "主角",
+            "text": "印子在哪个门？",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "难民",
+            "text": "西边那个旧门。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "主角",
+            "text": "去看看。",
+            "cast": [
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ]
+      },
+      "combatEvents": [
+        {
+          "id": "s21-start",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "洛恩",
+              "text": "东边来了。两个快的，一个带头的。"
+            },
+            {
+              "speaker": "主角",
+              "text": "别让他们进人群。"
+            }
+          ]
+        },
+        {
+          "id": "s21-near",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "洛恩",
+              "text": "他们要冲过来了！"
+            }
+          ]
+        },
+        {
+          "id": "s21-round5",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "艾莉亚",
+              "text": "他们还没退！"
+            }
+          ]
+        }
+      ]
+    },
+    "2-2": {
+      "id": "2-2",
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "phases": {
+        "scene": [
+          {
+            "speaker": "",
+            "text": "旧门前没有灯"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "门上有印子。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "红的。像手印。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "elia"
+          },
+          {
+            "speaker": "主角",
+            "text": "别碰。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "",
+            "text": "身后有脚步声",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "他们跟上来了。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "门推得开吗？",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "洛恩",
+            "text": "推不开。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "追兵",
+            "text": "别让他们靠近那扇门。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "主角",
+            "text": "那就是能开门。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "追兵",
+            "text": "把门堵住！",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          },
+          {
+            "speaker": "主角",
+            "text": "先到门前。别回头打。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              },
+              {
+                "characterId": "elia",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/elia",
+                "position": {
+                  "x": -0.64,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "left",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ],
+        "preBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "往前。别和他们缠。"
+          }
+        ],
+        "inBattle": [
+          {
+            "speaker": "艾莉亚",
+            "text": "后面还有人追！"
+          }
+        ],
+        "postBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "没到门前。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "再来。这一次别回头打。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ]
+      },
+      "postBattleResults": {
+        "victory": [
+          {
+            "speaker": "",
+            "text": "印子亮了一下"
+          },
+          {
+            "speaker": "",
+            "text": "门向内开了一条缝"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "里面是往上的石阶。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "speakerCharacterId": "lorn"
+          },
+          {
+            "speaker": "主角",
+            "text": "进去。",
+            "cast": [
+              {
+                "characterId": "lorn",
+                "expression": "normal",
+                "portrait": "ravenholdt/portraits/lorn",
+                "position": {
+                  "x": 0,
+                  "y": -0.12,
+                  "scale": 0.9,
+                  "anchor": {
+                    "horizontal": "center",
+                    "vertical": "dialogueTop",
+                    "offsetX": 0,
+                    "offsetY": 0
+                  }
+                }
+              }
+            ],
+            "dimAll": true
+          }
+        ]
+      },
+      "combatEvents": [
+        {
+          "id": "s22-start",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "追兵",
+              "text": "别让他们碰那扇门！"
+            },
+            {
+              "speaker": "主角",
+              "text": "先到门前。"
+            }
+          ]
+        },
+        {
+          "id": "s22-near",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "洛恩",
+              "text": "他们贴上来了！"
+            }
+          ]
+        },
+        {
+          "id": "s22-seal",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "艾莉亚",
+              "text": "门就在这儿！"
+            }
+          ]
+        }
+      ]
+    },
+    "side.ash-road.1": {
+      "id": "side.ash-road.1",
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "phases": {
+        "scene": [
+          {
+            "speaker": "",
+            "text": "断桥边只剩一辆翻倒的货车"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "有人先到了。"
+          },
+          {
+            "speaker": "劫掠者",
+            "text": "货是我们的！"
+          },
+          {
+            "speaker": "主角",
+            "text": "那就先拿回来。"
+          }
+        ],
+        "preBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "四个。桥头那两个先上。"
+          }
+        ],
+        "inBattle": [
+          {
+            "speaker": "艾莉亚",
+            "text": "他们人比驿站那次多！"
+          }
+        ],
+        "postBattle": [
+          {
+            "speaker": "洛恩",
+            "text": "没能守住桥头。"
+          },
+          {
+            "speaker": "主角",
+            "text": "再来。别让他们合围。"
+          }
+        ]
+      },
+      "postBattleResults": {
+        "victory": [
+          {
+            "speaker": "",
+            "text": "货车的箱盖被撬开了"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "账本还在。"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "纸都烧了一半。"
+          },
+          {
+            "speaker": "主角",
+            "text": "带上。走。"
+          }
+        ]
+      },
+      "combatEvents": [
+        {
+          "id": "s-ash1-start",
+          "when": {
+            "kind": "battleStart"
+          },
+          "lines": [
+            {
+              "speaker": "洛恩",
+              "text": "桥面窄，别退到护栏边。"
+            },
+            {
+              "speaker": "主角",
+              "text": "速战。"
+            }
+          ]
+        },
+        {
+          "id": "s-ash1-round3",
+          "when": {
+            "kind": "roundAtLeast",
+            "round": 3
+          },
+          "lines": [
+            {
+              "speaker": "艾莉亚",
+              "text": "他们往桥头退了！"
+            }
+          ]
+        }
+      ]
+    },
+    "side.ash-road.2": {
+      "id": "side.ash-road.2",
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "phases": {
+        "scene": [
+          {
+            "speaker": "",
+            "text": "货车旁的火还没灭透"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "这页上有个名字。"
+          },
+          {
+            "speaker": "主角",
+            "text": "念。"
+          },
+          {
+            "speaker": "艾莉亚",
+            "text": "字只剩一半，后面烧掉了。"
+          },
+          {
+            "speaker": "洛恩",
+            "text": "前面有人在等这份账。"
+          },
+          {
+            "speaker": "主角",
+            "text": "那就过去看看。"
+          }
+        ]
+      }
+    }
+  }
+}

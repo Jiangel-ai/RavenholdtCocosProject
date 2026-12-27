@@ -1,0 +1,55 @@
+{
+  "sourceCanvas": [
+    1024,
+    1536
+  ],
+  "sourceVisiblePixels": 572085,
+  "beforeNearestAssignment": 14412,
+  "unassignedVisiblePixels": 0,
+  "ownedPixels": {
+    "thigh_r": 15867,
+    "shin_r": 42100,
+    "boot_r": 24111,
+    "thigh_l": 34922,
+    "shin_l": 44912,
+    "boot_l": 19437,
+    "upper_r": 4575,
+    "forearm_r": 3237,
+    "hand_r": 2067,
+    "pelvis": 52682,
+    "skirt": 52445,
+    "torso": 70990,
+    "upper_l": 33179,
+    "forearm_l": 27728,
+    "head": 29594,
+    "sword": 26987,
+    "hand_l": 12072,
+    "shield": 75180
+  },
+  "approximateFillPixels": {
+    "thigh_r": 47380,
+    "shin_r": 12720,
+    "boot_r": 0,
+    "thigh_l": 38054,
+    "shin_l": 8030,
+    "boot_l": 0,
+    "upper_r": 7778,
+    "forearm_r": 9817,
+    "hand_r": 4878,
+    "pelvis": 27730,
+    "skirt": 5880,
+    "torso": 35965,
+    "upper_l": 6717,
+    "forearm_l": 3398,
+    "head": 831,
+    "sword": 2899,
+    "hand_l": 1360,
+    "shield": 3
+  },
+  "sourceCoverage": "all_visible_pixels_assigned_before_overlap_fill",
+  "referenceScale": 0.09887936717205009,
+  "root": [
+    490,
+    1511
+  ]
+}

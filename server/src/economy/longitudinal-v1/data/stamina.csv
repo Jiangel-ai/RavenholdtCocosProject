@@ -1,0 +1,10 @@
+﻿profile,cards,cap,steadyDailyPointsUpper,steadyDailyBattlesUpper,note
+light,0,150,150,30,"upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment"
+light,1,200,200,40,"upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment"
+light,2,250,250,50,"upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment"
+regular,0,150,288,57,"upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment"
+regular,1,200,288,57,"upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment"
+regular,2,250,288,57,"upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment"
+active,0,150,288,57,"upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment"
+active,1,200,288,57,"upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment"
+active,2,250,288,57,"upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment"

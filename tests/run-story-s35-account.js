@@ -1,0 +1,26 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {AccountStoryState,meetsAccountConditions}=require('./.build-view-run/assets/scripts/Story/AccountStoryState');
+const {TacticalPlaytestControllerV11:H}=require('./.build-view-run/assets/scripts/Battle/Engine/V11/TacticalPlaytestController');
+const store=new Map(),storage={read:k=>store.get(k)??null,write:(k,v)=>store.set(k,v)};
+const registry=[{id:'tutorial.done',name:'教学',type:'boolean',defaultValue:false},{id:'reputation',name:'声望',type:'number',defaultValue:0}];
+let state=new AccountStoryState(storage,'local',registry);let count=0;const eq=(a,b)=>{assert.deepEqual(a,b);count++};const throws=(fn,re)=>{assert.throws(fn,re);count++};
+eq(state.accountExperience(),{level:1,experience:0,required:100});
+const a=state.beginBattle();eq(a,1);const r=state.settleBattle(a,'0-1','victory',undefined,undefined,[{id:'I-0',sectionIds:['0-1','0-2']}],{events:['tutorial.done'],variables:{'tutorial.done':true,reputation:3}});
+eq(r.experience,100);eq(r.firstClear,true);eq(state.accountExperience(),{level:2,experience:0,required:200});eq(state.snapshot().completedStories,['0-1']);eq(state.snapshot().completedEvents,['tutorial.done']);eq(state.snapshot().variables,{'tutorial.done':true,reputation:3});
+state=new AccountStoryState(storage,'local',registry);eq(state.settleBattle(a,'0-1','victory'),r);eq(state.accountExperience(),{level:2,experience:0,required:200});throws(()=>state.settleBattle(a,'0-1','defeat'),/ALREADY_SETTLED/);
+const b=state.beginBattle();eq(state.settleBattle(b,'0-1','victory').experience,20);eq(state.snapshot().completedStories,['0-1']);
+const c=state.beginBattle();eq(state.settleBattle(c,'0-2','defeat').experience,20);eq(state.snapshot().completedStories,['0-1']);
+const d=state.beginBattle();eq(state.settleBattle(d,'0-2','victory',undefined,undefined,[{id:'I-0',sectionIds:['0-1','0-2']}]).firstClear,true);eq(state.snapshot().completedChapters,['I-0']);eq(state.accountExperience(),{level:2,experience:140,required:200});
+const e=state.beginBattle();eq(state.settleBattle(e,'99-1','victory',{base:40,firstClear:60},'side.test').experience,100);eq(state.snapshot().completedSideQuests,['side.test']);eq(state.snapshot().completedStories,['0-1','0-2']);eq(state.accountExperience(),{level:3,experience:40,required:300});
+const f=state.beginBattle();eq(state.settleBattle(f,'99-1','draw',{base:10,firstClear:60},'side.test').experience,10);eq(state.accountExperience(),{level:3,experience:50,required:300});
+const g=state.beginBattle();const before=store.get('local');throws(()=>state.settleBattle(g,'99-2','victory',{base:0,firstClear:0},undefined,[],{variables:{'tutorial.done':123}}),/INVALID_COMPLETION_VARIABLE/);eq(store.get('local'),before);throws(()=>state.settleBattle(999,'0-1','victory'),/INVALID_STORY_SETTLEMENT/);
+const h=state.beginBattle();eq(state.settleBattle(h,'99-2','victory',{base:1000,firstClear:0}).experience,1000);eq(state.accountExperience(),{level:5,experience:350,required:500});
+eq(meetsAccountConditions([{kind:'accountLevel',min:5},{kind:'eventCompleted',id:'tutorial.done'}],state.snapshot(),{accountLevel:state.accountExperience().level,heroes:[]},registry),true);
+eq(new AccountStoryState(storage,'another',registry).accountExperience(),{level:1,experience:0,required:100});
+store.set('old',JSON.stringify({version:1,completedStories:['0-1'],completedEvents:[]}));const old=new AccountStoryState(storage,'old');eq(old.accountExperience(),{level:1,experience:0,required:100});eq(old.settleBattle(old.beginBattle(),'0-1','victory').experience,20);
+const pack=require('../assets/resources/v11packs/story-battles.json');let host=new H(pack,'story.0-2');const attempt=state.beginBattle();host.assignStoryAttempt(attempt);host=H.restore(pack,host.save());eq(host.getStoryAttempt(),attempt);host.startBattle();host=H.restore(pack,host.save());eq(host.getStoryAttempt(),attempt);throws(()=>host.assignStoryAttempt(attempt+1),/INVALID_STORY_ATTEMPT/);
+// No temporary unit runtime or roster mutation in global save.
+assert.ok(!JSON.stringify(state.snapshot()).includes('story.0-2.lorn'));count++;
+const core=require('../tools/story-studio/core');const {catalog,scripts}=core.published();catalog.accountVariables=[...(catalog.accountVariables||[]),...registry];const sec=catalog.books[0].chapters[0].sections[0];sec.accountExperience={base:12,firstClear:34};sec.globalOnFirstClear={events:['tutorial.done'],variables:{reputation:3}};catalog.sideQuests=[{id:'side.test',title:'Test',sectionId:'7-8',contentReady:false,unlockConditions:[]}];eq(core.checkProject(catalog,scripts).ok,true);catalog.sideQuests[0].sectionId='0-1';eq(core.checkProject(catalog,scripts).ok,false);catalog.sideQuests=[];sec.accountExperience.base=-1;eq(core.checkProject(catalog,scripts).ok,false);
+console.log('S35_ACCOUNT_OK '+count);

@@ -1,0 +1,29 @@
+{
+  "task": "A08-02-R2",
+  "status": "candidate-awaiting-review",
+  "base": "A03-04 cumulative slim",
+  "dependencies": [
+    "A05-02-R1",
+    "A07-01-R1",
+    "A08-02-R1",
+    "A03-04"
+  ],
+  "crossOwnerApprovalPending": [
+    "A00",
+    "A01",
+    "A03",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A14"
+  ],
+  "open": [
+    "official starter policy approval",
+    "alternate legal gold sources",
+    "tech timing policy",
+    "production schema migration",
+    "real Creator and mobile validation",
+    "full release gate"
+  ]
+}

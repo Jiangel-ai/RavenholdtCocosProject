@@ -1,0 +1,86 @@
+{
+  "id": "abyss_researcher",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 584,
+  "files": [
+    {
+      "file": "abyss_researcher/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        30,
+        512,
+        512
+      ],
+      "transparent_pixels": 117970,
+      "sha256": "4b36fca7f3deee6cdb6fec166c0b9ed9fd3b4698b5e118b198635b4892ab8e66"
+    },
+    {
+      "file": "abyss_researcher/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        263,
+        31,
+        687,
+        931
+      ],
+      "transparent_pixels": 813981,
+      "sha256": "b3083bc8f229df242745bde442084e61c83ab233d379c897462305fa24a5e7a4"
+    },
+    {
+      "file": "abyss_researcher/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        70,
+        25,
+        168,
+        233
+      ],
+      "transparent_pixels": 51723,
+      "sha256": "f618b07589659e403f4b0e01d306934ea1fff1d4c36fd0bbae5d74782f03026a"
+    },
+    {
+      "file": "abyss_researcher/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        168,
+        12,
+        876,
+        1516
+      ],
+      "transparent_pixels": 935061,
+      "sha256": "e5b33c1e669f9c6efb88123ff80c1f48da2f00817031442421b66300ea30ea44"
+    },
+    {
+      "file": "abyss_researcher/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        10,
+        1002,
+        1522
+      ],
+      "transparent_pixels": 901678,
+      "sha256": "05135e04065004f408e1796f655b96afe65fa3e24f8d0d9d8c47138e882ced42"
+    }
+  ]
+}

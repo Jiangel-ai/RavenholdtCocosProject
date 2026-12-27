@@ -1,0 +1,9 @@
+Version 5.8.3
+tsc -p tests/tsconfig.view-run.json --noEmit: exit 0
+tsc -p tests/tsconfig.hero-battle-client.json: exit 0
+PASS: actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 15.639s
+
+OK

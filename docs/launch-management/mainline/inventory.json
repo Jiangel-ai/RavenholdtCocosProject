@@ -1,0 +1,1996 @@
+{
+  "schemaVersion": 1,
+  "scope": "published configuration only; no drafts, no production approval; section text and scenario registration are not playability",
+  "sourceHashes": {
+    "assets/resources/battle-maps/story-0-1/story-0-1.tmx": "a1b9d9fd12a21322919fa37d30fee24ba258f636babb4974cf2716517f62943f",
+    "assets/resources/battle-maps/story-0-2/story-0-2.tmx": "14c93e3feeec1a81d09dd3659929c12293662028c5c2677342f80d1f2fec37b1",
+    "assets/resources/story/dialogue_scripts.json": "aabbd587a618ce4af11bb82de52fd5346e7f61de8ac10ff14a22a18c83e9fe38",
+    "assets/resources/story/offline_battle_catalog.json": "1a5aa8e0ebe71e39061df9e2aaaab1ecf7fb6c3d4978e07ab776a1c83b5a8219",
+    "assets/resources/story/story_catalog.json": "bffd2a7d7b2e2882410ace515d5b3fb48b5a067e58fa113d934ae3cecd7a8c55",
+    "assets/resources/v11packs/story-battles.json": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3",
+    "tests/run-story-s34-battle.js": "cef276f6899e65ac208229eb6a13dc5b3edf85ecb49d7fd62b2e717ecb15768c",
+    "tools/story-studio/scenarios/0-1.json": "09b0d9345ce1db3dcfad24b5396684d25273baec60535fda15ef37f6ed0cd5a3",
+    "tools/story-studio/scenarios/0-2.json": "5ab586495f568cc7f301ff9695b85e556e3967174246a873285ab4e4b3aab217"
+  },
+  "summary": {
+    "sections": 42,
+    "withText": 2,
+    "emptyScript": 1,
+    "unbound": 39,
+    "registeredOffline": 2,
+    "approvedForRelease": 0
+  },
+  "sections": [
+    {
+      "book": "I",
+      "chapter": "I-0",
+      "section": "0-1",
+      "title": "旧驿道的求救",
+      "prerequisites": [],
+      "unlockConditions": [],
+      "scriptId": "0-1",
+      "textStatus": "has_text",
+      "phaseLines": {
+        "scene": 5,
+        "preBattle": 1,
+        "inBattle": 1,
+        "postBattle": 4
+      },
+      "eventLines": 2,
+      "speakers": [
+        "主角",
+        "洛恩",
+        "艾莉亚"
+      ],
+      "castIds": [
+        "elia",
+        "lorn"
+      ],
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "scenarioId": "story.0-1",
+      "map": "battle-maps/story-0-1/story-0-1.tmx",
+      "grid": [
+        12,
+        8
+      ],
+      "eventIds": [
+        "round2"
+      ],
+      "unboundPresentationIds": [
+        "presentation-1"
+      ],
+      "victory": [
+        {
+          "kind": "allEnemiesDefeated"
+        }
+      ],
+      "defeat": [
+        {
+          "kind": "unitDefeated",
+          "unitId": "story.0-1.driver"
+        }
+      ],
+      "maxRounds": 20,
+      "turnModeConfigured": null,
+      "accountExperience": {
+        "base": 20,
+        "firstClear": 80
+      },
+      "globalOnFirstClear": {
+        "events": [],
+        "variables": {}
+      },
+      "productionStatus": "existing_review",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-0",
+      "section": "0-2",
+      "title": "雨幕中的追踪者",
+      "prerequisites": [
+        "0-1"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "0-1"
+        }
+      ],
+      "scriptId": "0-2",
+      "textStatus": "has_text",
+      "phaseLines": {
+        "scene": 3,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 5
+      },
+      "eventLines": 5,
+      "speakers": [
+        "主角",
+        "洛恩",
+        "艾莉亚"
+      ],
+      "castIds": [
+        "elia"
+      ],
+      "background": "fortress/art/background/ft_bg_sky_01",
+      "scenarioId": "story.0-2",
+      "map": "battle-maps/story-0-2/story-0-2.tmx",
+      "grid": [
+        16,
+        12
+      ],
+      "eventIds": [
+        "s02-start",
+        "s02-start-exit",
+        "s02-pursuer-near",
+        "s02-escape-guide",
+        "s02-time-warning"
+      ],
+      "unboundPresentationIds": [],
+      "victory": [
+        {
+          "kind": "unitWithdrawn",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "kind": "unitWithdrawn",
+          "unitId": "story.0-2.elia"
+        }
+      ],
+      "defeat": [
+        {
+          "kind": "unitDefeated",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "kind": "unitDefeated",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "kind": "surviveRounds",
+          "round": 10
+        }
+      ],
+      "maxRounds": 10,
+      "turnModeConfigured": null,
+      "accountExperience": {
+        "base": 20,
+        "firstClear": 80
+      },
+      "globalOnFirstClear": {
+        "events": [],
+        "variables": {}
+      },
+      "productionStatus": "existing_review",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-1",
+      "section": "1-1",
+      "title": "焚毁的驿站",
+      "prerequisites": [
+        "0-2"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "0-2"
+        }
+      ],
+      "scriptId": "1-1",
+      "textStatus": "empty_script",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-1",
+      "section": "1-2",
+      "title": "黑羽断桥",
+      "prerequisites": [
+        "1-1"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "1-1"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-1",
+      "section": "1-3",
+      "title": "暮色关口",
+      "prerequisites": [
+        "1-2"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "1-2"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-2",
+      "section": "2-1",
+      "title": "城门外的难民",
+      "prerequisites": [
+        "1-3"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "1-3"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-2",
+      "section": "2-2",
+      "title": "沉睡的血印",
+      "prerequisites": [
+        "2-1"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "2-1"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-3",
+      "section": "3-1",
+      "title": "破碎的城墙",
+      "prerequisites": [
+        "2-2"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "2-2"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-3",
+      "section": "3-2",
+      "title": "废弃的兵营",
+      "prerequisites": [
+        "3-1"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "3-1"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-3",
+      "section": "3-3",
+      "title": "被遗弃的采石场",
+      "prerequisites": [
+        "3-2"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "3-2"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-3",
+      "section": "3-4",
+      "title": "封存的档案馆",
+      "prerequisites": [
+        "3-3"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "3-3"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-3",
+      "section": "3-5",
+      "title": "圣堂的求援",
+      "prerequisites": [
+        "3-4"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "3-4"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-3",
+      "section": "3-6",
+      "title": "黑鸦守夜",
+      "prerequisites": [
+        "3-5"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "3-5"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-4",
+      "section": "4-1",
+      "title": "荒林中的灯塔",
+      "prerequisites": [
+        "3-6"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "3-6"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-4",
+      "section": "4-2",
+      "title": "灰烬古道",
+      "prerequisites": [
+        "4-1"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "4-1"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-4",
+      "section": "4-3",
+      "title": "沉没的升降井",
+      "prerequisites": [
+        "4-2"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "4-2"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-4",
+      "section": "4-4",
+      "title": "最后的守火人",
+      "prerequisites": [
+        "4-3"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "4-3"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-4",
+      "section": "4-5",
+      "title": "无钟修道院",
+      "prerequisites": [
+        "4-4"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "4-4"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-4",
+      "section": "4-6",
+      "title": "灰钟执事",
+      "prerequisites": [
+        "4-5"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "4-5"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-4",
+      "section": "4-7",
+      "title": "归途守火",
+      "prerequisites": [
+        "4-6"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "4-6"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-5",
+      "section": "5-1",
+      "title": "被封锁的商路",
+      "prerequisites": [
+        "4-7"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "4-7"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-5",
+      "section": "5-2",
+      "title": "石鸦村的求援",
+      "prerequisites": [
+        "5-1"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "5-1"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-5",
+      "section": "5-3",
+      "title": "旧税关",
+      "prerequisites": [
+        "5-2"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "5-2"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-5",
+      "section": "5-4",
+      "title": "赤岩矿口",
+      "prerequisites": [
+        "5-3"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "5-3"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-5",
+      "section": "5-5",
+      "title": "矿井深处",
+      "prerequisites": [
+        "5-4"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "5-4"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-5",
+      "section": "5-6",
+      "title": "被隐藏的契约",
+      "prerequisites": [
+        "5-5"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "5-5"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-5",
+      "section": "5-7",
+      "title": "采石堡争夺战",
+      "prerequisites": [
+        "5-6"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "5-6"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-6",
+      "section": "6-1",
+      "title": "寒夜粮仓",
+      "prerequisites": [
+        "5-7"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "5-7"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-6",
+      "section": "6-2",
+      "title": "流民的火光",
+      "prerequisites": [
+        "6-1"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "6-1"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-6",
+      "section": "6-3",
+      "title": "断裂的水渠",
+      "prerequisites": [
+        "6-2"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "6-2"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-6",
+      "section": "6-4",
+      "title": "渡鸦的密信",
+      "prerequisites": [
+        "6-3"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "6-3"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-6",
+      "section": "6-5",
+      "title": "独立的远征仓库",
+      "prerequisites": [
+        "6-4"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "6-4"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-6",
+      "section": "6-6",
+      "title": "夜袭军械库",
+      "prerequisites": [
+        "6-5"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "6-5"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-6",
+      "section": "6-7",
+      "title": "灰岩山道",
+      "prerequisites": [
+        "6-6"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "6-6"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-7",
+      "section": "7-1",
+      "title": "北路烽烟",
+      "prerequisites": [
+        "6-7"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "6-7"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-7",
+      "section": "7-2",
+      "title": "白旗下的伤者",
+      "prerequisites": [
+        "7-1"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "7-1"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-7",
+      "section": "7-3",
+      "title": "断水桥之战",
+      "prerequisites": [
+        "7-2"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "7-2"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-7",
+      "section": "7-4",
+      "title": "暮鸦侦察",
+      "prerequisites": [
+        "7-3"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "7-3"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-7",
+      "section": "7-5",
+      "title": "西门火线",
+      "prerequisites": [
+        "7-4"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "7-4"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-7",
+      "section": "7-6",
+      "title": "残兵的旗帜",
+      "prerequisites": [
+        "7-5"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "7-5"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-7",
+      "section": "7-7",
+      "title": "黑鸦高墙",
+      "prerequisites": [
+        "7-6"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "7-6"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-7",
+      "section": "7-8",
+      "title": "黎明反击",
+      "prerequisites": [
+        "7-7"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "7-7"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    }
+  ],
+  "events": [
+    {
+      "section": "0-1",
+      "event": "round2",
+      "trigger": {
+        "kind": "roundAtLeast",
+        "round": 2
+      },
+      "presentation": "dev-round2-warning",
+      "presentationText": [
+        "别让他们靠近马车！"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "not_proven"
+    },
+    {
+      "section": "0-2",
+      "event": "s02-escape-guide",
+      "trigger": {
+        "kind": "anyOf",
+        "conditions": [
+          {
+            "kind": "unitEnterRegion",
+            "unitId": "story.0-2.lorn",
+            "regionId": "region.escape"
+          },
+          {
+            "kind": "unitEnterRegion",
+            "unitId": "story.0-2.elia",
+            "regionId": "region.escape"
+          }
+        ]
+      },
+      "presentation": "victory-1",
+      "presentationText": [
+        "胜利条件1！！"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "not_proven"
+    },
+    {
+      "section": "0-2",
+      "event": "s02-pursuer-near",
+      "trigger": {
+        "kind": "anyOf",
+        "conditions": [
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer1",
+            "targetUnitId": "story.0-2.lorn",
+            "distance": 3
+          },
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer1",
+            "targetUnitId": "story.0-2.elia",
+            "distance": 3
+          },
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer2",
+            "targetUnitId": "story.0-2.lorn",
+            "distance": 3
+          },
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer2",
+            "targetUnitId": "story.0-2.elia",
+            "distance": 3
+          }
+        ]
+      },
+      "presentation": "supernear-1",
+      "presentationText": [
+        "我们快到了！"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "not_proven"
+    },
+    {
+      "section": "0-2",
+      "event": "s02-start",
+      "trigger": {
+        "kind": "battleStart"
+      },
+      "presentation": "presentation-2",
+      "presentationText": [
+        "战斗开始"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "not_proven"
+    },
+    {
+      "section": "0-2",
+      "event": "s02-start-exit",
+      "trigger": {
+        "kind": "battleStart"
+      },
+      "presentation": "presentation-1",
+      "presentationText": [
+        "战斗开始！"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "not_proven"
+    },
+    {
+      "section": "0-2",
+      "event": "s02-time-warning",
+      "trigger": {
+        "kind": "roundAtLeast",
+        "round": 8
+      },
+      "presentation": "1-1",
+      "presentationText": [
+        "10回合了！！"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "not_proven"
+    }
+  ],
+  "base03": {
+    "test": "tests/run-story-s34-battle.js",
+    "expectedIds": [
+      "s02-pursuer-attack",
+      "s02-pursuer-near",
+      "s02-round2",
+      "s02-start"
+    ],
+    "missingCurrentIds": [
+      "s02-pursuer-attack",
+      "s02-round2"
+    ],
+    "decision": "await_producer",
+    "note": "Presence is not reachability. Do not change legacy test or event source without approved intent."
+  },
+  "structuralErrors": []
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "scenarios": [
+    {
+      "scenarioId": "story.0-1",
+      "mode": "story",
+      "teamId": "blue",
+      "storyNodeId": "0-1",
+      "nextNodeId": "0-2",
+      "accountExperience": {
+        "base": 20,
+        "firstClear": 80
+      }
+    },
+    {
+      "scenarioId": "story.0-2",
+      "mode": "story",
+      "teamId": "blue",
+      "storyNodeId": "0-2",
+      "nextNodeId": "1-1",
+      "accountExperience": {
+        "base": 20,
+        "firstClear": 80
+      }
+    }
+  ]
+}

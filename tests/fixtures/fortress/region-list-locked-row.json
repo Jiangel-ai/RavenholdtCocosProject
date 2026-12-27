@@ -1,0 +1,36 @@
+{
+  "$comment": "S2 建档 · S3 agent-qa 同步（upgradable 现算）· 列表页 fixture ⑤：研究区含 RE02 锁定行（v3.0.3 裁定 RE02 要塞 Lv10 解锁；fortressLevel=9 默认快照下 RE01 Lv1<3、RE02 缺实例 → LOCKED）。是 run-fortress-simulation.ts ③ 的行序断言目标：LOCKED 行按 REGION_ROW_SORT_ORDER 沉底。★S3 变更原因：S3 派工 §2.2.5 起 upgradable 按 cost/前置现算，断言快照 resources 全 0（RE01 Lv2 cost = {wood:200, stone:100} 不满足）→ RE01 由 UPGRADABLE 改为 NORMAL；本 fixture 的价值在『LOCKED 沉底』，改为 NORMAL 后行序结论不变（NORMAL 位次仍先于 LOCKED），故不是放宽断言。锁定行文案「（要塞 Lv10 解锁）」的数据源为 hotspots.json RE02.firstUnlockLevel=10。",
+  "id": "list-locked-row",
+  "label": "区域建筑选择列表页 · 含 LOCKED 行（RE02 沉底，锁定灰显）",
+  "regionId": "R04",
+  "regionName": "研究区",
+  "returnTo": "fortress",
+  "sortOrder": [
+    "CLAIMABLE",
+    "UPGRADABLE",
+    "BUILDING",
+    "NORMAL",
+    "MAXED",
+    "LOCKED"
+  ],
+  "rows": [
+    {
+      "buildingId": "RE01",
+      "key": "library",
+      "name": "图书馆",
+      "iconIndex": 12,
+      "level": 1,
+      "maxLevel": 20,
+      "state": "NORMAL"
+    },
+    {
+      "buildingId": "RE02",
+      "key": "umbrallab",
+      "name": "黯蚀实验室",
+      "iconIndex": 13,
+      "level": 0,
+      "maxLevel": 15,
+      "state": "LOCKED"
+    }
+  ]
+}

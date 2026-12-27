@@ -1,0 +1,8 @@
+tsc -p tests/tsconfig.hero-battle-client.json: exit 0
+node tests/run-hero-battle-client.js: PASS entry/action response loss, durable retry, account isolation, resume, forfeit
+python -m unittest server.src.battle.test_hero_session_adapter_v1.AdapterTests:
+PASS actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+PASS local activation, event journal, command isolation, server replay parity
+PASS PVE transport, mode guard, durable audit retry and receipt
+Ran 2 tests in 4.682s; OK
+tsc -p tests/tsconfig.view-run.json --noEmit: exit 0

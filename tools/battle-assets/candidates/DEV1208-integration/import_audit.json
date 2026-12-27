@@ -1,0 +1,709 @@
+{
+  "version": "DEV1208",
+  "authorityPacks": {
+    "playtest-tactical.json": [
+      {
+        "id": "guardian",
+        "name": "圣光守卫"
+      },
+      {
+        "id": "marauder",
+        "name": "鲜血掠夺者"
+      },
+      {
+        "id": "mage",
+        "name": "烈焰术士"
+      },
+      {
+        "id": "occultist",
+        "name": "深渊祭司"
+      },
+      {
+        "id": "frost_mage",
+        "name": "霜冻学者"
+      }
+    ],
+    "story-battles.json": [
+      {
+        "id": "rh.lorn",
+        "name": "洛恩·荒原之盾"
+      },
+      {
+        "id": "rh.kai",
+        "name": "凯伊·暮鸦斥候"
+      },
+      {
+        "id": "rh.veil",
+        "name": "薇尔·灰烬学者"
+      },
+      {
+        "id": "rh.elia",
+        "name": "艾莉亚·行旅圣烛"
+      },
+      {
+        "id": "marauder",
+        "name": "鲜血掠夺者"
+      },
+      {
+        "id": "occultist",
+        "name": "深渊祭司"
+      },
+      {
+        "id": "rh.training.marauder",
+        "name": "试炼·鲜血掠夺者"
+      },
+      {
+        "id": "rh.training.occultist",
+        "name": "试炼·深渊祭司"
+      },
+      {
+        "id": "story.bandit",
+        "name": "驿道劫掠者"
+      },
+      {
+        "id": "story.bandit.leader",
+        "name": "劫掠者首领"
+      },
+      {
+        "id": "story.driver",
+        "name": "受伤车夫"
+      },
+      {
+        "id": "story.s33.archer",
+        "name": "林间弓手"
+      },
+      {
+        "id": "story.s33.pursuer",
+        "name": "精锐追兵"
+      },
+      {
+        "id": "rh.lorn__story__story.0-2.lorn",
+        "name": "洛恩·荒原之盾"
+      },
+      {
+        "id": "rh.elia__story__story.0-2.elia",
+        "name": "艾莉亚·行旅圣烛"
+      },
+      {
+        "id": "story.bandit__story__story.0-2.guard1",
+        "name": "驿道劫掠者"
+      },
+      {
+        "id": "story.bandit__story__story.0-2.guard2",
+        "name": "驿道劫掠者"
+      },
+      {
+        "id": "story.s33.archer__story__story.0-2.archer",
+        "name": "林间弓手"
+      },
+      {
+        "id": "story.s33.pursuer__story__story.0-2.pursuer1",
+        "name": "精锐追兵"
+      },
+      {
+        "id": "story.s33.pursuer__story__story.0-2.pursuer2",
+        "name": "精锐追兵"
+      }
+    ],
+    "story-dev101-candidate.json": [
+      {
+        "id": "rh.lorn",
+        "name": "洛恩·荒原之盾"
+      },
+      {
+        "id": "rh.kai",
+        "name": "凯伊·暮鸦斥候"
+      },
+      {
+        "id": "rh.veil",
+        "name": "薇尔·灰烬学者"
+      },
+      {
+        "id": "rh.elia",
+        "name": "艾莉亚·行旅圣烛"
+      },
+      {
+        "id": "story.bandit",
+        "name": "驿道劫掠者"
+      },
+      {
+        "id": "story.bandit.leader",
+        "name": "劫掠者首领"
+      },
+      {
+        "id": "story.driver",
+        "name": "受伤车夫"
+      },
+      {
+        "id": "rh.lorn__story__story.0-2.lorn",
+        "name": "洛恩·荒原之盾"
+      },
+      {
+        "id": "rh.elia__story__story.0-2.elia",
+        "name": "艾莉亚·行旅圣烛"
+      },
+      {
+        "id": "story.bandit__story__story.0-2.guard1",
+        "name": "驿道劫掠者"
+      },
+      {
+        "id": "story.bandit__story__story.0-2.guard2",
+        "name": "驿道劫掠者"
+      },
+      {
+        "id": "story.s33.archer__story__story.0-2.archer",
+        "name": "林间弓手"
+      },
+      {
+        "id": "story.s33.pursuer__story__story.0-2.pursuer1",
+        "name": "精锐追兵"
+      },
+      {
+        "id": "story.s33.pursuer__story__story.0-2.pursuer2",
+        "name": "精锐追兵"
+      }
+    ],
+    "story-dev113-approved.json": [
+      {
+        "id": "rh.lorn",
+        "name": "洛恩·荒原之盾"
+      },
+      {
+        "id": "rh.kai",
+        "name": "凯伊·暮鸦斥候"
+      },
+      {
+        "id": "rh.veil",
+        "name": "薇尔·灰烬学者"
+      },
+      {
+        "id": "rh.elia",
+        "name": "艾莉亚·行旅圣烛"
+      },
+      {
+        "id": "story.bandit",
+        "name": "驿道劫掠者"
+      },
+      {
+        "id": "story.bandit.leader",
+        "name": "劫掠者首领"
+      },
+      {
+        "id": "story.driver",
+        "name": "受伤车夫"
+      },
+      {
+        "id": "rh.lorn__story__story.0-2.lorn",
+        "name": "洛恩·荒原之盾"
+      },
+      {
+        "id": "rh.elia__story__story.0-2.elia",
+        "name": "艾莉亚·行旅圣烛"
+      },
+      {
+        "id": "story.bandit__story__story.0-2.guard1",
+        "name": "驿道劫掠者"
+      },
+      {
+        "id": "story.bandit__story__story.0-2.guard2",
+        "name": "驿道劫掠者"
+      },
+      {
+        "id": "story.s33.archer__story__story.0-2.archer",
+        "name": "林间弓手"
+      },
+      {
+        "id": "story.s33.pursuer__story__story.0-2.pursuer1",
+        "name": "精锐追兵"
+      },
+      {
+        "id": "story.s33.pursuer__story__story.0-2.pursuer2",
+        "name": "精锐追兵"
+      }
+    ]
+  },
+  "distinctTemplateIds": 23,
+  "actors": [
+    {
+      "actor": "eli",
+      "name": "伊莱·索恩",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 21,
+      "rawVerified": 21,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "hector",
+      "name": "赫克托·索恩",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "marena",
+      "name": "玛蕾娜·沃德",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "marlow",
+      "name": "马洛",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 22,
+      "rawVerified": 22,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "serin",
+      "name": "瑟琳",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "severin",
+      "name": "塞弗林·维斯",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 22,
+      "rawVerified": 22,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "greymoor",
+      "name": "埃德蒙·格雷穆尔",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "morn",
+      "name": "阿德里克·莫恩",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "salvager_wanderer",
+      "name": "流浪灰烬拾荒者",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "greycrest_guard",
+      "name": "灰脊联盟重装护卫",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "greycrest_surveyor",
+      "name": "灰脊联盟裂隙勘探员",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "ravenholdt_guard",
+      "name": "鸦巢堡普通守卫",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "greymoor_infantry",
+      "name": "格雷穆尔重装步兵",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 21,
+      "rawVerified": 21,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "greymoor_crossbow",
+      "name": "格雷穆尔军用弩手",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 13,
+      "rawVerified": 13,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "sanctum_knight",
+      "name": "圣庭庇护骑士",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "sanctum_healer",
+      "name": "圣庭巡行医师",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "sanctum_examiner",
+      "name": "圣庭巡察审查官",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "crimson_duelist",
+      "name": "绯血贵族剑士",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "crimson_sealer",
+      "name": "绯血封印术士",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "crimson_executor",
+      "name": "绯血契约执行者",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "ember_axe_hunter",
+      "name": "烬誓重斧猎人",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 21,
+      "rawVerified": 21,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "ember_marksman",
+      "name": "烬誓荒野猎手",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 12,
+      "rawVerified": 12,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "ember_technician",
+      "name": "烬誓烈焰技师",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "ossuary_scholar",
+      "name": "亡骸记忆学者",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "ossuary_physician",
+      "name": "亡骸生命研究医师",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "ossuary_sentinel",
+      "name": "骸生者守卫",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 21,
+      "rawVerified": 21,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "abyss_researcher",
+      "name": "独立深渊研究者",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    },
+    {
+      "actor": "abyss_altered",
+      "name": "深渊异化者",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 11,
+      "rawVerified": 11,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "review_pending",
+        "creator_metadata_pending",
+        "facing_pending"
+      ]
+    }
+  ],
+  "rawVerified": 601,
+  "metadataVerified": 0,
+  "bindingCandidates": [],
+  "nativeRenderVerified": false,
+  "note": "Read-only audit. Metadata structure is not proof of native import/render. Binding candidates are never applied automatically."
+}

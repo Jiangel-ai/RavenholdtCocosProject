@@ -1,0 +1,182 @@
+{
+  "lorn": {
+    "move_sha256": "40ef1f85646d6eed5ee15eb9c32c74143404619630df96fb047cacf05287e2f7",
+    "excursion": {
+      "idle": 4.33141,
+      "attack": 40.46512,
+      "attack_heavy": 45.09052,
+      "cast": 13.84519,
+      "hit": 8.91678,
+      "hit_heavy": 21.68206,
+      "displaced": 10.02952,
+      "guard": 13.12317,
+      "reaction": 41.37726,
+      "heal": 6.95679,
+      "status": 2.23066,
+      "death": 133.5581,
+      "spawn": 6.64172,
+      "withdraw": 6.64172,
+      "interact": 10.55876
+    }
+  },
+  "kai": {
+    "move_sha256": "8728a7cf10e923ecff7f71c3f205f445b00eafdc7d5782bb781ecce8fc2d6c8d",
+    "excursion": {
+      "idle": 3.50992,
+      "attack": 3.92954,
+      "attack_heavy": 5.41351,
+      "cast": 3.65395,
+      "hit": 4.84712,
+      "hit_heavy": 8.07203,
+      "displaced": 5.65404,
+      "guard": 4.23817,
+      "reaction": 3.92954,
+      "heal": 2.0461,
+      "status": 2.11918,
+      "death": 133.90013,
+      "spawn": 6.71731,
+      "withdraw": 6.71731,
+      "interact": 1.72066
+    }
+  },
+  "elia": {
+    "move_sha256": "6122e1b9071da1b3639a17d172c1c059d440d14d06f1904892247809569d4521",
+    "excursion": {
+      "idle": 3.2495,
+      "attack": 4.97381,
+      "attack_heavy": 6.76998,
+      "cast": 4.63466,
+      "hit": 4.54239,
+      "hit_heavy": 7.26445,
+      "displaced": 5.08803,
+      "guard": 3.98222,
+      "reaction": 4.97381,
+      "heal": 4.79827,
+      "status": 1.99119,
+      "death": 129.18887,
+      "spawn": 6.55891,
+      "withdraw": 6.55891,
+      "interact": 1.67731
+    }
+  },
+  "veil": {
+    "move_sha256": "fe727370e70c72124ddf63ab2b90658ee51ae8547e11b5802ef65887d3dc10b3",
+    "excursion": {
+      "idle": 2.99745,
+      "attack": 2.76025,
+      "attack_heavy": 3.72863,
+      "cast": 2.57591,
+      "hit": 4.41061,
+      "hit_heavy": 6.98331,
+      "displaced": 3.93311,
+      "guard": 3.80669,
+      "reaction": 2.76025,
+      "heal": 2.66489,
+      "status": 1.80618,
+      "death": 133.39474,
+      "spawn": 6.64507,
+      "withdraw": 6.64507,
+      "interact": 3.41011
+    }
+  },
+  "archer": {
+    "move_sha256": "81d146230f4f8d89768841318f013db6d1484d57aa8011e091218c98783a94b6",
+    "excursion": {
+      "idle": 1.78293,
+      "attack": 22.20078,
+      "attack_heavy": 22.20078,
+      "cast": 22.20078,
+      "hit": 18.22976,
+      "hit_heavy": 27.75191,
+      "displaced": 18.80118,
+      "guard": 7.82706,
+      "reaction": 22.20078,
+      "heal": 7.56505,
+      "status": 7.82706,
+      "death": 180.40842,
+      "spawn": 13.26943,
+      "withdraw": 13.26943,
+      "interact": 7.82706
+    }
+  },
+  "bandit_leader": {
+    "move_sha256": "4f58735175ffe853cead8b86362f4b3122e4ebd7bbddb7f72054c49b31ffa8e1",
+    "excursion": {
+      "idle": 2.28845,
+      "attack": 32.0808,
+      "attack_heavy": 40.50377,
+      "cast": 32.0808,
+      "hit": 18.18952,
+      "hit_heavy": 27.80628,
+      "displaced": 18.76062,
+      "guard": 12.08043,
+      "reaction": 32.0808,
+      "heal": 11.67206,
+      "status": 12.08043,
+      "death": 180.72293,
+      "spawn": 13.30704,
+      "withdraw": 13.30704,
+      "interact": 12.08043
+    }
+  },
+  "enemy": {
+    "move_sha256": "fe2f4f5ae7955043eec90f4676528b7a09583c4951c41e2bd68f80411392c846",
+    "excursion": {
+      "idle": 2.03491,
+      "attack": 33.38123,
+      "attack_heavy": 42.04204,
+      "cast": 33.38123,
+      "hit": 18.43047,
+      "hit_heavy": 28.06806,
+      "displaced": 19.01393,
+      "guard": 11.67892,
+      "reaction": 33.38123,
+      "heal": 11.27989,
+      "status": 11.67892,
+      "death": 181.3984,
+      "spawn": 13.28656,
+      "withdraw": 13.28656,
+      "interact": 11.67892
+    }
+  },
+  "driver": {
+    "move_sha256": "0246be877863c703f93359b8f934cc8db45890be46b15c5086804c5aaf1c0ae9",
+    "excursion": {
+      "idle": 1.3502,
+      "attack": 25.69008,
+      "attack_heavy": 30.53283,
+      "cast": 25.69008,
+      "hit": 18.27938,
+      "hit_heavy": 27.80174,
+      "displaced": 18.85606,
+      "guard": 8.35059,
+      "reaction": 25.69008,
+      "heal": 8.0613,
+      "status": 8.35059,
+      "death": 181.74357,
+      "spawn": 13.35892,
+      "withdraw": 13.35892,
+      "interact": 8.35059
+    }
+  },
+  "pursuer": {
+    "move_sha256": "9b2ffd2a12e8d066ea31c4a81958313e4b93dc7f962f665643a86a5f20d16fbc",
+    "excursion": {
+      "idle": 1.58243,
+      "attack": 25.03083,
+      "attack_heavy": 30.26917,
+      "cast": 25.03083,
+      "hit": 17.2236,
+      "hit_heavy": 26.14044,
+      "displaced": 17.76522,
+      "guard": 8.25662,
+      "reaction": 25.03083,
+      "heal": 7.97914,
+      "status": 8.25662,
+      "death": 173.71357,
+      "spawn": 12.77058,
+      "withdraw": 12.77058,
+      "interact": 8.25662
+    }
+  }
+}

@@ -1,0 +1,38 @@
+'use strict';
+const assert=require('node:assert/strict'),path=require('node:path'),Module=require('node:module');
+const base=path.join(__dirname,'.build-view-run');const cc=require(path.join(base,'tests/cc-runtime-stub.js'));const old=Module._load;Module._load=function(n,...a){return old.call(this,n==='cc'?path.join(base,'tests/cc-runtime-stub.js'):n,...a)};
+const {resolvePresentation,PresentationSession}=require(path.join(base,'assets/scripts/Presentation/CharacterPresentation.js'));
+const {registerCharacterAdapter,attachCharacterPresentation}=require(path.join(base,'assets/scripts/Presentation/CocosCharacterPresentation.js'));
+const {StoryDialogueView}=require(path.join(base,'assets/scripts/Story/StoryDialogueView.js'));
+const profile={kind:'spine',model:'story/characters/lorn/lorn.skel',defaultMotion:'idle',motions:{talk:'speak',nod:'nod_1'},expressions:{normal:'neutral'}};
+const registry={version:1,characters:[{id:'lorn',legacyPortraits:['ravenholdt/portraits/lorn'],slots:{story:profile,detail:{kind:'live2d',model:'story/characters/lorn/lorn.model3.json'}}}]};
+const req={slot:'story',fallback:'ravenholdt/portraits/lorn',expression:'normal',speaking:true};
+let count=0;const eq=(a,b)=>{assert.equal(a,b);count++};const deep=(a,b)=>{assert.deepEqual(a,b);count++};const flush=()=>new Promise(r=>setImmediate(r));
+(async()=>{
+ eq(resolvePresentation(registry,req).characterId,'lorn');eq(resolvePresentation(registry,req).motionName,'speak');eq(resolvePresentation(registry,req).expressionName,'neutral');
+ eq(resolvePresentation(registry,{...req,motion:'nod'}).motionName,'nod_1');eq(resolvePresentation(registry,{...req,speaking:false}).motionName,'idle');
+ eq(resolvePresentation(registry,{...req,slot:'detail'}).profile.kind,'live2d');eq(resolvePresentation(registry,{...req,slot:'battle'}),null);
+ eq(resolvePresentation(registry,{...req,characterId:'unknown'}),null);eq(resolvePresentation(registry,{...req,fallback:'other'}),null);
+ eq(resolvePresentation({...registry,characters:[...registry.characters,...registry.characters]},req),null);
+ eq(resolvePresentation({version:2,characters:[]},req),null);eq(resolvePresentation(null,req),null);
+ eq(resolvePresentation({version:1,characters:[{...registry.characters[0],slots:{story:{...profile,model:'../outside.skel'}}}]},req),null);
+ const resolved=resolvePresentation(registry,req);let shown=[],disposed=0,removed=0,resize=[];let release;
+ const session=new PresentationSession({},v=>shown.push(v),()=>removed++);
+ const pending=session.start({mount:()=>new Promise(r=>release=r)},resolved);session.resize(20,40);session.dispose();release({dispose(){disposed++},resize(w,h){resize.push([w,h])}});
+ eq(await pending,false);deep(shown,[false]);eq(disposed,1);eq(removed,1);deep(resize,[]);
+ const ok=new PresentationSession({},v=>shown.push(v),()=>removed++);ok.resize(30,50);eq(await ok.start({mount:()=>({dispose(){disposed++},resize(w,h){resize.push([w,h])}})},resolved),true);deep(resize,[[30,50]]);eq(shown.at(-1),true);ok.dispose();ok.dispose();eq(disposed,2);eq(removed,2);
+ const fail=new PresentationSession({},v=>shown.push(v),()=>removed++);eq(await fail.start({mount(){throw Error('missing')}},resolved),false);eq(shown.at(-1),false);eq(removed,3);
+ // Actual StoryDialogueView integration with stubbed Cocos resource loader and fake dynamic adapter.
+ const load=cc.resources.load;cc.resources.load=(p,ctor,cb)=>p==='story/character_presentations'?cb(null,new cc.JsonAsset(registry)):ctor===cc.SpriteFrame?cb(null,new cc.SpriteFrame(600,1000)):load(p,ctor,cb);
+ const root=new cc.Node('root'),pos={x:0,y:0,scale:1};let requests=[],disposedView=0;
+ const off=registerCharacterAdapter('spine',{mount(host,r,isCurrent){requests.push(r);eq(isCurrent(),true);eq(host.getComponent(cc.UIOpacity).opacity,0);return {dispose(){disposedView++}};}});
+ const lines=[{text:'hello',speaker:'洛恩',speakerCharacterId:'lorn',cast:[{characterId:'lorn',expression:'normal',portrait:req.fallback,position:pos,motion:'nod'}]},{text:'legacy',speaker:'洛恩',portrait:req.fallback},{text:'cutin',image:req.fallback}];
+ const view=new StoryDialogueView(root,lines,'scene',()=>{});const modal=root.children[0];const descend=(n,name)=>n.name===name?n:n.children.map(c=>descend(c,name)).find(Boolean);const find=name=>descend(modal,name);
+ let figure=find('StoryCastCharacter_0');eq(figure.getComponent(cc.Sprite).spriteFrame instanceof cc.SpriteFrame,true);await flush();eq(requests.length,1);eq(requests[0].motionName,'nod_1');eq(figure.getComponent(cc.Sprite).enabled,false);eq(figure.children[0].getComponent(cc.UIOpacity).opacity,255);
+ view.next();await flush();eq(disposedView,1);eq(requests.length,2);eq(requests[1].characterId,'lorn');eq(find('StoryCharacterOrImage').getComponent(cc.Sprite).enabled,false);
+ view.next();await flush();eq(disposedView,2);eq(requests.length,2);eq(find('StoryCharacterOrImage').children.length,0);view.destroy();off();
+ const offFail=registerCharacterAdapter('spine',{mount(){return Promise.reject(Error('model missing'));}});const fallbackView=new StoryDialogueView(root,lines,'scene',()=>{});await flush();const fallback=descend(root.children[0],'StoryCastCharacter_0');eq(fallback.getComponent(cc.Sprite).enabled,true);eq(fallback.children.length,0);fallbackView.destroy();offFail();
+ const node=new cc.Node('static');node.addComponent(cc.Sprite);let late;
+ const offLate=registerCharacterAdapter('spine',{mount:()=>new Promise(r=>late=r)});const bridge=attachCharacterPresentation(node,req,Promise.resolve(registry));await flush();bridge.dispose();late({dispose(){disposedView++}});await flush();eq(node.children.length,0);eq(node.getComponent(cc.Sprite).enabled,true);eq(disposedView,3);offLate();
+ cc.resources.load=load;console.log('STORY_S34_PRESENTATION_OK',count);
+})().catch(e=>{console.error(e);process.exitCode=1;});

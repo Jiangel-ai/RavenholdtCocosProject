@@ -1,0 +1,439 @@
+{
+  "version": 1,
+  "nodeId": "0-2",
+  "map": "battle-maps/story-0-2/story-0-2.tmx",
+  "scenarioId": "story.0-2",
+  "seed": 3302,
+  "fixedUnitIds": [
+    "story.0-2.lorn",
+    "story.0-2.elia"
+  ],
+  "nonCombatantIds": [],
+  "reserve": [],
+  "extraTemplates": [
+    {
+      "id": "story.bandit",
+      "name": "驿道劫掠者",
+      "baseElement": "blood",
+      "stats": {
+        "maxHp": 12,
+        "atk": 3,
+        "matk": 3,
+        "mdef": 2,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 2,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 2
+      },
+      "resources": {},
+      "skillIds": [
+        "story.bandit.slash"
+      ],
+      "reactionIds": [],
+      "basicAttackSkillId": "story.bandit.slash",
+      "professionId": "warrior",
+      "genderId": "male"
+    },
+    {
+      "id": "story.s33.archer",
+      "name": "林间弓手",
+      "baseElement": "blood",
+      "stats": {
+        "maxHp": 10,
+        "atk": 2,
+        "matk": 2,
+        "mdef": 1,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 2,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 1
+      },
+      "resources": {},
+      "skillIds": [
+        "story.s33.arrow"
+      ],
+      "reactionIds": [],
+      "basicAttackSkillId": "story.s33.arrow",
+      "professionId": "warrior",
+      "genderId": "male"
+    },
+    {
+      "id": "story.s33.pursuer",
+      "name": "精锐追兵",
+      "baseElement": "blood",
+      "stats": {
+        "maxHp": 16,
+        "atk": 3,
+        "matk": 3,
+        "mdef": 6,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 2,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 6
+      },
+      "resources": {},
+      "skillIds": [
+        "story.bandit.slash"
+      ],
+      "reactionIds": [],
+      "basicAttackSkillId": "story.bandit.slash",
+      "professionId": "warrior",
+      "genderId": "male"
+    }
+  ],
+  "maxRounds": 10,
+  "events": [
+    {
+      "id": "s02-start",
+      "when": {
+        "kind": "battleStart"
+      },
+      "priority": 30,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "presentation-2",
+      "mode": "modal",
+      "cameraPointId": "camera.pursuers"
+    },
+    {
+      "id": "s02-start-exit",
+      "when": {
+        "kind": "battleStart"
+      },
+      "priority": 15,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "presentation-1",
+      "mode": "modal",
+      "cameraPointId": "camera.escape"
+    },
+    {
+      "id": "s02-pursuer-near",
+      "when": {
+        "kind": "anyOf",
+        "conditions": [
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer1",
+            "targetUnitId": "story.0-2.lorn",
+            "distance": 3
+          },
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer1",
+            "targetUnitId": "story.0-2.elia",
+            "distance": 3
+          },
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer2",
+            "targetUnitId": "story.0-2.lorn",
+            "distance": 3
+          },
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer2",
+            "targetUnitId": "story.0-2.elia",
+            "distance": 3
+          }
+        ]
+      },
+      "priority": 10,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "supernear-1",
+      "mode": "bubble",
+      "bubbleUnitId": "story.0-2.lorn"
+    },
+    {
+      "id": "s02-escape-guide",
+      "when": {
+        "kind": "anyOf",
+        "conditions": [
+          {
+            "kind": "unitEnterRegion",
+            "unitId": "story.0-2.lorn",
+            "regionId": "region.escape"
+          },
+          {
+            "kind": "unitEnterRegion",
+            "unitId": "story.0-2.elia",
+            "regionId": "region.escape"
+          }
+        ]
+      },
+      "priority": 10,
+      "maxTriggers": 1,
+      "actions": [],
+      "mode": "modal",
+      "presentationId": "victory-1"
+    },
+    {
+      "id": "s02-time-warning",
+      "when": {
+        "kind": "roundAtLeast",
+        "round": 8
+      },
+      "priority": 10,
+      "maxTriggers": 1,
+      "actions": [],
+      "mode": "bubble",
+      "presentationId": "1-1"
+    }
+  ],
+  "victory": [
+    {
+      "kind": "unitWithdrawn",
+      "unitId": "story.0-2.lorn"
+    },
+    {
+      "kind": "unitWithdrawn",
+      "unitId": "story.0-2.elia"
+    }
+  ],
+  "defeat": [
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.0-2.lorn"
+    },
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.0-2.elia"
+    },
+    {
+      "kind": "surviveRounds",
+      "round": 10
+    }
+  ],
+  "extraSkills": [
+    {
+      "kind": "skill",
+      "id": "story.bandit.slash",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "hit",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 1,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "story.s33.arrow",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "hit",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 1,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        }
+      ]
+    }
+  ],
+  "escapeOnEnd": {
+    "story.0-2.lorn": "region.escape",
+    "story.0-2.elia": "region.escape"
+  },
+  "heroBuilds": {
+    "story.0-2.lorn": {
+      "level": 5,
+      "star": 1,
+      "moveRange": 3
+    },
+    "story.0-2.elia": {
+      "level": 3,
+      "star": 1,
+      "moveRange": 2
+    }
+  },
+  "enemyAI": {
+    "story.0-2.guard1": {
+      "kind": "guard",
+      "alertRange": 3,
+      "chaseRange": 3
+    },
+    "story.0-2.guard2": {
+      "kind": "guard",
+      "alertRange": 3,
+      "chaseRange": 3
+    },
+    "story.0-2.archer": {
+      "kind": "guard",
+      "alertRange": 3,
+      "chaseRange": 3
+    },
+    "story.0-2.pursuer1": {
+      "kind": "pursuit"
+    },
+    "story.0-2.pursuer2": {
+      "kind": "pursuit"
+    }
+  },
+  "enemyBuilds": {
+    "story.0-2.guard1": {
+      "level": 1,
+      "perLevel": {}
+    },
+    "story.0-2.guard2": {
+      "level": 1,
+      "perLevel": {}
+    },
+    "story.0-2.archer": {
+      "level": 2,
+      "perLevel": {
+        "maxHp": 2,
+        "atk": 1,
+        "matk": 1,
+        "def": 1,
+        "mdef": 1
+      }
+    },
+    "story.0-2.pursuer1": {
+      "level": 15,
+      "perLevel": {
+        "maxHp": 6,
+        "atk": 1,
+        "matk": 1,
+        "def": 1,
+        "mdef": 1
+      }
+    },
+    "story.0-2.pursuer2": {
+      "level": 15,
+      "perLevel": {
+        "maxHp": 6,
+        "atk": 1,
+        "matk": 1,
+        "def": 1,
+        "mdef": 1
+      }
+    }
+  },
+  "weather": "rain"
+}

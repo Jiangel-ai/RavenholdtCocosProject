@@ -1,0 +1,1 @@
+Round 1 of 8: candidate PVE UI routing. New entries use pve; legacy sessions retain online adapter. Local view waits for presentation then audits; receipt gates completion. No midbattle persistence, full terminal digest, or Creator runtime verification. Existing test rewards only. Do not enable production inheritance.

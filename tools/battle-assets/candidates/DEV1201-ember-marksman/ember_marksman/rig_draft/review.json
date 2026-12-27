@@ -1,0 +1,52 @@
+{
+  "status": "offline_draft",
+  "donor": "runtime:archer",
+  "donorAnimationSHA256": "4fed58b1d80d100ec45209ee08452c7b45be84f1ffd9dce1c7ed2add00ad3cad",
+  "animationReuse": "exact",
+  "jointPairs": [
+    [
+      "body",
+      "head"
+    ],
+    [
+      "body",
+      "weapon_arm"
+    ],
+    [
+      "weapon_arm",
+      "bow"
+    ],
+    [
+      "body",
+      "thighL"
+    ],
+    [
+      "body",
+      "thighR"
+    ],
+    [
+      "thighL",
+      "shinL"
+    ],
+    [
+      "thighR",
+      "shinR"
+    ]
+  ],
+  "frames": 394,
+  "minimumJointOverlap": {
+    "body+head": 240,
+    "body+weapon_arm": 582,
+    "weapon_arm+bow": 126,
+    "body+thighL": 579,
+    "body+thighR": 401,
+    "thighL+shinL": 194,
+    "thighR+shinR": 191
+  },
+  "sourceCoverage": "not_measured_external_parts",
+  "notes": [
+    "No new tracks; geometry/parts only.",
+    "Source coverage and visual acceptance still require review.",
+    "No runtime binding."
+  ]
+}

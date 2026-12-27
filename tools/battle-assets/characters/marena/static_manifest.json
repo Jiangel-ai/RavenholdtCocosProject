@@ -1,0 +1,86 @@
+{
+  "id": "marena",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 530,
+  "files": [
+    {
+      "file": "marena/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        9,
+        0,
+        494,
+        512
+      ],
+      "transparent_pixels": 115545,
+      "sha256": "3f90b907f1bde9035507edcb4ea31292a49b159b2c990b4fa345247e5c001bdb"
+    },
+    {
+      "file": "marena/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        225,
+        31,
+        739,
+        931
+      ],
+      "transparent_pixels": 824193,
+      "sha256": "d30029ef747623391101ae61800c6f8c007995b41fe9f2d6e67cbbd24cbcccbb"
+    },
+    {
+      "file": "marena/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        62,
+        25,
+        181,
+        233
+      ],
+      "transparent_pixels": 52334,
+      "sha256": "aa021afd5f72b8e92bb4c2100e51b7f0c903b402e8d74847072f137285ef80b5"
+    },
+    {
+      "file": "marena/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        43,
+        0,
+        916,
+        1529
+      ],
+      "transparent_pixels": 938149,
+      "sha256": "870c0633e73f31e730f566a27db1e1cd9ce98c4fdad5073673142a72d4cbd375"
+    },
+    {
+      "file": "marena/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        1008,
+        1536
+      ],
+      "transparent_pixels": 912030,
+      "sha256": "b0d15f9d0250f7bc716e7629e96c349fbec8e5c932c5f60f58517c6e6192a749"
+    }
+  ]
+}

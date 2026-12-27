@@ -1,0 +1,22 @@
+{
+  "version": "DEV1214",
+  "actor": "marena",
+  "motion": "heal",
+  "progress": 0.5625,
+  "width": 121,
+  "height": 310,
+  "sourceSHA256": "ea6be3fcfef18c25cbccb5cda0a494e87a1a89db0445b827241d20699869ee6b",
+  "candidateSHA256": "776aa59371577ee21f8118320b5c61de0d54d5f7ab1c1b5f9b965d6e0b8e1563",
+  "rigSHA256": "86e2cb29a823a45b5418e0b6a872353c8ccd08649d81c2b3760616d17bf97d86",
+  "sourceAlphaThreshold": 32,
+  "stagePixelsPerUnit": 4,
+  "stageNearRadiusPixels": 4,
+  "textureRadiusPixels": 8,
+  "texturePixelsChanged": 104,
+  "contactBefore": 2,
+  "contactAfter": 13,
+  "target": 16,
+  "targetMet": false,
+  "runtimeApplied": false,
+  "method": "Nearest existing opaque pixel color, bounded in source space and limited to torso contact neighborhood at the selected pose; all source opaque pixels unchanged; candidate only, no original rig/PNG edits."
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+  <meta name="theme-color" content="#121821"/>
+  <title>鸦巢堡 · 剧情工坊</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>鸦巢堡 <span class="muted-dot">/</span> 剧情工坊</strong><small>RAVENHOLDT STORY STUDIO · S3-5 · ACG STAGE 2</small></div></div>
+      <div class="top-context"><span id="currentChapter">第一篇 · 第0章</span><strong id="currentSection">0-1 旧驿道的求救</strong></div>
+      <div class="toolbar">
+        <a class="btn subtle" href="/actor-library.html" target="_blank" rel="noopener">正式角色资源</a><a class="btn subtle" href="/skill-library.html" target="_blank" rel="noopener">技能 / 状态工坊</a><a href="/joint-release.html">联合内容发布</a>
+        <span id="saveStatus" class="save-status">正在连接…</span>
+        <button type="button" class="btn subtle" data-action="character-library" title="角色表情库与动态表现配置">人物表现资源库</button><button type="button" class="btn subtle" data-action="asset-manager">素材管理</button><button type="button" class="btn subtle" data-action="environment">运行环境</button><button type="button" class="btn subtle" data-action="save">保存草稿</button>
+        <button type="button" class="btn subtle" data-action="validate">校验</button>
+        <button type="button" class="btn subtle desktop-only" data-action="backups">历史版本</button>
+        <button type="button" class="btn primary" data-action="publish">发布到 Cocos</button>
+      </div>
+    </header>
+    <main class="workspace">
+      <aside class="sidebar" id="sidebar">
+        <div class="pane-heading"><div><span class="eyebrow">STORY INDEX</span><h2>篇章目录</h2></div><button type="button" class="icon-btn" data-action="add-book" title="新建篇">＋</button></div>
+        <label class="search-box"><span>⌕</span><input id="chapterSearch" placeholder="搜索章节 / 节 ID" autocomplete="off"/></label>
+        <div class="tree" id="storyTree" aria-label="剧情目录"></div>
+        <div class="sidebar-bottom"><span id="treeCount">42 节</span><button class="link-btn" type="button" data-action="import-menu">导入 JSON</button><button class="link-btn" type="button" data-action="export-menu">导出 JSON</button></div>
+      </aside>
+      <section class="center-pane">
+        <div class="phase-tabs" id="phaseTabs"><button data-phase="scene" class="active">场景剧情</button><button data-phase="preBattle">战前对白</button><button data-phase="inBattle">战中对白</button><button data-phase="preNotice">加入提示</button><button data-phase="postBattle">战后默认</button><button data-phase="postVictory">胜利对白</button><button data-phase="postDefeat">失败对白</button><button data-phase="postDraw">平局对白</button><button data-phase="events">战斗事件</button></div>
+        <div class="stage-toolbar">
+          <div><span class="eyebrow">LIVE PREVIEW</span><h2>演出预览 <span class="live-tag">本地模拟</span></h2></div>
+          <div class="stage-tools"><label class="sr-label" for="resolution">模拟设备</label><select id="resolution" aria-label="预览分辨率"><option value="1560x720">1560×720 · 设计基准</option><option value="1280x720">1280×720 · 16:9</option><option value="1920x1080">1920×1080 · 16:9</option><option value="1920x1200">1920×1200 · 16:10</option><option value="2360x1640">2360×1640 · 平板</option><option value="2160x1620">2160×1620 · 4:3</option><option value="3440x1440">3440×1440 · 超宽</option></select><label class="toggle"><input type="checkbox" id="showSafe" checked/>安全区</label><label class="toggle"><input type="checkbox" id="showGuides"/>构图辅助线</label></div>
+        </div>
+        <div class="preview-shell"><div id="stageViewport" class="stage-viewport"><div id="stage" class="stage"><div id="stageBackground" class="stage-background"></div><div id="safeOutline" class="safe-outline"></div><div id="stageGuides" class="stage-guides" aria-hidden="true"></div><div id="stageArt" class="stage-art"></div><div class="stage-dialogue" id="stageDialogue"><div id="stageSpeaker" class="speaker"></div><div id="stageText" class="dialogue-text"></div><div class="next-hint">▼ 点击继续</div></div><div class="stage-corner">剧情工坊 · 非游戏最终渲染</div></div></div></div>
+        <div class="playback"><div class="playback-buttons"><button class="round-btn" data-action="prev" title="上一句">◀</button><button class="round-btn play" data-action="next" title="下一句">▶</button><button class="round-btn" data-action="auto" id="autoButton" title="自动播放">⏵⏵</button><button class="round-btn" data-action="reset-preview" title="从头播放">↺</button></div><span id="playbackCount" class="playback-count">0 / 0</span><label class="toggle"><input type="checkbox" id="acgAudioEnabled"/>ACG音频</label><span id="acgStatus" class="hint" role="status"></span><span class="playback-note">可拖动立绘调整位置 · 预览不会改变玩家进度</span></div>
+        <details class="presentation-preview-details"><summary>正式角色动画 / 可选动态模型预览</summary><label class="toggle"><input type="checkbox" id="presentationEnableDynamic" checked/> 动态预览（Cutout 内置；其他模型需 SDK）</label><button class="btn subtle" data-action="live2d-enable">检测并启用 Live2D</button><label class="toggle"><input type="checkbox" id="presentationMouthTest"/> 测试口型（非语音同步）</label><p class="hint" id="live2dRuntimeStatus">正式 Cutout 无需外部运行库；Live2D 可选。带 ACG 效果的浏览器预览仍以静态图为准。</p><p class="hint" id="presentationPlaybackStatus"></p><div id="presentationPreviewSummary"></div></details>
+        <div class="timeline-heading"><div><span class="eyebrow">STORY TIMELINE</span><h2>对白与事件</h2></div><button class="btn subtle" data-action="add-line" id="addLineBtn">＋ 添加台词</button></div>
+        <div id="timeline" class="timeline"></div>
+      </section>
+      <aside class="inspector" id="inspector"><div class="pane-heading"><div><span class="eyebrow">PROPERTIES</span><h2>属性编辑</h2></div><span class="small-icon">⚙</span></div><div id="inspectorContent" class="inspector-content"></div></aside>
+    </main>
+    <footer class="statusbar"><span><i class="status-led"></i> 本地离线工作台 · 不修改账号进度或战斗权限</span><span id="footerMeta">P2-B JSON · 1560×720 逻辑画布</span></footer>
+  </div>
+  <div id="modalHost" class="modal-host" hidden><div class="modal-backdrop" data-action="close-modal"></div><div class="modal-card" role="dialog" aria-modal="true"><div class="modal-header"><h2 id="modalTitle">对话框</h2><button type="button" class="icon-btn" data-action="close-modal" aria-label="关闭">✕</button></div><div id="modalContent" class="modal-content"></div></div></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/story-layout.js"></script>
+  <script src="/battlefield.js"></script>
+  <script src="/presentation-preview.js"></script>
+  <script src="/cutout-preview.js"></script>
+  <script src="/live2d-preview.js"></script>
+  <script src="/acg-contract.js"></script>
+  <script src="/acg-stage3.js"></script>
+  <script src="/acg-stage45.js"></script>
+  <script src="/acg-carry.js"></script>
+  <script src="/acg-preview.js"></script>
+  <script src="/acg-stage6.js"></script>
+  <script src="/acg-editor.js"></script>
+  <script src="/app.js"></script>
+<script src="scenario.js"></script>
+</body>
+</html>

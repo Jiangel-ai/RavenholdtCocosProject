@@ -1,0 +1,112 @@
+{
+  "policySha256": "451156ea89290e53b9027c7f37e7f577464e08f1ecd2c2d970921fc3173e2820",
+  "id": "a06-04-r2-test",
+  "members": [
+    {
+      "id": "kai",
+      "rarity": "R",
+      "story_gift": false
+    },
+    {
+      "id": "veil",
+      "rarity": "S",
+      "story_gift": false
+    },
+    {
+      "id": "lorn",
+      "rarity": "SR",
+      "story_gift": false
+    },
+    {
+      "id": "elia",
+      "rarity": "SR",
+      "story_gift": false
+    }
+  ],
+  "periods": [
+    {
+      "id": "test.standard.r2",
+      "kind": "standard",
+      "starts": 1577836800000,
+      "ends": 2208988800000,
+      "members": [
+        "kai",
+        "veil",
+        "lorn",
+        "elia"
+      ],
+      "featured": [],
+      "wish_options": []
+    },
+    {
+      "id": "test.up.r2.1",
+      "kind": "up",
+      "starts": 1577836800000,
+      "ends": 1893456000000,
+      "members": [
+        "kai",
+        "veil",
+        "lorn",
+        "elia"
+      ],
+      "featured": [
+        "lorn"
+      ],
+      "wish_options": []
+    },
+    {
+      "id": "test.up.r2.2",
+      "kind": "up",
+      "starts": 1893456000000,
+      "ends": 2208988800000,
+      "members": [
+        "kai",
+        "veil",
+        "lorn",
+        "elia"
+      ],
+      "featured": [
+        "elia"
+      ],
+      "wish_options": []
+    },
+    {
+      "id": "test.wish.r2.1",
+      "kind": "wish",
+      "starts": 1577836800000,
+      "ends": 1893456000000,
+      "members": [
+        "kai",
+        "veil",
+        "lorn",
+        "elia"
+      ],
+      "featured": [],
+      "wish_options": [
+        "lorn",
+        "elia"
+      ]
+    },
+    {
+      "id": "test.newbie.r2",
+      "kind": "newbie",
+      "starts": 1577836800000,
+      "ends": 2208988800000,
+      "members": [
+        "kai",
+        "veil",
+        "lorn",
+        "elia"
+      ],
+      "featured": [],
+      "wish_options": []
+    }
+  ],
+  "newbieClear": "0-2",
+  "productionEnabled": false,
+  "rosterApproved": false,
+  "universal": "rh.test.universal_fragment",
+  "rules": "R2-confirmed-v1",
+  "maxTeam": 4,
+  "buildProjection": "growth-v1.3 plus confirmed worn equipment only"
+}

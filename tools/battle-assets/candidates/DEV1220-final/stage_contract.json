@@ -1,0 +1,16 @@
+{
+  "version": "DEV1220",
+  "baseline": "DEV1219",
+  "releaseAllowed": false,
+  "scope": "art,motion,UI only",
+  "inputHashes": {
+    "tools/battle-assets/candidates/DEV1220-final/Dev1220ActorInspector.ts.txt": "4fe3d1d672a8a6d02d9acacbced150963f1df325471cce35c6240d88e4f794b2",
+    "tools/battle-assets/candidates/DEV1220-final/Dev1220ReviewHub.ts.txt": "5061a1f5bc62df4ae3b2e787732df5fc865ed78d2631a163e93baf59ff79abb9",
+    "assets/scripts/BattleView/presentation/CocosBattleCutout.ts": "301416dcce3666b69275016c494a572d74c09c763c5630685337948c6f793f78",
+    "assets/scripts/BattleView/presentation/CocosBattleSpineActors.ts": "fb8f76b00783945b453f96ab2c3e4d9125b0acec80115158d20176fb3c71df0c",
+    "assets/scripts/BattleView/presentation/Dev1215ReviewData.ts": "d612be06b75b705c4c9c526573d1ef317478d1cdba31e91e455b3e3ab1606e18",
+    "tools/battle-assets/candidates/DEV1219-roster/candidate_pack.json": "986d823824ea211941ff313d554a460c0ad4e426ab0f3b692466e18ca1d3a156",
+    "tools/battle-assets/candidates/DEV1219-roster/roster.json": "eabacd881d5de12d47b3d5f5028f54e6b6f880e99066f53c799cc72019930f19",
+    "tools/battle-assets/candidates/DEV1219-roster/approval_template.json": "af14e097ccca69b6bec0c5020062bbfdd5cf72b9f3082b3c03483b7360ca35f3"
+  }
+}

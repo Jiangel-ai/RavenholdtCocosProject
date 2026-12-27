@@ -1,0 +1,254 @@
+{
+  "cape": {
+    "atlas_xy": [
+      2,
+      2
+    ],
+    "size": [
+      258,
+      400
+    ],
+    "source_size": [
+      516,
+      800
+    ]
+  },
+  "upper_r": {
+    "atlas_xy": [
+      247,
+      406
+    ],
+    "size": [
+      59,
+      54
+    ],
+    "source_size": [
+      117,
+      108
+    ]
+  },
+  "forearm_r": {
+    "atlas_xy": [
+      310,
+      406
+    ],
+    "size": [
+      31,
+      49
+    ],
+    "source_size": [
+      61,
+      98
+    ]
+  },
+  "hand_r": {
+    "atlas_xy": [
+      493,
+      406
+    ],
+    "size": [
+      22,
+      24
+    ],
+    "source_size": [
+      44,
+      47
+    ]
+  },
+  "torso": {
+    "atlas_xy": [
+      604,
+      2
+    ],
+    "size": [
+      149,
+      122
+    ],
+    "source_size": [
+      297,
+      243
+    ]
+  },
+  "thigh_r": {
+    "atlas_xy": [
+      2,
+      406
+    ],
+    "size": [
+      51,
+      77
+    ],
+    "source_size": [
+      102,
+      153
+    ]
+  },
+  "shin_r": {
+    "atlas_xy": [
+      930,
+      2
+    ],
+    "size": [
+      52,
+      85
+    ],
+    "source_size": [
+      103,
+      170
+    ]
+  },
+  "boot_r": {
+    "atlas_xy": [
+      385,
+      406
+    ],
+    "size": [
+      66,
+      39
+    ],
+    "source_size": [
+      131,
+      77
+    ]
+  },
+  "thigh_l": {
+    "atlas_xy": [
+      57,
+      406
+    ],
+    "size": [
+      60,
+      72
+    ],
+    "source_size": [
+      119,
+      144
+    ]
+  },
+  "skirt": {
+    "atlas_xy": [
+      342,
+      2
+    ],
+    "size": [
+      109,
+      134
+    ],
+    "source_size": [
+      217,
+      267
+    ]
+  },
+  "shin_l": {
+    "atlas_xy": [
+      870,
+      2
+    ],
+    "size": [
+      56,
+      87
+    ],
+    "source_size": [
+      112,
+      173
+    ]
+  },
+  "boot_l": {
+    "atlas_xy": [
+      345,
+      406
+    ],
+    "size": [
+      36,
+      44
+    ],
+    "source_size": [
+      72,
+      88
+    ]
+  },
+  "upper_l": {
+    "atlas_xy": [
+      121,
+      406
+    ],
+    "size": [
+      75,
+      69
+    ],
+    "source_size": [
+      150,
+      138
+    ]
+  },
+  "forearm_l": {
+    "atlas_xy": [
+      200,
+      406
+    ],
+    "size": [
+      43,
+      68
+    ],
+    "source_size": [
+      85,
+      136
+    ]
+  },
+  "head": {
+    "atlas_xy": [
+      757,
+      2
+    ],
+    "size": [
+      109,
+      92
+    ],
+    "source_size": [
+      217,
+      183
+    ]
+  },
+  "sword": {
+    "atlas_xy": [
+      455,
+      2
+    ],
+    "size": [
+      145,
+      126
+    ],
+    "source_size": [
+      289,
+      252
+    ]
+  },
+  "hand_l": {
+    "atlas_xy": [
+      455,
+      406
+    ],
+    "size": [
+      34,
+      37
+    ],
+    "source_size": [
+      68,
+      73
+    ]
+  },
+  "shield": {
+    "atlas_xy": [
+      264,
+      2
+    ],
+    "size": [
+      74,
+      153
+    ],
+    "source_size": [
+      148,
+      305
+    ]
+  }
+}

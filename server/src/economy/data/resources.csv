@@ -1,0 +1,14 @@
+﻿id,name,kind,storage,status,productionGrantApproved,knownSourceCount,knownSinkCount
+wood,木材,fortress_resource,fortress_resource,existing_config,False,30,211
+stone,石料,fortress_resource,fortress_resource,existing_config,False,30,197
+material,建材,fortress_resource,fortress_resource,existing_config,False,30,196
+soul,灵魂结晶,fortress_resource,fortress_resource,existing_config,False,30,164
+gold,金币,fortress_resource,fortress_resource,existing_config,False,30,288
+rh.consumable.ember_soul_essence_large,烬魂精露·大,item,player_item,offline_only,False,0,1
+rh.material.soulfeather.lorn,洛恩·英魂铭羽,item,player_item,offline_only,False,0,3
+stamina,体力,meter,fortress runtime,existing_config,False,1,2
+accountXp,账号经验,progression,legacy dev113_account_story_xp; production pending,legacy_only,False,4,0
+heroXp,英雄经验,progression,player_hero_global,development_only,False,4,0
+premiumCurrency,购买货币（渠道键）,unregistered_channel,,unpriced,False,0,0
+staminaPotion,体力药剂（渠道键）,unregistered_channel,,unpriced,False,0,0
+dev.battle.token,历史测试代币,excluded_test_item,legacy player_item,excluded,False,0,0

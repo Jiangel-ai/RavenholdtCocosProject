@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.core.json",
+  "compilerOptions": {
+    "outDir": ".build-battle-session-ui",
+    "rootDir": "..",
+    "noEmit": false
+  },
+  "include": ["cc-unified-shim.d.ts", "run-battle-session-ui-runtime-tests.ts"],
+  "exclude": [".build", ".build-battle-session-ui"]
+}

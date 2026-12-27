@@ -1,0 +1,109 @@
+{
+  "taskId": "A02-02",
+  "owner": "A02",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "requiredPatches": [
+    "A08-01",
+    "A06-02"
+  ],
+  "statusProposal": "review",
+  "mergeAuthorization": "pending_A00_A01_A06_A08",
+  "writeFiles": [
+    "server/src/battle/authority_v1.py",
+    "server/src/online/realm_server.py",
+    "server/src/battle/story_settlement_v1.py",
+    "server/src/battle/test_story_settlement_v1.py",
+    "old/server/src/battle/architecture/story-settlement-v1/README.md",
+    "server/src/battle/architecture/story-settlement-v1/contract.json",
+    "server/src/battle/architecture/story-settlement-v1/handoff.json"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "requestedCrossOwnerFiles": [
+    "server/src/online/realm_server.py"
+  ],
+  "approvedProtectedFiles": [],
+  "requestedProtectedFiles": [],
+  "preconditions": [
+    {
+      "path": "server/src/battle/authority_v1.py",
+      "previousSha256": "117ed1c0d4ce0a10c1b69a1a039a6c91d5f80a7cf627695e5b0df03b76c20b59",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "previousSha256": "bb3debb5eab8967c0c060065b41918410101a0693736ddced6fdc446854fadbe",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/battle/story_settlement_v1.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/test_story_settlement_v1.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/server/src/battle/architecture/story-settlement-v1/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/story-settlement-v1/contract.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/story-settlement-v1/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputs": [
+    {
+      "path": "server/src/battle/authority_v1.py",
+      "sha256": "6e5051d2dd446a6e1d94d003e4d448abc1312a1700a0768a0405bd73630d271a"
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "sha256": "0123964bd6216d3cbee5fcb5e3570e97f321c2a510a4d7fe56523049749426a8"
+    },
+    {
+      "path": "server/src/battle/story_settlement_v1.py",
+      "sha256": "946f261864cba8bc630e51c066ccfb0b8ce0b4db96e57f4720b318cc481b4e32"
+    },
+    {
+      "path": "server/src/battle/test_story_settlement_v1.py",
+      "sha256": "7cd698d61a415a704f61b449bdaef382c94e0f1992a3f4eab038247b8146dec9"
+    },
+    {
+      "path": "old/server/src/battle/architecture/story-settlement-v1/README.md",
+      "sha256": "e5b27d7b893dc54d43014d909b096af28bd8b2b66f837bbbe7089db3710f31dd"
+    },
+    {
+      "path": "server/src/battle/architecture/story-settlement-v1/contract.json",
+      "sha256": "b84f906ff272657b6ec10cce9f6b627ccee6cae79d0ebbc47d9b7d9141eb2434"
+    }
+  ],
+  "validation": {
+    "storyTests": 9,
+    "associatedRegression": 101,
+    "a02SelectedRegression": 3,
+    "a05SelectedRegression": 3,
+    "runtimeFiles": 62,
+    "ledgerTasks": 58,
+    "productionEnabled": false,
+    "scope": "real fixed 0-1 and 0-2 commands; defeat/draw and policy drift synthetic branch tests; no full quality gate rerun"
+  },
+  "pending": [
+    "A01 listener merge review and candidate database tables/schema migration",
+    "A08 actual reward policy approval",
+    "A06 nonempty asset and hero XP batch transaction with shared state revision",
+    "A05 version-independent account state and approved content graph",
+    "A03 client authentication/navigation",
+    "A04 1-1 and later content",
+    "A00 integration and existing release blockers"
+  ],
+  "rollback": "Stop isolated listener, preserve its dedicated database with version; restore both changed files to precondition hashes, move new files out. Never open candidate database through previous preview or production services."
+}

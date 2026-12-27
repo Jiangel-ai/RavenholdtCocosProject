@@ -1,0 +1,139 @@
+=== r2-delivery.log ===
+test_actual_joint_http_two_battles (server.src.assets.test_gacha_r2.JointR2Tests.test_actual_joint_http_two_battles) ... ok
+test_all_sr_exception_and_soft_pity (server.src.assets.test_gacha_r2.R2Tests.test_all_sr_exception_and_soft_pity) ... ok
+test_concurrent_and_rollback (server.src.assets.test_gacha_r2.R2Tests.test_concurrent_and_rollback) ... ok
+test_direct_hero_and_duplicate_shared_ledger (server.src.assets.test_gacha_r2.R2Tests.test_direct_hero_and_duplicate_shared_ledger) ... ok
+test_equipment_projection_and_battle_lock (server.src.assets.test_gacha_r2.R2Tests.test_equipment_projection_and_battle_lock) ... ok
+test_launch_constraints (server.src.assets.test_gacha_r2.R2Tests.test_launch_constraints) ... ok
+test_newbie_claim_and_stale_draft (server.src.assets.test_gacha_r2.R2Tests.test_newbie_claim_and_stale_draft) ... ok
+test_request_conflict_and_cross_account (server.src.assets.test_gacha_r2.R2Tests.test_request_conflict_and_cross_account) ... ok
+test_team_isolated_and_not_applied_to_battle (server.src.assets.test_gacha_r2.R2Tests.test_team_isolated_and_not_applied_to_battle) ... ok
+test_ten_s_and_single_independent (server.src.assets.test_gacha_r2.R2Tests.test_ten_s_and_single_independent) ... ok
+test_unlock_and_ascend_uses_shared_inventory (server.src.assets.test_gacha_r2.R2Tests.test_unlock_and_ascend_uses_shared_inventory) ... ok
+test_up_period_and_replay (server.src.assets.test_gacha_r2.R2Tests.test_up_period_and_replay) ... ok
+test_wish_lock_after_success_not_failed (server.src.assets.test_gacha_r2.R2Tests.test_wish_lock_after_success_not_failed) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 20.314s
+
+OK
+R2_CLIENT_VIEW_OK actual HTTP, response loss/retry, team draft, original stat formula parity, account isolation
+R2_JOINT_HTTP_OK 22 real battle commands + newbie confirm + receipt restart
+
+
+=== reg.log (initial combined run timed out after 66 completed cases; managed suite rerun below) ===
+test_active_battle_locks_new_draw (server.src.assets.test_gacha.GachaTests.test_active_battle_locks_new_draw) ... ok
+test_backup_restore_preserves_fragments_history_and_receipt (server.src.assets.test_gacha.GachaTests.test_backup_restore_preserves_fragments_history_and_receipt) ... ok
+test_catalog_is_read_only_and_does_not_expose_rng_seed (server.src.assets.test_gacha.GachaTests.test_catalog_is_read_only_and_does_not_expose_rng_seed) ... ok
+test_concurrent_same_request_commits_once (server.src.assets.test_gacha.GachaTests.test_concurrent_same_request_commits_once) ... ok
+test_fault_after_asset_ledger_rolls_back_currency_hero_and_history (server.src.assets.test_gacha.GachaTests.test_fault_after_asset_ledger_rolls_back_currency_hero_and_history) ... ok
+test_idempotency_receipt_retry_and_payload_conflict (server.src.assets.test_gacha.GachaTests.test_idempotency_receipt_retry_and_payload_conflict) ... ok
+test_install_is_idempotent_and_grants_nothing (server.src.assets.test_gacha.GachaTests.test_install_is_idempotent_and_grants_nothing) ... ok
+test_invalid_pool_count_and_request_are_rejected (server.src.assets.test_gacha.GachaTests.test_invalid_pool_count_and_request_are_rejected) ... ok
+test_policy_file_is_pinned_and_schema_cannot_be_silently_replaced (server.src.assets.test_gacha.GachaTests.test_policy_file_is_pinned_and_schema_cannot_be_silently_replaced) ... ok
+test_stale_revision_and_insufficient_ticket_do_not_mutate (server.src.assets.test_gacha.GachaTests.test_stale_revision_and_insufficient_ticket_do_not_mutate) ... ok
+test_ten_draw_is_one_atomic_revision_and_can_unlock_multiple_heroes (server.src.assets.test_gacha.GachaTests.test_ten_draw_is_one_atomic_revision_and_can_unlock_multiple_heroes) ... ok
+test_three_draws_unlock_permanent_hero_and_duplicate_becomes_fragments (server.src.assets.test_gacha.GachaTests.test_three_draws_unlock_permanent_hero_and_duplicate_becomes_fragments) ... ok
+test_active_battle_lock_and_receipt_retry (server.src.assets.test_growth.GrowthTest.test_active_battle_lock_and_receipt_retry) ... ok
+test_client_cannot_supply_award_or_cost (server.src.assets.test_growth.GrowthTest.test_client_cannot_supply_award_or_cost) ... ok
+test_cross_hero_requires_unequip (server.src.assets.test_growth.GrowthTest.test_cross_hero_requires_unequip) ... ok
+test_enhance_default_and_unimplemented (server.src.assets.test_growth.GrowthTest.test_enhance_default_and_unimplemented) ... ok
+test_enhance_insufficient_and_invalid_cost (server.src.assets.test_growth.GrowthTest.test_enhance_insufficient_and_invalid_cost) ... ok
+test_enhancement_cap_stats_and_cost (server.src.assets.test_growth.GrowthTest.test_enhancement_cap_stats_and_cost) ... ok
+test_equip_class_and_slot_replacement (server.src.assets.test_growth.GrowthTest.test_equip_class_and_slot_replacement) ... ok
+test_failure_after_cost_rolls_back_both_receipts (server.src.assets.test_growth.GrowthTest.test_failure_after_cost_rolls_back_both_receipts) ... ok
+test_foreign_ownership_and_realm (server.src.assets.test_growth.GrowthTest.test_foreign_ownership_and_realm) ... ok
+test_in_expedition_lock (server.src.assets.test_growth.GrowthTest.test_in_expedition_lock) ... ok
+test_install_idempotent_no_grants (server.src.assets.test_growth.GrowthTest.test_install_idempotent_no_grants) ... ok
+test_insufficient_rollback_even_if_outer_catches (server.src.assets.test_growth.GrowthTest.test_insufficient_rollback_even_if_outer_catches) ... ok
+test_outer_rollback_trusted_award (server.src.assets.test_growth.GrowthTest.test_outer_rollback_trusted_award) ... ok
+test_parallel_distinct_same_revision (server.src.assets.test_growth.GrowthTest.test_parallel_distinct_same_revision) ... ok
+test_parallel_same_request (server.src.assets.test_growth.GrowthTest.test_parallel_same_request) ... ok
+test_potion_level_and_receipt (server.src.assets.test_growth.GrowthTest.test_potion_level_and_receipt) ... ok
+test_recovery_preserves_equipment_and_idempotency (server.src.assets.test_growth.GrowthTest.test_recovery_preserves_equipment_and_idempotency) ... ok
+test_retry_and_changed_payload (server.src.assets.test_growth.GrowthTest.test_retry_and_changed_payload) ... ok
+test_schema_guard_and_worn_trigger (server.src.assets.test_growth.GrowthTest.test_schema_guard_and_worn_trigger) ... ok
+test_stale_revision (server.src.assets.test_growth.GrowthTest.test_stale_revision) ... ok
+test_star_insufficient (server.src.assets.test_growth.GrowthTest.test_star_insufficient) ... ok
+test_star_only_configured_existing_lorn (server.src.assets.test_growth.GrowthTest.test_star_only_configured_existing_lorn) ... ok
+test_trusted_xp_and_source_dedup (server.src.assets.test_growth.GrowthTest.test_trusted_xp_and_source_dedup) ... ok
+test_worn_equipment_cannot_be_consumed (server.src.assets.test_growth.GrowthTest.test_worn_equipment_cannot_be_consumed) ... ok
+test_batch_grant_and_existing_read_model (server.src.assets.test_ledger.LedgerTest.test_batch_grant_and_existing_read_model) ... ok
+test_business_source_duplicate_different_request_operation (server.src.assets.test_ledger.LedgerTest.test_business_source_duplicate_different_request_operation) ... ok
+test_concurrent_same_receipt (server.src.assets.test_ledger.LedgerTest.test_concurrent_same_receipt) ... ok
+test_concurrent_spend_no_overspend (server.src.assets.test_ledger.LedgerTest.test_concurrent_spend_no_overspend) ... ok
+test_disabled_account_and_legacy_writer (server.src.assets.test_ledger.LedgerTest.test_disabled_account_and_legacy_writer) ... ok
+test_domain_commit_together_and_unapproved_templates (server.src.assets.test_ledger.LedgerTest.test_domain_commit_together_and_unapproved_templates) ... ok
+test_duplicate_after_revision_and_catalog_change (server.src.assets.test_ledger.LedgerTest.test_duplicate_after_revision_and_catalog_change) ... ok
+test_equipment_spend_owner_template_and_tombstone (server.src.assets.test_ledger.LedgerTest.test_equipment_spend_owner_template_and_tombstone) ... ok
+test_install_idempotent_preserves_existing (server.src.assets.test_ledger.LedgerTest.test_install_idempotent_preserves_existing) ... ok
+test_insufficient_batch_atomic_and_retry (server.src.assets.test_ledger.LedgerTest.test_insufficient_batch_atomic_and_retry) ... ok
+test_no_mutation_endpoint (server.src.assets.test_ledger.LedgerTest.test_no_mutation_endpoint) ... ok
+test_outer_rollback_and_savepoint (server.src.assets.test_ledger.LedgerTest.test_outer_rollback_and_savepoint) ... ok
+test_overflow_invalid_and_unknown (server.src.assets.test_ledger.LedgerTest.test_overflow_invalid_and_unknown) ... ok
+test_partial_schema_and_legacy_equipment (server.src.assets.test_ledger.LedgerTest.test_partial_schema_and_legacy_equipment) ... ok
+test_realm_isolation (server.src.assets.test_ledger.LedgerTest.test_realm_isolation) ... ok
+test_restart_and_same_realm_wrong_database (server.src.assets.test_ledger.LedgerTest.test_restart_and_same_realm_wrong_database) ... ok
+test_active_battle_fortress_lock (server.src.fortress.test_story_fortress_v1.JointTests.test_active_battle_fortress_lock) ... ok
+test_backup_restore (server.src.fortress.test_story_fortress_v1.JointTests.test_backup_restore) ... ok
+test_concurrent_same_settlement (server.src.fortress.test_story_fortress_v1.JointTests.test_concurrent_same_settlement) ... ok
+test_defeat_forfeit_and_repeat (server.src.fortress.test_story_fortress_v1.JointTests.test_defeat_forfeit_and_repeat) ... ok
+test_empty_economy_and_zero_resource_unlock (server.src.fortress.test_story_fortress_v1.JointTests.test_empty_economy_and_zero_resource_unlock) ... ok
+test_fault_rolls_back_everything (server.src.fortress.test_story_fortress_v1.JointTests.test_fault_rolls_back_everything) ... ok
+test_gacha_http_shards_unlock_and_receipt_recovery (server.src.fortress.test_story_fortress_v1.JointTests.test_gacha_http_shards_unlock_and_receipt_recovery) ... ok
+test_global_separate_and_cross_account (server.src.fortress.test_story_fortress_v1.JointTests.test_global_separate_and_cross_account) ... ok
+test_manifest_validation (server.src.fortress.test_story_fortress_v1.JointTests.test_manifest_validation) ... ok
+test_mode_and_manifest_boundaries (server.src.fortress.test_story_fortress_v1.JointTests.test_mode_and_manifest_boundaries) ... ok
+test_real_http_unlock_upgrade_restart (server.src.fortress.test_story_fortress_v1.JointTests.test_real_http_unlock_upgrade_restart) ... ok
+test_ticket_joint_hash_tamper (server.src.fortress.test_story_fortress_v1.JointTests.test_ticket_joint_hash_tamper) ... ok
+test_unlock_cannot_commit_without_settlement (server.src.fortress.test_story_fortress_v1.JointTests.test_unlock_cannot_commit_without_settlement) ... ok
+test_zero_grants_unlock_and_second_clear (server.src.fortress.test_story_fortress_v1.JointTests.test_zero_grants_unlock_and_second_clear) ... ok
+test_actual_cli_starter_start_restart (server.src.online.test_managed_release.ManagedTests.test_actual_cli_starter_start_restart) ... 
+
+=== managed-reg.log ===
+test_actual_cli_starter_start_restart (server.src.online.test_managed_release.ManagedTests.test_actual_cli_starter_start_restart) ... ok
+test_asset_cache_namespace_and_no_publish (server.src.online.test_managed_release.ManagedTests.test_asset_cache_namespace_and_no_publish) ... ok
+test_backup_restore_and_cross_release_refusal (server.src.online.test_managed_release.ManagedTests.test_backup_restore_and_cross_release_refusal) ... ok
+test_db_symlink_and_hardlink_rejected (server.src.online.test_managed_release.ManagedTests.test_db_symlink_and_hardlink_rejected) ... ok
+test_dev_test_and_region_token_and_database_isolation (server.src.online.test_managed_release.ManagedTests.test_dev_test_and_region_token_and_database_isolation) ... ok
+test_duplicate_json_and_no_overwrite (server.src.online.test_managed_release.ManagedTests.test_duplicate_json_and_no_overwrite) ... ok
+test_http_health_metrics_redaction_and_failure_alert (server.src.online.test_managed_release.ManagedTests.test_http_health_metrics_redaction_and_failure_alert) ... ok
+test_marker_removed_or_changed_on_open_connection (server.src.online.test_managed_release.ManagedTests.test_marker_removed_or_changed_on_open_connection) ... ok
+test_matrix_and_nonlocal_sign_refusal (server.src.online.test_managed_release.ManagedTests.test_matrix_and_nonlocal_sign_refusal) ... ok
+test_path_and_bytecode_protection (server.src.online.test_managed_release.ManagedTests.test_path_and_bytecode_protection) ... ok
+test_secret_missing_duplicate_and_cross_scope (server.src.online.test_managed_release.ManagedTests.test_secret_missing_duplicate_and_cross_scope) ... ok
+test_signature_pin_and_tamper (server.src.online.test_managed_release.ManagedTests.test_signature_pin_and_tamper) ... ok
+test_source_changed_added_removed (server.src.online.test_managed_release.ManagedTests.test_source_changed_added_removed) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 8.002s
+
+OK
+
+
+=== cli.log ===
+SIGNED_R2_CLI_START_RESTART 1 OK
+SIGNED_R2_CLI_START_RESTART 2 OK
+PRODUCTION_BLOCKED
+
+
+=== runtime.log ===
+{"engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6", "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3", "files": 62, "productionEnabled": false}
+
+
+=== ledger.log ===
+{"tasks": 58, "errors": []}
+
+
+=== old-client.log ===
+A14_MANAGED_CLIENT_OK: deployment header, four outbox namespaces, old endpoint rejection, legacy isolation
+
+
+=== ts.log ===
+
+
+=== ts-run.log ===
+
+
+=== economy.log ===
+R2_ECONOMY 24 rows; verified reward source; no live income or star-spend assumptions

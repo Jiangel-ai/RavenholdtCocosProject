@@ -1,0 +1,65 @@
+{
+  "elia": {
+    "nonmove_sha256": "61a18bfea899f8f922f4524e87fa7ab2bc1a760c079e56b046f95bba6f3525af",
+    "old_span": [
+      2.836,
+      0.712
+    ]
+  },
+  "kai": {
+    "nonmove_sha256": "f036e27064d709ead83b8824ec76386ebb7efcc3c6f939d1a2fb1a02f5164cc9",
+    "old_span": [
+      9.468,
+      1.048
+    ]
+  },
+  "lorn": {
+    "nonmove_sha256": "04951c5454c1468f2a1c58329747f137639bf66948b9f455de5ddec1f4dea465",
+    "old_span": [
+      11.117,
+      0.251
+    ]
+  },
+  "veil": {
+    "nonmove_sha256": "73e009a73b0fc8400075772b8cedce29ad2b2d0419f8f39f67a1ad6499dfa6d8",
+    "old_span": [
+      2.816,
+      0.788
+    ]
+  },
+  "archer": {
+    "nonmove_sha256": "f230c4a815b8a0b9c6f395e2e3bf7f26e83994578261cb907d98b18e498ddcfa",
+    "old_span": [
+      27.31,
+      5.172
+    ]
+  },
+  "bandit_leader": {
+    "nonmove_sha256": "6c2acc1c1860969751da7583f3263b4b830c9820d3272f797baef54571d8c2ae",
+    "old_span": [
+      26.629,
+      4.636
+    ]
+  },
+  "driver": {
+    "nonmove_sha256": "11ac3ccd451bb4384a27829ffe38ab0dadfc74cb80699620760e90503f2bdf38",
+    "old_span": [
+      29.473,
+      3.572
+    ]
+  },
+  "enemy": {
+    "nonmove_sha256": "b97c0e3d224558149538a47979938f288f1baaf31551f1989e594d666b93d5f9",
+    "old_span": [
+      28.239,
+      4.13
+    ]
+  },
+  "pursuer": {
+    "nonmove_sha256": "7488b2a0e0e80896918af5f5c281248555f084e4f027ad642d42155bf3a7afc1",
+    "old_span": [
+      27.32,
+      4.79
+    ]
+  }
+}

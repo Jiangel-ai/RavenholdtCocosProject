@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "taskId": "A06-03",
+  "scope": "partial_candidate_local_test_only",
+  "productionEnabled": false,
+  "defaultAssetRewardEnabled": false,
+  "publicMutationEndpoints": [],
+  "dependencies": ["A06-02", "A08-01", "A02-02", "A04-02"],
+  "entrypoint": "server.src.assets.reward_batch.RewardBatch.apply_victory_in_txn",
+  "integrationSeam": "server.src.battle.story_settlement_v1.StorySettlementPreview._commit_settlement_revision",
+  "preconditions": ["same realm local-test story binding", "dev identity", "foreign keys enabled", "trusted authoritative victory and participant eligibility", "caller-owned outer write transaction"],
+  "acceptedAssetKinds": ["stack_positive_registered_item", "equipmentGrant_implemented_quality"],
+  "heroXp": {"maxDistinctHeroes": 28, "positiveIntegerOnly": true, "ownershipRequired": true, "useExistingGrowthCurve": true},
+  "revisionSemantics": "exactly one per nonempty batch and containing settlement; ledger owns bump if assets exist",
+  "storage": {"batchReceipt": "rh_reward_batch_receipt", "assetReceipt": "rh_asset_receipt", "assetLines": "rh_asset_line", "heroReceipt": "rh_growth_receipt", "revision": "player_state_head", "storyReceipt": "rh_story_candidate_receipt", "battleReceipt": "battle_settle_log"},
+  "deferredCommitReferences": ["battle_settle_log.ticket_id", "rh_story_candidate_receipt.session_id"],
+  "canonicalSources": {"asset": "story.battle / sessionId", "hero": "growth.xp / sessionId:heroId", "batch": "sessionId"},
+  "unconfigured": ["actual participation mapping", "approved nonempty reward policy", "production schema and migration", "A03 nonempty reward presentation", "cross-version shared progression", "fortress/expedition/commerce/other asset writers"],
+  "frozenMechanisms": ["formation", "skillReplacement", "formSwitch"],
+  "followupEnabled": false,
+  "pvp": "deferred"
+}

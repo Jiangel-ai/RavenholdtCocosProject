@@ -1,0 +1,90 @@
+{
+  "taskId": "A06-03-R1",
+  "owner": "A06",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "requiredPatches": [
+    "A08-01",
+    "A06-02",
+    "A02-02",
+    "A03-01",
+    "A03-02",
+    "A04-02",
+    "A06-03",
+    "A04-02-R1",
+    "A05-02"
+  ],
+  "statusProposal": "review_partial_candidate",
+  "productionApproved": false,
+  "writeFiles": [
+    "old/server/src/battle/architecture/story-reward-release-v1/README.md",
+    "server/src/battle/architecture/story-reward-release-v1/contract.json",
+    "server/src/battle/architecture/story-reward-release-v1/validation-log.txt",
+    "server/src/battle/story_reward_release_v1.py",
+    "server/src/battle/story_settlement_v1.py",
+    "server/src/battle/test_story_reward_release_v1.py",
+    "server/src/online/realm_server.py",
+    "server/src/battle/architecture/story-reward-release-v1/handoff.json"
+  ],
+  "preconditions": [
+    {
+      "path": "old/server/src/battle/architecture/story-reward-release-v1/README.md",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/story-reward-release-v1/contract.json",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/story-reward-release-v1/validation-log.txt",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/story_reward_release_v1.py",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/story_settlement_v1.py",
+      "sha256": "d3a64d11ac227736c66b340a4f9858b72b516a3271862a385b56f1a0cae6d184"
+    },
+    {
+      "path": "server/src/battle/test_story_reward_release_v1.py",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "sha256": "463a7c31c497f9b0410964c25dd4ff787078a102dcde2f6bb75e1a8dc7039077"
+    },
+    {
+      "path": "server/src/battle/architecture/story-reward-release-v1/handoff.json",
+      "requireAbsent": true
+    }
+  ],
+  "outputSha256": {
+    "old/server/src/battle/architecture/story-reward-release-v1/README.md": "919401c33a7c91ed20415803a2d340e202c88dc871f3b0727f7bfddc0b7109ab",
+    "server/src/battle/architecture/story-reward-release-v1/contract.json": "d923652134c84a2a8ce6ba2b6140fcb011a399ee7ede1ed8a747dbbaf8f35884",
+    "server/src/battle/architecture/story-reward-release-v1/validation-log.txt": "6961009930f43870de4087ea98efd2974bb7dbadc65fe5c965d7c7b0edfe7b13",
+    "server/src/battle/story_reward_release_v1.py": "3d985e6bea76b128971d00f7ab38791cdfd293c03ef4eaf311125d5eb15dd395",
+    "server/src/battle/story_settlement_v1.py": "123b33864815d251da0d57cff9e160a5584cc13d32675a12f2530ef29c729ab0",
+    "server/src/battle/test_story_reward_release_v1.py": "22eb69f9bad0a62cbbd41d7c57ae2b9acef79d685b4e784492f423f96dad152f",
+    "server/src/online/realm_server.py": "de360ed9c624c85ef4f049929e1cf9998f96d21cd8ab495ae1c76e11e551fc29"
+  },
+  "reviewRequired": [
+    "A00",
+    "A01",
+    "A02",
+    "A05",
+    "A06",
+    "A08",
+    "A14"
+  ],
+  "validation": {
+    "priorFiles": 2845,
+    "newSpecial": 16,
+    "regression": 146,
+    "selectedStoryRegression": 4,
+    "fullGateRun": false,
+    "runtimeFiles": 62,
+    "taskLedger": 58
+  },
+  "rollback": "restore two changed files from A05-02 merged predecessor; remove new files only; keep dedicated database backup"
+}

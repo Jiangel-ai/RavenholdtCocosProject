@@ -1,0 +1,11 @@
+{
+  "version": "DEV1216",
+  "releaseAllowed": false,
+  "inputHashes": {
+    "assets/scripts/BattleView/presentation/GothicBattleArt.ts": "467bdcd8811ca8e1aa9406db50446f56462d19e2dbfe1aca4f97674e4b42cb67",
+    "assets/resources/v11packs/story-dev113-approved.json": "8be3f0ecd3c92d90376a1782f3d2cfef963e4d270f4493fcc2db900e08a02f59",
+    "tools/battle-assets/candidates/DEV1216-lab/role_plan.json": "06c67cb8f7224f9b549d965e2156c89169770d2e56209e18715565591792a77a",
+    "tools/battle-assets/candidates/DEV1216-lab/battle_pack.json": "c32ecf7839e3abc7da89e5bbf48ba0bfcb3cf98373be36e61403dfef86f23c2a",
+    "tools/battle-assets/candidates/DEV1216-lab/Dev1216BattleLab.ts.txt": "757fa97e2747c08bf52025039e346b467de48d7764768d816fc22411d26e28f4"
+  }
+}

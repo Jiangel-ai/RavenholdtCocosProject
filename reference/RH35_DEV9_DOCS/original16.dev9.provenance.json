@@ -1,0 +1,14 @@
+{
+  "source_file": "Ravenholdt_DEV82_原创16与候选115技能表(1).xlsx",
+  "source_sha256": "303900519402f7f4d1e881d0d09c1ff18560a0ab95ef72a9e7b37bc99d24d298",
+  "source_sheet": "原创16技能",
+  "source_rows": 16,
+  "base_content_file": "assets/resources/ravenholdt/m34-training-battle.json",
+  "base_content_sha256": "3f31c9006d63658acebaecd63187d7955d0beb8a61bf5ad509f91d18ed2e1b22",
+  "compiled_pack_sha256": "f21527c545186c1cb480a00e3fa9999aa988bf0ae74da697d294fb0201dcbae7",
+  "authoring_sha256": "d1034eeb5c7ff6615d596b6f512544784fdadf7f02947f6e28ed0b43c66564c0",
+  "review_required_count": 13,
+  "source_defined_development_only_count": 3,
+  "formal_approval_count": 0,
+  "scope": "16 original skills; six basic attacks are infrastructure, not additional development candidates"
+}

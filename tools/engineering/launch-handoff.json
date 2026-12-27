@@ -1,0 +1,149 @@
+{
+  "taskId": "A14-01",
+  "owner": "A14",
+  "baselineId": "RH-DEV1220-P09-A00-G0-CLEAN-002",
+  "priorPatches": [
+    "A01-02",
+    "A01-03",
+    "A02-01",
+    "A05-01"
+  ],
+  "statusProposal": "review",
+  "mergeAuthorization": "pending_A00_A02_A04_A05_A13",
+  "dependencyStatus": {
+    "A00-01": "review"
+  },
+  "writeFiles": [
+    "tests/cc-unified-shim.d.ts",
+    "tools/verify_final_project.js",
+    "tools/engineering/release-scenes.json",
+    "tools/engineering/release_scenes.py",
+    "tools/engineering/launch_gate.py",
+    "tools/engineering/test_launch_gate.py",
+    "old/tools/engineering/LAUNCH_GATE.md",
+    "tools/engineering/launch-handoff.json"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "requestedCrossOwnerFiles": [],
+  "approvedProtectedFiles": [],
+  "requestedProtectedFiles": [],
+  "preconditions": [
+    {
+      "path": "tests/cc-unified-shim.d.ts",
+      "previousSha256": "0e0fce10220723353452a0f4551e68ffe40473b081d97d9c461543ea488b3cf8",
+      "requireAbsent": false
+    },
+    {
+      "path": "tools/verify_final_project.js",
+      "previousSha256": "211ff672328f2735afde0a4041e4f7fadb47b6c4531328455e5b36bcefd1d90b",
+      "requireAbsent": false
+    },
+    {
+      "path": "tools/engineering/release-scenes.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/engineering/release_scenes.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/engineering/launch_gate.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/engineering/test_launch_gate.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/tools/engineering/LAUNCH_GATE.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/engineering/launch-handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputSha256": {
+    "tests/cc-unified-shim.d.ts": "10201a322887a8b1abeef26dc1e90690c25a2cd7290f12952e8bf8c876357640",
+    "tools/verify_final_project.js": "2b335cead017526be4e7b0a2f6884f424262037a8fb3fe36a38c7aa801202be7",
+    "tools/engineering/release-scenes.json": "65912edaa8bebdd575eac530a2038042a18d281cb628e2ba3d769abb5b86fbec",
+    "tools/engineering/release_scenes.py": "efc31f8367e881c5074245eb016269b872898e6bb418c61b064e15614c919e53",
+    "tools/engineering/launch_gate.py": "3b2c481ddce61f14deab4b79fbaa1a35e5d21ce60801db8c8c883c1289716256",
+    "tools/engineering/test_launch_gate.py": "0dd912d809d4c6dad2ab30bee9332a525cf97e57a360d0b2680024174f5cb567",
+    "old/tools/engineering/LAUNCH_GATE.md": "f1ca34915af7e019adc5b0e83e69e709c835605172132e66140275e564f29031"
+  },
+  "evidence": [
+    {
+      "command": "python -B tools/engineering/test_launch_gate.py",
+      "passed": 11
+    },
+    {
+      "command": "python -B tools/engineering/test-gates.py",
+      "passed": 4
+    },
+    {
+      "command": "node tools/verify_final_project.js --root <staged>",
+      "result": "pass",
+      "scenes": 5,
+      "imports": 629,
+      "prefab_asset_refs": 223
+    },
+    {
+      "command": "TypeScript 5.8.2 core, view and view-run",
+      "result": "pass"
+    },
+    {
+      "command": "authority_v1 verify and runtime-archive verify",
+      "newFiles": 62,
+      "historicalFiles": 59,
+      "result": "pass"
+    },
+    {
+      "command": "corrected account-asset-recovery unittest (PYTHONPATH=tests + root)",
+      "passed": 97
+    },
+    {
+      "command": "server.src.battle.test_authority_v1",
+      "passed": 15
+    },
+    {
+      "command": "server.src.battle.test_studio_release",
+      "passed": 13,
+      "skipped": 1
+    },
+    {
+      "command": "all Story Studio node tests",
+      "passed": 46,
+      "failed": 28
+    },
+    {
+      "command": "approved actors, turn modes, story route, dev3, M0",
+      "result": "pass",
+      "actors": 28,
+      "motions": 448,
+      "turnAssertions": 161,
+      "routeAssertions": 15,
+      "dev3Assertions": 71,
+      "m0Assertions": 31
+    },
+    {
+      "command": "manage.py ledger",
+      "tasks": 58,
+      "errors": 0
+    }
+  ],
+  "blockers": [
+    "A00 cumulative merge and runtime profile approval",
+    "DEV1143 current source fingerprint differs (four V11 files); unchanged",
+    "0-2 old event expectation s02-round2 (A04), s02-pursuer-attack still pending",
+    "752 media files missing in supplied archive; 8 references to Elia/Lorn portraits; 28/74 full studio failures need retest with full media and review of historical expectations",
+    "Real joint-release fixture not rerun, no Cocos import/device/artifact verification; production service, licensing, approved rewards, full release suite pending"
+  ],
+  "rollback": "Restore two modified files using previous CLEAN-002 bytes (preconditions), remove six added A14 files only after A00 review; staging trees and logs are disposable external copies; no official scenes removed from source."
+}

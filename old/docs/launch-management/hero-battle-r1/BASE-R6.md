@@ -1,0 +1,4 @@
+# Base-R6
+Local-test candidate: stage selection, training prerequisite, bandit chief reinforcement at below half HP or defeat (one-shot), 20-round boss cap, server-owned stage wins atomically recorded with settlement. Draw is accepted without rewards. Existing unnamed sessions remain compatible. Stage IDs are bound to entry idempotency; stage progress is account scoped. POST progress accepts {}. The UI uses two buttons; locked stage is rejected by server, not yet visually disabled. Both stages reuse the existing map, deployment and temporary reward policy. No production enablement.
+## Closeout
+R7: resource dungeon, config validation, integration contracts. R8: regression, defeat/draw, expiry, concurrency, migration, Creator/device checklist and release gate. No additional rounds. Formal economics, artwork, production deployment and device verification remain external acceptance dependencies.

@@ -1,0 +1,86 @@
+{
+  "id": "ember_axe_hunter",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 415,
+  "files": [
+    {
+      "file": "ember_axe_hunter/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        8,
+        512,
+        512
+      ],
+      "transparent_pixels": 70601,
+      "sha256": "fb8f822644da15cc4e549a7d697b850b1cef8ef9108c33e3c6ab2150e73e6bfc"
+    },
+    {
+      "file": "ember_axe_hunter/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        276,
+        31,
+        867,
+        931
+      ],
+      "transparent_pixels": 795386,
+      "sha256": "13308c396ee78e31724c1c2db6c23c953e967abedd3613ee25eff85380508aa7"
+    },
+    {
+      "file": "ember_axe_hunter/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        74,
+        25,
+        211,
+        233
+      ],
+      "transparent_pixels": 50736,
+      "sha256": "2dcc7a84bf2904744f0fb41c02e3c438cdc1f485ff6eb5e73609904be746554c"
+    },
+    {
+      "file": "ember_axe_hunter/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        14,
+        5,
+        1020,
+        1536
+      ],
+      "transparent_pixels": 855170,
+      "sha256": "2ff6019e8a770910f67554966f646e88372b681f49a4fc312a3bdc6e317a1349"
+    },
+    {
+      "file": "ember_axe_hunter/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1536
+      ],
+      "transparent_pixels": 820618,
+      "sha256": "ee21a2ae5595265bc1338177b03ed78666715467071cd28eb482ac1906aceac9"
+    }
+  ]
+}

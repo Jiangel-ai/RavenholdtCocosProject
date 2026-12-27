@@ -1,0 +1,136 @@
+{
+  "taskId": "A02-01",
+  "owner": "A02",
+  "baselineId": "RH-DEV1220-P09-A00-G0-CLEAN-002",
+  "priorPatches": [
+    "A01-02",
+    "A01-03"
+  ],
+  "statusProposal": "review",
+  "mergeAuthorization": "pending_A00_A01_A14",
+  "dependencyStatus": {
+    "A00-01": "review"
+  },
+  "writeFiles": [
+    "server/src/battle/replay_authority_v1.js",
+    "server/src/battle/runtime_v1.py",
+    "server/src/battle/authority_v1.py",
+    "server/src/battle/test_authority_v1.py",
+    "server/runtime-archives/a02-authority-v1.json",
+    "server/runtime-archives/a02-authority-v1.zip",
+    "server/src/online/realm_server.py",
+    "old/server/src/battle/architecture/authority-v1/README.md",
+    "server/src/battle/architecture/authority-v1/contract.json",
+    "server/src/battle/architecture/authority-v1/handoff.json"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "requestedCrossOwnerFiles": [
+    "server/src/online/realm_server.py"
+  ],
+  "approvedProtectedFiles": [],
+  "requestedProtectedFiles": [
+    "server/runtime-archives/a02-authority-v1.json",
+    "server/runtime-archives/a02-authority-v1.zip"
+  ],
+  "preconditions": [
+    {
+      "path": "server/src/battle/replay_authority_v1.js",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/runtime_v1.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/authority_v1.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/test_authority_v1.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/runtime-archives/a02-authority-v1.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/runtime-archives/a02-authority-v1.zip",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "previousSha256": "d6fe2154270d3f3278af96acf29a423b92136e894f21b85f774778f3d01617a4",
+      "requireAbsent": false
+    },
+    {
+      "path": "old/server/src/battle/architecture/authority-v1/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/authority-v1/contract.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/authority-v1/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputSha256": {
+    "server/src/battle/replay_authority_v1.js": "54dc148ad3afec084c1db146a151d51178b47f2cb1b0ceb2424c053c2acd3600",
+    "server/src/battle/runtime_v1.py": "22ae888f3bfe98ad8c56e66d49b77be4d26a61e252574ec0822a7bb6ec50bb9d",
+    "server/src/battle/authority_v1.py": "2b39ee68e28ab9e8756fb2ad589b1b18b2cf57bec5800981295b56864c4b815e",
+    "server/src/battle/test_authority_v1.py": "328b6a61b8914453ea35d087660d6b51e54adc326f0f2aa0f102252af6de2f2b",
+    "server/runtime-archives/a02-authority-v1.json": "c831002b9618cda3de3a5ac49bfeefd970f4e1b75a8e017de6e3b8cf55105317",
+    "server/runtime-archives/a02-authority-v1.zip": "651b22bcf0164f7cb626325d1cb4796f7dd4db54b4a95c8d4497f6fd21aae2cb",
+    "server/src/online/realm_server.py": "bb3debb5eab8967c0c060065b41918410101a0693736ddced6fdc446854fadbe",
+    "old/server/src/battle/architecture/authority-v1/README.md": "1fb25bcff02577d3d293a776d4d47b4a0fa8ee684b306ef233cc65b193646290",
+    "server/src/battle/architecture/authority-v1/contract.json": "a7ea3a1bd6b1faba5537f16dce69b50167b2be5169a6f533f718ca59acf810ba"
+  },
+  "evidence": [
+    {
+      "command": "server.src.battle.test_authority_v1 (3 disjoint unittest invocations: 5+4+6)",
+      "passed": 15,
+      "httpFixtureCombinations": 4
+    },
+    {
+      "command": "python -B -m unittest server.src.online.test_account_service server.src.online.test_realm_boundary server.src.assets.test_ledger -q",
+      "passed": 47
+    },
+    {
+      "command": "runtime_v1 build twice, compare zip and manifest byte-for-byte; runtime_v1 verify",
+      "result": "pass",
+      "files": 62
+    },
+    {
+      "command": "tools/runtime-archive.py verify and operator replay of original two campaign fixtures",
+      "result": "pass",
+      "legacyFiles": 59,
+      "rounds": [
+        2,
+        4
+      ]
+    },
+    {
+      "command": "python -B tools/launch-management/manage.py ledger",
+      "tasks": 58,
+      "errors": []
+    }
+  ],
+  "blockers": [
+    "BASE-02: candidate runtime verified; legacy live-source gate still differs at four files; A00/A14 approval required",
+    "BASE-03 old story-event assertions pending A04/producer",
+    "BASE-05 real mainline online authorization and asset reward not enabled; no production content approval",
+    "A01-02/03 and A00 acceptance pending; A01 review for opt-in realm listener, A14 approval for new immutable archive",
+    "client integration, production DB/runtime deployment and security/load/mobile acceptance not verified"
+  ],
+  "rollback": "Disable preview server; restore precondition realm_server.py. Keep all archives and databases if tickets have been issued. New files may be moved out only after preserving archive/backup and operator review. No old archive or source data modified."
+}

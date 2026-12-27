@@ -1,0 +1,33 @@
+{
+  "//": "M2-2A：16 栋 × 350 级逐格对拍（content ↔ golden ↔ 02 文档锚点）。",
+  "//2": "与 tsconfig.fortress.json 的关系：那份编 State/Simulation 的常规单测；本份额外要跑",
+  "//3": "      FortressAuthority 的升级→收取链路（解锁即落成）与 Projection.buildingSlots()，",
+  "//4": "      所以独立产物目录 .build-tables，便于门禁 [16] 单独 rm -rf 后再编译。",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "outDir": ".build-tables",
+    "rootDir": "..",
+    "noEmitOnError": true
+  },
+  "include": [
+    "../assets/scripts/Fortress/FortressContracts.ts",
+    "../assets/scripts/Fortress/State/**/*.ts",
+    "../assets/scripts/Fortress/Simulation/**/*.ts",
+    "run-fortress-tables.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-ui",
+    ".build-fortress",
+    ".build-qa-m1",
+    ".build-qa-ui",
+    ".build-view-run",
+    ".build-e2e",
+    ".build-tables"
+  ]
+}

@@ -1,0 +1,13 @@
+tsc -p tests/tsconfig.view-run.json --noEmit: PASS
+tsc -p tests/tsconfig.hero-battle-client.json: PASS
+node tests/run-hero-battle-client.js: PASS
+PASS: actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+PASS: local activation, event journal, command isolation, server replay parity
+.PASS: local activation, event journal, command isolation, server replay parity
+PASS: PVE transport, mode guard, durable audit retry and receipt
+.PASS: local activation, event journal, command isolation, server replay parity
+....
+----------------------------------------------------------------------
+Ran 6 tests in 23.365s
+
+OK

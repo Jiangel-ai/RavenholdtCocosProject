@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "14157aa6-891c-478c-a0a2-a91e157b3109",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "14157aa6-891c-478c-a0a2-a91e157b3109@6c48a",
+      "displayName": "ossuary_physician",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "14157aa6-891c-478c-a0a2-a91e157b3109",
+        "visible": false
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "14157aa6-891c-478c-a0a2-a91e157b3109@f9941",
+      "displayName": "ossuary_physician",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 12,
+        "offsetY": 3,
+        "trimX": 52,
+        "trimY": 4,
+        "width": 944,
+        "height": 1522,
+        "rawWidth": 1024,
+        "rawHeight": 1536,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -472,
+            -761,
+            0,
+            472,
+            -761,
+            0,
+            -472,
+            761,
+            0,
+            472,
+            761,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            52,
+            1532,
+            996,
+            1532,
+            52,
+            10,
+            996,
+            10
+          ],
+          "nuv": [
+            0.05078125,
+            0.006510416666666667,
+            0.97265625,
+            0.006510416666666667,
+            0.05078125,
+            0.9973958333333334,
+            0.97265625,
+            0.9973958333333334
+          ],
+          "minPos": [
+            -472,
+            -761,
+            0
+          ],
+          "maxPos": [
+            472,
+            761,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "14157aa6-891c-478c-a0a2-a91e157b3109@6c48a",
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "14157aa6-891c-478c-a0a2-a91e157b3109@6c48a"
+  }
+}

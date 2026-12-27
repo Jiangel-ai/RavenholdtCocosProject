@@ -1,0 +1,8 @@
+tsc 5.8.3: exit 0
+node tests/run-hero-battle-client.js: PASS: entry/action response loss, durable retry, account isolation, resume, forfeit
+python -m unittest server.src.battle.test_hero_session_http_v1.HTTPTests:
+.
+----------------------------------------------------------------------
+Ran 1 test in 8.924s
+
+OK

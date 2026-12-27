@@ -1,0 +1,445 @@
+A13-02 resource recovery and tests
+Base 2932 files SHA-256 identical.
+Recovery export: present 144, exact 331, cache candidate 108, unresolved 313
+475 PNG verified and decoded with Pillow.
+331 exact exported PNGs identical to restored bytes.
+
+===== before-audit =====
+{
+  "media_expected_from_meta": 896,
+  "media_actual": 144,
+  "media_missing": 752,
+  "media_without_meta": 0,
+  "media_by_kind": {
+    ".png": 144
+  },
+  "png_invalid": [],
+  "actors": 28,
+  "motions": 448,
+  "rig_contract_pass": 28,
+  "parts_expected": 492,
+  "parts_present": 3,
+  "parts_meta": 492,
+  "mainline_sections": 42,
+  "script_bound": 3,
+  "nonempty_scripts": 2,
+  "compiled_offline": 2,
+  "direct_story_refs": 3,
+  "direct_story_missing_refs": [
+    {
+      "key": "ravenholdt/portraits/elia",
+      "state": "ravenholdt/portraits/elia.png:missing_file",
+      "uses": 6,
+      "locations": "0-1.scene[0].cast[0];0-1.scene[1].cast[0];0-1.scene[2].cast[0];0-1.scene[3].cast[0];0-1.scene[4].cast[0];0-2.scene[2].cast[0]"
+    },
+    {
+      "key": "ravenholdt/portraits/lorn",
+      "state": "ravenholdt/portraits/lorn.png:missing_file",
+      "uses": 2,
+      "locations": "0-1.scene[3].cast[1];0-1.scene[4].cast[1]"
+    }
+  ],
+  "issues": [],
+  "visual_status": "not_run",
+  "scope": "assets actual files + media sidecars; published story and approved actor directory; excludes drafts, caches, candidate art and license proof outside supplied materials"
+}
+
+===== old-fx =====
+[Ravenholdt battle animation] story.0-1.lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+AssertionError [ERR_ASSERTION]: blood impact issued two slash draw commands
+    at ok (/mnt/data/work/a13-02/RavenholdtCocosProject/tests/run-battle-presentation-cocos-mock.js:33:35)
+    at /mnt/data/work/a13-02/RavenholdtCocosProject/tests/run-battle-presentation-cocos-mock.js:62:5 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '=='
+}
+
+===== debug-fx =====
+[Ravenholdt battle animation] story.0-1.lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+DEBUG {
+  eventId: 'event-7',
+  sequence: 7,
+  unitId: 'story.0-1.lorn',
+  rootActionId: 'v11.tactical.action.2',
+  tile: { x: 3, y: 3 },
+  duration: 0.192,
+  facingTile: { x: 4, y: 3 },
+  attackSkillId: 'rh.lorn.road_sunder',
+  kind: 'cast',
+  profile: {
+    id: 'skill.lorn.road_sunder.v1',
+    label: '断路重斩',
+    kind: 'active',
+    iconGlyph: '斩',
+    iconAsset: 'ravenholdt/battle-art/motif/broken_sword',
+    palette: 'blood',
+    casterMotion: 'attack_heavy',
+    targetMotion: 'hit_heavy',
+    impactStyle: 'blood_slash',
+    castSeconds: 0.32,
+    impactSeconds: 0.22
+  },
+  motion: 'attack_heavy',
+  visualElement: 'blood',
+  motionEnd: 0.6
+} [
+  { op: 'circle', args: [ 0, 0, 27.3 ] },
+  {
+    op: 'stroke',
+    args: [],
+    strokeColor: Color { r: 216, g: 85, b: 69, a: 235 }
+  }
+] {
+  eventId: 'event-7',
+  sequence: 7,
+  unitId: 'story.0-1.lorn',
+  rootActionId: 'v11.tactical.action.2',
+  tile: { x: 3, y: 3 },
+  duration: 0.192,
+  facingTile: { x: 4, y: 3 },
+  attackSkillId: 'rh.lorn.road_sunder',
+  kind: 'cast',
+  profile: {
+    id: 'skill.lorn.road_sunder.v1',
+    label: '断路重斩',
+    kind: 'active',
+    iconGlyph: '斩',
+    iconAsset: 'ravenholdt/battle-art/motif/broken_sword',
+    palette: 'blood',
+    casterMotion: 'attack_heavy',
+    targetMotion: 'hit_heavy',
+    impactStyle: 'blood_slash',
+    castSeconds: 0.32,
+    impactSeconds: 0.22
+  },
+  motion: 'attack_heavy',
+  visualElement: 'blood',
+  motionEnd: 0.6
+} 0.175
+AssertionError [ERR_ASSERTION]: blood impact issued two slash draw commands
+    at ok (/mnt/data/work/a13-02/RavenholdtCocosProject/tests/.a13-debug.js:33:35)
+    at /mnt/data/work/a13-02/RavenholdtCocosProject/tests/.a13-debug.js:62:163 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '=='
+}
+
+===== recovery-tests =====
+test_actual_history (__main__.RecoveryTests.test_actual_history) ... ok
+test_crc (__main__.RecoveryTests.test_crc) ... ok
+test_dimension_mismatch (__main__.RecoveryTests.test_dimension_mismatch) ... ok
+test_exact (__main__.RecoveryTests.test_exact) ... ok
+test_existing_not_overwritten (__main__.RecoveryTests.test_existing_not_overwritten) ... ok
+test_png (__main__.RecoveryTests.test_png) ... ok
+test_uuid_only (__main__.RecoveryTests.test_uuid_only) ... ok
+test_wrong_hash (__main__.RecoveryTests.test_wrong_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.037s
+
+OK
+
+===== compile =====
+
+===== fixed-fx =====
+[Ravenholdt battle animation] story.0-1.lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] story.0-1.lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] story.0-1.lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] story.0-1.lorn native 
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] story.0-1.lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] story.0-1.lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] story.0-1.lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] story.0-1.lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] story.0-1.lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] story.0-1.driver static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.leader.1 static authored enemy cutout; part missing: thighR
+[Ravenholdt battle animation] bandit.1 static authored enemy cutout; part missing: thighR
+BATTLE_PRESENTATION_COCOS_MOCK_OK assertions=34
+
+===== actual-actors =====
+[Ravenholdt battle animation] eli static registered character cutout; part missing: cape
+[Ravenholdt battle animation] hector static registered character cutout; part missing: hand_r
+[Ravenholdt battle animation] marena static registered character cutout; part missing: coat_back
+[Ravenholdt battle animation] marlow static registered character cutout; part missing: thigh_r
+[Ravenholdt battle animation] serin static registered character cutout; part missing: thigh_r
+[Ravenholdt battle animation] severin static registered character cutout; part missing: boot_r
+[Ravenholdt battle animation] greymoor static registered character cutout; part missing: thigh_r
+[Ravenholdt battle animation] morn static registered character cutout; part missing: shin_r
+[Ravenholdt battle animation] salvager_wanderer static registered character cutout; part missing: thigh_r
+[Ravenholdt battle animation] greycrest_guard static registered character cutout; part missing: shin_r
+[Ravenholdt battle animation] greycrest_surveyor static registered character cutout; part missing: boot_r
+[Ravenholdt battle animation] ravenholdt_guard static registered character cutout; part missing: thigh_r
+[Ravenholdt battle animation] greymoor_infantry static registered character cutout; part missing: boot_l
+[Ravenholdt battle animation] greymoor_crossbow static registered character cutout; part missing: shinR
+[Ravenholdt battle animation] sanctum_knight static registered character cutout; part missing: cape
+[Ravenholdt battle animation] sanctum_healer static registered character cutout; part missing: pack
+[Ravenholdt battle animation] sanctum_examiner static registered character cutout; part missing: boot_r
+[Ravenholdt battle animation] crimson_duelist static registered character cutout; part missing: coat_back
+[Ravenholdt battle animation] crimson_sealer static registered character cutout; part missing: thigh_l
+[Ravenholdt battle animation] crimson_executor static registered character cutout; part missing: thigh_r
+[Ravenholdt battle animation] ember_axe_hunter static registered character cutout; part missing: cape
+[Ravenholdt battle animation] ember_marksman static registered character cutout; part missing: thighR
+[Ravenholdt battle animation] ember_technician static registered character cutout; part missing: thigh_r
+[Ravenholdt battle animation] ossuary_scholar static registered character cutout; part missing: shin_r
+[Ravenholdt battle animation] ossuary_physician static registered character cutout; part missing: shin_r
+[Ravenholdt battle animation] ossuary_sentinel static registered character cutout; part missing: thigh_l
+[Ravenholdt battle animation] abyss_researcher static registered character cutout; part missing: shin_r
+[Ravenholdt battle animation] abyss_altered static registered character cutout; part missing: thighR
+A13_ACTUAL_ACTORS_OK actors=28 parts=286/492 full=0 fallback=28 motionsPlayed=0 (file-backed stub, no GPU)
+
+===== regressions =====
+--- TypeScript view typecheck ---
+EXIT=0
+--- core compilation ---
+EXIT=0
+--- old asset audit ---
+test_actual (__main__.ArtAuditTests.test_actual) ... ok
+test_corrupt_png (__main__.ArtAuditTests.test_corrupt_png) ... ok
+test_png_dims (__main__.ArtAuditTests.test_png_dims) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.573s
+
+OK
+EXIT=0
+--- actor registration synthetic ---
+[Ravenholdt battle animation] eli cutout registered character cutout
+[Ravenholdt battle animation] hector cutout registered character cutout
+[Ravenholdt battle animation] marena cutout registered character cutout
+[Ravenholdt battle animation] marlow cutout registered character cutout
+[Ravenholdt battle animation] serin cutout registered character cutout
+[Ravenholdt battle animation] severin cutout registered character cutout
+[Ravenholdt battle animation] greymoor cutout registered character cutout
+[Ravenholdt battle animation] morn cutout registered character cutout
+[Ravenholdt battle animation] salvager_wanderer cutout registered character cutout
+[Ravenholdt battle animation] greycrest_guard cutout registered character cutout
+[Ravenholdt battle animation] greycrest_surveyor cutout registered character cutout
+[Ravenholdt battle animation] ravenholdt_guard cutout registered character cutout
+[Ravenholdt battle animation] greymoor_infantry cutout registered character cutout
+[Ravenholdt battle animation] greymoor_crossbow cutout registered character cutout
+[Ravenholdt battle animation] sanctum_knight cutout registered character cutout
+[Ravenholdt battle animation] sanctum_healer cutout registered character cutout
+[Ravenholdt battle animation] sanctum_examiner cutout registered character cutout
+[Ravenholdt battle animation] crimson_duelist cutout registered character cutout
+[Ravenholdt battle animation] crimson_sealer cutout registered character cutout
+[Ravenholdt battle animation] crimson_executor cutout registered character cutout
+[Ravenholdt battle animation] ember_axe_hunter cutout registered character cutout
+[Ravenholdt battle animation] ember_marksman cutout registered character cutout
+[Ravenholdt battle animation] ember_technician cutout registered character cutout
+[Ravenholdt battle animation] ossuary_scholar cutout registered character cutout
+[Ravenholdt battle animation] ossuary_physician cutout registered character cutout
+[Ravenholdt battle animation] ossuary_sentinel cutout registered character cutout
+[Ravenholdt battle animation] abyss_researcher cutout registered character cutout
+[Ravenholdt battle animation] abyss_altered cutout registered character cutout
+APPROVED_ACTORS_OK: 28 registered, 448 battle motions, 28 story mounts; synthetic textures, no Creator rendering
+EXIT=0
+--- turn mode ---
+STORY_TURN_MODES_OK 161
+EXIT=0
+--- frozen M0 ---
+RAVENHOLDT_M0_CONFIRMED_OK 31
+EXIT=0
+--- runtime ---
+usage: runtime_v1.py [-h] [--out OUT] [--compiler COMPILER] {verify,build}
+
+Immutable A02 local-test runtime. Never selects runtime/content from HTTP
+input.
+
+positional arguments:
+  {verify,build}
+
+options:
+  -h, --help           show this help message and exit
+  --out OUT
+  --compiler COMPILER
+EXIT=0
+--- ledger ---
+{"tasks": 58, "errors": []}
+EXIT=0
+--- strict assets ---
+{
+  "media_expected_from_meta": 896,
+  "media_actual": 475,
+  "media_missing": 421,
+  "media_without_meta": 0,
+  "media_by_kind": {
+    ".png": 475
+  },
+  "png_invalid": [],
+  "actors": 28,
+  "motions": 448,
+  "rig_contract_pass": 28,
+  "parts_expected": 492,
+  "parts_present": 286,
+  "parts_meta": 492,
+  "mainline_sections": 42,
+  "script_bound": 3,
+  "nonempty_scripts": 2,
+  "compiled_offline": 2,
+  "direct_story_refs": 3,
+  "direct_story_missing_refs": [
+    {
+      "key": "ravenholdt/portraits/elia",
+      "state": "ravenholdt/portraits/elia.png:missing_file",
+      "uses": 6,
+      "locations": "0-1.scene[0].cast[0];0-1.scene[1].cast[0];0-1.scene[2].cast[0];0-1.scene[3].cast[0];0-1.scene[4].cast[0];0-2.scene[2].cast[0]"
+    },
+    {
+      "key": "ravenholdt/portraits/lorn",
+      "state": "ravenholdt/portraits/lorn.png:missing_file",
+      "uses": 2,
+      "locations": "0-1.scene[3].cast[1];0-1.scene[4].cast[1]"
+    }
+  ],
+  "issues": [],
+  "visual_status": "not_run",
+  "scope": "assets actual files + media sidecars; published story and approved actor directory; excludes drafts, caches, candidate art and license proof outside supplied materials"
+}
+EXIT=1
+--- Phase4A old motif contract ---
+node:internal/assert/utils:281
+    throw err;
+    ^
+
+AssertionError [ERR_ASSERTION]: real motif resource exists
+    at ok (/mnt/data/work/a13-02/RavenholdtCocosProject/tests/run-battle-presentation-phase4a-tests.js:13:100)
+    at Object.<anonymous> (/mnt/data/work/a13-02/RavenholdtCocosProject/tests/run-battle-presentation-phase4a-tests.js:18:388)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '=='
+}
+
+Node.js v22.16.0
+EXIT=1
+--- DEV1168 old actual texture test ---
+[Ravenholdt battle animation] lorn static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] elia static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] kai static Spine SDK unavailable; part missing: cape
+[Ravenholdt battle animation] veil static Spine SDK unavailable; part missing: cape
+node:assert:95
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+
+0 !== 4
+
+    at eq (/mnt/data/work/a13-02/RavenholdtCocosProject/tests/run-dev1168-animation.js:8:39)
+    at Object.<anonymous> (/mnt/data/work/a13-02/RavenholdtCocosProject/tests/run-dev1168-animation.js:16:16)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 4,
+  operator: 'deepStrictEqual'
+}
+
+Node.js v22.16.0
+EXIT=1
+
+===== runtime-verify =====
+{"engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6", "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3", "files": 62, "productionEnabled": false}
+
+===== after-audit =====
+{
+  "media_expected_from_meta": 896,
+  "media_actual": 475,
+  "media_missing": 421,
+  "media_without_meta": 0,
+  "media_by_kind": {
+    ".png": 475
+  },
+  "png_invalid": [],
+  "actors": 28,
+  "motions": 448,
+  "rig_contract_pass": 28,
+  "parts_expected": 492,
+  "parts_present": 286,
+  "parts_meta": 492,
+  "mainline_sections": 42,
+  "script_bound": 3,
+  "nonempty_scripts": 2,
+  "compiled_offline": 2,
+  "direct_story_refs": 3,
+  "direct_story_missing_refs": [
+    {
+      "key": "ravenholdt/portraits/elia",
+      "state": "ravenholdt/portraits/elia.png:missing_file",
+      "uses": 6,
+      "locations": "0-1.scene[0].cast[0];0-1.scene[1].cast[0];0-1.scene[2].cast[0];0-1.scene[3].cast[0];0-1.scene[4].cast[0];0-2.scene[2].cast[0]"
+    },
+    {
+      "key": "ravenholdt/portraits/lorn",
+      "state": "ravenholdt/portraits/lorn.png:missing_file",
+      "uses": 2,
+      "locations": "0-1.scene[3].cast[1];0-1.scene[4].cast[1]"
+    }
+  ],
+  "issues": [],
+  "visual_status": "not_run",
+  "scope": "assets actual files + media sidecars; published story and approved actor directory; excludes drafts, caches, candidate art and license proof outside supplied materials"
+}

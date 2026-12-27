@@ -1,0 +1,92 @@
+{
+  "taskId": "A07-01",
+  "owner": "A07",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "requiredPatches": [
+    "A08-01",
+    "A06-02",
+    "A02-02",
+    "A03-01",
+    "A03-02",
+    "A04-02",
+    "A06-03",
+    "A04-02-R1",
+    "A05-02",
+    "A06-03-R1"
+  ],
+  "statusProposal": "review_partial_candidate",
+  "productionApproved": false,
+  "writeFiles": [
+    "server/src/assets/ledger.py",
+    "server/src/online/realm_server.py",
+    "server/src/fortress/economy_bridge.py",
+    "server/src/fortress/test_economy_bridge.py",
+    "old/server/src/fortress/economy-v1/README.md",
+    "server/src/fortress/economy-v1/contract.json",
+    "server/src/fortress/economy-v1/validation-log.txt",
+    "server/src/fortress/economy-v1/handoff.json"
+  ],
+  "preconditions": [
+    {
+      "path": "server/src/assets/ledger.py",
+      "sha256": "94825a3c1d470719a078685b674ea8819fbc92562a4c1aad3dec93b7a3ed9206"
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "sha256": "de360ed9c624c85ef4f049929e1cf9998f96d21cd8ab495ae1c76e11e551fc29"
+    },
+    {
+      "path": "server/src/fortress/economy_bridge.py",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/fortress/test_economy_bridge.py",
+      "requireAbsent": true
+    },
+    {
+      "path": "old/server/src/fortress/economy-v1/README.md",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/fortress/economy-v1/contract.json",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/fortress/economy-v1/validation-log.txt",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/fortress/economy-v1/handoff.json",
+      "requireAbsent": true
+    }
+  ],
+  "outputSha256": {
+    "server/src/assets/ledger.py": "954a55beeb065cd4a5b1aaa8361e94dfc567f4cc84ed727d4d61be0b7d5531a0",
+    "server/src/online/realm_server.py": "71f29969809dee3fe1fbbc4c77b7d8980f30ac2ccb370b5a29f1a5d1807cf157",
+    "server/src/fortress/economy_bridge.py": "e7fdf246516a87e07284f3f0ec0d059ebc592c5e61cbe71b2da3df6255deac71",
+    "server/src/fortress/test_economy_bridge.py": "2109a2f19cf9fb8dac12ff313521a1865d3a73a7cfeda475e9ca826b4ed9383b",
+    "old/server/src/fortress/economy-v1/README.md": "1d322362c921378cfdeb9a1f303eb8391b7cde74a5f17bdbf2152c8f63374d38",
+    "server/src/fortress/economy-v1/contract.json": "1811a4a186fdbbc5e45fbdb6a52227449aa482884da81c7d1572e26ae92db78d",
+    "server/src/fortress/economy-v1/validation-log.txt": "2cdb93ae0bde1d6cc804e7b5257eb9c76f24b55fdf91dbe9831ebe60881734e2"
+  },
+  "reviewRequired": [
+    "A00",
+    "A01",
+    "A06",
+    "A08",
+    "A14"
+  ],
+  "validation": {
+    "special": 17,
+    "regression": 192,
+    "total": 209,
+    "runtimeFiles": 62,
+    "ledgerTasks": 58
+  },
+  "blockers": [
+    "no joint battle+fortress DB",
+    "no approved initial stock or production grant",
+    "no Cocos/mobile/production validation",
+    "no changes to existing battle mechanics"
+  ]
+}

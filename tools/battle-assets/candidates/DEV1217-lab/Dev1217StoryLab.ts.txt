@@ -1,0 +1,31 @@
+import {_decorator, Component, Node, UITransform} from 'cc';
+import {StoryDialogueView} from '../../Story/StoryDialogueView';
+import {button, label, uiNode, ST_GOLD} from '../../Story/StoryViewUtils';
+import {DEV1217_STORY_SCENES} from './Dev1217LabData';
+const {ccclass,property}=_decorator;
+/** Review-only static portrait integration. No StoryStageController, account, save, or progression. */
+@ccclass('Dev1217StoryLab')
+export class Dev1217StoryLab extends Component {
+    @property({tooltip:'0 = menu; 1 = Serin; 2 = Severin; 3 = pair'}) scenarioNumber=0;
+    private view:StoryDialogueView|null=null;
+    private menu:Node|null=null;
+    private alive=true;
+    start():void {if(Number.isInteger(this.scenarioNumber)&&this.scenarioNumber>=1&&this.scenarioNumber<=3)this.open(this.scenarioNumber-1);else this.showMenu();}
+    private clearMenu():void{if(this.menu?.isValid){this.menu.active=false;this.menu.destroy();}this.menu=null;}
+    private showMenu():void{
+        if(!this.alive||!this.node.isValid)return;
+        this.clearMenu();
+        const width=Math.min(700,this.node.getComponent(UITransform)?.contentSize.width||700);
+        const menu=this.menu=uiNode(this.node,'DEV1217StoryMenu',0,0,width,400);
+        label(menu,'Heading','DEV1217 · 剧情展示演练 / 非正式剧情',0,150,width-20,60,24,ST_GOLD);
+        DEV1217_STORY_SCENES.forEach((s,i)=>button(menu,'Open_'+s.id,s.title,0,65-i*75,width-40,58,()=>this.open(i)));
+    }
+    private open(i:number):void{
+        if(!this.alive||!this.node.isValid||!DEV1217_STORY_SCENES[i])return;
+        this.clearMenu();this.view?.destroy();this.view=null;
+        try{this.view=new StoryDialogueView(this.node,DEV1217_STORY_SCENES[i].lines,'scene',()=>{this.view=null;this.showMenu();});}
+        catch(e){console.error('DEV1217_STORY',e);this.showMenu();}
+    }
+    update(dt:number):void{this.view?.tick(dt);}
+    onDestroy():void{this.alive=false;this.view?.destroy();this.view=null;this.clearMenu();}
+}

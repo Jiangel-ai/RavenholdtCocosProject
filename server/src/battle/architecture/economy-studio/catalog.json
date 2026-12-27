@@ -1,0 +1,188 @@
+{
+  "binding": {
+    "kind": "authority-default",
+    "runtimeProfile": "RH-A02-AUTHORITY-V1-CANDIDATE",
+    "engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6",
+    "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3"
+  },
+  "auditId": "a08-audit-b6ed270b3a67b9da19486c82",
+  "items": [
+    {
+      "id": "rh.consumable.ember_soul_essence_large",
+      "name": "烬魂精露·大"
+    },
+    {
+      "id": "rh.material.soulfeather.lorn",
+      "name": "洛恩·英魂铭羽"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "rh.equipment.sword_1h",
+      "name": "鸦纹单手剑",
+      "kind": "one_hand",
+      "slot": "weapon",
+      "professions": [
+        "warrior",
+        "priest"
+      ],
+      "statsImplemented": true,
+      "grantApproved": false,
+      "costApproved": false,
+      "baseStats": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "growthMask16": {
+        "hp": 0,
+        "atk": 65535,
+        "pdef": 0,
+        "mdef": 0
+      },
+      "implementedQualities": [
+        "legendary"
+      ]
+    },
+    {
+      "id": "rh.equipment.round_shield",
+      "name": "灰铁小圆盾",
+      "kind": "shield",
+      "slot": "offhand",
+      "professions": [
+        "warrior",
+        "priest"
+      ],
+      "statsImplemented": true,
+      "grantApproved": false,
+      "costApproved": false,
+      "baseStats": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "growthMask16": {
+        "hp": 0,
+        "atk": 0,
+        "pdef": 65535,
+        "mdef": 0
+      },
+      "implementedQualities": [
+        "legendary"
+      ]
+    },
+    {
+      "id": "rh.equipment.bow_2h",
+      "name": "暮鸦长弓",
+      "kind": "two_hand",
+      "slot": "weapon",
+      "professions": [
+        "ranger"
+      ],
+      "statsImplemented": true,
+      "grantApproved": false,
+      "costApproved": false,
+      "baseStats": [
+        0,
+        9,
+        0,
+        0
+      ],
+      "growthMask16": {
+        "hp": 0,
+        "atk": 65535,
+        "pdef": 0,
+        "mdef": 0
+      },
+      "implementedQualities": [
+        "legendary"
+      ]
+    },
+    {
+      "id": "rh.equipment.heavy_armor",
+      "name": "守誓重甲",
+      "kind": "heavy_armor",
+      "slot": "armor",
+      "professions": [
+        "warrior"
+      ],
+      "statsImplemented": false,
+      "grantApproved": false,
+      "costApproved": false,
+      "implementedQualities": []
+    },
+    {
+      "id": "rh.equipment.chain_armor",
+      "name": "猎影链甲",
+      "kind": "chain_armor",
+      "slot": "armor",
+      "professions": [
+        "ranger"
+      ],
+      "statsImplemented": false,
+      "grantApproved": false,
+      "costApproved": false,
+      "implementedQualities": []
+    },
+    {
+      "id": "rh.equipment.robe",
+      "name": "灰烛长袍",
+      "kind": "robe",
+      "slot": "armor",
+      "professions": [
+        "mage",
+        "priest"
+      ],
+      "statsImplemented": false,
+      "grantApproved": false,
+      "costApproved": false,
+      "implementedQualities": []
+    },
+    {
+      "id": "rh.equipment.earring",
+      "name": "渡鸦耳环",
+      "kind": "earring",
+      "slot": "accessory",
+      "professions": [
+        "warrior",
+        "scout",
+        "ranger",
+        "mage",
+        "priest"
+      ],
+      "statsImplemented": false,
+      "grantApproved": false,
+      "costApproved": false,
+      "implementedQualities": []
+    }
+  ],
+  "qualityCaps": {
+    "common": 4,
+    "uncommon": 8,
+    "rare": 12,
+    "legendary": 16
+  },
+  "scenarios": {
+    "story.0-1": {
+      "nodeId": "0-1",
+      "victoryBaseXp": 20,
+      "firstClearBonusXp": 80,
+      "defeatXp": 0,
+      "drawXp": 0,
+      "assetLines": [],
+      "heroXp": null
+    },
+    "story.0-2": {
+      "nodeId": "0-2",
+      "victoryBaseXp": 20,
+      "firstClearBonusXp": 80,
+      "defeatXp": 0,
+      "drawXp": 0,
+      "assetLines": [],
+      "heroXp": null
+    }
+  },
+  "productionEnabled": false
+}

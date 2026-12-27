@@ -1,0 +1,32 @@
+{
+  "//": "M1 QA 附加检查：把 Fortress 的 View 层与 Module 纳入一次类型检查。",
+  "//2": "动机：门禁 [4] build:fortress 的 include 只有 Contracts / State / Simulation，",
+  "//3": "      View/** 与 FortressModule.ts 从未被任何门禁步骤编译过——本次改动 335+389 行正好在这块盲区。",
+  "//4": "本配置只读不写产品代码，仅用于暴露类型错误；cc 类型桩沿用 tests/cc-unified-shim.d.ts（冻结文件，不改）。",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "outDir": ".build-qa-ui",
+    "rootDir": "..",
+    "noEmitOnError": true
+  },
+  "include": [
+    "cc-unified-shim.d.ts",
+    "../assets/scripts/Fortress/FortressContracts.ts",
+    "../assets/scripts/Fortress/State/**/*.ts",
+    "../assets/scripts/Fortress/Simulation/**/*.ts",
+    "../assets/scripts/Fortress/View/**/*.ts",
+    "../assets/scripts/Fortress/FortressModule.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-ui",
+    ".build-fortress",
+    ".build-qa-m1",
+    ".build-qa-ui"
+  ]
+}

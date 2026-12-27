@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.core.json",
+  "compilerOptions": {
+    "outDir": ".build-battle-presentation-phase3",
+    "rootDir": "..",
+    "noEmit": false
+  },
+  "include": [
+    "cc-unified-shim.d.ts",
+    "run-battle-presentation-phase3-tests.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-battle-presentation-phase3"
+  ]
+}

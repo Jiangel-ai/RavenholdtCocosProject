@@ -1,0 +1,60 @@
+{
+  "$comment": "S1 建档 · S2 同步 · S3 agent-qa 按真投影重写（team-lead 2026-11-08 裁定：以投影为准，不让投影迁就样例）· 列表页 fixture ②：1 行展开（同屏仅 1 行展开，maxExpandedRows=1，展开态 96px 追加 summary / nextLevelPreview / costSummary）。纯数据，不是断言（无脚本读它，只作 UI 展示态样例）。★S3 改写原因：S2 时投影不产 summary/nextLevelPreview/costSummary，本文件的这三行是手写示意值；S3 派工 §2.2.5 起投影按 content 机械生成，手写值与真投影已不一致（真投影对无产出建筑给 summary='—'，对 Lv2 不新增产出的建筑给 nextLevelPreview=''）。现全部替换为**真投影输出**（快照 = lv9 镜像 + 资源 3000 补货 + 空队列）。另：`hasDetail`（行尾 ›）是 View 元素，**不并进 costSummary**——S2 样例曾把「· 查看详情 ›」写进 costSummary，那是把 UI 文案混进业务字段。行态：补货后 HL01/HL02 均 Lv1<maxLevel3 且资源够 → UPGRADABLE；行序按 REGION_ROW_SORT_ORDER，同级 buildingId 升序。",
+  "id": "list-1row-expanded",
+  "label": "区域建筑选择列表页 · 1 行展开（收起 56 / 展开 96，不滚动）",
+  "regionId": "R01",
+  "regionName": "核心区",
+  "returnTo": "fortress",
+  "panel": {
+    "w": 640,
+    "h": 542,
+    "listH": 386,
+    "rowH": 56,
+    "rowHExpanded": 96,
+    "maxExpandedRows": 1,
+    "maxRowsPerRegion": 8,
+    "visibleRowsNoScroll": 6
+  },
+  "maxExpandedRows": 1,
+  "expandedRowId": "HL01",
+  "contentHeightAfterExpand": 376,
+  "stillNoScroll": true,
+  "sortOrder": [
+    "CLAIMABLE",
+    "UPGRADABLE",
+    "BUILDING",
+    "NORMAL",
+    "MAXED",
+    "LOCKED"
+  ],
+  "rows": [
+    {
+      "buildingId": "HL01",
+      "key": "ravenhall",
+      "name": "黑鸦大厅",
+      "iconIndex": 0,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "UPGRADABLE",
+      "hasDetail": true,
+      "expanded": true,
+      "summary": "—",
+      "nextLevelPreview": "",
+      "costSummary": "木材 200 · 石料 100"
+    },
+    {
+      "buildingId": "HL02",
+      "key": "riftgate",
+      "name": "裂隙之门",
+      "iconIndex": 1,
+      "level": 1,
+      "maxLevel": 10,
+      "state": "UPGRADABLE",
+      "hasDetail": true,
+      "expanded": false,
+      "summary": "—",
+      "nextLevelPreview": "",
+      "costSummary": "木材 200 · 石料 100"
+    }
+  ]
+}

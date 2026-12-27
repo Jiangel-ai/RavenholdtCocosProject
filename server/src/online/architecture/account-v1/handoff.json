@@ -1,0 +1,112 @@
+{
+  "taskId": "A01-02",
+  "owner": "A01",
+  "baselineId": "RH-DEV1220-P09-A00-G0-CLEAN-002",
+  "statusProposal": "review",
+  "mergeAuthorization": "pending_A00",
+  "dependencyStatus": {
+    "A00-01": "review",
+    "A01-01": "review"
+  },
+  "writeFiles": [
+    "server/src/online/account_service.py",
+    "server/src/online/test_account_service.py",
+    "server/src/online/realm_server.py",
+    "server/src/online/http_server.py",
+    "assets/scripts/OnlineAuth/PhoneDeviceSdkPort.ts",
+    "old/server/src/online/architecture/account-v1/README.md",
+    "server/src/online/architecture/account-v1/contract.json",
+    "server/src/online/architecture/account-v1/handoff.json"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "preconditions": [
+    {
+      "path": "server/src/online/account_service.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/test_account_service.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "previousSha256": "f380b5b4ee6412b148e43494582c6c1c298e453cce3619e18243c91d3ef3d214",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/online/http_server.py",
+      "previousSha256": "3e17c6330e0a64cc187accf5a7517ba63471b83d4d40b24d4570ac89af426212",
+      "requireAbsent": false
+    },
+    {
+      "path": "assets/scripts/OnlineAuth/PhoneDeviceSdkPort.ts",
+      "previousSha256": "41b19d6e946bd46eb5e3f9b50f8b8accdf4c9a0fc2f64af9b120a98824d8fbb7",
+      "requireAbsent": false
+    },
+    {
+      "path": "old/server/src/online/architecture/account-v1/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/architecture/account-v1/contract.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/architecture/account-v1/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputSha256": {
+    "server/src/online/account_service.py": "54d7166ab1f6942b06511a6fe313e50be62d240922e81124127c8785a689f2e4",
+    "server/src/online/test_account_service.py": "da3d2a835e6ed6931a61e9610dcb53a9a77ee48cab1fb7655222f303d13faa53",
+    "server/src/online/realm_server.py": "d6fe2154270d3f3278af96acf29a423b92136e894f21b85f774778f3d01617a4",
+    "server/src/online/http_server.py": "7fd082459ab0e6aa8e18aa16b0c7fa28d123dc9f79b7eda159da830345d2357f",
+    "assets/scripts/OnlineAuth/PhoneDeviceSdkPort.ts": "8bbfe01a5c0c4b29744ab304d4b06d14db8f8f5639de1a1ef5b2352caba713d7",
+    "old/server/src/online/architecture/account-v1/README.md": "880093c2812d0dbb88fb5288c5a8fe2bba29278f01ca5eba8762be295c3f9e39",
+    "server/src/online/architecture/account-v1/contract.json": "b83db49eb9a9809c05b6d8da546e7e246cf90a0404e89f6c47f980a2fec9a121"
+  },
+  "evidence": [
+    {
+      "command": "python -B -m unittest server.src.online.test_account_service server.src.online.test_realm_boundary server.src.assets.test_ledger -q",
+      "passed": 47
+    },
+    {
+      "command": "python -B -m unittest discover -s tests -p 'test_online*.py' -q",
+      "passed": 14
+    },
+    {
+      "command": "python -B -m unittest discover -s tests -p 'test_p1b2*.py' -q",
+      "passed": 19
+    },
+    {
+      "command": "tsc --strict --target ES2020 --module commonjs --noEmit assets/scripts/OnlineAuth/PhoneDeviceSdkPort.ts",
+      "result": "pass"
+    },
+    {
+      "command": "python -B tools/launch-management/manage.py ledger",
+      "result": "58 tasks; 0 errors"
+    },
+    {
+      "command": "tsc -p tests/tsconfig.view.json --pretty false",
+      "result": "fail; same three TS2339 errors in untouched CLEAN-002 and candidate, compared logs"
+    }
+  ],
+  "blockers": [
+    "A00/A01-01 dependencies not accepted; A00 merge and interface review pending",
+    "No actual email/SMS vendor or native secure storage, no UI integration, no production service",
+    "Closure request only; actual data deletion/recovery/replacement policy and execution pending",
+    "Production database and backup restore not tested",
+    "Existing view-typecheck failures unchanged; other G0 gates unresolved"
+  ],
+  "mergeNotes": [
+    "Apply on CLEAN-002 copy after verifying exact previous hashes and absent new files.",
+    "Review with A00 and A03; register writeFiles and candidate status, then run test gates. Do not change old runtime fingerprints.",
+    "Do not roll back populated identity databases or drop new tables; account email login would be unavailable in old code. See README."
+  ],
+  "protectedResourcesChanged": false
+}

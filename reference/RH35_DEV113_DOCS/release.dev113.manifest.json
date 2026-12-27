@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "status": "DESIGN_APPROVED",
+  "productionEnabled": false,
+  "contentVersion": "rh-v35-dev113-story-approved-1",
+  "runtimeProfile": "ravenholdt-v35-dev9",
+  "runtimeApprovalMarker": "development_only",
+  "source": "assets/resources/v11packs/story-dev101-candidate.json",
+  "sourceSha256": "b03a9d63434df80b57019a2ec9c4f8b73b3324e16c5186f4221c9681325f6e7d",
+  "pack": "assets/resources/v11packs/story-dev113-approved.json",
+  "packSha256": "8be3f0ecd3c92d90376a1782f3d2cfef963e4d270f4493fcc2db900e08a02f59",
+  "reviewSha256": "49d2e70f418c031a46cd412ba9018ac8b68aff097934f5b0a2369954103e3f5d",
+  "approvedDecisions": [
+    "J01",
+    "J02",
+    "J03",
+    "J04",
+    "J05",
+    "J06",
+    "J07"
+  ],
+  "mainlineUnlockPolicy": "LINEAR",
+  "catalogSha256": "bffd2a7d7b2e2882410ace515d5b3fb48b5a067e58fa113d934ae3cecd7a8c55",
+  "acceptanceOnly": true
+}

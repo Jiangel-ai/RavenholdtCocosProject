@@ -1,0 +1,131 @@
+lorn.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cape
+  rotate: false
+  xy: 2, 2
+  size: 516, 800
+  orig: 516, 800
+  offset: 0, 0
+  index: -1
+upper_r
+  rotate: false
+  xy: 368, 806
+  size: 117, 108
+  orig: 117, 108
+  offset: 0, 0
+  index: -1
+forearm_r
+  rotate: false
+  xy: 489, 806
+  size: 61, 98
+  orig: 61, 98
+  offset: 0, 0
+  index: -1
+hand_r
+  rotate: false
+  xy: 837, 806
+  size: 44, 47
+  orig: 44, 47
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 1188, 2
+  size: 297, 243
+  orig: 297, 243
+  offset: 0, 0
+  index: -1
+thigh_r
+  rotate: false
+  xy: 1933, 2
+  size: 102, 153
+  orig: 102, 153
+  offset: 0, 0
+  index: -1
+shin_r
+  rotate: false
+  xy: 1826, 2
+  size: 103, 170
+  orig: 103, 170
+  offset: 0, 0
+  index: -1
+boot_r
+  rotate: false
+  xy: 630, 806
+  size: 131, 77
+  orig: 131, 77
+  offset: 0, 0
+  index: -1
+thigh_l
+  rotate: false
+  xy: 2, 806
+  size: 119, 144
+  orig: 119, 144
+  offset: 0, 0
+  index: -1
+skirt
+  rotate: false
+  xy: 674, 2
+  size: 217, 267
+  orig: 217, 267
+  offset: 0, 0
+  index: -1
+shin_l
+  rotate: false
+  xy: 1710, 2
+  size: 112, 173
+  orig: 112, 173
+  offset: 0, 0
+  index: -1
+boot_l
+  rotate: false
+  xy: 554, 806
+  size: 72, 88
+  orig: 72, 88
+  offset: 0, 0
+  index: -1
+upper_l
+  rotate: false
+  xy: 125, 806
+  size: 150, 138
+  orig: 150, 138
+  offset: 0, 0
+  index: -1
+forearm_l
+  rotate: false
+  xy: 279, 806
+  size: 85, 136
+  orig: 85, 136
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 1489, 2
+  size: 217, 183
+  orig: 217, 183
+  offset: 0, 0
+  index: -1
+sword
+  rotate: false
+  xy: 895, 2
+  size: 289, 252
+  orig: 289, 252
+  offset: 0, 0
+  index: -1
+hand_l
+  rotate: false
+  xy: 765, 806
+  size: 68, 73
+  orig: 68, 73
+  offset: 0, 0
+  index: -1
+shield
+  rotate: false
+  xy: 522, 2
+  size: 148, 305
+  orig: 148, 305
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,146 @@
+[
+  {
+    "type": "ackStory",
+    "presentationId": "s02-start"
+  },
+  {
+    "type": "ackStory",
+    "presentationId": "s02-start-exit"
+  },
+  {
+    "type": "act",
+    "unitId": "story.0-2.lorn",
+    "kind": "move",
+    "options": {
+      "destination": {
+        "x": 10,
+        "y": 4
+      }
+    }
+  },
+  {
+    "type": "act",
+    "unitId": "story.0-2.lorn",
+    "kind": "cast",
+    "options": {
+      "skillId": "rh.lorn.bash",
+      "target": {
+        "kind": "unit",
+        "unitId": "story.0-2.guard1"
+      },
+      "autoApproach": false
+    }
+  },
+  {
+    "type": "act",
+    "unitId": "story.0-2.elia",
+    "kind": "move",
+    "options": {
+      "destination": {
+        "x": 9,
+        "y": 7
+      }
+    }
+  },
+  {
+    "type": "endHero",
+    "unitId": "story.0-2.elia"
+  },
+  {
+    "type": "act",
+    "unitId": "story.0-2.lorn",
+    "kind": "cast",
+    "options": {
+      "skillId": "rh.basic.lorn",
+      "target": {
+        "kind": "unit",
+        "unitId": "story.0-2.guard2"
+      },
+      "autoApproach": false
+    }
+  },
+  {
+    "type": "act",
+    "unitId": "story.0-2.lorn",
+    "kind": "move",
+    "options": {
+      "destination": {
+        "x": 12,
+        "y": 3
+      }
+    }
+  },
+  {
+    "type": "act",
+    "unitId": "story.0-2.elia",
+    "kind": "move",
+    "options": {
+      "destination": {
+        "x": 11,
+        "y": 7
+      }
+    }
+  },
+  {
+    "type": "act",
+    "unitId": "story.0-2.elia",
+    "kind": "cast",
+    "options": {
+      "skillId": "rh.basic.elia",
+      "target": {
+        "kind": "unit",
+        "unitId": "story.0-2.archer"
+      },
+      "autoApproach": false
+    }
+  },
+  {
+    "type": "act",
+    "unitId": "story.0-2.lorn",
+    "kind": "move",
+    "options": {
+      "destination": {
+        "x": 14,
+        "y": 3
+      }
+    }
+  },
+  {
+    "type": "ackStory",
+    "presentationId": "s02-escape-guide"
+  },
+  {
+    "type": "endHero",
+    "unitId": "story.0-2.lorn"
+  },
+  {
+    "type": "act",
+    "unitId": "story.0-2.elia",
+    "kind": "move",
+    "options": {
+      "destination": {
+        "x": 13,
+        "y": 7
+      }
+    }
+  },
+  {
+    "type": "endHero",
+    "unitId": "story.0-2.elia"
+  },
+  {
+    "type": "act",
+    "unitId": "story.0-2.elia",
+    "kind": "move",
+    "options": {
+      "destination": {
+        "x": 14,
+        "y": 7
+      }
+    }
+  },
+  {
+    "type": "endHero",
+    "unitId": "story.0-2.elia"
+  }
+]

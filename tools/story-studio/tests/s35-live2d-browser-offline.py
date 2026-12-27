@@ -1,0 +1,21 @@
+"""Real Chromium DOM + fake SDK/API, never a real Live2D rendering claim."""
+import json, os, re, subprocess
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+root=Path(__file__).resolve().parents[3];public=root/'tools/story-studio/public'
+bootstrap=json.loads(subprocess.check_output(['node','-e',"const c=require('./tools/story-studio/core');const p=c.published();console.log(JSON.stringify({...p,publishedFingerprint:p.baseFingerprint,characters:c.characterLibrary(),assets:c.assets(),presentations:c.presentationRegistry()}))"],cwd=root,text=True))
+with sync_playwright() as p:
+    browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH','/usr/bin/chromium'),headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
+    page=browser.new_page(viewport={'width':1440,'height':900});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+    page.set_content(re.sub(r'<script\b[^>]*>.*?</script>','',(public/'index.html').read_text(),flags=re.S));page.add_style_tag(content=(public/'style.css').read_text())
+    page.evaluate('''b=>{window.fixture=b;window.installed=false;window.disposed=0;window.motions=[];window.Live2DCubismCore={};window.PIXI={VERSION:'6.5.10',live2d:{Live2DModel:{async from(){return {scale:{set(){}},position:{set(){}},getLocalBounds(){return {width:100,height:200,x:0,y:0}},async motion(...args){motions.push(args);return true},async expression(){return true},update(){},destroy(){disposed++}}}}},Application:class{constructor(){this.view=document.createElement('canvas');this.stage={addChild(){},removeChild(){}};this.renderer={resize(){}}}stop(){}render(){}destroy(){this.view.remove()}}};window.fetch=async(url,opts)=>{let data=b;if(url.endsWith('/presentations/live2d/runtime'))data={installed,files:[{name:'pixi.min.js',exists:installed}]};else if(url.endsWith('/presentations/live2d/prepare'))data={settings:{Version:3,FileReferences:{Motions:{Talk:[{}],Idle:[{}]},Expressions:[{Name:'normal'}]}},url:'http://127.0.0.1:4173/assets/story/fake.model3.json'};else if(url.endsWith('/presentations'))data={registry:b.presentations};return {ok:true,json:async()=>data};};}''',bootstrap)
+    for name in ['story-layout.js','battlefield.js','presentation-preview.js','live2d-preview.js','app.js','scenario.js']:page.add_script_tag(content=(public/name).read_text())
+    page.locator('.presentation-preview-details summary').click();page.locator('[data-action="live2d-enable"]').click();page.locator('#live2dRuntimeStatus').get_by_text('缺少本地运行库',exact=False).wait_for()
+    page.evaluate('''()=>{installed=true;const line=currentLines()[0];line.cast=[{characterId:'lorn',expression:'normal',portrait:'ravenholdt/portraits/lorn',position:{x:0,y:0,scale:1},motion:'talk'}];line.speakerCharacterId='lorn';state.presentations.characters.find(c=>c.id==='lorn').slots.story={kind:'live2d',model:'story/fake.model3.json',motions:{talk:'Talk/0'}};renderStage();}''')
+    page.locator('[data-action="live2d-enable"]').click();page.locator('#presentationPlaybackStatus').get_by_text('动态首帧就绪',exact=False).wait_for();assert page.locator('#stageArt canvas').count()==1
+    page.locator('#presentationEnableDynamic').uncheck();assert page.locator('#stageArt canvas').count()==0
+    page.locator('[data-action="character-library"]').first.click();page.locator('[data-action="presentation-library"]').click();page.locator('#presentationKind').select_option('live2d');page.locator('#presentationModel').fill('story/fake.model3.json');page.locator('[data-action="live2d-sample"]').click();page.locator('#presentationSampleRuntime').get_by_text('动态首帧就绪',exact=False).wait_for();assert page.locator('#presentationSampleResult canvas').count()==1
+    page.locator('#presentationModel').fill('story/changed.model3.json');assert page.locator('#presentationSampleResult canvas').count()==0
+    page.once('dialog',lambda d:d.accept());page.locator('[data-action="close-modal"]').last.click();assert page.locator('.presentation-dynamic-host').count()==0;assert not errors,errors
+    print('PASS: Chromium DOM — missing runtime warning, local runtime enable (fake SDK), stage and unsaved sample preview, edit/close disposal; no real SDK, model, WebGL or HTTP browser integration.')
+    browser.close()

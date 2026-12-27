@@ -1,0 +1,44 @@
+import { _decorator, Component, JsonAsset, resources, Node, Label, UITransform, Color } from 'cc';
+import { TacticalPlaytestControllerV11 } from '../../Battle/Engine/V11/TacticalPlaytestController';
+import { V11TacticalBattleView } from '../V11TacticalBattleView';
+const {ccclass,property}=_decorator;
+/** Installed only into an explicitly staged disposable review project. No account or network. */
+@ccclass('Dev1216BattleLab')
+export class Dev1216BattleLab extends Component {
+    @property({tooltip:'1..7: independent development-only encounter'}) scenarioNumber=1;
+    @property({tooltip:'Start battle immediately; false opens deployment'}) startImmediately=true;
+    @property({tooltip:'Disable dynamic registered-actor presentation for comparison'}) staticOnly=false;
+    private battleView:V11TacticalBattleView|null=null;
+    private token=0;
+    private pack:unknown=null;
+    private badge:Node|null=null;
+    start():void{
+        if(!Number.isInteger(this.scenarioNumber)||this.scenarioNumber<1||this.scenarioNumber>7){console.error('DEV1216_LAB invalid encounter');return;}
+        const token=++this.token;
+        resources.load('ravenholdt/dev1216-review/battle_pack',JsonAsset,(error,asset)=>{
+            if(token!==this.token||!this.node.isValid)return;
+            if(error||!asset){console.error('DEV1216_LAB missing pack',error);return;}
+            this.pack=asset.json;this.restart();
+        });
+    }
+    private restart():void{
+        if(!this.pack||!this.node.isValid)return;
+        this.battleView?.destroy();this.battleView=null;
+        if(this.badge?.isValid)this.badge.destroy();this.badge=null;
+        try{
+            const id='review.dev1216.batch'+String(this.scenarioNumber).padStart(2,'0');
+            const host=new TacticalPlaytestControllerV11(this.pack,id,'blue');
+            if(this.startImmediately)host.startBattle();
+            const blocked=()=>console.warn('DEV1216_LAB save/load disabled; restart the encounter instead');
+            this.battleView=new V11TacticalBattleView(()=>this.restart(),blocked,blocked);
+            this.battleView.bind(host);
+            if(this.staticOnly&&!this.battleView.setRegisteredActorAnimationEnabled(false))console.warn('DEV1216_LAB static comparison rejected');
+            const badge=new Node('DEV1216_REVIEW_ONLY');this.badge=badge;badge.layer=this.node.layer;this.node.addChild(badge);
+            badge.addComponent(UITransform).setContentSize(560,34);badge.setPosition(0,((this.node.getComponent(UITransform)?.contentSize.height??720)/2)-24);
+            const label=badge.addComponent(Label);label.fontSize=18;label.lineHeight=24;label.color=new Color(255,187,95,255);label.string='DEV1216 · 仅开发演练 / 不可发布 · '+id;
+            console.log('DEV1216_LAB '+id+' staticOnly='+this.staticOnly);
+        }catch(e){this.battleView?.destroy();this.battleView=null;console.error('DEV1216_LAB '+String(e));}
+    }
+    update(dt:number):void{this.battleView?.tick(dt);}
+    onDestroy():void{++this.token;this.battleView?.destroy();this.battleView=null;this.pack=null;if(this.badge?.isValid)this.badge.destroy();this.badge=null;}
+}

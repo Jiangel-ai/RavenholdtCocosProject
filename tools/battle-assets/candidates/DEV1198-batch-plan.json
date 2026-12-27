@@ -1,0 +1,1273 @@
+{
+  "version": "DEV1198",
+  "baseline": "DEV1195",
+  "mergedStages": [
+    "DEV1196",
+    "DEV1197",
+    "DEV1198"
+  ],
+  "baseCatalogSHA256": "a4311009173e19de77e8ef9f45264f98193e409ba18389158acd1fea1607654b",
+  "scope": "Six roles; one actual candidate, five design briefs and validated donor contracts. No art from infographic outputs.",
+  "roles": [
+    {
+      "stage": "DEV1196",
+      "actor": "crimson_sealer",
+      "number": 19,
+      "name": "绯血封印术士",
+      "visualRole": "封印杖",
+      "conceptReview": "pending",
+      "runtime": "unregistered",
+      "templateId": null,
+      "brief": "暗绯红长袍、黑铁护具、红晶封印杖；独立法术光环不进入角色纹理。",
+      "donor": "draft:hector",
+      "weaponBone": "staff",
+      "bones": [
+        {
+          "name": "root",
+          "parent": null
+        },
+        {
+          "name": "pelvis",
+          "parent": "root"
+        },
+        {
+          "name": "torso",
+          "parent": "pelvis"
+        },
+        {
+          "name": "head",
+          "parent": "torso"
+        },
+        {
+          "name": "pack",
+          "parent": "torso"
+        },
+        {
+          "name": "coat_l",
+          "parent": "pelvis"
+        },
+        {
+          "name": "coat_r",
+          "parent": "pelvis"
+        },
+        {
+          "name": "upper_l",
+          "parent": "torso"
+        },
+        {
+          "name": "forearm_l",
+          "parent": "upper_l"
+        },
+        {
+          "name": "hand_l",
+          "parent": "forearm_l"
+        },
+        {
+          "name": "upper_r",
+          "parent": "torso"
+        },
+        {
+          "name": "forearm_r",
+          "parent": "upper_r"
+        },
+        {
+          "name": "hand_r",
+          "parent": "forearm_r"
+        },
+        {
+          "name": "staff",
+          "parent": "hand_r"
+        },
+        {
+          "name": "thigh_l",
+          "parent": "pelvis"
+        },
+        {
+          "name": "shin_l",
+          "parent": "thigh_l"
+        },
+        {
+          "name": "boot_l",
+          "parent": "shin_l"
+        },
+        {
+          "name": "thigh_r",
+          "parent": "pelvis"
+        },
+        {
+          "name": "shin_r",
+          "parent": "thigh_r"
+        },
+        {
+          "name": "boot_r",
+          "parent": "shin_r"
+        }
+      ],
+      "donorSlots": [
+        {
+          "name": "pack",
+          "bone": "pack"
+        },
+        {
+          "name": "thigh_r",
+          "bone": "thigh_r"
+        },
+        {
+          "name": "shin_r",
+          "bone": "shin_r"
+        },
+        {
+          "name": "boot_r",
+          "bone": "boot_r"
+        },
+        {
+          "name": "thigh_l",
+          "bone": "thigh_l"
+        },
+        {
+          "name": "shin_l",
+          "bone": "shin_l"
+        },
+        {
+          "name": "boot_l",
+          "bone": "boot_l"
+        },
+        {
+          "name": "coat_r",
+          "bone": "coat_r"
+        },
+        {
+          "name": "coat_l",
+          "bone": "coat_l"
+        },
+        {
+          "name": "pelvis",
+          "bone": "pelvis"
+        },
+        {
+          "name": "torso",
+          "bone": "torso"
+        },
+        {
+          "name": "upper_l",
+          "bone": "upper_l"
+        },
+        {
+          "name": "forearm_l",
+          "bone": "forearm_l"
+        },
+        {
+          "name": "hand_l",
+          "bone": "hand_l"
+        },
+        {
+          "name": "upper_r",
+          "bone": "upper_r"
+        },
+        {
+          "name": "forearm_r",
+          "bone": "forearm_r"
+        },
+        {
+          "name": "head",
+          "bone": "head"
+        },
+        {
+          "name": "staff",
+          "bone": "staff"
+        },
+        {
+          "name": "hand_r",
+          "bone": "hand_r"
+        }
+      ],
+      "animationSHA256": "504bfda13a8074a0b98f4aef9652e05444b5826162d661556eb7df04c8425f56",
+      "expectedFrameCounts": {
+        "idle": 25,
+        "move": 25,
+        "attack": 17,
+        "attack_heavy": 17,
+        "cast": 17,
+        "hit": 17,
+        "hit_heavy": 17,
+        "displaced": 17,
+        "guard": 17,
+        "reaction": 17,
+        "heal": 17,
+        "status": 17,
+        "death": 25,
+        "spawn": 17,
+        "withdraw": 17,
+        "interact": 17
+      },
+      "expectedFrames": 296,
+      "expectedMotions": 16,
+      "candidate": "DEV1198-crimson-sealer",
+      "productionStatus": "offline_candidate_not_applied",
+      "requirements": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceMode": "RGBA",
+        "facing": "right",
+        "avatarSize": [
+          512,
+          512
+        ],
+        "staticSize": [
+          256,
+          256
+        ],
+        "masterSize": [
+          1024,
+          1024
+        ],
+        "footAnchorStatic": [
+          128,
+          232
+        ],
+        "footAnchorMaster": [
+          512,
+          930
+        ],
+        "referenceHeight": 150,
+        "newTracks": 0,
+        "visualReview": "pending"
+      },
+      "limitations": "Approximate occluded fills, staff excursion, death grounding; pending visual/native acceptance."
+    },
+    {
+      "stage": "DEV1196",
+      "actor": "crimson_executor",
+      "number": 20,
+      "name": "绯血契约执行者",
+      "visualRole": "契约剑士",
+      "conceptReview": "pending",
+      "runtime": "unregistered",
+      "templateId": null,
+      "brief": "黑铁轻甲、暗绯红短披肩、契约印记与长剑；独立剑和持握手，保留衣摆骨骼。",
+      "donor": "draft:marena",
+      "weaponBone": "sword",
+      "bones": [
+        {
+          "name": "root",
+          "parent": null
+        },
+        {
+          "name": "pelvis",
+          "parent": "root"
+        },
+        {
+          "name": "torso",
+          "parent": "pelvis"
+        },
+        {
+          "name": "head",
+          "parent": "torso"
+        },
+        {
+          "name": "coat_back",
+          "parent": "pelvis"
+        },
+        {
+          "name": "coat_l",
+          "parent": "pelvis"
+        },
+        {
+          "name": "coat_r",
+          "parent": "pelvis"
+        },
+        {
+          "name": "upper_l",
+          "parent": "torso"
+        },
+        {
+          "name": "forearm_l",
+          "parent": "upper_l"
+        },
+        {
+          "name": "hand_l",
+          "parent": "forearm_l"
+        },
+        {
+          "name": "upper_r",
+          "parent": "torso"
+        },
+        {
+          "name": "forearm_r",
+          "parent": "upper_r"
+        },
+        {
+          "name": "hand_r",
+          "parent": "forearm_r"
+        },
+        {
+          "name": "sword",
+          "parent": "hand_l"
+        },
+        {
+          "name": "thigh_l",
+          "parent": "pelvis"
+        },
+        {
+          "name": "shin_l",
+          "parent": "thigh_l"
+        },
+        {
+          "name": "boot_l",
+          "parent": "shin_l"
+        },
+        {
+          "name": "thigh_r",
+          "parent": "pelvis"
+        },
+        {
+          "name": "shin_r",
+          "parent": "thigh_r"
+        },
+        {
+          "name": "boot_r",
+          "parent": "shin_r"
+        }
+      ],
+      "donorSlots": [
+        {
+          "name": "coat_back",
+          "bone": "coat_back"
+        },
+        {
+          "name": "thigh_r",
+          "bone": "thigh_r"
+        },
+        {
+          "name": "shin_r",
+          "bone": "shin_r"
+        },
+        {
+          "name": "boot_r",
+          "bone": "boot_r"
+        },
+        {
+          "name": "thigh_l",
+          "bone": "thigh_l"
+        },
+        {
+          "name": "shin_l",
+          "bone": "shin_l"
+        },
+        {
+          "name": "boot_l",
+          "bone": "boot_l"
+        },
+        {
+          "name": "coat_r",
+          "bone": "coat_r"
+        },
+        {
+          "name": "coat_l",
+          "bone": "coat_l"
+        },
+        {
+          "name": "pelvis",
+          "bone": "pelvis"
+        },
+        {
+          "name": "torso",
+          "bone": "torso"
+        },
+        {
+          "name": "upper_r",
+          "bone": "upper_r"
+        },
+        {
+          "name": "forearm_r",
+          "bone": "forearm_r"
+        },
+        {
+          "name": "hand_r",
+          "bone": "hand_r"
+        },
+        {
+          "name": "upper_l",
+          "bone": "upper_l"
+        },
+        {
+          "name": "forearm_l",
+          "bone": "forearm_l"
+        },
+        {
+          "name": "head",
+          "bone": "head"
+        },
+        {
+          "name": "sword",
+          "bone": "sword"
+        },
+        {
+          "name": "hand_l",
+          "bone": "hand_l"
+        }
+      ],
+      "animationSHA256": "cef57b4f1b25bf6bbb87f8ecb301121d26e37c755635093db7ca5e3e6a0af62a",
+      "expectedFrameCounts": {
+        "idle": 25,
+        "move": 25,
+        "attack": 17,
+        "attack_heavy": 17,
+        "cast": 17,
+        "hit": 17,
+        "hit_heavy": 17,
+        "displaced": 17,
+        "guard": 17,
+        "reaction": 17,
+        "heal": 17,
+        "status": 17,
+        "death": 25,
+        "spawn": 17,
+        "withdraw": 17,
+        "interact": 17
+      },
+      "expectedFrames": 296,
+      "expectedMotions": 16,
+      "candidate": null,
+      "productionStatus": "awaiting_independent_art",
+      "requirements": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceMode": "RGBA",
+        "facing": "right",
+        "avatarSize": [
+          512,
+          512
+        ],
+        "staticSize": [
+          256,
+          256
+        ],
+        "masterSize": [
+          1024,
+          1024
+        ],
+        "footAnchorStatic": [
+          128,
+          232
+        ],
+        "footAnchorMaster": [
+          512,
+          930
+        ],
+        "referenceHeight": 150,
+        "newTracks": 0,
+        "visualReview": "pending"
+      },
+      "limitations": "Donor preflight validates template availability and sampling only; no new skin or visual acceptance implied."
+    },
+    {
+      "stage": "DEV1197",
+      "actor": "ember_axe_hunter",
+      "number": 21,
+      "name": "烬誓重斧猎人",
+      "visualRole": "重斧",
+      "conceptReview": "pending",
+      "runtime": "unregistered",
+      "templateId": null,
+      "brief": "烈焰橙、熔铜、余烬色；焦黑皮革、重斧，V2待复审；检查双手持握。",
+      "donor": "runtime:kai",
+      "weaponBone": "weapon",
+      "bones": [
+        {
+          "name": "root",
+          "parent": null
+        },
+        {
+          "name": "pelvis",
+          "parent": "root"
+        },
+        {
+          "name": "torso",
+          "parent": "pelvis"
+        },
+        {
+          "name": "head",
+          "parent": "torso"
+        },
+        {
+          "name": "cape",
+          "parent": "torso"
+        },
+        {
+          "name": "skirt",
+          "parent": "pelvis"
+        },
+        {
+          "name": "upper_l",
+          "parent": "torso"
+        },
+        {
+          "name": "forearm_l",
+          "parent": "upper_l"
+        },
+        {
+          "name": "hand_l",
+          "parent": "forearm_l"
+        },
+        {
+          "name": "upper_r",
+          "parent": "torso"
+        },
+        {
+          "name": "forearm_r",
+          "parent": "upper_r"
+        },
+        {
+          "name": "hand_r",
+          "parent": "forearm_r"
+        },
+        {
+          "name": "weapon",
+          "parent": "hand_r"
+        },
+        {
+          "name": "thigh_l",
+          "parent": "pelvis"
+        },
+        {
+          "name": "shin_l",
+          "parent": "thigh_l"
+        },
+        {
+          "name": "boot_l",
+          "parent": "shin_l"
+        },
+        {
+          "name": "thigh_r",
+          "parent": "pelvis"
+        },
+        {
+          "name": "shin_r",
+          "parent": "thigh_r"
+        },
+        {
+          "name": "boot_r",
+          "parent": "shin_r"
+        }
+      ],
+      "donorSlots": [
+        {
+          "name": "cape",
+          "bone": "cape"
+        },
+        {
+          "name": "torso",
+          "bone": "torso"
+        },
+        {
+          "name": "skirt",
+          "bone": "skirt"
+        },
+        {
+          "name": "thigh_r",
+          "bone": "thigh_r"
+        },
+        {
+          "name": "shin_r",
+          "bone": "shin_r"
+        },
+        {
+          "name": "boot_r",
+          "bone": "boot_r"
+        },
+        {
+          "name": "thigh_l",
+          "bone": "thigh_l"
+        },
+        {
+          "name": "shin_l",
+          "bone": "shin_l"
+        },
+        {
+          "name": "boot_l",
+          "bone": "boot_l"
+        },
+        {
+          "name": "head",
+          "bone": "head"
+        },
+        {
+          "name": "upper_r",
+          "bone": "upper_r"
+        },
+        {
+          "name": "forearm_r",
+          "bone": "forearm_r"
+        },
+        {
+          "name": "upper_l",
+          "bone": "upper_l"
+        },
+        {
+          "name": "forearm_l",
+          "bone": "forearm_l"
+        },
+        {
+          "name": "hand_l",
+          "bone": "hand_l"
+        },
+        {
+          "name": "weapon",
+          "bone": "weapon"
+        },
+        {
+          "name": "hand_r",
+          "bone": "hand_r"
+        }
+      ],
+      "animationSHA256": "3c884cbdf0c525d34b9a04cf8ede221688973b707a6e6d5f221b3fbd79e539d9",
+      "expectedFrameCounts": {
+        "idle": 73,
+        "move": 25,
+        "attack": 16,
+        "attack_heavy": 21,
+        "cast": 16,
+        "hit": 11,
+        "hit_heavy": 15,
+        "displaced": 13,
+        "guard": 21,
+        "reaction": 21,
+        "heal": 30,
+        "status": 21,
+        "death": 34,
+        "spawn": 28,
+        "withdraw": 28,
+        "interact": 21
+      },
+      "expectedFrames": 394,
+      "expectedMotions": 16,
+      "candidate": null,
+      "productionStatus": "awaiting_independent_art",
+      "requirements": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceMode": "RGBA",
+        "facing": "right",
+        "avatarSize": [
+          512,
+          512
+        ],
+        "staticSize": [
+          256,
+          256
+        ],
+        "masterSize": [
+          1024,
+          1024
+        ],
+        "footAnchorStatic": [
+          128,
+          232
+        ],
+        "footAnchorMaster": [
+          512,
+          930
+        ],
+        "referenceHeight": 150,
+        "newTracks": 0,
+        "visualReview": "pending"
+      },
+      "limitations": "Donor preflight validates template availability and sampling only; no new skin or visual acceptance implied."
+    },
+    {
+      "stage": "DEV1197",
+      "actor": "ember_marksman",
+      "number": 22,
+      "name": "烬誓荒野猎手",
+      "visualRole": "反曲弓",
+      "conceptReview": "pending",
+      "runtime": "unregistered",
+      "templateId": null,
+      "brief": "余烬橙短披风、焦褐皮革、铜护具、反曲弓与箭袋；同骨骼挂载弓和持械手。",
+      "donor": "runtime:archer",
+      "weaponBone": "weapon_arm",
+      "bones": [
+        {
+          "name": "root",
+          "parent": null
+        },
+        {
+          "name": "body",
+          "parent": "root"
+        },
+        {
+          "name": "head",
+          "parent": "body"
+        },
+        {
+          "name": "weapon_arm",
+          "parent": "body"
+        },
+        {
+          "name": "thighL",
+          "parent": "root"
+        },
+        {
+          "name": "thighR",
+          "parent": "root"
+        },
+        {
+          "name": "shinL",
+          "parent": "thighL"
+        },
+        {
+          "name": "shinR",
+          "parent": "thighR"
+        }
+      ],
+      "donorSlots": [
+        {
+          "name": "thighR",
+          "bone": "thighR"
+        },
+        {
+          "name": "shinR",
+          "bone": "shinR"
+        },
+        {
+          "name": "thighL",
+          "bone": "thighL"
+        },
+        {
+          "name": "shinL",
+          "bone": "shinL"
+        },
+        {
+          "name": "body",
+          "bone": "body"
+        },
+        {
+          "name": "head",
+          "bone": "head"
+        },
+        {
+          "name": "weapon_arm",
+          "bone": "weapon_arm"
+        }
+      ],
+      "animationSHA256": "4fed58b1d80d100ec45209ee08452c7b45be84f1ffd9dce1c7ed2add00ad3cad",
+      "expectedFrameCounts": {
+        "idle": 73,
+        "move": 25,
+        "attack": 16,
+        "attack_heavy": 21,
+        "cast": 16,
+        "hit": 11,
+        "hit_heavy": 15,
+        "displaced": 13,
+        "guard": 21,
+        "reaction": 21,
+        "heal": 30,
+        "status": 21,
+        "death": 34,
+        "spawn": 28,
+        "withdraw": 28,
+        "interact": 21
+      },
+      "expectedFrames": 394,
+      "expectedMotions": 16,
+      "candidate": null,
+      "productionStatus": "awaiting_independent_art",
+      "requirements": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceMode": "RGBA",
+        "facing": "right",
+        "avatarSize": [
+          512,
+          512
+        ],
+        "staticSize": [
+          256,
+          256
+        ],
+        "masterSize": [
+          1024,
+          1024
+        ],
+        "footAnchorStatic": [
+          128,
+          232
+        ],
+        "footAnchorMaster": [
+          512,
+          930
+        ],
+        "referenceHeight": 150,
+        "newTracks": 0,
+        "visualReview": "pending"
+      },
+      "limitations": "Donor preflight validates template availability and sampling only; no new skin or visual acceptance implied."
+    },
+    {
+      "stage": "DEV1198",
+      "actor": "ember_technician",
+      "number": 23,
+      "name": "烬誓烈焰技师",
+      "visualRole": "炉芯杖",
+      "conceptReview": "pending",
+      "runtime": "unregistered",
+      "templateId": null,
+      "brief": "熔铜防护工作服、焦黑皮革、炉芯杖、独立工具包；不把火焰特效烘焙进人物。",
+      "donor": "draft:hector",
+      "weaponBone": "staff",
+      "bones": [
+        {
+          "name": "root",
+          "parent": null
+        },
+        {
+          "name": "pelvis",
+          "parent": "root"
+        },
+        {
+          "name": "torso",
+          "parent": "pelvis"
+        },
+        {
+          "name": "head",
+          "parent": "torso"
+        },
+        {
+          "name": "pack",
+          "parent": "torso"
+        },
+        {
+          "name": "coat_l",
+          "parent": "pelvis"
+        },
+        {
+          "name": "coat_r",
+          "parent": "pelvis"
+        },
+        {
+          "name": "upper_l",
+          "parent": "torso"
+        },
+        {
+          "name": "forearm_l",
+          "parent": "upper_l"
+        },
+        {
+          "name": "hand_l",
+          "parent": "forearm_l"
+        },
+        {
+          "name": "upper_r",
+          "parent": "torso"
+        },
+        {
+          "name": "forearm_r",
+          "parent": "upper_r"
+        },
+        {
+          "name": "hand_r",
+          "parent": "forearm_r"
+        },
+        {
+          "name": "staff",
+          "parent": "hand_r"
+        },
+        {
+          "name": "thigh_l",
+          "parent": "pelvis"
+        },
+        {
+          "name": "shin_l",
+          "parent": "thigh_l"
+        },
+        {
+          "name": "boot_l",
+          "parent": "shin_l"
+        },
+        {
+          "name": "thigh_r",
+          "parent": "pelvis"
+        },
+        {
+          "name": "shin_r",
+          "parent": "thigh_r"
+        },
+        {
+          "name": "boot_r",
+          "parent": "shin_r"
+        }
+      ],
+      "donorSlots": [
+        {
+          "name": "pack",
+          "bone": "pack"
+        },
+        {
+          "name": "thigh_r",
+          "bone": "thigh_r"
+        },
+        {
+          "name": "shin_r",
+          "bone": "shin_r"
+        },
+        {
+          "name": "boot_r",
+          "bone": "boot_r"
+        },
+        {
+          "name": "thigh_l",
+          "bone": "thigh_l"
+        },
+        {
+          "name": "shin_l",
+          "bone": "shin_l"
+        },
+        {
+          "name": "boot_l",
+          "bone": "boot_l"
+        },
+        {
+          "name": "coat_r",
+          "bone": "coat_r"
+        },
+        {
+          "name": "coat_l",
+          "bone": "coat_l"
+        },
+        {
+          "name": "pelvis",
+          "bone": "pelvis"
+        },
+        {
+          "name": "torso",
+          "bone": "torso"
+        },
+        {
+          "name": "upper_l",
+          "bone": "upper_l"
+        },
+        {
+          "name": "forearm_l",
+          "bone": "forearm_l"
+        },
+        {
+          "name": "hand_l",
+          "bone": "hand_l"
+        },
+        {
+          "name": "upper_r",
+          "bone": "upper_r"
+        },
+        {
+          "name": "forearm_r",
+          "bone": "forearm_r"
+        },
+        {
+          "name": "head",
+          "bone": "head"
+        },
+        {
+          "name": "staff",
+          "bone": "staff"
+        },
+        {
+          "name": "hand_r",
+          "bone": "hand_r"
+        }
+      ],
+      "animationSHA256": "504bfda13a8074a0b98f4aef9652e05444b5826162d661556eb7df04c8425f56",
+      "expectedFrameCounts": {
+        "idle": 25,
+        "move": 25,
+        "attack": 17,
+        "attack_heavy": 17,
+        "cast": 17,
+        "hit": 17,
+        "hit_heavy": 17,
+        "displaced": 17,
+        "guard": 17,
+        "reaction": 17,
+        "heal": 17,
+        "status": 17,
+        "death": 25,
+        "spawn": 17,
+        "withdraw": 17,
+        "interact": 17
+      },
+      "expectedFrames": 296,
+      "expectedMotions": 16,
+      "candidate": null,
+      "productionStatus": "awaiting_independent_art",
+      "requirements": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceMode": "RGBA",
+        "facing": "right",
+        "avatarSize": [
+          512,
+          512
+        ],
+        "staticSize": [
+          256,
+          256
+        ],
+        "masterSize": [
+          1024,
+          1024
+        ],
+        "footAnchorStatic": [
+          128,
+          232
+        ],
+        "footAnchorMaster": [
+          512,
+          930
+        ],
+        "referenceHeight": 150,
+        "newTracks": 0,
+        "visualReview": "pending"
+      },
+      "limitations": "Donor preflight validates template availability and sampling only; no new skin or visual acceptance implied."
+    },
+    {
+      "stage": "DEV1198",
+      "actor": "ossuary_physician",
+      "number": 25,
+      "name": "亡骸生命研究医师",
+      "visualRole": "生命观察器",
+      "conceptReview": "pending",
+      "runtime": "unregistered",
+      "templateId": null,
+      "brief": "灰白骨色、灰绿内袍、便携生命观察器、医药箱；仪器与手部分件分离。",
+      "donor": "draft:hector",
+      "weaponBone": "staff",
+      "bones": [
+        {
+          "name": "root",
+          "parent": null
+        },
+        {
+          "name": "pelvis",
+          "parent": "root"
+        },
+        {
+          "name": "torso",
+          "parent": "pelvis"
+        },
+        {
+          "name": "head",
+          "parent": "torso"
+        },
+        {
+          "name": "pack",
+          "parent": "torso"
+        },
+        {
+          "name": "coat_l",
+          "parent": "pelvis"
+        },
+        {
+          "name": "coat_r",
+          "parent": "pelvis"
+        },
+        {
+          "name": "upper_l",
+          "parent": "torso"
+        },
+        {
+          "name": "forearm_l",
+          "parent": "upper_l"
+        },
+        {
+          "name": "hand_l",
+          "parent": "forearm_l"
+        },
+        {
+          "name": "upper_r",
+          "parent": "torso"
+        },
+        {
+          "name": "forearm_r",
+          "parent": "upper_r"
+        },
+        {
+          "name": "hand_r",
+          "parent": "forearm_r"
+        },
+        {
+          "name": "staff",
+          "parent": "hand_r"
+        },
+        {
+          "name": "thigh_l",
+          "parent": "pelvis"
+        },
+        {
+          "name": "shin_l",
+          "parent": "thigh_l"
+        },
+        {
+          "name": "boot_l",
+          "parent": "shin_l"
+        },
+        {
+          "name": "thigh_r",
+          "parent": "pelvis"
+        },
+        {
+          "name": "shin_r",
+          "parent": "thigh_r"
+        },
+        {
+          "name": "boot_r",
+          "parent": "shin_r"
+        }
+      ],
+      "donorSlots": [
+        {
+          "name": "pack",
+          "bone": "pack"
+        },
+        {
+          "name": "thigh_r",
+          "bone": "thigh_r"
+        },
+        {
+          "name": "shin_r",
+          "bone": "shin_r"
+        },
+        {
+          "name": "boot_r",
+          "bone": "boot_r"
+        },
+        {
+          "name": "thigh_l",
+          "bone": "thigh_l"
+        },
+        {
+          "name": "shin_l",
+          "bone": "shin_l"
+        },
+        {
+          "name": "boot_l",
+          "bone": "boot_l"
+        },
+        {
+          "name": "coat_r",
+          "bone": "coat_r"
+        },
+        {
+          "name": "coat_l",
+          "bone": "coat_l"
+        },
+        {
+          "name": "pelvis",
+          "bone": "pelvis"
+        },
+        {
+          "name": "torso",
+          "bone": "torso"
+        },
+        {
+          "name": "upper_l",
+          "bone": "upper_l"
+        },
+        {
+          "name": "forearm_l",
+          "bone": "forearm_l"
+        },
+        {
+          "name": "hand_l",
+          "bone": "hand_l"
+        },
+        {
+          "name": "upper_r",
+          "bone": "upper_r"
+        },
+        {
+          "name": "forearm_r",
+          "bone": "forearm_r"
+        },
+        {
+          "name": "head",
+          "bone": "head"
+        },
+        {
+          "name": "staff",
+          "bone": "staff"
+        },
+        {
+          "name": "hand_r",
+          "bone": "hand_r"
+        }
+      ],
+      "animationSHA256": "504bfda13a8074a0b98f4aef9652e05444b5826162d661556eb7df04c8425f56",
+      "expectedFrameCounts": {
+        "idle": 25,
+        "move": 25,
+        "attack": 17,
+        "attack_heavy": 17,
+        "cast": 17,
+        "hit": 17,
+        "hit_heavy": 17,
+        "displaced": 17,
+        "guard": 17,
+        "reaction": 17,
+        "heal": 17,
+        "status": 17,
+        "death": 25,
+        "spawn": 17,
+        "withdraw": 17,
+        "interact": 17
+      },
+      "expectedFrames": 296,
+      "expectedMotions": 16,
+      "candidate": null,
+      "productionStatus": "awaiting_independent_art",
+      "requirements": {
+        "sourceSize": [
+          1024,
+          1536
+        ],
+        "sourceMode": "RGBA",
+        "facing": "right",
+        "avatarSize": [
+          512,
+          512
+        ],
+        "staticSize": [
+          256,
+          256
+        ],
+        "masterSize": [
+          1024,
+          1024
+        ],
+        "footAnchorStatic": [
+          128,
+          232
+        ],
+        "footAnchorMaster": [
+          512,
+          930
+        ],
+        "referenceHeight": 150,
+        "newTracks": 0,
+        "visualReview": "pending"
+      },
+      "limitations": "Donor preflight validates template availability and sampling only; no new skin or visual acceptance implied."
+    }
+  ]
+}

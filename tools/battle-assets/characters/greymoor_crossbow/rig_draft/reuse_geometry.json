@@ -1,0 +1,157 @@
+{
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "body",
+      "parent": "root",
+      "x": -1.464844,
+      "y": 70.019531
+    },
+    {
+      "name": "head",
+      "parent": "body",
+      "x": -1.074219,
+      "y": 57.226562
+    },
+    {
+      "name": "weapon_arm",
+      "parent": "body",
+      "x": -15.625,
+      "y": 44.726562
+    },
+    {
+      "name": "thighL",
+      "parent": "root",
+      "x": -13.671875,
+      "y": 61.035156
+    },
+    {
+      "name": "thighR",
+      "parent": "root",
+      "x": 9.375,
+      "y": 61.035156
+    },
+    {
+      "name": "shinL",
+      "parent": "thighL",
+      "x": -1.171875,
+      "y": -21.386719
+    },
+    {
+      "name": "shinR",
+      "parent": "thighR",
+      "x": -0.488281,
+      "y": -21.386719
+    }
+  ],
+  "slots": [
+    {
+      "name": "thighR",
+      "bone": "thighR",
+      "x": 0.0,
+      "y": -10.253906,
+      "width": 15.234375,
+      "height": 33.203125
+    },
+    {
+      "name": "shinR",
+      "bone": "shinR",
+      "x": 4.589844,
+      "y": -16.308594,
+      "width": 27.148438,
+      "height": 43.359375
+    },
+    {
+      "name": "thighL",
+      "bone": "thighL",
+      "x": -0.78125,
+      "y": -10.253906,
+      "width": 17.578125,
+      "height": 33.203125
+    },
+    {
+      "name": "shinL",
+      "bone": "shinL",
+      "x": -1.904297,
+      "y": -17.578125,
+      "width": 14.746094,
+      "height": 45.898438
+    },
+    {
+      "name": "body",
+      "bone": "body",
+      "x": -4.638672,
+      "y": 10.9375,
+      "width": 56.933594,
+      "height": 102.734375
+    },
+    {
+      "name": "head",
+      "bone": "head",
+      "x": -1.025391,
+      "y": 8.056641,
+      "width": 22.167969,
+      "height": 26.464844
+    },
+    {
+      "name": "crossbow",
+      "bone": "weapon_arm",
+      "x": 34.960938,
+      "y": -24.853516,
+      "width": 59.765625,
+      "height": 23.339844
+    },
+    {
+      "name": "weapon_arm",
+      "bone": "weapon_arm",
+      "x": 5.615234,
+      "y": -10.009766,
+      "width": 37.011719,
+      "height": 38.574219
+    },
+    {
+      "name": "support_hand",
+      "bone": "weapon_arm",
+      "x": 36.328125,
+      "y": -28.515625,
+      "width": 11.71875,
+      "height": 9.765625
+    }
+  ],
+  "jointPairs": [
+    [
+      "body",
+      "head"
+    ],
+    [
+      "body",
+      "weapon_arm"
+    ],
+    [
+      "weapon_arm",
+      "crossbow"
+    ],
+    [
+      "crossbow",
+      "support_hand"
+    ],
+    [
+      "body",
+      "thighL"
+    ],
+    [
+      "body",
+      "thighR"
+    ],
+    [
+      "thighL",
+      "shinL"
+    ],
+    [
+      "thighR",
+      "shinR"
+    ]
+  ]
+}

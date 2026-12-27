@@ -1,0 +1,145 @@
+{
+  "id": "errors",
+  "$comment": "错误码覆盖：2001(RE02 无实例) → 2005(HL01 满级) → 2003(PR04 Lv2→3 缺 material) → ok(PR01 槽1) → 2007(PR01 status=0 重复) → ok(PR02 槽2) → 2004(PR03 队列满，须先于 2003) → advance(PR01 到 status=2) → 2007(PR01 status=2 待收取时再开单；此时队列仍满，证明 2007 先于 2004)。失败不中断、不污染状态（终态 version=2 即两次成功升级）。 生成规则（可复现）：起点 = server/src/fortress/default_snapshot.py 的 create_default_offline_snapshot(content, now_ms=T0)，T0=1762500000000 仅作 lastSettledAt/atMs 锚点（非业务数值）；R1 资源：stock[r] = min(storageCap[r], 2 × 脚本内「成功」升级步骤的目标等级 cost[r] 之和)，未出现在该 Σ 里的资源保持 0（errors 的 2003 探针正靠 material/soul/gold = 0）；R2 等级探针：errors 的 HL01 取 content 的 maxLevel（满级）、PR04 取 Lv2（Lv3 消耗探针），其余脚本不动建筑等级。所有数值均来自 fortress_content.json，无手搓魔法数。",
+  "snapshot": {
+    "fortress": {
+      "level": 9,
+      "version": 0,
+      "lastSettledAt": 1762500000000
+    },
+    "storageCap": {
+      "wood": 11400,
+      "stone": 7000,
+      "material": 4400,
+      "soul": 2200,
+      "gold": 18000
+    },
+    "capOfflineH": 6,
+    "queueSlots": {
+      "base": 2,
+      "paidExt": 0,
+      "monthlyCard": 0,
+      "total": 2
+    },
+    "resources": {
+      "wood": 800,
+      "stone": 400,
+      "material": 0,
+      "soul": 0,
+      "gold": 0
+    },
+    "buildings": [
+      {
+        "buildingId": "HL01",
+        "level": 3
+      },
+      {
+        "buildingId": "HL02",
+        "level": 1
+      },
+      {
+        "buildingId": "PR01",
+        "level": 1
+      },
+      {
+        "buildingId": "PR02",
+        "level": 1
+      },
+      {
+        "buildingId": "PR03",
+        "level": 1
+      },
+      {
+        "buildingId": "PR04",
+        "level": 2
+      },
+      {
+        "buildingId": "PR05",
+        "level": 1
+      },
+      {
+        "buildingId": "PR06",
+        "level": 1
+      },
+      {
+        "buildingId": "MI01",
+        "level": 1
+      },
+      {
+        "buildingId": "MI02",
+        "level": 1
+      },
+      {
+        "buildingId": "MI03",
+        "level": 1
+      },
+      {
+        "buildingId": "MI04",
+        "level": 1
+      },
+      {
+        "buildingId": "RE01",
+        "level": 1
+      },
+      {
+        "buildingId": "CM01",
+        "level": 1
+      },
+      {
+        "buildingId": "CM02",
+        "level": 1
+      }
+    ],
+    "buildQueue": [],
+    "tech": {
+      "done": [],
+      "researching": []
+    }
+  },
+  "script": [
+    {
+      "op": "upgrade",
+      "buildingId": "RE02",
+      "atMs": 1762500000000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "HL01",
+      "atMs": 1762500001000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "PR04",
+      "atMs": 1762500002000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "PR01",
+      "atMs": 1762500003000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "PR01",
+      "atMs": 1762500004000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "PR02",
+      "atMs": 1762500005000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "PR03",
+      "atMs": 1762500006000
+    },
+    {
+      "op": "advance",
+      "atMs": 1762500603000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "PR01",
+      "atMs": 1762500603001
+    }
+  ]
+}

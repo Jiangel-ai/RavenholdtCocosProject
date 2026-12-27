@@ -1,0 +1,107 @@
+{
+  "status": "offline_draft",
+  "donor": "draft:marena",
+  "donorAnimationSHA256": "cef57b4f1b25bf6bbb87f8ecb301121d26e37c755635093db7ca5e3e6a0af62a",
+  "animationReuse": "exact",
+  "jointPairs": [
+    [
+      "pelvis",
+      "torso"
+    ],
+    [
+      "pelvis",
+      "coat_back"
+    ],
+    [
+      "pelvis",
+      "coat_l"
+    ],
+    [
+      "pelvis",
+      "coat_r"
+    ],
+    [
+      "torso",
+      "head"
+    ],
+    [
+      "torso",
+      "upper_l"
+    ],
+    [
+      "upper_l",
+      "forearm_l"
+    ],
+    [
+      "forearm_l",
+      "hand_l"
+    ],
+    [
+      "torso",
+      "upper_r"
+    ],
+    [
+      "upper_r",
+      "forearm_r"
+    ],
+    [
+      "forearm_r",
+      "hand_r"
+    ],
+    [
+      "hand_l",
+      "sword"
+    ],
+    [
+      "pelvis",
+      "thigh_l"
+    ],
+    [
+      "pelvis",
+      "thigh_r"
+    ],
+    [
+      "thigh_l",
+      "shin_l"
+    ],
+    [
+      "thigh_r",
+      "shin_r"
+    ],
+    [
+      "shin_l",
+      "boot_l"
+    ],
+    [
+      "shin_r",
+      "boot_r"
+    ]
+  ],
+  "frames": 296,
+  "minimumJointOverlap": {
+    "pelvis+torso": 532,
+    "pelvis+coat_back": 1295,
+    "pelvis+coat_l": 327,
+    "pelvis+coat_r": 272,
+    "torso+head": 179,
+    "torso+upper_l": 356,
+    "upper_l+forearm_l": 156,
+    "forearm_l+hand_l": 94,
+    "torso+upper_r": 195,
+    "upper_r+forearm_r": 149,
+    "forearm_r+hand_r": 86,
+    "hand_l+sword": 104,
+    "pelvis+thigh_l": 279,
+    "pelvis+thigh_r": 306,
+    "thigh_l+shin_l": 320,
+    "thigh_r+shin_r": 286,
+    "shin_l+boot_l": 170,
+    "shin_r+boot_r": 182
+  },
+  "sourceCoverage": "not_measured_external_parts",
+  "notes": [
+    "No new tracks; geometry/parts only.",
+    "Source coverage and visual acceptance still require review.",
+    "No runtime binding."
+  ]
+}

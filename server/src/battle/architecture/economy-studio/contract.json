@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "taskId": "A05-02",
+  "status": "partial_candidate_local_test_only",
+  "productionEnabled": false,
+  "mutationEnabled": false,
+  "publicMutationEndpoints": [],
+  "dependencies": [
+    "A05-01",
+    "A08-01",
+    "A06-02",
+    "A06-03"
+  ],
+  "compiler": "server.src.battle.economy_studio",
+  "editor": "tools/story-studio/public/economy-studio.html",
+  "publication": "immutable separate JSON review file, SHA-256 filename, exact A02 or region-scoped A05 Store.load binding; never changes active pointer",
+  "rules": {
+    "supportedScenarios": "intersection of verified content and A08 configured story nodes",
+    "phases": [
+      "first",
+      "repeat"
+    ],
+    "first": "total, not additive",
+    "loss": "none",
+    "assetKinds": [
+      "registered item stack",
+      "implemented equipment grant"
+    ],
+    "heroXp": "per eligible participant; no client instance IDs",
+    "dropPools": "one weighted selection per pool, empty reward allowed; seeded preview only",
+    "costs": "positive registered items, implemented equipment/quality/level; absent costs disabled",
+    "maxAssetLines": 100,
+    "maxPoolsPerPhase": 20,
+    "maxWeightPerPool": 1000000
+  },
+  "accountXp": "A08 policy reference only; no new approved rules",
+  "unconfigured": [
+    "server runtime activation and trusted participant mapping",
+    "production RNG and persisted selection",
+    "new item and equipment definitions",
+    "task/expedition/activity rewards",
+    "production approval and UI acceptance"
+  ],
+  "frozenMechanisms": [
+    "formation",
+    "skillReplacement",
+    "formSwitch"
+  ],
+  "followupEnabled": false,
+  "pvp": "deferred"
+}

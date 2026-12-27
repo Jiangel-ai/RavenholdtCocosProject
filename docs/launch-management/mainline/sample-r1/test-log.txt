@@ -1,0 +1,133 @@
+=== http01 (exit 0) ===
+test_01_real_http_failure_retry (__main__.MainlineTest.test_01_real_http_failure_retry) ... HTTP 0-1-loss: 25 actions, defeat, revision=2
+HTTP 0-1-win: 5 actions, victory, revision=3
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 33.499s
+
+OK
+
+
+=== http02 (exit 0) ===
+test_02_real_http_failure_retry (__main__.MainlineTest.test_02_real_http_failure_retry) ... HTTP 0-1-win: 5 actions, victory, revision=2
+HTTP 0-2-loss: 11 actions, defeat, revision=3
+HTTP 0-2-win: 17 actions, victory, revision=4
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 24.169s
+
+OK
+
+
+=== branch (exit 0) ===
+test_defeat_draw_policy (server.src.battle.test_story_settlement_v1.StoryTests.test_defeat_draw_policy) ... ok
+test_unfinished_forgery_forfeit (server.src.battle.test_story_settlement_v1.StoryTests.test_unfinished_forgery_forfeit) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.997s
+
+OK
+
+
+=== replay (exit 0) ===
+{
+  "events": [
+    [
+      "round2",
+      "real"
+    ],
+    [
+      "s02-start",
+      "real"
+    ],
+    [
+      "s02-start-exit",
+      "real"
+    ],
+    [
+      "s02-pursuer-near",
+      "real"
+    ],
+    [
+      "s02-escape-guide",
+      "real"
+    ],
+    [
+      "s02-time-warning",
+      "synthetic_only"
+    ]
+  ],
+  "cases": {
+    "0-1-win": [
+      "victory",
+      2
+    ],
+    "0-1-loss": [
+      "defeat",
+      12
+    ],
+    "0-2-win": [
+      "victory",
+      4
+    ],
+    "0-2-loss": [
+      "defeat",
+      4
+    ],
+    "0-2-timeout-fixture": [
+      "defeat",
+      11
+    ]
+  },
+  "legacyBlockers": {
+    "test": "tests/run-story-s34-battle.js",
+    "expectedIds": [
+      "s02-pursuer-attack",
+      "s02-pursuer-near",
+      "s02-round2",
+      "s02-start"
+    ],
+    "missingCurrentIds": [
+      "s02-pursuer-attack",
+      "s02-round2"
+    ],
+    "decision": "await_producer",
+    "note": "Presence is not reachability. Do not change legacy test or event source without approved intent."
+  },
+  "productionApproved": false
+}
+
+
+=== legacy-audit (exit 1) ===
+{
+  "summary": {
+    "sections": 42,
+    "withText": 2,
+    "emptyScript": 1,
+    "unbound": 39,
+    "registeredOffline": 2,
+    "approvedForRelease": 0
+  },
+  "base03": {
+    "test": "tests/run-story-s34-battle.js",
+    "expectedIds": [
+      "s02-pursuer-attack",
+      "s02-pursuer-near",
+      "s02-round2",
+      "s02-start"
+    ],
+    "missingCurrentIds": [
+      "s02-pursuer-attack",
+      "s02-round2"
+    ],
+    "decision": "await_producer",
+    "note": "Presence is not reachability. Do not change legacy test or event source without approved intent."
+  },
+  "structuralErrors": []
+}
+
+=== earlier unmodified test attempt ===
+test_real_http_failure_retry_and_unlock (__main__.MainlineTest.test_real_http_failure_retry_and_unlock) ... 
+外层命令超时；替换为两项独立测试后均退出0。

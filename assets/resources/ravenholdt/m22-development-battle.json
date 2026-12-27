@@ -1,0 +1,3320 @@
+{
+  "schemaVersion": 11,
+  "ruleset": "unified-effects-v2",
+  "projectId": "ravenholdt",
+  "contentVersion": "rh-m22-sixteen-skill-dev-20261123",
+  "rules": {
+    "damage": {
+      "advantageBp": 13000,
+      "disadvantageBp": 8000,
+      "critMultiplierBp": 12500,
+      "resistanceMinBp": -10000,
+      "resistanceMaxBp": 9000,
+      "rounding": "floor_final",
+      "damageSequence": "ravenholdt_element_first",
+      "minDamage": 1
+    },
+    "control": {
+      "maxResistanceBp": 7500
+    },
+    "reaction": {
+      "maxEventDepth": 16,
+      "maxEventsPerRoot": 256,
+      "maxReactionsPerRoot": 64
+    }
+  },
+  "units": [
+    {
+      "id": "rh.lorn",
+      "name": "洛恩·荒原之盾",
+      "baseElement": "blood",
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "resources": {},
+      "skillIds": [
+        "rh.basic.lorn",
+        "rh.lorn.guard",
+        "rh.lorn.bash",
+        "rh.lorn.road_sunder",
+        "rh.lorn.guard_oath"
+      ],
+      "reactionIds": [
+        "rh.react.counter.lorn"
+      ],
+      "basicAttackSkillId": "rh.basic.lorn",
+      "professionId": "warrior",
+      "genderId": "male",
+      "terminalEffects": [],
+      "skillSlotCapacity": 2,
+      "equippedSkillIds": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "weaponAttackBonus": 0
+    },
+    {
+      "id": "rh.kai",
+      "name": "凯伊·暮鸦斥候",
+      "baseElement": "fire",
+      "stats": {
+        "maxHp": 17,
+        "atk": 11,
+        "matk": 11,
+        "mdef": 6,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 8
+      },
+      "resources": {},
+      "skillIds": [
+        "rh.basic.kai",
+        "rh.kai.shot",
+        "rh.kai.barrage",
+        "rh.kai.block_arrow",
+        "rh.kai.raven_pierce"
+      ],
+      "reactionIds": [
+        "rh.react.counter.kai"
+      ],
+      "basicAttackSkillId": "rh.basic.kai",
+      "professionId": "ranger",
+      "genderId": "male",
+      "terminalEffects": [],
+      "strength": {
+        "resourceId": "strength",
+        "capacity": 3,
+        "enabledBySkillId": "rh.kai.raven_pierce"
+      },
+      "skillSlotCapacity": 2,
+      "equippedSkillIds": [
+        "rh.kai.barrage",
+        "rh.kai.raven_pierce"
+      ],
+      "weaponAttackBonus": 0
+    },
+    {
+      "id": "rh.veil",
+      "name": "薇尔·灰烬学者",
+      "baseElement": "fire",
+      "stats": {
+        "maxHp": 16,
+        "atk": 11,
+        "matk": 11,
+        "mdef": 8,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 7
+      },
+      "resources": {},
+      "skillIds": [
+        "rh.basic.veil",
+        "rh.veil.energy_blast",
+        "rh.veil.rust_weapon",
+        "rh.veil.ember_fan",
+        "rh.veil.ash_melt"
+      ],
+      "reactionIds": [
+        "rh.react.counter.veil"
+      ],
+      "basicAttackSkillId": "rh.basic.veil",
+      "professionId": "mage",
+      "genderId": "male",
+      "terminalEffects": [],
+      "skillSlotCapacity": 2,
+      "equippedSkillIds": [
+        "rh.veil.energy_blast",
+        "rh.veil.ember_fan"
+      ],
+      "weaponAttackBonus": 0
+    },
+    {
+      "id": "rh.elia",
+      "name": "艾莉亚·行旅圣烛",
+      "baseElement": "holy",
+      "stats": {
+        "maxHp": 17,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 7,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "resources": {},
+      "skillIds": [
+        "rh.basic.elia",
+        "rh.elia.heal",
+        "rh.elia.dispel",
+        "rh.elia.travel_prayer",
+        "rh.elia.candle_reflection"
+      ],
+      "reactionIds": [
+        "rh.react.counter.elia"
+      ],
+      "basicAttackSkillId": "rh.basic.elia",
+      "professionId": "priest",
+      "genderId": "male",
+      "terminalEffects": [],
+      "skillSlotCapacity": 2,
+      "equippedSkillIds": [
+        "rh.elia.heal",
+        "rh.elia.travel_prayer"
+      ],
+      "weaponAttackBonus": 0
+    },
+    {
+      "id": "marauder",
+      "name": "鲜血掠夺者",
+      "baseElement": "blood",
+      "stats": {
+        "maxHp": 120,
+        "atk": 19,
+        "matk": 19,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 2,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 6
+      },
+      "resources": {},
+      "skillIds": [
+        "poison_strike",
+        "slash"
+      ],
+      "reactionIds": [
+        "retaliate"
+      ],
+      "basicAttackSkillId": "slash",
+      "professionId": "warrior",
+      "genderId": "male"
+    },
+    {
+      "id": "occultist",
+      "name": "深渊祭司",
+      "baseElement": "abyss",
+      "stats": {
+        "maxHp": 104,
+        "atk": 7,
+        "matk": 7,
+        "mdef": 7,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 2,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 4
+      },
+      "resources": {},
+      "skillIds": [
+        "staff_strike",
+        "bone_blast",
+        "firebolt"
+      ],
+      "reactionIds": [
+        "intercept",
+        "counterspell",
+        "thorn_reflect",
+        "assist_counter"
+      ],
+      "basicAttackSkillId": "staff_strike",
+      "professionId": "priest",
+      "genderId": "female"
+    }
+  ],
+  "skills": [
+    {
+      "kind": "skill",
+      "id": "slash",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "hit",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 9,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "triple",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 1,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "cut1",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 5,
+              "stat": "atk",
+              "coefficientBp": 5000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        },
+        {
+          "id": "cut2",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 5,
+              "stat": "atk",
+              "coefficientBp": 5000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        },
+        {
+          "id": "cut3",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 5,
+              "stat": "atk",
+              "coefficientBp": 5000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "holy_charge",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "skill.martial"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "charge",
+        "chargeOpportunities": 2
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "holy_strike",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "holy",
+            "scaling": {
+              "flat": 14,
+              "stat": "atk",
+              "coefficientBp": 15000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "magic",
+            "attackElement": "holy"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "ward",
+      "tags": [
+        "spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "ward",
+          "timing": "on_release",
+          "target": "self",
+          "kind": "shield.add",
+          "amount": 25,
+          "lifetime": "effect_duration",
+          "duration": {
+            "clock": "round_end",
+            "value": 2
+          }
+        }
+      ],
+      "maxUsesPerBattle": 3
+    },
+    {
+      "kind": "skill",
+      "id": "firebolt",
+      "tags": [
+        "spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 4,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "fire",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "fire",
+            "scaling": {
+              "flat": 7,
+              "stat": "matk",
+              "coefficientBp": 11000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "magic",
+            "attackElement": "fire"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "channel_fire",
+      "tags": [
+        "spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 4,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "channel",
+        "pulses": 2,
+        "firstPulseOnStart": true
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "pulse",
+          "timing": "on_channel_pulse",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "fire",
+            "scaling": {
+              "flat": 3,
+              "stat": "matk",
+              "coefficientBp": 8000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "magic",
+            "attackElement": "fire"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "heal",
+      "tags": [
+        "spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "ally",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "heal",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "heal",
+          "flat": 22,
+          "stat": "matk",
+          "coefficientBp": 4000
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "cleanse",
+      "tags": [
+        "spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "ally",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "cleanse",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "effect.cleanse",
+          "tagsAny": [
+            "debuff"
+          ],
+          "maxCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "fire_form",
+      "tags": [
+        "spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "form",
+          "timing": "on_release",
+          "target": "self",
+          "kind": "effect.apply",
+          "effectId": "fire_form_effect"
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "poison_strike",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "stab",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "blood",
+            "scaling": {
+              "flat": 5,
+              "stat": "atk",
+              "coefficientBp": 7500
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "magic",
+            "attackElement": "blood"
+          }
+        },
+        {
+          "id": "poison",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "effect.apply",
+          "effectId": "poison_effect"
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "bone_blast",
+      "tags": [
+        "spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 4,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "bone",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "bone",
+            "scaling": {
+              "flat": 8,
+              "stat": "matk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "magic",
+            "attackElement": "bone"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "staff_strike",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "hit",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 3,
+              "stat": "atk",
+              "coefficientBp": 7000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rally",
+      "tags": [
+        "spell",
+        "support"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "ally",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 1,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "wake",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "action.reactivate",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "frost_field",
+      "tags": [
+        "spell",
+        "ice",
+        "area",
+        "terrain"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "tile",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 4,
+        "lock": "resolve_area"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 2,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "frost_damage",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "area",
+          "damage": {
+            "channel": "holy",
+            "scaling": {
+              "flat": 18,
+              "stat": "matk",
+              "coefficientBp": 4500
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "magic",
+            "attackElement": "holy"
+          }
+        },
+        {
+          "id": "frost_terrain",
+          "kind": "terrain.apply",
+          "timing": "on_release",
+          "target": "area",
+          "terrainId": "terrain.frost"
+        }
+      ],
+      "area": {
+        "shape": "diamond",
+        "radius": 1
+      },
+      "charges": {
+        "capacity": 2,
+        "rechargeRounds": 2
+      },
+      "maxUsesPerBattle": 5
+    },
+    {
+      "kind": "skill",
+      "id": "rh.basic.lorn",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "hit",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": "blood"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.basic.kai",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 2,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "hit",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": "fire"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.basic.veil",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "hit",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            },
+            "attackKind": "magic",
+            "attackElement": "fire"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.basic.elia",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "hit",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "holy",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            },
+            "attackKind": "magic",
+            "attackElement": "holy"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.lorn.guard",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 2,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "guard.effect",
+          "kind": "effect.apply",
+          "timing": "on_release",
+          "target": "self",
+          "effectId": "rh.effect.lorn.guard"
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.lorn.bash",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 1,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "rh.lorn.bash.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "physical",
+            "attackKind": "physical",
+            "attackElement": "blood",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 13000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.lorn.road_sunder",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 1,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "sunder.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "physical",
+            "attackKind": "physical",
+            "attackElement": "blood",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 15000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        },
+        {
+          "id": "sunder.slow",
+          "kind": "effect.apply",
+          "timing": "on_release",
+          "target": "selected",
+          "effectId": "rh.effect.move_reduced"
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.lorn.guard_oath",
+      "tags": [
+        "passive"
+      ],
+      "requiredCapabilities": [],
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [],
+      "passive": {
+        "upgradeReaction": {
+          "fromReactionId": "rh.react.lorn.guard2",
+          "toReactionId": "rh.react.lorn.guard3"
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "rh.kai.shot",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 1,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "rh.kai.shot.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "physical",
+            "attackKind": "physical",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 13000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.kai.barrage",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 3,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "barrage.hit.1",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "physical",
+            "attackKind": "physical",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 6000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        },
+        {
+          "id": "barrage.hit.2",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "physical",
+            "attackKind": "physical",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 6000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        },
+        {
+          "id": "barrage.hit.3",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "physical",
+            "attackKind": "physical",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 6000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.kai.block_arrow",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 1,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "arrow.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "physical",
+            "attackKind": "physical",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 15000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        },
+        {
+          "id": "arrow.slow",
+          "kind": "effect.apply",
+          "timing": "on_release",
+          "target": "selected",
+          "effectId": "rh.effect.move_reduced"
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.kai.raven_pierce",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [
+        {
+          "resourceId": "strength",
+          "amount": 3
+        }
+      ],
+      "upkeepCosts": [],
+      "cooldownRounds": 3,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "rh.kai.raven_pierce.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "physical",
+            "attackKind": "physical",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 18000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.veil.energy_blast",
+      "tags": [
+        "skill.spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 1,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "rh.veil.energy_blast.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "fire",
+            "attackKind": "magic",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 13000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.veil.rust_weapon",
+      "tags": [
+        "passive"
+      ],
+      "requiredCapabilities": [],
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [],
+      "passive": {
+        "onHitApplyEffectId": "rh.effect.veil.rusted"
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "rh.veil.ember_fan",
+      "tags": [
+        "skill.spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "tile",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "resolve_area"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 2,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "ember.aoe",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "area",
+          "damage": {
+            "channel": "fire",
+            "attackKind": "magic",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 7000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ],
+      "area": {
+        "shape": "diamond",
+        "radius": 1
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "rh.veil.ash_melt",
+      "tags": [
+        "skill.spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 3,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "rh.veil.ash_melt.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "fire",
+            "attackKind": "magic",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 17000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.elia.heal",
+      "tags": [
+        "skill.spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "friendly",
+        "minRange": 0,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "heal.single",
+          "kind": "heal",
+          "timing": "on_release",
+          "target": "selected",
+          "flat": 0,
+          "stat": "atk",
+          "coefficientBp": 10000
+        }
+      ]
+    },
+    {
+      "kind": "skill",
+      "id": "rh.elia.dispel",
+      "tags": [
+        "passive"
+      ],
+      "requiredCapabilities": [],
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [],
+      "passive": {
+        "onHealCleanse": {
+          "maxCount": 2,
+          "tagsAny": []
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "rh.elia.travel_prayer",
+      "tags": [
+        "skill.spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "tile",
+        "team": "friendly",
+        "minRange": 0,
+        "maxRange": 3,
+        "lock": "resolve_area"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 2,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "prayer.heal",
+          "kind": "heal",
+          "timing": "on_release",
+          "target": "area",
+          "flat": 0,
+          "stat": "atk",
+          "coefficientBp": 4000
+        },
+        {
+          "id": "prayer.buff",
+          "kind": "effect.apply",
+          "timing": "on_release",
+          "target": "area",
+          "effectId": "rh.effect.elia.prayer_atk"
+        }
+      ],
+      "area": {
+        "shape": "diamond",
+        "radius": 1
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "rh.elia.candle_reflection",
+      "tags": [
+        "skill.spell"
+      ],
+      "requiredCapabilities": [
+        "skill.spell"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 1,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "rh.elia.candle_reflection.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "holy",
+            "attackKind": "magic",
+            "attackElement": "holy",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 13000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "kind": "unit_effect",
+      "id": "poison_effect",
+      "category": "debuff",
+      "tags": [
+        "debuff",
+        "dot"
+      ],
+      "dispel": {
+        "dispellable": true,
+        "tags": [
+          "debuff"
+        ]
+      },
+      "cleansePriority": 10,
+      "stacking": {
+        "mode": "add_stacks",
+        "scope": "global",
+        "maxStacks": 3,
+        "refresh": "reset"
+      },
+      "duration": {
+        "clock": "holder_action_end",
+        "value": 2,
+        "startPolicy": "next_eligible"
+      },
+      "modifiers": [],
+      "triggers": [
+        {
+          "eventType": "holder.action_end",
+          "conditions": [],
+          "stackScaling": "linear",
+          "steps": [
+            {
+              "id": "poison_tick",
+              "timing": "on_release",
+              "target": "self",
+              "kind": "damage",
+              "damage": {
+                "channel": "blood",
+                "scaling": {
+                  "flat": 5,
+                  "stat": null,
+                  "coefficientBp": 0
+                },
+                "defense": {
+                  "stat": null,
+                  "coefficientBp": 0
+                },
+                "flags": {
+                  "canCrit": false,
+                  "applyElementRelation": false,
+                  "ignoreDefense": false,
+                  "ignoreResistance": false,
+                  "ignoreShield": false
+                },
+                "attackKind": "magic",
+                "attackElement": "blood"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "unit_effect",
+      "id": "fire_form_effect",
+      "category": "buff",
+      "tags": [
+        "buff",
+        "transform"
+      ],
+      "dispel": {
+        "dispellable": true,
+        "tags": [
+          "buff"
+        ]
+      },
+      "cleansePriority": 1,
+      "stacking": {
+        "mode": "unique_refresh",
+        "scope": "global",
+        "maxStacks": 1,
+        "refresh": "reset"
+      },
+      "duration": {
+        "clock": "holder_action_end",
+        "value": 2,
+        "startPolicy": "next_eligible"
+      },
+      "modifiers": [],
+      "triggers": [],
+      "elementOverride": {
+        "element": "fire",
+        "priority": 100
+      }
+    },
+    {
+      "kind": "unit_effect",
+      "id": "rh.effect.lorn.guard",
+      "category": "buff",
+      "tags": [
+        "guard",
+        "undispellable"
+      ],
+      "dispel": {
+        "dispellable": false,
+        "tags": []
+      },
+      "cleansePriority": 10,
+      "stacking": {
+        "mode": "unique_refresh",
+        "scope": "global",
+        "maxStacks": 1,
+        "refresh": "reset"
+      },
+      "duration": {
+        "clock": "round_end",
+        "value": 2,
+        "startPolicy": "next_eligible"
+      },
+      "modifiers": [],
+      "triggers": [],
+      "grantReactionIds": [
+        "rh.react.lorn.guard2"
+      ]
+    },
+    {
+      "kind": "unit_effect",
+      "id": "rh.effect.move_reduced",
+      "category": "debuff",
+      "tags": [
+        "debuff"
+      ],
+      "dispel": {
+        "dispellable": true,
+        "tags": [
+          "debuff"
+        ]
+      },
+      "cleansePriority": 10,
+      "stacking": {
+        "mode": "unique_refresh",
+        "scope": "global",
+        "maxStacks": 1,
+        "refresh": "reset"
+      },
+      "duration": {
+        "clock": "round_end",
+        "value": 1,
+        "startPolicy": "next_eligible"
+      },
+      "modifiers": [
+        {
+          "propertyId": "stat.moveRange",
+          "operation": "add_flat",
+          "value": -1
+        }
+      ],
+      "triggers": [],
+      "grantReactionIds": []
+    },
+    {
+      "kind": "unit_effect",
+      "id": "rh.effect.veil.rusted",
+      "category": "debuff",
+      "tags": [
+        "debuff"
+      ],
+      "dispel": {
+        "dispellable": true,
+        "tags": [
+          "debuff"
+        ]
+      },
+      "cleansePriority": 10,
+      "stacking": {
+        "mode": "unique_refresh",
+        "scope": "global",
+        "maxStacks": 1,
+        "refresh": "reset"
+      },
+      "duration": {
+        "clock": "round_end",
+        "value": 2,
+        "startPolicy": "next_eligible"
+      },
+      "modifiers": [],
+      "triggers": [],
+      "grantReactionIds": [],
+      "weaponAttackPenalty": 5
+    },
+    {
+      "kind": "unit_effect",
+      "id": "rh.effect.elia.prayer_atk",
+      "category": "buff",
+      "tags": [
+        "buff"
+      ],
+      "dispel": {
+        "dispellable": true,
+        "tags": [
+          "buff"
+        ]
+      },
+      "cleansePriority": 10,
+      "stacking": {
+        "mode": "unique_refresh",
+        "scope": "global",
+        "maxStacks": 1,
+        "refresh": "reset"
+      },
+      "duration": {
+        "clock": "round_end",
+        "value": 2,
+        "startPolicy": "next_eligible"
+      },
+      "modifiers": [
+        {
+          "propertyId": "stat.atk",
+          "operation": "add_flat",
+          "value": 5
+        }
+      ],
+      "triggers": [],
+      "grantReactionIds": []
+    }
+  ],
+  "reactions": [
+    {
+      "kind": "reaction",
+      "id": "guard",
+      "tags": [],
+      "trigger": {
+        "window": "before_step",
+        "eventType": "skill.step.targeted",
+        "ownerRelation": "self",
+        "conditions": []
+      },
+      "priority": 200,
+      "requiredCapabilities": [
+        "reaction.guard"
+      ],
+      "usage": {
+        "maxPerRound": 1,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "guard_shield",
+          "timing": "on_release",
+          "target": "self",
+          "kind": "shield.add",
+          "amount": 12,
+          "lifetime": "current_step"
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "retaliate",
+      "tags": [],
+      "trigger": {
+        "window": "after_step",
+        "eventType": "hp.lost",
+        "ownerRelation": "self",
+        "conditions": []
+      },
+      "priority": 100,
+      "requiredCapabilities": [
+        "reaction.counterattack"
+      ],
+      "usage": {
+        "maxPerRound": 1,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "counter",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 6,
+              "stat": "atk",
+              "coefficientBp": 6000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "intercept",
+      "tags": [],
+      "trigger": {
+        "window": "before_step",
+        "eventType": "skill.step.targeted",
+        "ownerRelation": "ally",
+        "conditions": [],
+        "range": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "priority": 300,
+      "requiredCapabilities": [
+        "reaction.intercept"
+      ],
+      "usage": {
+        "maxPerRound": 1,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "intercept",
+          "timing": "on_release",
+          "target": "self",
+          "kind": "attack.redirect"
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "counterspell",
+      "tags": [],
+      "trigger": {
+        "window": "before_step",
+        "eventType": "skill.cast.started",
+        "ownerRelation": "enemy",
+        "conditions": [],
+        "range": {
+          "min": 0,
+          "max": 2
+        }
+      },
+      "priority": 400,
+      "requiredCapabilities": [
+        "reaction.counterspell"
+      ],
+      "usage": {
+        "maxPerRound": 1,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "interrupt",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "action.interrupt",
+          "interruptTags": [
+            "spell"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "overwatch",
+      "tags": [
+        "overwatch"
+      ],
+      "trigger": {
+        "window": "after_step",
+        "eventType": "unit.enter.tile",
+        "ownerRelation": "enemy",
+        "conditions": [],
+        "range": {
+          "min": 1,
+          "max": 3
+        }
+      },
+      "priority": 180,
+      "requiredCapabilities": [
+        "reaction.overwatch"
+      ],
+      "usage": {
+        "maxPerRound": 1,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "overwatch_shot",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 10,
+              "stat": "atk",
+              "coefficientBp": 4000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": false,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "thorn_reflect",
+      "tags": [
+        "reaction",
+        "reflect"
+      ],
+      "trigger": {
+        "window": "after_step",
+        "eventType": "attack.hit",
+        "ownerRelation": "self",
+        "conditions": []
+      },
+      "priority": 65,
+      "requiredCapabilities": [
+        "reaction.reflect"
+      ],
+      "usage": {
+        "maxPerRound": 1,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "reflect_fixed",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 8,
+              "stat": null,
+              "coefficientBp": 0
+            },
+            "defense": {
+              "stat": null,
+              "coefficientBp": 0
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": false,
+              "ignoreDefense": true,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "assist_counter",
+      "tags": [
+        "reaction",
+        "assist"
+      ],
+      "trigger": {
+        "window": "after_step",
+        "eventType": "hp.lost",
+        "ownerRelation": "ally",
+        "conditions": [],
+        "reference": "source",
+        "sourceReactionIds": [
+          "retaliate"
+        ],
+        "range": {
+          "min": 1,
+          "max": 3
+        }
+      },
+      "priority": 50,
+      "requiredCapabilities": [
+        "reaction.assist"
+      ],
+      "usage": {
+        "maxPerRound": 2,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": true
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "assist_hit",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 3,
+              "stat": "atk",
+              "coefficientBp": 2500
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "rh.react.lorn.guard2",
+      "tags": [
+        "guard"
+      ],
+      "trigger": {
+        "window": "before_step",
+        "eventType": "skill.step.targeted",
+        "ownerRelation": "ally",
+        "conditions": [],
+        "range": {
+          "min": 1,
+          "max": 2
+        }
+      },
+      "priority": 100,
+      "requiredCapabilities": [
+        "reaction.guard"
+      ],
+      "usage": {
+        "maxPerRound": 2,
+        "maxPerRootAction": 2,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "rh.react.lorn.guard2.redirect",
+          "timing": "on_release",
+          "target": "self",
+          "kind": "attack.redirect"
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "rh.react.lorn.guard3",
+      "tags": [
+        "guard"
+      ],
+      "trigger": {
+        "window": "before_step",
+        "eventType": "skill.step.targeted",
+        "ownerRelation": "ally",
+        "conditions": [],
+        "range": {
+          "min": 1,
+          "max": 2
+        }
+      },
+      "priority": 100,
+      "requiredCapabilities": [
+        "reaction.guard"
+      ],
+      "usage": {
+        "maxPerRound": 3,
+        "maxPerRootAction": 3,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "rh.react.lorn.guard3.redirect",
+          "timing": "on_release",
+          "target": "self",
+          "kind": "attack.redirect"
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "rh.react.counter.lorn",
+      "tags": [
+        "counterattack"
+      ],
+      "trigger": {
+        "window": "after_step",
+        "eventType": "hp.lost",
+        "ownerRelation": "self",
+        "conditions": [],
+        "range": {
+          "min": 1,
+          "max": 1,
+          "reference": "source"
+        }
+      },
+      "priority": 10,
+      "requiredCapabilities": [
+        "reaction.counterattack"
+      ],
+      "usage": {
+        "maxPerRound": 1,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "rh.react.counter.lorn.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "physical",
+            "attackKind": "physical",
+            "attackElement": "blood",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "rh.react.counter.kai",
+      "tags": [
+        "counterattack"
+      ],
+      "trigger": {
+        "window": "after_step",
+        "eventType": "hp.lost",
+        "ownerRelation": "self",
+        "conditions": [],
+        "range": {
+          "min": 2,
+          "max": 3,
+          "reference": "source"
+        }
+      },
+      "priority": 10,
+      "requiredCapabilities": [
+        "reaction.counterattack"
+      ],
+      "usage": {
+        "maxPerRound": 1,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "rh.react.counter.kai.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "physical",
+            "attackKind": "physical",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "rh.react.counter.veil",
+      "tags": [
+        "counterattack"
+      ],
+      "trigger": {
+        "window": "after_step",
+        "eventType": "hp.lost",
+        "ownerRelation": "self",
+        "conditions": [],
+        "range": {
+          "min": 1,
+          "max": 2,
+          "reference": "source"
+        }
+      },
+      "priority": 10,
+      "requiredCapabilities": [
+        "reaction.counterattack"
+      ],
+      "usage": {
+        "maxPerRound": 1,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "rh.react.counter.veil.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "fire",
+            "attackKind": "magic",
+            "attackElement": "fire",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "reaction",
+      "id": "rh.react.counter.elia",
+      "tags": [
+        "counterattack"
+      ],
+      "trigger": {
+        "window": "after_step",
+        "eventType": "hp.lost",
+        "ownerRelation": "self",
+        "conditions": [],
+        "range": {
+          "min": 1,
+          "max": 2,
+          "reference": "source"
+        }
+      },
+      "priority": 10,
+      "requiredCapabilities": [
+        "reaction.counterattack"
+      ],
+      "usage": {
+        "maxPerRound": 1,
+        "maxPerRootAction": 1,
+        "maxPerTriggerEvent": 1,
+        "cooldownRounds": 0,
+        "allowReactionChain": false
+      },
+      "costs": [],
+      "steps": [
+        {
+          "id": "rh.react.counter.elia.hit",
+          "kind": "damage",
+          "timing": "on_release",
+          "target": "selected",
+          "damage": {
+            "channel": "holy",
+            "attackKind": "magic",
+            "attackElement": "holy",
+            "scaling": {
+              "flat": 0,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "mdef",
+              "coefficientBp": 10000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": true,
+              "ignoreShield": false
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "sourceEffects": [],
+  "equipment": [],
+  "scenarios": [
+    {
+      "id": "scenario.v11-lab",
+      "seed": 42,
+      "width": 6,
+      "height": 4,
+      "blocked": [
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 1
+        }
+      ],
+      "units": [
+        {
+          "instanceId": "rh.lorn.1",
+          "templateId": "rh.lorn",
+          "teamId": "blue",
+          "position": {
+            "x": 0,
+            "y": 2
+          }
+        },
+        {
+          "instanceId": "rh.veil.1",
+          "templateId": "rh.veil",
+          "teamId": "blue",
+          "position": {
+            "x": 0,
+            "y": 3
+          }
+        },
+        {
+          "instanceId": "rh.marauder.1",
+          "templateId": "marauder",
+          "teamId": "red",
+          "position": {
+            "x": 3,
+            "y": 2
+          }
+        },
+        {
+          "instanceId": "rh.occultist.1",
+          "templateId": "occultist",
+          "teamId": "red",
+          "position": {
+            "x": 5,
+            "y": 3
+          }
+        }
+      ],
+      "equipment": [],
+      "deployment": {
+        "teamId": "blue",
+        "allowedTiles": [
+          {
+            "x": 0,
+            "y": 2
+          },
+          {
+            "x": 0,
+            "y": 3
+          },
+          {
+            "x": 1,
+            "y": 2
+          },
+          {
+            "x": 1,
+            "y": 3
+          }
+        ],
+        "maxUnits": 2,
+        "skillSlots": 2,
+        "reserve": [
+          {
+            "instanceId": "rh.kai.reserve",
+            "templateId": "rh.kai"
+          },
+          {
+            "instanceId": "rh.elia.reserve",
+            "templateId": "rh.elia"
+          }
+        ]
+      },
+      "interactables": [
+        {
+          "id": "watchtower.1",
+          "name": "前线哨塔",
+          "position": {
+            "x": 2,
+            "y": 3
+          },
+          "actions": [
+            {
+              "id": "inspect",
+              "name": "调查哨塔",
+              "range": 1,
+              "description": "记录前线哨塔情报（仅战斗实验场状态，不发放库存或任务奖励）",
+              "once": true
+            }
+          ]
+        },
+        {
+          "id": "marauder.parley",
+          "name": "鲜血掠夺者·交涉",
+          "attachedUnitId": "rh.marauder.1",
+          "position": {
+            "x": 3,
+            "y": 2
+          },
+          "actions": [
+            {
+              "id": "parley",
+              "name": "交涉",
+              "range": 1,
+              "description": "记录交涉结果；不改变敌方阵营，不触发任务奖励",
+              "once": true
+            }
+          ]
+        }
+      ],
+      "firstPicker": {
+        "defaultTeamId": "blue",
+        "alternateByRound": false
+      }
+    }
+  ],
+  "terrains": [
+    {
+      "id": "terrain.frost",
+      "name": "霜冻",
+      "description": "区域内敌方单位移动力 -1。进入时施加减速。",
+      "durationRounds": 1,
+      "reapply": "refresh",
+      "affects": "enemy",
+      "moveRangePenalty": 1
+    },
+    {
+      "id": "terrain.fire",
+      "name": "灼热地面",
+      "description": "进入时立即受到火焰伤害。",
+      "durationRounds": 2,
+      "reapply": "refresh",
+      "affects": "all",
+      "moveRangePenalty": 0,
+      "onEnterDamage": {
+        "channel": "fire",
+        "flat": 8
+      }
+    }
+  ],
+  "ravenholdtProfile": {
+    "id": "ravenholdt-m1-provisional",
+    "approval": "development_only",
+    "turnMode": "alternating",
+    "firstPickerPolicy": "scenario_config",
+    "strengthEffectiveDamage": "hp_loss_only"
+  }
+}

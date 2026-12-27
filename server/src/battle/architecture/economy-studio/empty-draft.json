@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "purpose": "RH_ECONOMY_DRAFT",
+  "productionEnabled": false,
+  "binding": {
+    "kind": "authority-default",
+    "runtimeProfile": "RH-A02-AUTHORITY-V1-CANDIDATE",
+    "engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6",
+    "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3"
+  },
+  "auditId": "a08-audit-b6ed270b3a67b9da19486c82",
+  "rules": {
+    "story.0-1": {
+      "first": {
+        "fixed": [],
+        "pools": [],
+        "heroXpPerParticipant": 0
+      },
+      "repeat": {
+        "fixed": [],
+        "pools": [],
+        "heroXpPerParticipant": 0
+      }
+    },
+    "story.0-2": {
+      "first": {
+        "fixed": [],
+        "pools": [],
+        "heroXpPerParticipant": 0
+      },
+      "repeat": {
+        "fixed": [],
+        "pools": [],
+        "heroXpPerParticipant": 0
+      }
+    }
+  },
+  "enhancementCosts": []
+}

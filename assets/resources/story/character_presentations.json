@@ -1,0 +1,1805 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "lorn",
+      "legacyPortraits": [
+        "ravenholdt/portraits/lorn"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "spine",
+          "model": "ravenholdt/battle-spine-dev1163/lorn/lorn.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact"
+          }
+        }
+      }
+    },
+    {
+      "id": "kai",
+      "legacyPortraits": [
+        "ravenholdt/portraits/kai"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "spine",
+          "model": "ravenholdt/battle-spine-dev1164/kai/kai.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact"
+          }
+        }
+      }
+    },
+    {
+      "id": "veil",
+      "legacyPortraits": [
+        "ravenholdt/portraits/veil"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "spine",
+          "model": "ravenholdt/battle-spine-dev1164/veil/veil.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact"
+          }
+        }
+      }
+    },
+    {
+      "id": "elia",
+      "legacyPortraits": [
+        "ravenholdt/portraits/elia"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "spine",
+          "model": "ravenholdt/battle-spine-dev1164/elia/elia.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact"
+          }
+        }
+      }
+    },
+    {
+      "id": "eli",
+      "legacyPortraits": [
+        "ravenholdt/portraits/eli"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/eli/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/eli/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "hector",
+      "legacyPortraits": [
+        "ravenholdt/portraits/hector"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/hector/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/hector/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "marena",
+      "legacyPortraits": [
+        "ravenholdt/portraits/marena"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/marena/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/marena/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "marlow",
+      "legacyPortraits": [
+        "ravenholdt/portraits/marlow"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/marlow/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/marlow/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "serin",
+      "legacyPortraits": [
+        "ravenholdt/portraits/serin"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/serin/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/serin/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "severin",
+      "legacyPortraits": [
+        "ravenholdt/portraits/severin"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/severin/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/severin/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "greymoor",
+      "legacyPortraits": [
+        "ravenholdt/portraits/greymoor"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/greymoor/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/greymoor/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "morn",
+      "legacyPortraits": [
+        "ravenholdt/portraits/morn"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/morn/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/morn/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "salvager_wanderer",
+      "legacyPortraits": [
+        "ravenholdt/portraits/salvager_wanderer"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/salvager_wanderer/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/salvager_wanderer/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "greycrest_guard",
+      "legacyPortraits": [
+        "ravenholdt/portraits/greycrest_guard"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/greycrest_guard/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/greycrest_guard/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "greycrest_surveyor",
+      "legacyPortraits": [
+        "ravenholdt/portraits/greycrest_surveyor"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/greycrest_surveyor/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/greycrest_surveyor/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "ravenholdt_guard",
+      "legacyPortraits": [
+        "ravenholdt/portraits/ravenholdt_guard"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ravenholdt_guard/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ravenholdt_guard/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "greymoor_infantry",
+      "legacyPortraits": [
+        "ravenholdt/portraits/greymoor_infantry"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/greymoor_infantry/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/greymoor_infantry/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "greymoor_crossbow",
+      "legacyPortraits": [
+        "ravenholdt/portraits/greymoor_crossbow"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/greymoor_crossbow/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/greymoor_crossbow/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "sanctum_knight",
+      "legacyPortraits": [
+        "ravenholdt/portraits/sanctum_knight"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/sanctum_knight/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/sanctum_knight/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "sanctum_healer",
+      "legacyPortraits": [
+        "ravenholdt/portraits/sanctum_healer"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/sanctum_healer/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/sanctum_healer/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "sanctum_examiner",
+      "legacyPortraits": [
+        "ravenholdt/portraits/sanctum_examiner"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/sanctum_examiner/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/sanctum_examiner/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "crimson_duelist",
+      "legacyPortraits": [
+        "ravenholdt/portraits/crimson_duelist"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/crimson_duelist/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/crimson_duelist/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "crimson_sealer",
+      "legacyPortraits": [
+        "ravenholdt/portraits/crimson_sealer"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/crimson_sealer/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/crimson_sealer/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "crimson_executor",
+      "legacyPortraits": [
+        "ravenholdt/portraits/crimson_executor"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/crimson_executor/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/crimson_executor/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "ember_axe_hunter",
+      "legacyPortraits": [
+        "ravenholdt/portraits/ember_axe_hunter"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ember_axe_hunter/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ember_axe_hunter/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "ember_marksman",
+      "legacyPortraits": [
+        "ravenholdt/portraits/ember_marksman"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ember_marksman/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ember_marksman/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "ember_technician",
+      "legacyPortraits": [
+        "ravenholdt/portraits/ember_technician"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ember_technician/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ember_technician/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "ossuary_scholar",
+      "legacyPortraits": [
+        "ravenholdt/portraits/ossuary_scholar"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ossuary_scholar/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ossuary_scholar/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "ossuary_physician",
+      "legacyPortraits": [
+        "ravenholdt/portraits/ossuary_physician"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ossuary_physician/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ossuary_physician/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "ossuary_sentinel",
+      "legacyPortraits": [
+        "ravenholdt/portraits/ossuary_sentinel"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ossuary_sentinel/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/ossuary_sentinel/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "abyss_researcher",
+      "legacyPortraits": [
+        "ravenholdt/portraits/abyss_researcher"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/abyss_researcher/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/abyss_researcher/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    },
+    {
+      "id": "abyss_altered",
+      "legacyPortraits": [
+        "ravenholdt/portraits/abyss_altered"
+      ],
+      "slots": {
+        "story": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/abyss_altered/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "cutout",
+          "model": "ravenholdt/battle-cutout-characters/abyss_altered/rig.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact",
+            "talk": "idle"
+          }
+        }
+      }
+    }
+  ]
+}

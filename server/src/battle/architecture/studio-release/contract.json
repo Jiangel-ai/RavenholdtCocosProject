@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "taskId": "A05-01",
+  "status": "candidate_local_test_only",
+  "productionEnabled": false,
+  "region": ["cn", "global"],
+  "command": "python -B -m server.src.battle.studio_release --store <private-dir> --region <region>",
+  "operations": {
+    "stage": {"required": ["--source"], "mutatesActive": false},
+    "status": {"required": []},
+    "activate": {"required": ["--id", "--expected", "--confirm"], "initialExpected": "none", "rollback": "activate a historical ID"},
+    "export": {"required": ["--id", "--out"], "visualAssetsIncluded": false},
+    "serve": {"required": ["--port", "--test-auth"], "optional": ["--id"], "bind": "127.0.0.1", "defaultVersion": "active", "oldVersion": "existing sessions and cached receipts only"}
+  },
+  "source": ".story-studio/joint-releases/versions/<sha256>",
+  "studioRuntimeFiles": 35,
+  "versionBinding": ["region", "studioReleaseId", "contentSha256", "engineSha256", "runtimeArchiveSha256", "runtimeManifestSha256"],
+  "history": "immutable region-specific release directories; database per release",
+  "databaseBindingTable": "rh_a05_preview_binding",
+  "battlePrefix": "/v1/preview/authority-v1/battle",
+  "battleResponseExtension": "studioTestReleaseId",
+  "rewardPolicy": "none",
+  "frozenMechanisms": ["formation", "skillReplacement", "formSwitch"],
+  "followupEnabled": false,
+  "approvedResourcesModified": false,
+  "requiresReview": ["A00", "A02", "A14", "A08 for candidate balance differences"],
+  "deferred": ["production publisher identity/signing/permissions", "remote test deployment", "real asset verification and distribution", "client version routing", "account roster deployment", "real rewards and story progression", "more mainline scenarios", "production migration/rollback"]
+}

@@ -1,0 +1,44 @@
+R8 client exit:
+0
+PASS: entry/action response loss, durable retry, account isolation, resume, forfeit
+PVE exit:
+0
+PASS: actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+PASS: local activation, event journal, command isolation, server replay parity
+.PASS: 3 casts, 77 events, 4 commands
+PASS: 4 casts, 87 events, 5 commands
+.PASS: local activation, event journal, command isolation, server replay parity
+PASS: PVE transport, mode guard, durable audit retry and receipt
+.PASS: 4 casts, 80 events, 8 commands
+PASS: 5 casts, 136 events, 12 commands
+PASS: 4 casts, 80 events, 8 commands
+.PASS: local activation, event journal, command isolation, server replay parity
+....
+----------------------------------------------------------------------
+Ran 8 tests in 33.502s
+
+OK
+Initial growth run (failed):
+..........E..........................
+======================================================================
+ERROR: test_real_terminal_atomic_retry (server.src.battle.test_hero_settlement_v1.SettlementTests.test_real_terminal_atomic_retry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/rh/RavenholdtCocosProject/server/src/battle/test_hero_settlement_v1.py", line 31, in test_real_terminal_atomic_retry
+    before=self.g.snap();cmd={'type':'endHero','unitId':e['battle']['controllable'][0]}
+                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+----------------------------------------------------------------------
+Ran 37 tests in 17.608s
+
+FAILED (errors=1)
+Corrected growth run exit:
+0
+.....................................
+----------------------------------------------------------------------
+Ran 37 tests in 21.411s
+
+OK
+Story authority full run: timeout, incomplete
+........

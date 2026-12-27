@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "task": "A08-02-R2",
+  "productionEnabled": false,
+  "explicitOptIn": true,
+  "triggers": [
+    "firstClear",
+    "hallAtLeast"
+  ],
+  "reserveTargets": {
+    "material": 2,
+    "soul": 3,
+    "gold": 5
+  },
+  "reserveRule": "reject increase of max(0, unpaid hall reserve - balance)",
+  "claimUnique": [
+    "player_id,task_id",
+    "player_id,request_id"
+  ],
+  "tables": [
+    "rh_starter_task_binding",
+    "rh_starter_task_claim"
+  ],
+  "routes": [
+    "GET /v1/preview/starter-tasks-v1/snapshot",
+    "POST /v1/preview/starter-tasks-v1/claim"
+  ],
+  "exampleAdditionalTaskRewards": false,
+  "productionTimingChanged": false
+}

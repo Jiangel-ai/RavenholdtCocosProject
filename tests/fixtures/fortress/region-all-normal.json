@@ -1,0 +1,75 @@
+{
+  "$comment": "S1 建档 · S3 agent-qa 补记 · 列表页 fixture ③：全区 NORMAL（主城不亮角标、列表页隐藏底栏主按钮、无手动排序入口）。纯数据，不是断言。S3 补记：S1/S2 时 NORMAL 是『不可达死枚举』（upgradable 缺省按 level<maxLevel 兜底 → 未满级一律 UPGRADABLE），本 fixture 的期望值当时无法由真投影产生；S3 派工 §2.2.5 起 upgradable 改为按 cost/前置现算，默认快照 resources 全 0 → 全区 L1 NORMAL，本 fixture 的期望值成为真实可达，故数值不变、仅补记这一口径转折。",
+  "id": "region-all-normal",
+  "label": "全区 NORMAL · 主城 L1 无角标 / 列表页底栏留白",
+  "regionId": "R02",
+  "regionName": "生产区",
+  "returnTo": "fortress",
+  "regionL1": "NORMAL",
+  "footerButton": "hidden",
+  "autoScrollTo": "top",
+  "sortOrder": [
+    "CLAIMABLE",
+    "UPGRADABLE",
+    "BUILDING",
+    "NORMAL",
+    "MAXED",
+    "LOCKED"
+  ],
+  "rows": [
+    {
+      "buildingId": "PR01",
+      "key": "lumberyard",
+      "name": "伐木场",
+      "iconIndex": 2,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL"
+    },
+    {
+      "buildingId": "PR02",
+      "key": "quarry",
+      "name": "石料场",
+      "iconIndex": 3,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL"
+    },
+    {
+      "buildingId": "PR03",
+      "key": "forge",
+      "name": "锻铁炉",
+      "iconIndex": 4,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL"
+    },
+    {
+      "buildingId": "PR04",
+      "key": "soulwell",
+      "name": "灵魂井",
+      "iconIndex": 5,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL"
+    },
+    {
+      "buildingId": "PR05",
+      "key": "alchgarden",
+      "name": "炼金花园",
+      "iconIndex": 6,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL"
+    },
+    {
+      "buildingId": "PR06",
+      "key": "granary",
+      "name": "鸦巢粮仓",
+      "iconIndex": 7,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL"
+    }
+  ]
+}

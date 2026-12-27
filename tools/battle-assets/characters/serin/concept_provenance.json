@@ -1,0 +1,22 @@
+{
+  "kind": "isolated_generated_board_figure_provisional",
+  "originalCrop": [
+    1190,
+    61,
+    1364,
+    429
+  ],
+  "nativeSize": [
+    174,
+    368
+  ],
+  "workingSize": [
+    522,
+    1104
+  ],
+  "artReview": "pending_low_resolution",
+  "description": "Purple-gray archive coat, cream robe, satchel and open book. Interpolated canvas; not an independent high-resolution illustration. Report panels and example sprites excluded.",
+  "inputCropSHA256": "893b57505b8f66955af55b62f023cf21f83994dfd2ad79710090d7f2ea700ccc",
+  "sourceSHA256": "0feaad6b02e11d40825b4188098cc3cab77931a4757cb9a3e0774903c07421da",
+  "roleApproval": "catalog role approved; new visual design not user-reviewed"
+}

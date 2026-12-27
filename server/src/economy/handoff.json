@@ -1,0 +1,185 @@
+{
+  "taskId": "A08-01",
+  "owner": "A08",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "statusProposal": "review",
+  "mergeAuthorization": "pending_A00_A08_producer",
+  "dependencyStatus": {
+    "A00-01": "review"
+  },
+  "writeFiles": [
+    "old/server/src/economy/README.md",
+    "server/src/economy/audit.py",
+    "server/src/economy/contract.json",
+    "server/src/economy/data/flows.csv",
+    "server/src/economy/data/inventory.json",
+    "server/src/economy/data/preview-policy.json",
+    "server/src/economy/data/resources.csv",
+    "server/src/economy/data/simulation.json",
+    "server/src/economy/handoff.json",
+    "server/src/economy/policy.py",
+    "server/src/economy/simulate.py",
+    "server/src/economy/test_economy.py"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "requestedCrossOwnerFiles": [
+    "old/server/src/economy/README.md",
+    "server/src/economy/audit.py",
+    "server/src/economy/contract.json",
+    "server/src/economy/data/flows.csv",
+    "server/src/economy/data/inventory.json",
+    "server/src/economy/data/preview-policy.json",
+    "server/src/economy/data/resources.csv",
+    "server/src/economy/data/simulation.json",
+    "server/src/economy/handoff.json",
+    "server/src/economy/policy.py",
+    "server/src/economy/simulate.py",
+    "server/src/economy/test_economy.py"
+  ],
+  "approvedProtectedFiles": [],
+  "requestedProtectedFiles": [
+    "old/server/src/economy/README.md",
+    "server/src/economy/audit.py",
+    "server/src/economy/contract.json",
+    "server/src/economy/data/flows.csv",
+    "server/src/economy/data/inventory.json",
+    "server/src/economy/data/preview-policy.json",
+    "server/src/economy/data/resources.csv",
+    "server/src/economy/data/simulation.json",
+    "server/src/economy/handoff.json",
+    "server/src/economy/policy.py",
+    "server/src/economy/simulate.py",
+    "server/src/economy/test_economy.py"
+  ],
+  "ownershipProposal": {
+    "owner": "A08",
+    "domain": "经济审计、候选数值合同与模拟",
+    "patterns": [
+      "server/src/economy",
+      "server/src/economy/*"
+    ],
+    "consult": [
+      "A00",
+      "A01",
+      "A02",
+      "A05",
+      "A06",
+      "A07",
+      "A14"
+    ],
+    "protected": false,
+    "mergeInstruction": "A00 explicitly register before general fallback; production parameters separately approved"
+  },
+  "preconditions": [
+    {
+      "path": "old/server/src/economy/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/audit.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/contract.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/data/flows.csv",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/data/inventory.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/data/preview-policy.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/data/resources.csv",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/data/simulation.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/policy.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/simulate.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/economy/test_economy.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputSha256": {
+    "old/server/src/economy/README.md": "1c222e26d1bd71bc6f2b1a3846a17bc907586f65bca8f0666c70e34b45e0df24",
+    "server/src/economy/audit.py": "6ca26fdba200ba3a0b400fe0015c8417a2126dd41781b7a122463d1b4bcf2373",
+    "server/src/economy/contract.json": "09ef63c49e324acdabde474478fcc64dc2ae69d64c50ac13dbb49ceff060f462",
+    "server/src/economy/data/flows.csv": "5f1f82bb15e3d7bcdd9ef565fbb11f34382a2b1f20e6eeabc5d796236e052ee1",
+    "server/src/economy/data/inventory.json": "a4fa2a0deecab070e51ba7d761db5ca1bfc60800767a4b3a87af9ae400be7574",
+    "server/src/economy/data/preview-policy.json": "74af01f3a3bd967d194cbb93bac30cc95830ad0f8d556ed178f6cc1b6864f1cd",
+    "server/src/economy/data/resources.csv": "0e78ca0c4bc2ce41620b24687c361e806c7f36c0e04a88b6d046fe98450b125a",
+    "server/src/economy/data/simulation.json": "df1ef053236e89f4bbaa5bad1b02f9e53a19b99183a9bef8635e9806827c63cf",
+    "server/src/economy/policy.py": "149ebd6964f729326ba7a2826af6ab6e3ff8ab04ddd4f5edaca48855a05218f6",
+    "server/src/economy/simulate.py": "430b8c065931721bb09e45ea4de0899e5850219b2ec330769e330e41ce16880d",
+    "server/src/economy/test_economy.py": "5110baa1b6b2afd7d729953b882f51eac43f86dd9fb274d06eaf2c16180509d0"
+  },
+  "auditId": "a08-audit-b6ed270b3a67b9da19486c82",
+  "previewPolicyId": "a08-preview-d615eb43bcb56f8a7cb49894",
+  "evidence": [
+    {
+      "command": "python -B -m unittest server.src.economy.test_economy server.src.assets.test_ledger server.src.online.test_account_service server.src.online.test_realm_boundary server.src.db.test_recovery -v",
+      "passed": 77,
+      "economy": 13,
+      "asset": 16,
+      "account": 22,
+      "realm": 9,
+      "db": 17
+    },
+    {
+      "command": "python -B -m server.src.economy.audit --verify server/src/economy/data/inventory.json",
+      "result": "pass"
+    },
+    {
+      "command": "python -B -m server.src.battle.runtime_v1 verify",
+      "files": 62,
+      "result": "pass"
+    },
+    {
+      "command": "python -B tools/launch-management/manage.py ledger",
+      "tasks": 58,
+      "errors": []
+    }
+  ],
+  "blockers": [
+    "A00 formal merge and ownership registration",
+    "A08/producer approval for actual economy, including repeat/failure account XP policy and equipment costs",
+    "A06-02 real XP/loadout writer and equipment migration",
+    "A02-02 settlement authorization and progress atomicity",
+    "A07-01 real fortress resource migration and capacity/initial grant feasibility",
+    "A08-02/03 full economic simulation and anti-arbitrage proof",
+    "Inherited QA gates, missing media, production DB/deployment; no live rewards or production activation"
+  ],
+  "rollback": "Remove only the newly added server/src/economy directory after backing up any local audit edits. No existing files, databases, runtime or story content modified. No schema installed by this module."
+}

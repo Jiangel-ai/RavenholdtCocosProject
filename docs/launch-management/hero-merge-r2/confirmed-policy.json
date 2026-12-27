@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "productionApproved": false,
+  "rosterApproved": false,
+  "launch": {
+    "R": 5,
+    "S": 10,
+    "SR": 12,
+    "SR_story_gift_excluded_from_all_pools": 4,
+    "max_drawable": 23,
+    "R_S_frozen_after_launch": true,
+    "futureSR": true,
+    "futureSSR": "requires new probability contract"
+  },
+  "ratesBasisPoints": {
+    "R": 7900,
+    "S": 1900,
+    "SR": 200
+  },
+  "softPity": {
+    "increaseFromPull": 41,
+    "increaseBasisPoints": 50,
+    "deduct": [
+      "R",
+      "S"
+    ],
+    "additionalHardPity": null,
+    "formulaCapPull": 236,
+    "resetOnAnySR": true,
+    "scope": "account + immutable pool period"
+  },
+  "ten": {
+    "guarantee": "at least one S, upgrade last R only if no S",
+    "singleDrawStreakDoesNotCount": true,
+    "allSRException": "preserve all ten SR; no extra draw or charge"
+  },
+  "duplicateFragments": {
+    "R": 5,
+    "S": 10,
+    "SR": 60
+  },
+  "manualUnlockCost": {
+    "R": 5,
+    "S": 10,
+    "SR": 60
+  },
+  "universalOnlyForOwnedStarUp": true,
+  "maxStarSurplus": "exchange into fragment shop currency, rates pending",
+  "pools": {
+    "standard": "SR uniform",
+    "up": "50% target, next SR guaranteed after off-banner; no period carryover",
+    "newbie": "exactly one SR, at least one S, free reroll, one confirmation per account, story eligibility pending",
+    "wish": "one target as UP; two targets equal 50/50; choice locked after first successful draw"
+  },
+  "sharedTicket": true,
+  "extraFragmentPity": false,
+  "starPolicy": "inherit existing project, not accessible",
+  "ownedHeroExpeditionFragments": true,
+  "pending": [
+    "actual 27 hero IDs, names, pool memberships and gift chapters",
+    "newbie unlock chapter",
+    "actual star costs and stat formulas",
+    "free ticket/fragment incomes",
+    "premium currency exchange, full-star surplus exchange rates",
+    "future SSR probabilities",
+    "all-SR ten exception approval"
+  ]
+}

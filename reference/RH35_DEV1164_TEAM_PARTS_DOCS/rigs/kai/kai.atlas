@@ -1,0 +1,124 @@
+kai.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cape
+  rotate: false
+  xy: 2, 2
+  size: 245, 359
+  orig: 245, 359
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 328, 2
+  size: 112, 100
+  orig: 112, 100
+  offset: 0, 0
+  index: -1
+skirt
+  rotate: false
+  xy: 444, 2
+  size: 112, 94
+  orig: 112, 94
+  offset: 0, 0
+  index: -1
+thigh_r
+  rotate: false
+  xy: 560, 2
+  size: 57, 89
+  orig: 57, 89
+  offset: 0, 0
+  index: -1
+shin_r
+  rotate: false
+  xy: 928, 2
+  size: 42, 58
+  orig: 42, 58
+  offset: 0, 0
+  index: -1
+boot_r
+  rotate: false
+  xy: 80, 365
+  size: 66, 33
+  orig: 66, 33
+  offset: 0, 0
+  index: -1
+thigh_l
+  rotate: false
+  xy: 621, 2
+  size: 57, 88
+  orig: 57, 88
+  offset: 0, 0
+  index: -1
+shin_l
+  rotate: false
+  xy: 810, 2
+  size: 38, 62
+  orig: 38, 62
+  offset: 0, 0
+  index: -1
+boot_l
+  rotate: false
+  xy: 2, 365
+  size: 39, 40
+  orig: 39, 40
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 682, 2
+  size: 64, 70
+  orig: 64, 70
+  offset: 0, 0
+  index: -1
+upper_r
+  rotate: false
+  xy: 891, 2
+  size: 33, 58
+  orig: 33, 58
+  offset: 0, 0
+  index: -1
+forearm_r
+  rotate: false
+  xy: 974, 2
+  size: 40, 45
+  orig: 40, 45
+  offset: 0, 0
+  index: -1
+upper_l
+  rotate: false
+  xy: 750, 2
+  size: 56, 67
+  orig: 56, 67
+  offset: 0, 0
+  index: -1
+forearm_l
+  rotate: false
+  xy: 852, 2
+  size: 35, 60
+  orig: 35, 60
+  offset: 0, 0
+  index: -1
+hand_l
+  rotate: false
+  xy: 45, 365
+  size: 31, 33
+  orig: 31, 33
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 251, 2
+  size: 73, 162
+  orig: 73, 162
+  offset: 0, 0
+  index: -1
+hand_r
+  rotate: false
+  xy: 150, 365
+  size: 22, 23
+  orig: 22, 23
+  offset: 0, 0
+  index: -1

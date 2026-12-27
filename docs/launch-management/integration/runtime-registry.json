@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "baselineId": "RH-A00-G1-INTEGRATED-005-CANDIDATE",
+  "productionProfile": null,
+  "testProfile": "RH-A02-AUTHORITY-V1-CANDIDATE",
+  "profiles": [
+    {
+      "id": "DEV131",
+      "manifest": "server/runtime-archives/dev131-v11.json",
+      "manifestSha256": "c0c21a32d4827dfda1b6948deb5e112b6d93af6848ebfbc9dfa2ce7e82895c9b",
+      "state": "historical_replay_only",
+      "productionApproved": false,
+      "archive": "server/runtime-archives/dev131-v11.zip",
+      "archiveSha256": "b249617a2ac7e1b54f4372f7c7b7d94263653c8d469876bc05b8a66432adc3e2",
+      "entries": 59
+    },
+    {
+      "id": "DEV1143",
+      "manifest": "tools/engineering/runtime-current-dev1143.json",
+      "manifestSha256": "b05686ac0cc57153ddb1233ff5863e11f1178ad35773eb6bc17ac7eb480babe8",
+      "state": "legacy_current_gate_failed_keep",
+      "productionApproved": false
+    },
+    {
+      "id": "RH-A02-AUTHORITY-V1-CANDIDATE",
+      "manifest": "server/runtime-archives/a02-authority-v1.json",
+      "manifestSha256": "c831002b9618cda3de3a5ac49bfeefd970f4e1b75a8e017de6e3b8cf55105317",
+      "state": "local_test_candidate_only",
+      "productionApproved": false,
+      "archive": "server/runtime-archives/a02-authority-v1.zip",
+      "archiveSha256": "651b22bcf0164f7cb626325d1cb4796f7dd4db54b4a95c8d4497f6fd21aae2cb",
+      "entries": 62,
+      "engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6",
+      "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3"
+    }
+  ],
+  "policy": "仅治理登记；不改变旧运行时选择、生产开关或加载逻辑。生产 profile 须另行审批及门禁。"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "marlow",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 490,
+  "files": [
+    {
+      "file": "marlow/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        12,
+        512,
+        512
+      ],
+      "transparent_pixels": 99775,
+      "sha256": "6cf06c58afd9399de8572aa90ebccce2ac46eff07a94b2c77dda2c3acf2c8421"
+    },
+    {
+      "file": "marlow/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        301,
+        31,
+        720,
+        931
+      ],
+      "transparent_pixels": 840152,
+      "sha256": "4f9ca6fc23a10096467c1b7ce1b3db9f24d97070a4838548237ce938ab7d5846"
+    },
+    {
+      "file": "marlow/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        79,
+        25,
+        176,
+        233
+      ],
+      "transparent_pixels": 53414,
+      "sha256": "5eb0d13c4451e509a30a077927e4eb8af3bd7332b8291c7e68f6e778c972d2fe"
+    },
+    {
+      "file": "marlow/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        137,
+        10,
+        838,
+        1514
+      ],
+      "transparent_pixels": 1000779,
+      "sha256": "40838c0caa9bdb366a7478173d27155e02383a01ed0b85072b6302b99015369f"
+    },
+    {
+      "file": "marlow/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        23,
+        1,
+        1004,
+        1518
+      ],
+      "transparent_pixels": 979809,
+      "sha256": "c63067c008561c22f6c30406e747d27a64ecd2a82160a3f66f41e5cf70ae51b9"
+    }
+  ]
+}

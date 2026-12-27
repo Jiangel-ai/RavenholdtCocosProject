@@ -1,0 +1,261 @@
+{
+  "version": "story-characters-s2",
+  "characters": [
+    {
+      "id": "lorn",
+      "name": "洛恩",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/lorn"
+      }
+    },
+    {
+      "id": "kai",
+      "name": "凯伊",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/kai"
+      }
+    },
+    {
+      "id": "veil",
+      "name": "薇尔",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/veil"
+      }
+    },
+    {
+      "id": "elia",
+      "name": "艾莉亚",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/elia"
+      }
+    },
+    {
+      "id": "eli",
+      "name": "伊莱·索恩",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/eli"
+      }
+    },
+    {
+      "id": "hector",
+      "name": "赫克托·索恩",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/hector"
+      }
+    },
+    {
+      "id": "marena",
+      "name": "玛蕾娜·沃德",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/marena"
+      }
+    },
+    {
+      "id": "marlow",
+      "name": "马洛",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/marlow"
+      }
+    },
+    {
+      "id": "serin",
+      "name": "瑟琳",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/serin"
+      }
+    },
+    {
+      "id": "severin",
+      "name": "塞弗林·维斯",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/severin"
+      }
+    },
+    {
+      "id": "greymoor",
+      "name": "埃德蒙·格雷穆尔",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/greymoor"
+      }
+    },
+    {
+      "id": "morn",
+      "name": "阿德里克·莫恩",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/morn"
+      }
+    },
+    {
+      "id": "salvager_wanderer",
+      "name": "流浪灰烬拾荒者",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/salvager_wanderer"
+      }
+    },
+    {
+      "id": "greycrest_guard",
+      "name": "灰脊联盟重装护卫",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/greycrest_guard"
+      }
+    },
+    {
+      "id": "greycrest_surveyor",
+      "name": "灰脊联盟裂隙勘探员",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/greycrest_surveyor"
+      }
+    },
+    {
+      "id": "ravenholdt_guard",
+      "name": "鸦巢堡普通守卫",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/ravenholdt_guard"
+      }
+    },
+    {
+      "id": "greymoor_infantry",
+      "name": "格雷穆尔重装步兵",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/greymoor_infantry"
+      }
+    },
+    {
+      "id": "greymoor_crossbow",
+      "name": "格雷穆尔军用弩手",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/greymoor_crossbow"
+      }
+    },
+    {
+      "id": "sanctum_knight",
+      "name": "圣庭庇护骑士",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/sanctum_knight"
+      }
+    },
+    {
+      "id": "sanctum_healer",
+      "name": "圣庭巡行医师",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/sanctum_healer"
+      }
+    },
+    {
+      "id": "sanctum_examiner",
+      "name": "圣庭巡察审查官",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/sanctum_examiner"
+      }
+    },
+    {
+      "id": "crimson_duelist",
+      "name": "绯血贵族剑士",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/crimson_duelist"
+      }
+    },
+    {
+      "id": "crimson_sealer",
+      "name": "绯血封印术士",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/crimson_sealer"
+      }
+    },
+    {
+      "id": "crimson_executor",
+      "name": "绯血契约执行者",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/crimson_executor"
+      }
+    },
+    {
+      "id": "ember_axe_hunter",
+      "name": "烬誓重斧猎人",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/ember_axe_hunter"
+      }
+    },
+    {
+      "id": "ember_marksman",
+      "name": "烬誓荒野猎手",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/ember_marksman"
+      }
+    },
+    {
+      "id": "ember_technician",
+      "name": "烬誓烈焰技师",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/ember_technician"
+      }
+    },
+    {
+      "id": "ossuary_scholar",
+      "name": "亡骸记忆学者",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/ossuary_scholar"
+      }
+    },
+    {
+      "id": "ossuary_physician",
+      "name": "亡骸生命研究医师",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/ossuary_physician"
+      }
+    },
+    {
+      "id": "ossuary_sentinel",
+      "name": "骸生者守卫",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/ossuary_sentinel"
+      }
+    },
+    {
+      "id": "abyss_researcher",
+      "name": "独立深渊研究者",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/abyss_researcher"
+      }
+    },
+    {
+      "id": "abyss_altered",
+      "name": "深渊异化者",
+      "defaultExpression": "normal",
+      "expressions": {
+        "normal": "ravenholdt/portraits/abyss_altered"
+      }
+    }
+  ]
+}

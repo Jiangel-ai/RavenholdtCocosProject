@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "task": "A07-01",
+  "status": "local_test_candidate",
+  "productionEnabled": false,
+  "release": "a07-fortress-economy-v1-local-test",
+  "regions": [
+    "cn",
+    "global"
+  ],
+  "resourceIds": [
+    "wood",
+    "stone",
+    "material",
+    "soul",
+    "gold"
+  ],
+  "resourceStorage": "fortress_resource",
+  "inventoryStorage": "player_item",
+  "resourceLineKind": "fortressResource",
+  "sourceAuthorization": "trusted server caller only",
+  "publicGrantRoute": false,
+  "databaseMode": "isolated; no existing accounts at first attach; no battle mode",
+  "tablesAdded": [
+    "rh_fortress_economy_binding",
+    "rh_fortress_asset_link"
+  ],
+  "stateRevisionPerAssetBatch": 1,
+  "fortressRevisionPerResourceBatch": 1,
+  "capacitySemantics": "per production delta (existing frozen rule)",
+  "fixture": "explicit operator only; optional existing HL01 Lv2 cost",
+  "sourceHashes": {
+    "assets/resources/fortress/fortress_content.json": "b8e1b8c9bae559ad35574549dccd2260689e1dd7471a293d48db0abf232378d2",
+    "assets/resources/fortress/hotspots.json": "6d331566ec4dedddc8724af696406ad960a69d51ae31f933570ede928a19efb0",
+    "server/src/fortress/authority.py": "cb039229055724be416e98329e795dd21ea094f147e5cb0c064c3378e6f120d4",
+    "server/src/economy/data/inventory.json": "a4fa2a0deecab070e51ba7d761db5ca1bfc60800767a4b3a87af9ae400be7574"
+  },
+  "limitations": [
+    "no joint battle+fortress DB",
+    "no approved initial stock or production grant",
+    "no Cocos/mobile/production validation",
+    "no changes to existing battle mechanics"
+  ]
+}

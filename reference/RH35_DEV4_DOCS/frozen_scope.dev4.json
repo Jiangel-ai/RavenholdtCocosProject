@@ -1,0 +1,92 @@
+{
+  "frozen_mechanisms": [
+    "FORMATION",
+    "SKILL_REPLACE",
+    "FORM_CHANGE"
+  ],
+  "policy": "retain historical drafts; no new runtime implementation or compiler output; legacy unchanged",
+  "frozen_candidate_skills": [
+    {
+      "skill_id": "LM-0052",
+      "name": "铸型",
+      "reason": "形态切换",
+      "rule_ids": [
+        "LM-0052-V32-01",
+        "LM-0052-V32-02",
+        "LM-0052-V32-03"
+      ]
+    },
+    {
+      "skill_id": "LM-0053",
+      "name": "凝辉烨刃",
+      "reason": "形态及技能替换",
+      "rule_ids": [
+        "LM-0053-V32-01",
+        "LM-0053-V32-02",
+        "LM-0053-V32-03"
+      ]
+    },
+    {
+      "skill_id": "LM-0076",
+      "name": "双刃挫击",
+      "reason": "强袭姿态依赖",
+      "rule_ids": [
+        "LM-0076-V32-01",
+        "LM-0076-V32-02",
+        "LM-0076-V32-03"
+      ]
+    },
+    {
+      "skill_id": "TDJ-0018",
+      "name": "一剑封念·横",
+      "reason": "绝学替换",
+      "rule_ids": [
+        "TDJ-0018-V32-01",
+        "TDJ-0018-V32-02",
+        "TDJ-0018-V32-03",
+        "TDJ-0018-V32-04",
+        "TDJ-0018-V32-05"
+      ]
+    },
+    {
+      "skill_id": "TDJ-0019",
+      "name": "一剑封念·横·壹式",
+      "reason": "绝学替换",
+      "rule_ids": [
+        "TDJ-0019-V32-01",
+        "TDJ-0019-V32-02",
+        "TDJ-0019-V32-03",
+        "TDJ-0019-V32-04",
+        "TDJ-0019-V32-05"
+      ]
+    },
+    {
+      "skill_id": "TDJ-0021",
+      "name": "一剑封念·纵",
+      "reason": "绝学替换",
+      "rule_ids": [
+        "TDJ-0021-V32-01",
+        "TDJ-0021-V32-02",
+        "TDJ-0021-V32-03",
+        "TDJ-0021-V32-04",
+        "TDJ-0021-V32-05"
+      ]
+    },
+    {
+      "skill_id": "TDJ-0022",
+      "name": "一剑封念·纵·壹式",
+      "reason": "绝学替换",
+      "rule_ids": [
+        "TDJ-0022-V32-01",
+        "TDJ-0022-V32-02",
+        "TDJ-0022-V32-03",
+        "TDJ-0022-V32-04",
+        "TDJ-0022-V32-05"
+      ]
+    }
+  ],
+  "previously_held_related": [
+    "TDJ-0020",
+    "TDJ-0023"
+  ]
+}

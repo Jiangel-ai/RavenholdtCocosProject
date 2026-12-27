@@ -1,0 +1,127 @@
+{
+  "taskId": "A05-02",
+  "owner": "A05",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "requiredPatches": [
+    "A08-01",
+    "A06-02",
+    "A02-02",
+    "A03-01",
+    "A03-02",
+    "A04-02",
+    "A06-03",
+    "A04-02-R1"
+  ],
+  "statusProposal": "review_partial_candidate",
+  "productionApproved": false,
+  "writeFiles": [
+    "server/src/battle/architecture/economy-studio/catalog.json",
+    "server/src/battle/architecture/economy-studio/contract.json",
+    "server/src/battle/architecture/economy-studio/empty-draft.json",
+    "server/src/battle/architecture/economy-studio/example-draft.json",
+    "server/src/battle/architecture/economy-studio/validation-log.txt",
+    "server/src/battle/economy_studio.py",
+    "server/src/battle/test_economy_studio.py",
+    "old/tools/economy-studio/README.md",
+    "tools/economy-studio/test-editor.js",
+    "tools/story-studio/public/economy-studio.html",
+    "tools/story-studio/public/economy-studio.js",
+    "tools/story-studio/public/joint-release.html",
+    "server/src/battle/architecture/economy-studio/handoff.json"
+  ],
+  "preconditions": [
+    {
+      "path": "server/src/battle/architecture/economy-studio/catalog.json",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/economy-studio/contract.json",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/economy-studio/empty-draft.json",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/economy-studio/example-draft.json",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/economy-studio/validation-log.txt",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/economy_studio.py",
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/test_economy_studio.py",
+      "requireAbsent": true
+    },
+    {
+      "path": "old/tools/economy-studio/README.md",
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/economy-studio/test-editor.js",
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/story-studio/public/economy-studio.html",
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/story-studio/public/economy-studio.js",
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/story-studio/public/joint-release.html",
+      "previousSha256": "7b4f0581e148047995fe092fe49e55356e87a71db63db5ee0bf967942d5e7f5b"
+    },
+    {
+      "path": "server/src/battle/architecture/economy-studio/handoff.json",
+      "requireAbsent": true
+    }
+  ],
+  "outputHashes": {
+    "server/src/battle/architecture/economy-studio/catalog.json": "38c9b4cfa7b8675e2837cbbbdd1a28cc62eb2af164cb21bc925e89a3e07d7614",
+    "server/src/battle/architecture/economy-studio/contract.json": "7a3c48115ca197378f7f0017b2e0673963a731d1a1a6d3e4cbc6913c0b596212",
+    "server/src/battle/architecture/economy-studio/empty-draft.json": "b9c6342c7d651add592ac91d15dfb3ffa6fd724d7ca238e4bc780294e3c3cd1b",
+    "server/src/battle/architecture/economy-studio/example-draft.json": "8716ba80b411356d2c279a63ebcb9717b3a1980f222317569233450bfa076970",
+    "server/src/battle/architecture/economy-studio/validation-log.txt": "4c5d1dd9b259437e673266b40de05bf3336ec43e04c3c95f4dcdac55a181f58b",
+    "server/src/battle/economy_studio.py": "a4ae5d1e0ca0c0f1e4990fcf43d27a90134db18572940e1eeac89af0a53626dc",
+    "server/src/battle/test_economy_studio.py": "ac10b467c192f48c3b702b430fad2ebd1ae55265dc879374210df4f177fa29f2",
+    "old/tools/economy-studio/README.md": "e4533a29efadb1eac1c51cc248afde231887b321e6718c043113bbd2a18ba116",
+    "tools/economy-studio/test-editor.js": "0b0b8f63b6354651f0f18629458bafac5c299602b88aa6fc1354a7f93d67eed9",
+    "tools/story-studio/public/economy-studio.html": "b5dcff2c986eef108e1b59ca21550da0583b61fbc9439fd5bc17bb73a3ec148f",
+    "tools/story-studio/public/economy-studio.js": "53c470a1e820868d20b6fbd3b538d889f9b8fc050c156f855653681f75dea7a3",
+    "tools/story-studio/public/joint-release.html": "8a33a85e24af5e815de5ecb54b1f127b599653d9182dfb550dcb3c8bf7972c34"
+  },
+  "newPathAssignmentRequested": [
+    "server/src/battle/economy_studio.py -> A05",
+    "server/src/battle/test_economy_studio.py -> A05",
+    "server/src/battle/architecture/economy-studio/** -> A05",
+    "tools/economy-studio/** -> A05"
+  ],
+  "reviewRequired": [
+    "A00",
+    "A02",
+    "A06",
+    "A08",
+    "A14"
+  ],
+  "validation": {
+    "pythonTestsPassed": 76,
+    "newSpecial": 21,
+    "economyAssetGrowthRegression": 53,
+    "existingBatchRegression": 2,
+    "editorStubPassed": true,
+    "staticHttpChecks": 3,
+    "actualJointCandidateReadOnlyBinding": true,
+    "runtimeFiles": 62,
+    "taskLedger": 58,
+    "priorFiles": 2833,
+    "productionApproved": false,
+    "fullGateRun": false
+  }
+}

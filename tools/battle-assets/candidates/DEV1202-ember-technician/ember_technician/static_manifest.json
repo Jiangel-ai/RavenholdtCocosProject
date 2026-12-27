@@ -1,0 +1,86 @@
+{
+  "id": "ember_technician",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 490,
+  "files": [
+    {
+      "file": "ember_technician/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        29,
+        512,
+        512
+      ],
+      "transparent_pixels": 94325,
+      "sha256": "d22c647f1c679ea36e7a93336742039e1f6f88af1637fe3e1f37b3093150d82c"
+    },
+    {
+      "file": "ember_technician/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        236,
+        31,
+        791,
+        931
+      ],
+      "transparent_pixels": 811778,
+      "sha256": "249d469f36c9466123eb37263c799286c164b7157922973aa506cf7ef962be05"
+    },
+    {
+      "file": "ember_technician/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        64,
+        25,
+        192,
+        233
+      ],
+      "transparent_pixels": 51837,
+      "sha256": "52762e079dbbd35581c7d85800f3db24d05a704c94a903716a03b469196199be"
+    },
+    {
+      "file": "ember_technician/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        33,
+        19,
+        952,
+        1508
+      ],
+      "transparent_pixels": 936672,
+      "sha256": "aa07fd4079f4b7b0a0dd7a74ab5168e687f765df003c2af6c64f040eeb7dc67e"
+    },
+    {
+      "file": "ember_technician/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        32,
+        18,
+        953,
+        1509
+      ],
+      "transparent_pixels": 931818,
+      "sha256": "ae0ced7527eaa67d35eeda463cbd74737301ca18f23e5e18c6104b6e5398460a"
+    }
+  ]
+}

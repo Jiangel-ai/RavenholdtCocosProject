@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "mode": "first matching rule; Python fnmatchcase * matches slash; .meta inherits source; unmatched paths require A00 assignment; owner is merge authority not permission to edit protected resources",
+  "rules": [
+    {
+      "owner": "A04",
+      "domain": "主线生产盘点及制作交接（不包含正式源发布）",
+      "patterns": [
+        "docs/launch-management/mainline",
+        "docs/launch-management/mainline/*",
+        "tools/launch-management/audit_mainline.py",
+        "tools/launch-management/test_audit_mainline.py"
+      ],
+      "consult": [
+        "A00",
+        "A05",
+        "A08",
+        "A13",
+        "A14"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A13",
+      "domain": "资源盘点、制作需求与规范",
+      "patterns": [
+        "docs/launch-management/art",
+        "docs/launch-management/art/*",
+        "tools/launch-management/audit_assets.py",
+        "tools/launch-management/test_audit_assets.py"
+      ],
+      "consult": [
+        "A04",
+        "A14",
+        "A15"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A00",
+      "domain": "工程治理与基线",
+      "patterns": [
+        "AGENTS.md",
+        "Ravenholdt_Launch_Development_Plan_V2.md",
+        "docs/launch-management",
+        "docs/launch-management/*",
+        "tools/launch-management",
+        "tools/launch-management/*"
+      ],
+      "consult": [
+        "A14"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A02",
+      "domain": "权威引擎历史归档（禁止静默覆盖）",
+      "patterns": [
+        "server/runtime-archives",
+        "server/runtime-archives/*",
+        "tools/runtime-archive.py",
+        "tools/engineering/runtime-current-dev1143.json",
+        "reference/RH35_DEV133_DOCS/runtime-baseline.json",
+        "server/src/online/runtime_fingerprint.py"
+      ],
+      "consult": [
+        "A00",
+        "A14"
+      ],
+      "protected": true
+    },
+    {
+      "owner": "A13",
+      "domain": "正式批准角色资产（禁止非批准编辑）",
+      "patterns": [
+        "assets/resources/story/approved_actor_catalog.json",
+        "assets/resources/ravenholdt/battle-cutout-characters",
+        "assets/resources/ravenholdt/battle-cutout-characters/*",
+        "assets/resources/ravenholdt/portraits",
+        "assets/resources/ravenholdt/portraits/*",
+        "assets/resources/ravenholdt/character-avatars",
+        "assets/resources/ravenholdt/character-avatars/*",
+        "assets/resources/ravenholdt/battle-art/actor",
+        "assets/resources/ravenholdt/battle-art/actor/*"
+      ],
+      "consult": [
+        "A00",
+        "A05",
+        "A14"
+      ],
+      "protected": true
+    },
+    {
+      "owner": "A05",
+      "domain": "共享内容登记和编译输出",
+      "patterns": [
+        "assets/resources/story/character_presentations.json",
+        "assets/resources/story/offline_battle_catalog.json",
+        "assets/resources/v11packs",
+        "assets/resources/v11packs/*",
+        "assets/scripts/BattleView/map/TacticalMapRegistry.ts",
+        "assets/scripts/Story/StoryACGContract.generated.ts",
+        "assets/scripts/BattleView/presentation/GeneratedSkillPresentationCatalog.ts",
+        "tools/story-studio/character_library.json",
+        "tools/story-studio/approved_scenarios.json"
+      ],
+      "consult": [
+        "A02",
+        "A04",
+        "A13"
+      ],
+      "protected": true
+    },
+    {
+      "owner": "A04",
+      "domain": "主线源和关卡空间数据",
+      "patterns": [
+        "assets/resources/story/story_catalog.json",
+        "assets/resources/story/dialogue_scripts.json",
+        "tools/story-studio/scenarios",
+        "tools/story-studio/scenarios/*",
+        "assets/resources/battle-maps/*/*.tmx",
+        "assets/resources/battle-maps/*/*.tsx"
+      ],
+      "consult": [
+        "A05",
+        "A08",
+        "A13"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A13",
+      "domain": "视觉、音频、地图像素与角色表现",
+      "patterns": [
+        "assets/resources/battle-maps",
+        "assets/resources/battle-maps/*",
+        "assets/resources/story/acg-symbols",
+        "assets/resources/story/acg-symbols/*",
+        "assets/resources/story/backgrounds",
+        "assets/resources/story/backgrounds/*",
+        "assets/resources/story/portraits",
+        "assets/resources/story/portraits/*",
+        "assets/resources/story/cutins",
+        "assets/resources/story/cutins/*",
+        "assets/resources/story/music",
+        "assets/resources/story/music/*",
+        "assets/resources/story/sfx",
+        "assets/resources/story/sfx/*",
+        "assets/resources/ravenholdt/battle-*",
+        "assets/resources/fortress/art",
+        "assets/resources/fortress/art/*",
+        "assets/scripts/Presentation",
+        "assets/scripts/Presentation/*",
+        "assets/scripts/BattleView/presentation",
+        "assets/scripts/BattleView/presentation/*",
+        "assets/scripts/Story/StoryACGPlayer.ts",
+        "tools/battle-assets",
+        "tools/battle-assets/*",
+        "tools/build-battle-*",
+        "tools/build-enemy-*",
+        "tools/build-lorn-*",
+        "tools/build-spine-*",
+        "tools/build-team-*",
+        "tools/render-*",
+        "tools/refine-*",
+        "tools/stage-*",
+        "tools/strengthen-walk-*",
+        "tools/generate-battle-gothic-art.py",
+        "tools/verify-gothic-engraving-dev1160.py",
+        "docs/BATTLE_ASSET_STANDARD.md"
+      ],
+      "consult": [
+        "A03",
+        "A04",
+        "A05",
+        "A14"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A08",
+      "domain": "数值经济与技能配置源（发布须批准）",
+      "patterns": [
+        "assets/resources/ravenholdt/hero-growth-v1.3.json",
+        "assets/resources/ravenholdt/four-sr-source-v1.3.json",
+        "assets/resources/ravenholdt/m3-dev-experience-curve.json",
+        "assets/resources/ravenholdt/m*-development-battle.json",
+        "assets/resources/ravenholdt/m*-skill-approval-status.json",
+        "assets/resources/ravenholdt/m*-skill-growth-approval.json",
+        "assets/resources/ravenholdt/m34-training-battle.json",
+        "assets/resources/ravenholdt/battle-skill-presentations.json"
+      ],
+      "consult": [
+        "A02",
+        "A05",
+        "A06",
+        "A13"
+      ],
+      "protected": true
+    },
+    {
+      "owner": "A06",
+      "domain": "英雄成长与资产合同",
+      "patterns": [
+        "assets/scripts/HeroState",
+        "assets/scripts/HeroState/*",
+        "assets/scripts/Inventory/ScopedInventory.ts",
+        "assets/scripts/Inventory/InventoryPersistence.ts",
+        "assets/scripts/Battle/Engine/HeroAccountContractsRH.ts",
+        "assets/scripts/Battle/Engine/V11/HeroBattleAssemblerRH.ts",
+        "assets/scripts/Battle/Engine/V11/HeroGrowthResolver.ts",
+        "server/src/assets",
+        "server/src/assets/*"
+      ],
+      "consult": [
+        "A01",
+        "A02",
+        "A07",
+        "A08",
+        "A14"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A09",
+      "domain": "远征玩法（暂不开放代码开发）",
+      "patterns": [
+        "assets/scripts/Inventory/ExpeditionSave.ts",
+        "assets/scripts/Expedition",
+        "assets/scripts/Expedition/*",
+        "server/src/expedition",
+        "server/src/expedition/*"
+      ],
+      "consult": [
+        "A02",
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A10",
+      "domain": "异步PVP（延期）",
+      "patterns": [
+        "assets/scripts/PVP",
+        "assets/scripts/PVP/*",
+        "server/src/pvp",
+        "server/src/pvp/*"
+      ],
+      "consult": [
+        "A02",
+        "A06",
+        "A08"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A11",
+      "domain": "商城支付（未来登记）",
+      "patterns": [
+        "assets/scripts/Commerce",
+        "assets/scripts/Commerce/*",
+        "server/src/commerce",
+        "server/src/commerce/*"
+      ],
+      "consult": [
+        "A01",
+        "A06",
+        "A08",
+        "A15"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A12",
+      "domain": "任务运营（未来登记）",
+      "patterns": [
+        "assets/scripts/Operations",
+        "assets/scripts/Operations/*",
+        "server/src/operations",
+        "server/src/operations/*"
+      ],
+      "consult": [
+        "A01",
+        "A03",
+        "A06",
+        "A08"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A07",
+      "domain": "要塞业务",
+      "patterns": [
+        "assets/scripts/Fortress",
+        "assets/scripts/Fortress/*",
+        "assets/resources/fortress/fortress_content.json",
+        "assets/resources/fortress/fortress_art_layout.json",
+        "assets/resources/fortress/hotspots.json",
+        "server/src/fortress",
+        "server/src/fortress/*",
+        "server/src/online/fortress_repo.py"
+      ],
+      "consult": [
+        "A01",
+        "A03",
+        "A06",
+        "A08",
+        "A13"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A05",
+      "domain": "测试内容发布与版本管理（权威战斗合同仍由A02管理）",
+      "patterns": [
+        "server/src/battle/studio_release.py",
+        "server/src/battle/test_studio_release.py",
+        "server/src/battle/architecture/studio-release",
+        "server/src/battle/architecture/studio-release/*"
+      ],
+      "consult": [
+        "A00",
+        "A01",
+        "A02",
+        "A14"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A02",
+      "domain": "权威战斗与会话",
+      "patterns": [
+        "assets/scripts/Battle",
+        "assets/scripts/Battle/*",
+        "assets/scripts/Story/StoryCombatTriggers.ts",
+        "server/src/battle",
+        "server/src/battle/*",
+        "server/src/online/battle_repo.py",
+        "server/src/online/battle_event_feed.py",
+        "server/src/online/dev112_repo.py",
+        "server/src/online/dev113_repo.py",
+        "server/src/online/dev113_training_repo.py"
+      ],
+      "consult": [
+        "A01",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A14"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A04",
+      "domain": "剧情业务状态（线上共审）",
+      "patterns": [
+        "assets/scripts/Story/AccountStoryState.ts",
+        "assets/scripts/Story/StoryModel.ts",
+        "server/src/online/story_repo.py"
+      ],
+      "consult": [
+        "A01",
+        "A02",
+        "A03",
+        "A05"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A01",
+      "domain": "账号、网络及共享数据库",
+      "patterns": [
+        "assets/scripts/OnlineAuth",
+        "assets/scripts/OnlineAuth/*",
+        "assets/scripts/Story/StoryOnlineClient.ts",
+        "server/src/online",
+        "server/src/online/*",
+        "server/src/db",
+        "server/src/db/*",
+        "server/requirements-p1b.txt",
+        "tools/p1b2c_dev_provision.py",
+        "tools/verify_p1b2c_migrations.py"
+      ],
+      "consult": [
+        "A02",
+        "A04",
+        "A06",
+        "A07",
+        "A11",
+        "A12",
+        "A15"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A03",
+      "domain": "场景与界面交互",
+      "patterns": [
+        "assets/scripts/Entry",
+        "assets/scripts/Entry/*",
+        "assets/scripts/Layout",
+        "assets/scripts/Layout/*",
+        "assets/scripts/BattleView",
+        "assets/scripts/BattleView/*",
+        "assets/scripts/Story",
+        "assets/scripts/Story/*",
+        "assets/resources/ravenholdt/layout",
+        "assets/resources/ravenholdt/layout/*",
+        "assets/resources/ravenholdt/ui",
+        "assets/resources/ravenholdt/ui/*",
+        "assets/resources/fortress/prefabs",
+        "assets/resources/fortress/prefabs/*",
+        "assets/resources/fortress/ui",
+        "assets/resources/fortress/ui/*",
+        "assets/scenes",
+        "assets/scenes/*",
+        "assets/Boot.scene",
+        "tools/generate_m3*"
+      ],
+      "consult": [
+        "A02",
+        "A04",
+        "A07",
+        "A13",
+        "A14"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A05",
+      "domain": "工坊、地图编译、内容工具",
+      "patterns": [
+        "tools/story-studio",
+        "tools/story-studio/*",
+        "tools/*tiled*",
+        "tools/*v11_lab*",
+        "tools/validate_generated_battle_v11.js",
+        "tools/check_tactical_tilemap_v11.py",
+        "tools/compile-rh-*",
+        "tools/generate_skill_presentation_catalog.py",
+        "start_story_studio.bat",
+        "Ravenholdt.tiled-project"
+      ],
+      "consult": [
+        "A02",
+        "A04",
+        "A08",
+        "A13",
+        "A14"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A14",
+      "domain": "测试与发布基础设施（业务测试需会审）",
+      "patterns": [
+        "tests",
+        "tests/*",
+        "tools/engineering",
+        "tools/engineering/*",
+        "tools/architecture-audit",
+        "tools/architecture-audit/*",
+        "tools/verify_final_project.js",
+        "package.json",
+        "package-lock.json",
+        "tsconfig.json",
+        "project.json",
+        "settings",
+        "settings/*",
+        ".creator",
+        ".creator/*",
+        ".gitignore",
+        ".gitattributes",
+        "DEV1220_check_resources.py",
+        "resource_check.json",
+        "server/fixtures",
+        "server/fixtures/*",
+        "server/generate_golden.py"
+      ],
+      "consult": [
+        "A00",
+        "A02",
+        "A05",
+        "A13"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A15",
+      "domain": "发行合规要求文档（新增入口）",
+      "patterns": [
+        "docs/compliance",
+        "docs/compliance/*"
+      ],
+      "consult": [
+        "A01",
+        "A11",
+        "A14"
+      ],
+      "protected": false
+    },
+    {
+      "owner": "A00",
+      "domain": "历史资料、目录级元数据与未分类既存文件（先审查，非直接编辑许可）",
+      "patterns": [
+        "reference",
+        "reference/*",
+        "docs",
+        "docs/*",
+        "README.md",
+        "assets",
+        "assets/scripts",
+        "assets/resources",
+        "assets/resources/story",
+        "assets/resources/fortress",
+        "assets/resources/ravenholdt",
+        "assets/scripts/Inventory",
+        "server",
+        "server/*",
+        "tools",
+        "tools/*"
+      ],
+      "consult": [
+        "A14"
+      ],
+      "protected": true
+    }
+  ]
+}

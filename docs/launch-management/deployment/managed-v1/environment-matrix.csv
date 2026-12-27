@@ -1,0 +1,9 @@
+﻿environment,region,localExecution,productionApproved,identityMode,starterMode,database
+development,cn,True,False,True,True,isolated SQLite rehearsal
+development,global,True,False,True,False,isolated SQLite rehearsal
+test,cn,True,False,True,True,isolated SQLite rehearsal
+test,global,True,False,True,False,isolated SQLite rehearsal
+staging,cn,False,False,False,False,BLOCKED: production adapter and approvals required
+staging,global,False,False,False,False,BLOCKED: production adapter and approvals required
+production,cn,False,False,False,False,BLOCKED: production adapter and approvals required
+production,global,False,False,False,False,BLOCKED: production adapter and approvals required

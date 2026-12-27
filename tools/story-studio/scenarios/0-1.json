@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "nodeId": "0-1",
+  "map": "battle-maps/story-0-1/story-0-1.tmx",
+  "scenarioId": "story.0-1",
+  "seed": 3201,
+  "fixedUnitIds": [
+    "story.0-1.lorn",
+    "story.0-1.elia",
+    "story.0-1.driver"
+  ],
+  "nonCombatantIds": [
+    "story.0-1.driver"
+  ],
+  "reserve": [
+    {
+      "instanceId": "account.lorn",
+      "templateId": "rh.lorn"
+    },
+    {
+      "instanceId": "account.elia",
+      "templateId": "rh.elia"
+    }
+  ],
+  "extraTemplates": [
+    {
+      "id": "story.bandit",
+      "name": "驿道劫掠者",
+      "baseElement": "blood",
+      "stats": {
+        "maxHp": 12,
+        "atk": 3,
+        "matk": 3,
+        "mdef": 2,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 2,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 2
+      },
+      "resources": {},
+      "skillIds": [
+        "story.bandit.slash"
+      ],
+      "reactionIds": [],
+      "basicAttackSkillId": "story.bandit.slash",
+      "professionId": "warrior",
+      "genderId": "male"
+    },
+    {
+      "id": "story.bandit.leader",
+      "name": "劫掠者首领",
+      "baseElement": "blood",
+      "stats": {
+        "maxHp": 16,
+        "atk": 4,
+        "matk": 4,
+        "mdef": 2,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 2,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 2
+      },
+      "resources": {},
+      "skillIds": [
+        "story.bandit.slash"
+      ],
+      "reactionIds": [],
+      "basicAttackSkillId": "story.bandit.slash",
+      "professionId": "warrior",
+      "genderId": "male"
+    },
+    {
+      "id": "story.driver",
+      "name": "受伤车夫",
+      "baseElement": "blood",
+      "stats": {
+        "maxHp": 24,
+        "atk": 1,
+        "matk": 1,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 2,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 5
+      },
+      "resources": {},
+      "skillIds": [
+        "story.bandit.slash"
+      ],
+      "reactionIds": [],
+      "basicAttackSkillId": "story.bandit.slash",
+      "professionId": "warrior",
+      "genderId": "male"
+    }
+  ],
+  "maxRounds": 20,
+  "events": [
+    {
+      "id": "round2",
+      "when": {
+        "kind": "roundAtLeast",
+        "round": 2
+      },
+      "presentationId": "dev-round2-warning",
+      "priority": 10
+    }
+  ],
+  "victory": [
+    {
+      "kind": "allEnemiesDefeated"
+    }
+  ],
+  "defeat": [
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.0-1.driver"
+    }
+  ],
+  "extraSkills": [
+    {
+      "kind": "skill",
+      "id": "story.bandit.slash",
+      "tags": [
+        "martial"
+      ],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ],
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "timeline": {
+        "mode": "instant"
+      },
+      "interrupt": {
+        "allowed": true,
+        "allowedPhases": [
+          "charging",
+          "channeling",
+          "resolving"
+        ]
+      },
+      "initialCosts": [],
+      "upkeepCosts": [],
+      "cooldownRounds": 0,
+      "cooldownStart": "on_commit",
+      "steps": [
+        {
+          "id": "hit",
+          "timing": "on_release",
+          "target": "selected",
+          "kind": "damage",
+          "damage": {
+            "channel": "physical",
+            "scaling": {
+              "flat": 1,
+              "stat": "atk",
+              "coefficientBp": 10000
+            },
+            "defense": {
+              "stat": "def",
+              "coefficientBp": 5000
+            },
+            "flags": {
+              "canCrit": false,
+              "applyElementRelation": true,
+              "ignoreDefense": false,
+              "ignoreResistance": false,
+              "ignoreShield": false
+            },
+            "attackKind": "physical",
+            "attackElement": null
+          }
+        }
+      ]
+    }
+  ],
+  "weather": "rain"
+}

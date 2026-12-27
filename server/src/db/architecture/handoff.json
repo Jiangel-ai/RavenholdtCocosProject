@@ -1,0 +1,93 @@
+{
+  "taskId": "A01-03",
+  "owner": "A01",
+  "baselineId": "RH-DEV1220-P09-A00-G0-CLEAN-002",
+  "requiredOverlay": {
+    "name": "Ravenholdt_A01-02_Account_Management_Overwrite_Patch.zip",
+    "sha256": "7040e51ac9ff268771a7bed1a1fb598cac3c3483b3c158c3fabcace19de5c06b"
+  },
+  "statusProposal": "review",
+  "scope": "local SQLite rehearsal only; production implementation blocked",
+  "mergeAuthorization": "pending_A00",
+  "dependencyStatus": {
+    "A01-02": "review_not_accepted"
+  },
+  "writeFiles": [
+    "server/src/db/recovery.py",
+    "server/src/db/test_recovery.py",
+    "server/src/db/schema_review.py",
+    "old/server/src/db/architecture/README.md",
+    "server/src/db/architecture/schema-review.json",
+    "server/src/db/architecture/handoff.json"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "preconditions": [
+    {
+      "path": "server/src/db/recovery.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/db/test_recovery.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/db/schema_review.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/server/src/db/architecture/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/db/architecture/schema-review.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/db/architecture/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputSha256": {
+    "server/src/db/recovery.py": "e0863dc41e3221db3a14c8bd06b55cd668b9e8eac87e15395919c3ea5bc3254e",
+    "server/src/db/test_recovery.py": "d0134c18965c143eed3757165035cb076a89ebb5feb0ffbcd33656e837da2b3a",
+    "server/src/db/schema_review.py": "3ce32ca470f7148e0dc42943f2901fac5ed26244d71ec07b931270f05acc86e1",
+    "old/server/src/db/architecture/README.md": "59f098918e9e5aa0a440e772451419cba550cbc056f1571deb11dd129f09d84d",
+    "server/src/db/architecture/schema-review.json": "8a936931d7734a67ba559fe9a5feb08305ee6e7ec4afcaa0a28892c5b12cffbb"
+  },
+  "evidence": [
+    {
+      "command": "python -B -m unittest server.src.db.test_recovery server.src.online.test_account_service server.src.online.test_realm_boundary server.src.assets.test_ledger -q",
+      "passed": 64
+    },
+    {
+      "command": "python -B -m unittest discover -s tests -p 'test_online*.py' -q",
+      "passed": 14
+    },
+    {
+      "command": "python -B -m unittest discover -s tests -p 'test_p1b2*.py' -q",
+      "passed": 19
+    },
+    {
+      "command": "python -B tools/launch-management/manage.py ledger",
+      "tasks": 58,
+      "errors": []
+    },
+    {
+      "command": "manage.py owner (all 6 files)",
+      "result": "A01"
+    }
+  ],
+  "blockers": [
+    "A00/A01-02 merge acceptance pending",
+    "Production database engine/version and hosting not approved; no live target instance or driver",
+    "Production transactions, data reconciliation, encryption at rest, key rotation, RPO/RTO and real two-region deployment unverified",
+    "13 missing MySQL table proposals; 30 unverified; 2 legacy acceptance tables require review"
+  ],
+  "rollback": "New files only; remove candidate code if rejected; never delete existing databases, backups or migration records. No active database changed."
+}

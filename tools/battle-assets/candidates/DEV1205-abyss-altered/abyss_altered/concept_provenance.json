@@ -1,0 +1,13 @@
+{
+  "originalSHA256": "735734003d3a60b96393f96eab3698e96b9bed845b9f0c0803a2e4779953b244",
+  "workingAdjustment": "Alpha <= 10 cleared; original preserved",
+  "kind": "independent_generated_full_body",
+  "originalSize": [
+    1024,
+    1536
+  ],
+  "sourceSHA256": "304610c7277b450cf6b9fea3849ca7fd7306c9955958c43ee2898638d81df072",
+  "artReview": "pending",
+  "roleApproval": "pending; temporary isolated validator eligibility only",
+  "description": "Dark purple hood, fixed crystalline arm, no handheld weapon or transformation; visual review pending."
+}

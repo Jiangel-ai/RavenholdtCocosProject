@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target":"ES2020", "module":"CommonJS", "moduleResolution":"node",
+    "strict":true,"skipLibCheck":true,"esModuleInterop":true,
+    "outDir":".build-p1b2c", "rootDir":"..", "noEmitOnError":true
+  },
+  "include":["../assets/scripts/Fortress/FortressContracts.ts",
+    "../assets/scripts/Fortress/Online/**/*.ts", "run-p1b2c-online.ts"]
+}

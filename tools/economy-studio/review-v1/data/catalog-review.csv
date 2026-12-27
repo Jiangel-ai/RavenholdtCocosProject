@@ -1,0 +1,10 @@
+﻿templateId,name,slot,status,implementedQualities,runtimeChanged
+rh.equipment.sword_1h,鸦纹单手剑,weapon,existing_read_only,legendary,False
+rh.equipment.round_shield,灰铁小圆盾,offhand,existing_read_only,legendary,False
+rh.equipment.bow_2h,暮鸦长弓,weapon,existing_read_only,legendary,False
+rh.equipment.heavy_armor,守誓重甲,armor,proposal_only,,False
+rh.equipment.chain_armor,猎影链甲,armor,proposal_only,,False
+rh.equipment.robe,灰烛长袍,armor,proposal_only,,False
+rh.equipment.earring,渡鸦耳环,accessory,proposal_only,,False
+rh.consumable.ember_soul_essence_large,烬魂精露·大,item,effect_proposal_only,,False
+rh.material.soulfeather.lorn,洛恩·英魂铭羽,item,effect_proposal_only,,False

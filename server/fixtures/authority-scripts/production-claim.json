@@ -1,0 +1,86 @@
+{
+  "id": "production-claim",
+  "$comment": "PR01 伐木场产出闭环：产出按 content 的 produces 累积在 lastSettledAt 游标里，领取时按 settleProduction（computeSettle）一次结算。容量钳制是 S1 冻结的「单次 delta <= cap[r]」（不是余额钳制），本脚本用 cap=200 如实钉住该口径：三轮各 60 会累计到 180，第四轮再按单次 60 入账 → 超过 200 属既有口径（不是 bug）。末步 collect 一次收走 status=2 的升级任务 + 再结算一次产出。",
+  "snapshot": {
+    "fortress": {
+      "level": 3,
+      "version": 0,
+      "lastSettledAt": 1762500000000
+    },
+    "storageCap": {
+      "wood": 200,
+      "stone": 2000,
+      "material": 2000,
+      "soul": 2000,
+      "gold": 2000
+    },
+    "capOfflineH": 6,
+    "queueSlots": {
+      "base": 2,
+      "paidExt": 0,
+      "monthlyCard": 0,
+      "total": 2
+    },
+    "resources": {
+      "wood": 1000,
+      "stone": 1000,
+      "material": 0,
+      "soul": 0,
+      "gold": 0
+    },
+    "buildings": [
+      {
+        "buildingId": "HL01",
+        "level": 1
+      },
+      {
+        "buildingId": "HL02",
+        "level": 1
+      },
+      {
+        "buildingId": "PR01",
+        "level": 1
+      },
+      {
+        "buildingId": "PR03",
+        "level": 1
+      }
+    ],
+    "buildQueue": [],
+    "tech": {
+      "done": [],
+      "researching": []
+    }
+  },
+  "script": [
+    {
+      "op": "claimProduction",
+      "atMs": 1762503600000
+    },
+    {
+      "op": "claimProduction",
+      "atMs": 1762507200000
+    },
+    {
+      "op": "claimProduction",
+      "atMs": 1762510800000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "PR01",
+      "atMs": 1762510800000
+    },
+    {
+      "op": "claimProduction",
+      "atMs": 1762521600000
+    },
+    {
+      "op": "advance",
+      "atMs": 1762522200000
+    },
+    {
+      "op": "collect",
+      "atMs": 1762522200000
+    }
+  ]
+}

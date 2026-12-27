@@ -1,0 +1,93 @@
+{
+  "taskId": "A06-02",
+  "owner": "A06",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "requiredPatches": [
+    "A08-01"
+  ],
+  "statusProposal": "review",
+  "mergeAuthorization": "pending_A00_A01_A06_A08",
+  "writeFiles": [
+    "server/src/assets/ledger.py",
+    "server/src/assets/growth.py",
+    "server/src/assets/test_growth.py",
+    "old/server/src/assets/growth-v1/README.md",
+    "server/src/assets/growth-v1/contract.json",
+    "server/src/assets/growth-v1/handoff.json"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "requestedCrossOwnerFiles": [],
+  "approvedProtectedFiles": [],
+  "requestedProtectedFiles": [],
+  "preconditions": [
+    {
+      "path": "server/src/assets/ledger.py",
+      "previousSha256": "e7b0ea71e3df80110157d91403b345548ee5a435b7e8a40e4197c50b12a1a261",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/assets/growth.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/assets/test_growth.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/server/src/assets/growth-v1/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/assets/growth-v1/contract.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/assets/growth-v1/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputs": [
+    {
+      "path": "server/src/assets/ledger.py",
+      "sha256": "d458f47b6021f7ee09e76ac99b282d41e5c08c4bee295f4d18c13e580c442e67"
+    },
+    {
+      "path": "server/src/assets/growth.py",
+      "sha256": "3f163e2e0a88f4925be52be2b6fd24637368dbd699f562092cc93acbc10ddcc8"
+    },
+    {
+      "path": "server/src/assets/test_growth.py",
+      "sha256": "57ba41808f9b3c1961ee7f63af81f27fa2997783e0713e26574500030a5eaf48"
+    },
+    {
+      "path": "old/server/src/assets/growth-v1/README.md",
+      "sha256": "ddf9c402854bdee7aa7ef09c557a4e6d275dd3cd1764c4dfee182ebb572e380b"
+    },
+    {
+      "path": "server/src/assets/growth-v1/contract.json",
+      "sha256": "4fb34ced4cb9c76bedcf2dccbe2d3b3f298eded2531b6ab4afe0f13406fc11af"
+    }
+  ],
+  "validation": {
+    "growthTests": 24,
+    "regressionTests": 77,
+    "battleAdditional": "5 passed; sixth timed out; full suite not completed",
+    "runtimeFiles": 62,
+    "ledgerTasks": 58,
+    "database": "isolated SQLite only"
+  },
+  "pending": [
+    "A00 integrate baseline",
+    "A01 register two growth tables/trigger and formal schema recovery",
+    "A08 approval of costs and acquisition",
+    "A02 coordinate multi-hero/asset/account XP/settlement revision",
+    "A03 UI + authenticated route integration",
+    "existing release blockers remain"
+  ],
+  "rollback": "Before installing, restore previous ledger.py and remove new files; after data writes, use verified pre-migration backup or approved forward migration. Never blindly drop growth tables or run old ledger against growth DB."
+}

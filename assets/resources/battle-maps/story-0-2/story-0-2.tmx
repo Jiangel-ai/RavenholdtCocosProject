@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="16" height="12" tilewidth="32" tileheight="32" infinite="0" nextlayerid="10" nextobjectid="30">
+  <properties>
+    <property name="scenarioId" value="story.0-2" />
+  </properties>
+  <tileset firstgid="1" source="../v11-lab/editor_markers.tsx" />
+  <imagelayer id="1" name="Background">
+    <image source="background.png" width="512" height="384" />
+  </imagelayer>
+  <layer id="2" name="Collision" width="16" height="12" visible="0">
+    <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,
+0,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+</data>
+  </layer>
+  <layer id="3" name="DeploymentBlue" width="16" height="12" visible="0">
+    <properties>
+      <property name="teamId" value="blue" />
+      <property name="maxUnits" value="2" type="int" />
+      <property name="skillSlots" value="2" type="int" />
+    </properties>
+    <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+  </layer>
+  <objectgroup id="4" name="UnitSpawn" visible="0">
+    <object id="1" name="story.0-2.lorn" x="240" y="144"><properties><property name="templateId" value="rh.lorn" /><property name="teamId" value="blue" /></properties><point /></object><object id="2" name="story.0-2.elia" x="240" y="240"><properties><property name="templateId" value="rh.elia" /><property name="teamId" value="blue" /></properties><point /></object><object id="3" name="story.0-2.guard1" x="336" y="112"><properties><property name="templateId" value="story.bandit" /><property name="teamId" value="red" /></properties><point /></object><object id="4" name="story.0-2.guard2" x="368" y="144"><properties><property name="templateId" value="story.bandit" /><property name="teamId" value="red" /></properties><point /></object><object id="5" name="story.0-2.archer" x="368" y="272"><properties><property name="templateId" value="story.s33.archer" /><property name="teamId" value="red" /></properties><point /></object><object id="6" name="story.0-2.pursuer1" x="16" y="144"><properties><property name="templateId" value="story.s33.pursuer" /><property name="teamId" value="red" /></properties><point /></object><object id="7" name="story.0-2.pursuer2" x="16" y="240"><properties><property name="templateId" value="story.s33.pursuer" /><property name="teamId" value="red" /></properties><point /></object></objectgroup>
+  <objectgroup id="5" name="ReinforcementSpawn" visible="0">
+    </objectgroup>
+  <objectgroup id="6" name="TriggerRegions" visible="0">
+    </objectgroup>
+  <objectgroup id="7" name="EscapeRegions" visible="0">
+    <object id="8" name="region.escape" x="448" y="96" width="64" height="192" /></objectgroup>
+  <objectgroup id="8" name="CameraPoints" visible="0">
+    <object id="20" name="camera.pursuers" x="16" y="176"><point /></object>
+    <object id="21" name="camera.guards" x="368" y="144"><point /></object>
+    <object id="22" name="camera.escape" x="464" y="176"><point /></object>
+  </objectgroup>
+</map>

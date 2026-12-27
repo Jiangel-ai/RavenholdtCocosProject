@@ -1,0 +1,258 @@
+{
+  "version": "DEV1207",
+  "status": "pending_no_automatic_approval",
+  "actors": [
+    {
+      "actorId": "eli",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "hector",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "marena",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "marlow",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "serin",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "severin",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "greymoor",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "morn",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "salvager_wanderer",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "greycrest_guard",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "greycrest_surveyor",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "ravenholdt_guard",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "greymoor_infantry",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "greymoor_crossbow",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "sanctum_knight",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "sanctum_healer",
+      "templateId": null,
+      "conceptApproved": false,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "sanctum_examiner",
+      "templateId": null,
+      "conceptApproved": false,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "crimson_duelist",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "crimson_sealer",
+      "templateId": null,
+      "conceptApproved": false,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "crimson_executor",
+      "templateId": null,
+      "conceptApproved": false,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "ember_axe_hunter",
+      "templateId": null,
+      "conceptApproved": false,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "ember_marksman",
+      "templateId": null,
+      "conceptApproved": false,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "ember_technician",
+      "templateId": null,
+      "conceptApproved": false,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "ossuary_scholar",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "ossuary_physician",
+      "templateId": null,
+      "conceptApproved": false,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "ossuary_sentinel",
+      "templateId": null,
+      "conceptApproved": false,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "abyss_researcher",
+      "templateId": null,
+      "conceptApproved": true,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    },
+    {
+      "actorId": "abyss_altered",
+      "templateId": null,
+      "conceptApproved": false,
+      "visualApproved": false,
+      "creatorImported": false,
+      "initialFacing": null,
+      "reviewNote": ""
+    }
+  ]
+}

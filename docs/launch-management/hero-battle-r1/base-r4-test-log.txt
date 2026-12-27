@@ -1,0 +1,12 @@
+PASS: entry/action response loss, durable retry, account isolation, resume, forfeit
+.......PASS: actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+PASS: local activation, event journal, command isolation, server replay parity
+.PASS: local activation, event journal, command isolation, server replay parity
+PASS: PVE transport, mode guard, durable audit retry and receipt
+.PASS: local activation, event journal, command isolation, server replay parity
+....
+----------------------------------------------------------------------
+Ran 13 tests in 23.964s
+
+OK
+final view compile PASS

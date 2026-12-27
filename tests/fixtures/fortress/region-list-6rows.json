@@ -1,0 +1,93 @@
+{
+  "$comment": "S1 建档 · S2 agent-qa 同步（v3.0.3）· S3 agent-qa 二次同步（upgradable 现算）· 列表页 fixture ①：生产区 6 行（列表页满载、不滚动）。自 S2 起是 run-fortress-simulation.ts ③ 的行序断言目标：行态为真投影口径。★S3 变更原因：S3 派工 §2.2.5 起 upgradable 改为按 cost/前置现算，而本 fixture 的断言快照是 lv9 镜像且 resources 全 0（PR01 Lv2 cost = {wood:200, stone:100} 不满足），故六行由 UPGRADABLE 改为 NORMAL——这不是放宽断言，而是把期望值对齐『资源 0 时没有任何建筑可升级』这一契约口径（S2 之前 UPGRADABLE 是拿 level<maxLevel 兜底算出来的假高亮）。面板数值与 hotspots.json regionListPage 同源，行数取生产区实际建筑数。裁定不影响本区行序（PR 解锁等级全部 ≤9，无 LOCKED 行）。",
+  "id": "list-6rows",
+  "label": "区域建筑选择列表页 · 6 行（收起态，不滚动）",
+  "regionId": "R02",
+  "regionName": "生产区",
+  "returnTo": "fortress",
+  "panel": {
+    "w": 640,
+    "h": 542,
+    "headerH": 64,
+    "footerH": 64,
+    "listH": 386,
+    "rowH": 56,
+    "rowHExpanded": 96,
+    "maxExpandedRows": 1,
+    "maxRowsPerRegion": 8,
+    "visibleRowsNoScroll": 6,
+    "poolSize": 8,
+    "dcBudget": 8,
+    "slideMs": 180
+  },
+  "sortOrder": [
+    "CLAIMABLE",
+    "UPGRADABLE",
+    "BUILDING",
+    "NORMAL",
+    "MAXED",
+    "LOCKED"
+  ],
+  "rows": [
+    {
+      "buildingId": "PR01",
+      "key": "lumberyard",
+      "name": "伐木场",
+      "iconIndex": 2,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL",
+      "hasDetail": false
+    },
+    {
+      "buildingId": "PR02",
+      "key": "quarry",
+      "name": "石料场",
+      "iconIndex": 3,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL",
+      "hasDetail": false
+    },
+    {
+      "buildingId": "PR03",
+      "key": "forge",
+      "name": "锻铁炉",
+      "iconIndex": 4,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL",
+      "hasDetail": false
+    },
+    {
+      "buildingId": "PR04",
+      "key": "soulwell",
+      "name": "灵魂井",
+      "iconIndex": 5,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL",
+      "hasDetail": false
+    },
+    {
+      "buildingId": "PR05",
+      "key": "alchgarden",
+      "name": "炼金花园",
+      "iconIndex": 6,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL",
+      "hasDetail": false
+    },
+    {
+      "buildingId": "PR06",
+      "key": "granary",
+      "name": "鸦巢粮仓",
+      "iconIndex": 7,
+      "level": 1,
+      "maxLevel": 30,
+      "state": "NORMAL",
+      "hasDetail": false
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "lorn",
+      "legacyPortraits": [
+        "ravenholdt/portraits/lorn"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "static"
+        }
+      }
+    },
+    {
+      "id": "kai",
+      "legacyPortraits": [
+        "ravenholdt/portraits/kai"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "spine",
+          "model": "ravenholdt/battle-spine-dev1164/kai/kai.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact"
+          }
+        }
+      }
+    },
+    {
+      "id": "veil",
+      "legacyPortraits": [
+        "ravenholdt/portraits/veil"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "spine",
+          "model": "ravenholdt/battle-spine-dev1164/veil/veil.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact"
+          }
+        }
+      }
+    },
+    {
+      "id": "elia",
+      "legacyPortraits": [
+        "ravenholdt/portraits/elia"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "spine",
+          "model": "ravenholdt/battle-spine-dev1164/elia/elia.json",
+          "defaultMotion": "idle",
+          "motions": {
+            "idle": "idle",
+            "move": "move",
+            "attack": "attack",
+            "attack_heavy": "attack_heavy",
+            "cast": "cast",
+            "hit": "hit",
+            "hit_heavy": "hit_heavy",
+            "displaced": "displaced",
+            "guard": "guard",
+            "reaction": "reaction",
+            "heal": "heal",
+            "status": "status",
+            "death": "death",
+            "spawn": "spawn",
+            "withdraw": "withdraw",
+            "interact": "interact"
+          }
+        }
+      }
+    }
+  ]
+}

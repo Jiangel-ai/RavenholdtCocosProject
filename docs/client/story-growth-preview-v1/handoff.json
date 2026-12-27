@@ -1,0 +1,79 @@
+{
+  "taskId": "A03-03",
+  "base": "INTEGRATED-001 + 12 patches through A08-02",
+  "owner": "A03",
+  "status": "candidate_review_only",
+  "preexistingFiles": 2868,
+  "changes": [
+    {
+      "path": "server/src/assets/growth.py",
+      "beforeSha256": "555da49a8bf67eb47a32247b14155f9ff8c9576dc50236764667870276e3bbd6",
+      "afterSha256": "e2520d95f65933b2504f66a9e4102d8c43aaa5da51eca50a312d74b156e161e7"
+    },
+    {
+      "path": "server/src/assets/growth_preview.py",
+      "beforeSha256": null,
+      "afterSha256": "c4bb1908e633dae2d33a6eac85bbb51ebade5beeb03cbedec038a24f3b0559b4"
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "beforeSha256": "71f29969809dee3fe1fbbc4c77b7d8980f30ac2ccb370b5a29f1a5d1807cf157",
+      "afterSha256": "110ad5a9c7208dfb49ef91e03260faad57a3cbca74c7cc4e9da8c9a35de6efad"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryGrowthClient.ts",
+      "beforeSha256": null,
+      "afterSha256": "fab0798238b279584281a27014a50cecc951e6346dd2bb9883a232cd95792a88"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryGrowthClient.ts.meta",
+      "beforeSha256": null,
+      "afterSha256": "baa9b51123c2c04afca13a941d6b974f6e059305fe1bfc01745c0e7b8642d9fc"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewClient.ts",
+      "beforeSha256": "ada7eec99bfedc53d75bcc076a097d554eeecc8c1e9c8c250d99440b54a75c18",
+      "afterSha256": "d35f87c34bdd80194f37c6b230df9b03f9e07e1d212c4fae5c28b60e76913c47"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewView.ts",
+      "beforeSha256": "1aef6974ac4ae2c8fbdbe3a9e493e775365175f162efd77881f96f9fec72a427",
+      "afterSha256": "beabcc1c32c30a6d715894665530ddfc7935e182a9cbc96bfe3e7c132e6a96ed"
+    },
+    {
+      "path": "tests/run-a03-growth-preview.js",
+      "beforeSha256": null,
+      "afterSha256": "c94eed9927f96ba13f441011a7f7708771af2c7587add45a49ee8d8fd832534e"
+    },
+    {
+      "path": "tests/test_a03_growth_preview.py",
+      "beforeSha256": null,
+      "afterSha256": "2ba7d1b4af3253733fee5d332d44c8bbae449cac886fea8f03b40f022710abb0"
+    },
+    {
+      "path": "old/docs/client/story-growth-preview-v1/README.md",
+      "beforeSha256": null,
+      "afterSha256": "6e96b34f2a1c0f04381ef1e653207e97c8f4864da7d40f22e1871211e48f6f57"
+    },
+    {
+      "path": "docs/client/story-growth-preview-v1/handoff.json",
+      "beforeSha256": null,
+      "afterSha256": null
+    }
+  ],
+  "requestedCrossOwnerFiles": [
+    "server/src/assets/growth.py",
+    "server/src/assets/growth_preview.py",
+    "server/src/online/realm_server.py",
+    "tests/run-a03-growth-preview.js",
+    "tests/test_a03_growth_preview.py"
+  ],
+  "mergeAuthorization": "pending_A00_A01_A06_A14",
+  "productionEnabled": false,
+  "tests": {
+    "special": 4,
+    "regression": 101,
+    "selected": 5
+  },
+  "handoffHash": "self excluded"
+}

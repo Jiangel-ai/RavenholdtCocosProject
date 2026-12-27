@@ -1,0 +1,86 @@
+{
+  "id": "sanctum_healer",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 465,
+  "files": [
+    {
+      "file": "sanctum_healer/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "transparent_pixels": 67055,
+      "sha256": "f9884307c0ccbc49cd35b6a2e7b54c20a81397cd4f4875574c94217d81b13270"
+    },
+    {
+      "file": "sanctum_healer/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        308,
+        31,
+        780,
+        931
+      ],
+      "transparent_pixels": 779070,
+      "sha256": "f4c98223566af91e47770a78837d28b0683ad4fba293fd585ad3590b76c9995c"
+    },
+    {
+      "file": "sanctum_healer/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        81,
+        25,
+        190,
+        233
+      ],
+      "transparent_pixels": 50157,
+      "sha256": "e5da13f4ba31f4cb3c51c0ecc5e9c2f59153bdf29b29e40a5e1123697543367e"
+    },
+    {
+      "file": "sanctum_healer/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        117,
+        0,
+        922,
+        1536
+      ],
+      "transparent_pixels": 800311,
+      "sha256": "2daffbb31dce4865e9c168490dc0f18fe6bb7327606cbebe64f57836f8759aec"
+    },
+    {
+      "file": "sanctum_healer/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        996,
+        1536
+      ],
+      "transparent_pixels": 768179,
+      "sha256": "83e0424071789a8134b3aad678f94d863b5553014ee946316ae30bf2b94fcddf"
+    }
+  ]
+}

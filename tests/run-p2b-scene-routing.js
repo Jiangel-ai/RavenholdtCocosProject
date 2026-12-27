@@ -1,0 +1,90 @@
+/** Headless integration: actual GameLauncher routing into both new runtime scenes. */
+const assert=require('assert');
+const path=require('path');
+const Module=require('module');
+const compiled=path.join(__dirname,'.build-view-run');
+const stubPath=path.join(compiled,'tests/cc-runtime-stub.js');
+const oldLoad=Module._load;
+Module._load=function(name,parent,isMain){return oldLoad.call(this,name==='cc'?stubPath:name,parent,isMain)};
+const cc=require(stubPath);
+const {GameLauncher}=require(path.join(compiled,'assets/scripts/Entry/GameLauncher.js'));
+cc.ResolutionPolicy={FIXED_HEIGHT:1,SHOW_ALL:2};
+cc.view.getFrameSize=()=>({width:1560,height:720});
+cc.Widget.prototype.updateAlignment=function(){};
+let destination='';
+cc.director.loadScene=name=>{destination=name;return ['Fortress','BattlePreparation','Battle','StorySelect','StoryDialogue'].includes(name)};
+const find=(root,name)=>root?(root.name===name?root:root.children.map(c=>find(c,name)).find(Boolean)):null;
+const flush=async()=>{for(let i=0;i<20;i++)await Promise.resolve()};
+let tests=0;
+const check=(yes,msg)=>{assert(yes,msg);tests++};
+function startScene(role){
+  cc.director.__setScene(new cc.Node('Scene'));
+  const launcher=new GameLauncher();
+  launcher.node=new cc.Node('Launcher');
+  cc.director.getScene().addChild(launcher.node);
+  launcher.sceneRole=role;
+  launcher.onLoad();launcher.start();return launcher;
+}
+(async()=>{
+  cc.sys.localStorage.clear();
+  let instance=startScene('story-select');
+  await flush();
+  const scene=cc.director.getScene();
+  check(!!find(scene,'StorySelectRoot'),'new selection scene has interactive UI');
+  check(!!find(scene,'Book_I'),'book selection exists');
+  check(!!find(scene,'Chapter_I-0'),'chapter selection exists');
+  const section=find(scene,'Section_0-1');
+  check(!!section,'current chapter section is visible');
+  section.emit(cc.Button.EventType.CLICK,{propagationStopped:false});
+  await flush();
+  check(destination==='StoryDialogue','selected section opens scene dialogue');
+  instance.onDestroy();destination='';
+  instance=startScene('story-dialogue');
+  await flush();
+  const dialogueScene=cc.director.getScene();
+  check(!!find(dialogueScene,'StoryDialogueModal'),'story dialogue created');
+  check(!!find(dialogueScene,'StoryNextCatch'),'entire-screen next target is active');
+  check(!!find(dialogueScene,'StoryLog'),'log accessible in scene dialogue');
+  find(dialogueScene,'StorySkip').emit(cc.Button.EventType.CLICK,{propagationStopped:false});
+  await flush();
+  check(destination==='BattlePreparation','offline 0-1 routes to compiled scenario');
+  instance.onDestroy();destination='';
+  instance=startScene('preparation');await flush();
+  check(instance.host?.scenarioId==='story.0-1','compiled story pack loaded, not lab');
+  check(!!find(cc.director.getScene(),'StoryDialogueModal'),'pre-battle dialogue shown');
+  const script=require('../assets/resources/story/dialogue_scripts.json').scripts['0-1'];
+  find(cc.director.getScene(),'StorySkip').emit(cc.Button.EventType.CLICK,{propagationStopped:false});
+  await flush();
+  const notices=script.preBattleNotice??[];
+  if(notices.length){
+    check(instance.storyDialogueView?.current?.text===notices[0].text,'authored join notice follows pre-battle dialogue');
+    find(cc.director.getScene(),'StorySkip').emit(cc.Button.EventType.CLICK,{propagationStopped:false});
+  }else check(!instance.storyDialogueView,'no invented join notice when authored script has none');
+  check(!instance.storyDialogueView,'pre-battle presentation dismissed');
+  // Keep explicit coverage for the optional notice path without adding dialogue to production assets.
+  const stage=require(path.join(compiled,'assets/scripts/Story/StoryStageController.js'));
+  const loadOriginal=stage.loadStoryScript;
+  const fixtureText='测试夹具：临时英雄加入队伍';
+  try{
+    stage.loadStoryScript=async node=>({...await loadOriginal(node),preBattleNotice:[{speaker:'系统',text:fixtureText}]});
+    await instance.startStoryBattleOverlay('preBattle');
+    check(!!instance.storyDialogueView,'fixture pre-battle dialogue shown');
+    find(cc.director.getScene(),'StorySkip').emit(cc.Button.EventType.CLICK,{propagationStopped:false});
+    check(instance.storyDialogueView?.current?.text===fixtureText,'optional authored notice follows pre-battle');
+    find(cc.director.getScene(),'StorySkip').emit(cc.Button.EventType.CLICK,{propagationStopped:false});
+    check(!instance.storyDialogueView,'optional notice dismissed');
+  }finally{stage.loadStoryScript=loadOriginal;}
+  check(cc.sys.localStorage.getItem('ravenholdt.dev.heroAccount.v1')===null,'join notice does not create or grant account heroes');
+  check(instance.host.deployment.canStart(),'fixed temporary heroes satisfy start requirement');instance.host.startBattle();instance.update(0.016);check(destination==='Battle','exact story handoff to combat');
+  instance.onDestroy();destination='';instance=startScene('battle');await flush();
+  check(instance.host?.scenarioId==='story.0-1','story combat handoff restored');
+  check(instance.host?.getUnit('story.0-1.lorn')?.hp>0,'temporary Lorn exists without account');
+  check(instance.host?.getUnit('story.0-1.elia')?.hp>0,'temporary priest exists without account');
+  instance.onDestroy();destination='';
+  const {setStorySelection}=require(path.join(compiled,'assets/scripts/Story/StoryModel.js'));
+  const gateway=require(path.join(compiled,'assets/scripts/Fortress/Online/OnlineFortressGateway.js'));
+  setStorySelection({nodeId:'0-1',scenarioId:'story.0-1',status:'current',catalogVersion:require('../assets/resources/story/story_catalog.json').version});
+  gateway.configureOnlineFortressSession({baseUrl:'https://example.invalid',accessToken:'x'.repeat(40)});
+  instance=startScene('battle');await flush();check(!!find(cc.director.getScene(),'StoryCombatNotAvailable'),'online ticket remains gated');check(!instance.host,'no offline authority created online');instance.onDestroy();gateway.clearOnlineFortressSession();
+  console.log('P2B_SCENE_ROUTE_OK '+tests);
+})().catch(e=>{console.error(e.stack||e);process.exitCode=1});

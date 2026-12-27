@@ -1,0 +1,86 @@
+{
+  "id": "greymoor_infantry",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 615,
+  "files": [
+    {
+      "file": "greymoor_infantry/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        15,
+        512,
+        512
+      ],
+      "transparent_pixels": 106690,
+      "sha256": "f811a66e2db4954c73dc9d1c938cf2044bb4577f01e70014a861f1c81fc7ced1"
+    },
+    {
+      "file": "greymoor_infantry/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        159,
+        31,
+        733,
+        931
+      ],
+      "transparent_pixels": 787476,
+      "sha256": "24d68ca2e64ea9e6784678f9b6b312b54cbedcd2dfd4efc9e21bb1568d94965a"
+    },
+    {
+      "file": "greymoor_infantry/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        46,
+        25,
+        179,
+        233
+      ],
+      "transparent_pixels": 50361,
+      "sha256": "3c84e4dc258028bd32b172276fb398d8525f9f4573d71b600ffdac1c6a13cc1c"
+    },
+    {
+      "file": "greymoor_infantry/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        20,
+        11,
+        988,
+        1528
+      ],
+      "transparent_pixels": 843817,
+      "sha256": "41656b356ad06094b962a884f65dffb2e88e12bbd647fa19841501318cd090b0"
+    },
+    {
+      "file": "greymoor_infantry/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        9,
+        994,
+        1536
+      ],
+      "transparent_pixels": 818093,
+      "sha256": "6e01ef4f02090320c065f55a228f7ed98345eff006bdda87ad452b168910083c"
+    }
+  ]
+}

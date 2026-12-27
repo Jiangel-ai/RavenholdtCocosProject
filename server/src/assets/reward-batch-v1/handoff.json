@@ -1,0 +1,134 @@
+{
+  "taskId": "A06-03",
+  "owner": "A06",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "requiredPatches": [
+    "A08-01",
+    "A06-02",
+    "A02-02",
+    "A03-01",
+    "A03-02",
+    "A04-02"
+  ],
+  "statusProposal": "review_partial_candidate",
+  "productionApproved": false,
+  "mergeAuthorization": "pending_A00_A01_A02_A06_A08_A14",
+  "writeFiles": [
+    "server/src/assets/ledger.py",
+    "server/src/assets/growth.py",
+    "server/src/assets/reward_batch.py",
+    "server/src/assets/test_reward_batch.py",
+    "server/src/battle/story_settlement_v1.py",
+    "old/server/src/assets/reward-batch-v1/README.md",
+    "server/src/assets/reward-batch-v1/contract.json",
+    "server/src/assets/reward-batch-v1/handoff.json"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "requestedCrossOwnerFiles": [
+    "server/src/battle/story_settlement_v1.py"
+  ],
+  "approvedProtectedFiles": [],
+  "requestedProtectedFiles": [],
+  "preconditions": [
+    {
+      "path": "server/src/assets/ledger.py",
+      "previousSha256": "d458f47b6021f7ee09e76ac99b282d41e5c08c4bee295f4d18c13e580c442e67",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/assets/growth.py",
+      "previousSha256": "3f163e2e0a88f4925be52be2b6fd24637368dbd699f562092cc93acbc10ddcc8",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/assets/reward_batch.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/assets/test_reward_batch.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/story_settlement_v1.py",
+      "previousSha256": "946f261864cba8bc630e51c066ccfb0b8ce0b4db96e57f4720b318cc481b4e32",
+      "requireAbsent": false
+    },
+    {
+      "path": "old/server/src/assets/reward-batch-v1/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/assets/reward-batch-v1/contract.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/assets/reward-batch-v1/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputs": [
+    {
+      "path": "server/src/assets/ledger.py",
+      "sha256": "94825a3c1d470719a078685b674ea8819fbc92562a4c1aad3dec93b7a3ed9206"
+    },
+    {
+      "path": "server/src/assets/growth.py",
+      "sha256": "555da49a8bf67eb47a32247b14155f9ff8c9576dc50236764667870276e3bbd6"
+    },
+    {
+      "path": "server/src/assets/reward_batch.py",
+      "sha256": "b3e1a831e98f958458c18ddb1eb60b4e2d2b6104a53aaa61feb675cc03df972c"
+    },
+    {
+      "path": "server/src/assets/test_reward_batch.py",
+      "sha256": "8a0278bde96d69ea1eb46e6f6a86a0ca71aaf331f3571816332d2b8fd52d40c7"
+    },
+    {
+      "path": "server/src/battle/story_settlement_v1.py",
+      "sha256": "d3a64d11ac227736c66b340a4f9858b72b516a3271862a385b56f1a0cae6d184"
+    },
+    {
+      "path": "old/server/src/assets/reward-batch-v1/README.md",
+      "sha256": "e105f43667ad21350589da5e758e3961e365b24c828435e9c9a68d234f12b638"
+    },
+    {
+      "path": "server/src/assets/reward-batch-v1/contract.json",
+      "sha256": "10212aabd288001fc059d7baae7e1e9e7a9525b9d44ab280316e7c632fda5302"
+    }
+  ],
+  "outputHashNote": "handoff self hash excluded; delivery checksum computed outside archive",
+  "validation": {
+    "batchTests": 24,
+    "assetTests": 16,
+    "growthTests": 24,
+    "economyTests": 13,
+    "accountTests": 22,
+    "realmTests": 9,
+    "recoveryTests": 17,
+    "storyTests": 9,
+    "totalPassed": 134,
+    "runtimeFiles": 62,
+    "ledgerTasks": 58,
+    "realFixtureScenario": "story.0-1",
+    "syntheticBranches": [
+      "defeat",
+      "draw",
+      "selected failure/repeat tests"
+    ],
+    "transport": "normal A02 HTTP regression; nonempty test uses repository hook, not shipped HTTP configuration"
+  },
+  "pending": [
+    "A01 schema review and production migration",
+    "A02/A06 battle roster mapping and approved nonempty rewards",
+    "A03 reward receipt presentation",
+    "A04-02-R1 and existing release blockers",
+    "A00 cross-owner merge and baseline update",
+    "remaining A06-03 broader task scope: fortress/expedition/commerce asset writers; PVP deferred"
+  ],
+  "rollback": "Restore the three modified files from exact parent; remove only five newly delivered files if no dependent changes; DB changes are additive and test-only. For installed test databases use independently verified backup and discard/recreate fixture; never manually delete rows in live DB."
+}

@@ -1,0 +1,121 @@
+{
+  "id": "slot-reuse",
+  "$comment": "槽位复用与 queueId 单调：q1(槽1)/q2(槽2) 占满 → 取消 q1（status=3，释放槽1）→ PR03 新单拿最小空闲槽 1、queueId=3（不复用 1，因为取全部历史项最大值 +1）。 生成规则（可复现）：起点 = server/src/fortress/default_snapshot.py 的 create_default_offline_snapshot(content, now_ms=T0)，T0=1762500000000 仅作 lastSettledAt/atMs 锚点（非业务数值）；R1 资源：stock[r] = min(storageCap[r], 2 × 脚本内「成功」升级步骤的目标等级 cost[r] 之和)，未出现在该 Σ 里的资源保持 0（errors 的 2003 探针正靠 material/soul/gold = 0）；R2 等级探针：errors 的 HL01 取 content 的 maxLevel（满级）、PR04 取 Lv2（Lv3 消耗探针），其余脚本不动建筑等级。所有数值均来自 fortress_content.json，无手搓魔法数。",
+  "snapshot": {
+    "fortress": {
+      "level": 9,
+      "version": 0,
+      "lastSettledAt": 1762500000000
+    },
+    "storageCap": {
+      "wood": 11400,
+      "stone": 7000,
+      "material": 4400,
+      "soul": 2200,
+      "gold": 18000
+    },
+    "capOfflineH": 6,
+    "queueSlots": {
+      "base": 2,
+      "paidExt": 0,
+      "monthlyCard": 0,
+      "total": 2
+    },
+    "resources": {
+      "wood": 1200,
+      "stone": 600,
+      "material": 0,
+      "soul": 0,
+      "gold": 0
+    },
+    "buildings": [
+      {
+        "buildingId": "HL01",
+        "level": 1
+      },
+      {
+        "buildingId": "HL02",
+        "level": 1
+      },
+      {
+        "buildingId": "PR01",
+        "level": 1
+      },
+      {
+        "buildingId": "PR02",
+        "level": 1
+      },
+      {
+        "buildingId": "PR03",
+        "level": 1
+      },
+      {
+        "buildingId": "PR04",
+        "level": 1
+      },
+      {
+        "buildingId": "PR05",
+        "level": 1
+      },
+      {
+        "buildingId": "PR06",
+        "level": 1
+      },
+      {
+        "buildingId": "MI01",
+        "level": 1
+      },
+      {
+        "buildingId": "MI02",
+        "level": 1
+      },
+      {
+        "buildingId": "MI03",
+        "level": 1
+      },
+      {
+        "buildingId": "MI04",
+        "level": 1
+      },
+      {
+        "buildingId": "RE01",
+        "level": 1
+      },
+      {
+        "buildingId": "CM01",
+        "level": 1
+      },
+      {
+        "buildingId": "CM02",
+        "level": 1
+      }
+    ],
+    "buildQueue": [],
+    "tech": {
+      "done": [],
+      "researching": []
+    }
+  },
+  "script": [
+    {
+      "op": "upgrade",
+      "buildingId": "PR01",
+      "atMs": 1762500000000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "PR02",
+      "atMs": 1762500010000
+    },
+    {
+      "op": "cancel",
+      "queueId": 1,
+      "atMs": 1762500020000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "PR03",
+      "atMs": 1762500030000
+    }
+  ]
+}

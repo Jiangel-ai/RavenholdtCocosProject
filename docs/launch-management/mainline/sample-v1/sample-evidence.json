@@ -1,0 +1,7477 @@
+{
+  "schemaVersion": 1,
+  "productionApproved": false,
+  "status": "superseded_stale_evidence",
+  "supersededBy": "P1",
+  "supersededAt": "2026-12-27",
+  "supersededReason": "按用户 2026-12-27 决定（D8）：多故事线 P1（P1-A/P1-C）改动 5 个 sourceHashes 项并重新发布 story-battles.json（runtime.contentSha256 c9c78c33… → bf91a6fd…），本证据哈希前提客观失效；显式登记失效、不重签；test_mainline_sample.py 保持原有 stale 判定，未弱化。",
+  "runtime": {
+    "engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6",
+    "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3"
+  },
+  "sourceHashes": {
+    "assets/resources/battle-maps/story-0-1/story-0-1.tmx": "a1b9d9fd12a21322919fa37d30fee24ba258f636babb4974cf2716517f62943f",
+    "assets/resources/battle-maps/story-0-2/story-0-2.tmx": "14c93e3feeec1a81d09dd3659929c12293662028c5c2677342f80d1f2fec37b1",
+    "assets/resources/story/dialogue_scripts.json": "aabbd587a618ce4af11bb82de52fd5346e7f61de8ac10ff14a22a18c83e9fe38",
+    "assets/resources/story/offline_battle_catalog.json": "1a5aa8e0ebe71e39061df9e2aaaab1ecf7fb6c3d4978e07ab776a1c83b5a8219",
+    "assets/resources/story/story_catalog.json": "bffd2a7d7b2e2882410ace515d5b3fb48b5a067e58fa113d934ae3cecd7a8c55",
+    "assets/resources/v11packs/story-battles.json": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3",
+    "tests/run-story-s34-battle.js": "cef276f6899e65ac208229eb6a13dc5b3edf85ecb49d7fd62b2e717ecb15768c",
+    "tools/story-studio/scenarios/0-1.json": "09b0d9345ce1db3dcfad24b5396684d25273baec60535fda15ef37f6ed0cd5a3",
+    "tools/story-studio/scenarios/0-2.json": "5ab586495f568cc7f301ff9695b85e556e3967174246a873285ab4e4b3aab217",
+    "tests/fixtures/dev132-campaign-commands.json": "1f46344784635e05aa756cf076188ceb537735430759e90b9c1d7d3e9560a31f"
+  },
+  "legacyBlockers": {
+    "test": "tests/run-story-s34-battle.js",
+    "expectedIds": [
+      "s02-pursuer-attack",
+      "s02-pursuer-near",
+      "s02-round2",
+      "s02-start"
+    ],
+    "missingCurrentIds": [
+      "s02-pursuer-attack",
+      "s02-round2"
+    ],
+    "decision": "await_producer",
+    "note": "Presence is not reachability. Do not change legacy test or event source without approved intent."
+  },
+  "events": [
+    {
+      "section": "0-1",
+      "event": "round2",
+      "trigger": {
+        "kind": "roundAtLeast",
+        "round": 2
+      },
+      "presentation": "dev-round2-warning",
+      "presentationText": [
+        "别让他们靠近马车！"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "real",
+      "observations": [
+        {
+          "case": "0-1-win",
+          "round": 2,
+          "step": 3,
+          "synthetic": false,
+          "acknowledged": true
+        },
+        {
+          "case": "0-1-loss",
+          "round": 2,
+          "step": 2,
+          "synthetic": false,
+          "acknowledged": true
+        }
+      ]
+    },
+    {
+      "section": "0-2",
+      "event": "s02-start",
+      "trigger": {
+        "kind": "battleStart"
+      },
+      "presentation": "presentation-2",
+      "presentationText": [
+        "战斗开始"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "real",
+      "observations": [
+        {
+          "case": "0-2-win",
+          "round": 1,
+          "step": 0,
+          "synthetic": false,
+          "acknowledged": true
+        },
+        {
+          "case": "0-2-loss",
+          "round": 1,
+          "step": 0,
+          "synthetic": false,
+          "acknowledged": true
+        },
+        {
+          "case": "0-2-timeout-fixture",
+          "round": 1,
+          "step": 0,
+          "synthetic": true,
+          "acknowledged": true
+        }
+      ]
+    },
+    {
+      "section": "0-2",
+      "event": "s02-start-exit",
+      "trigger": {
+        "kind": "battleStart"
+      },
+      "presentation": "presentation-1",
+      "presentationText": [
+        "战斗开始！"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "real",
+      "observations": [
+        {
+          "case": "0-2-win",
+          "round": 1,
+          "step": 0,
+          "synthetic": false,
+          "acknowledged": true
+        },
+        {
+          "case": "0-2-loss",
+          "round": 1,
+          "step": 0,
+          "synthetic": false,
+          "acknowledged": true
+        },
+        {
+          "case": "0-2-timeout-fixture",
+          "round": 1,
+          "step": 0,
+          "synthetic": true,
+          "acknowledged": true
+        }
+      ]
+    },
+    {
+      "section": "0-2",
+      "event": "s02-pursuer-near",
+      "trigger": {
+        "kind": "anyOf",
+        "conditions": [
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer1",
+            "targetUnitId": "story.0-2.lorn",
+            "distance": 3
+          },
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer1",
+            "targetUnitId": "story.0-2.elia",
+            "distance": 3
+          },
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer2",
+            "targetUnitId": "story.0-2.lorn",
+            "distance": 3
+          },
+          {
+            "kind": "unitNear",
+            "unitId": "story.0-2.pursuer2",
+            "targetUnitId": "story.0-2.elia",
+            "distance": 3
+          }
+        ]
+      },
+      "presentation": "supernear-1",
+      "presentationText": [
+        "我们快到了！"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "real",
+      "observations": [
+        {
+          "case": "0-2-loss",
+          "round": 3,
+          "step": 6,
+          "synthetic": false,
+          "acknowledged": true
+        },
+        {
+          "case": "0-2-timeout-fixture",
+          "round": 3,
+          "step": 6,
+          "synthetic": true,
+          "acknowledged": true
+        }
+      ]
+    },
+    {
+      "section": "0-2",
+      "event": "s02-escape-guide",
+      "trigger": {
+        "kind": "anyOf",
+        "conditions": [
+          {
+            "kind": "unitEnterRegion",
+            "unitId": "story.0-2.lorn",
+            "regionId": "region.escape"
+          },
+          {
+            "kind": "unitEnterRegion",
+            "unitId": "story.0-2.elia",
+            "regionId": "region.escape"
+          }
+        ]
+      },
+      "presentation": "victory-1",
+      "presentationText": [
+        "胜利条件1！！"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "real",
+      "observations": [
+        {
+          "case": "0-2-win",
+          "round": 3,
+          "step": 11,
+          "synthetic": false,
+          "acknowledged": true
+        }
+      ]
+    },
+    {
+      "section": "0-2",
+      "event": "s02-time-warning",
+      "trigger": {
+        "kind": "roundAtLeast",
+        "round": 8
+      },
+      "presentation": "1-1",
+      "presentationText": [
+        "10回合了！！"
+      ],
+      "presentInSource": true,
+      "presentInPack": true,
+      "runtimeReachability": "synthetic_only",
+      "observations": [
+        {
+          "case": "0-2-timeout-fixture",
+          "round": 8,
+          "step": 17,
+          "synthetic": true,
+          "acknowledged": true
+        }
+      ]
+    }
+  ],
+  "traces": {
+    "0-1-win": {
+      "node": "0-1",
+      "synthetic": false,
+      "commands": [
+        {
+          "type": "act",
+          "unitId": "story.0-1.lorn",
+          "kind": "cast",
+          "options": {
+            "skillId": "rh.lorn.bash",
+            "target": {
+              "kind": "unit",
+              "unitId": "bandit.leader.1"
+            },
+            "autoApproach": true
+          }
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-1.elia",
+          "kind": "move",
+          "options": {
+            "destination": {
+              "x": 3,
+              "y": 4
+            }
+          }
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "ackStory",
+          "presentationId": "round2"
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-1.lorn",
+          "kind": "cast",
+          "options": {
+            "skillId": "rh.basic.lorn",
+            "target": {
+              "kind": "unit",
+              "unitId": "bandit.1"
+            },
+            "autoApproach": true
+          }
+        }
+      ],
+      "steps": [
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {},
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 24,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 8,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {},
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 24,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 7,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 8,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {},
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 24,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 7,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 8,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": "round2",
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 18,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 24,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 0,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 8,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 18,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 24,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 0,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 8,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": "victory",
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 17,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 24,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 0,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 0,
+              "position": {
+                "x": 8,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        }
+      ],
+      "terminal": {
+        "round": 2,
+        "roundEnds": 1,
+        "pending": null,
+        "counts": {
+          "round2": 1
+        },
+        "outcome": "victory",
+        "units": [
+          {
+            "unitId": "story.0-1.lorn",
+            "hp": 17,
+            "position": {
+              "x": 7,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-1.elia",
+            "hp": 17,
+            "position": {
+              "x": 3,
+              "y": 4
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-1.driver",
+            "hp": 24,
+            "position": {
+              "x": 5,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "bandit.leader.1",
+            "hp": 0,
+            "position": {
+              "x": 7,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "bandit.1",
+            "hp": 0,
+            "position": {
+              "x": 8,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "bandit.reinforcement.1",
+            "hp": 0,
+            "position": {
+              "x": 9,
+              "y": 2
+            },
+            "storyPresence": "dormant"
+          }
+        ]
+      },
+      "acknowledged": [
+        "round2"
+      ]
+    },
+    "0-1-loss": {
+      "node": "0-1",
+      "synthetic": false,
+      "commands": [
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "ackStory",
+          "presentationId": "round2"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-1.lorn"
+        }
+      ],
+      "steps": [
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {},
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 24,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 8,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {},
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 24,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 8,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": "round2",
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 22,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 8,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 22,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 8,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 22,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 20,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 20,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "roundEnds": 3,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 18,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "roundEnds": 3,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 18,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "roundEnds": 4,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 16,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "roundEnds": 4,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 16,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "roundEnds": 5,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 14,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "roundEnds": 5,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 14,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "roundEnds": 6,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 12,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "roundEnds": 6,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 12,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "roundEnds": 7,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 10,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "roundEnds": 7,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 10,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "roundEnds": 8,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 8,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "roundEnds": 8,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 8,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "roundEnds": 9,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 6,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "roundEnds": 9,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 6,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "roundEnds": 10,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 4,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "roundEnds": 10,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 4,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "roundEnds": 11,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 2,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "roundEnds": 11,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 2,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "roundEnds": 11,
+          "pending": null,
+          "counts": {
+            "round2": 1
+          },
+          "outcome": "defeat",
+          "units": [
+            {
+              "unitId": "story.0-1.lorn",
+              "hp": 19,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.elia",
+              "hp": 17,
+              "position": {
+                "x": 3,
+                "y": 5
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-1.driver",
+              "hp": 0,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.leader.1",
+              "hp": 16,
+              "position": {
+                "x": 6,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.1",
+              "hp": 12,
+              "position": {
+                "x": 7,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "bandit.reinforcement.1",
+              "hp": 0,
+              "position": {
+                "x": 9,
+                "y": 2
+              },
+              "storyPresence": "dormant"
+            }
+          ]
+        }
+      ],
+      "terminal": {
+        "round": 12,
+        "roundEnds": 11,
+        "pending": null,
+        "counts": {
+          "round2": 1
+        },
+        "outcome": "defeat",
+        "units": [
+          {
+            "unitId": "story.0-1.lorn",
+            "hp": 19,
+            "position": {
+              "x": 3,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-1.elia",
+            "hp": 17,
+            "position": {
+              "x": 3,
+              "y": 5
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-1.driver",
+            "hp": 0,
+            "position": {
+              "x": 5,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "bandit.leader.1",
+            "hp": 16,
+            "position": {
+              "x": 6,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "bandit.1",
+            "hp": 12,
+            "position": {
+              "x": 7,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "bandit.reinforcement.1",
+            "hp": 0,
+            "position": {
+              "x": 9,
+              "y": 2
+            },
+            "storyPresence": "dormant"
+          }
+        ]
+      },
+      "acknowledged": [
+        "round2"
+      ]
+    },
+    "0-2-win": {
+      "node": "0-2",
+      "synthetic": false,
+      "commands": [
+        {
+          "type": "ackStory",
+          "presentationId": "s02-start"
+        },
+        {
+          "type": "ackStory",
+          "presentationId": "s02-start-exit"
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-2.lorn",
+          "kind": "move",
+          "options": {
+            "destination": {
+              "x": 10,
+              "y": 4
+            }
+          }
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-2.lorn",
+          "kind": "cast",
+          "options": {
+            "skillId": "rh.lorn.bash",
+            "target": {
+              "kind": "unit",
+              "unitId": "story.0-2.guard1"
+            },
+            "autoApproach": false
+          }
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-2.elia",
+          "kind": "move",
+          "options": {
+            "destination": {
+              "x": 9,
+              "y": 7
+            }
+          }
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-2.lorn",
+          "kind": "cast",
+          "options": {
+            "skillId": "rh.basic.lorn",
+            "target": {
+              "kind": "unit",
+              "unitId": "story.0-2.guard2"
+            },
+            "autoApproach": false
+          }
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-2.lorn",
+          "kind": "move",
+          "options": {
+            "destination": {
+              "x": 12,
+              "y": 3
+            }
+          }
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-2.elia",
+          "kind": "move",
+          "options": {
+            "destination": {
+              "x": 11,
+              "y": 7
+            }
+          }
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-2.elia",
+          "kind": "cast",
+          "options": {
+            "skillId": "rh.basic.elia",
+            "target": {
+              "kind": "unit",
+              "unitId": "story.0-2.archer"
+            },
+            "autoApproach": false
+          }
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-2.lorn",
+          "kind": "move",
+          "options": {
+            "destination": {
+              "x": 14,
+              "y": 3
+            }
+          }
+        },
+        {
+          "type": "ackStory",
+          "presentationId": "s02-escape-guide"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-2.elia",
+          "kind": "move",
+          "options": {
+            "destination": {
+              "x": 13,
+              "y": 7
+            }
+          }
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "act",
+          "unitId": "story.0-2.elia",
+          "kind": "move",
+          "options": {
+            "destination": {
+              "x": 14,
+              "y": 7
+            }
+          }
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        }
+      ],
+      "steps": [
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": "s02-start",
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": "s02-start-exit",
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 10,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 10,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 3,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 10,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 9,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 3,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 16,
+              "position": {
+                "x": 10,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 9,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 16,
+              "position": {
+                "x": 10,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 9,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 5,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 16,
+              "position": {
+                "x": 12,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 13,
+              "position": {
+                "x": 9,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 5,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 16,
+              "position": {
+                "x": 12,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 13,
+              "position": {
+                "x": 11,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 5,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 15,
+              "position": {
+                "x": 12,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 13,
+              "position": {
+                "x": 11,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 4,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": "s02-escape-guide",
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-escape-guide": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 15,
+              "position": {
+                "x": 14,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 13,
+              "position": {
+                "x": 11,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 4,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-escape-guide": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 15,
+              "position": {
+                "x": 14,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 13,
+              "position": {
+                "x": 11,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 4,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-escape-guide": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 0,
+              "position": {
+                "x": 14,
+                "y": 3
+              },
+              "storyPresence": "withdrawn"
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-escape-guide": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 0,
+              "position": {
+                "x": 14,
+                "y": 3
+              },
+              "storyPresence": "withdrawn"
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 12,
+              "position": {
+                "x": 13,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "roundEnds": 3,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-escape-guide": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 0,
+              "position": {
+                "x": 14,
+                "y": 3
+              },
+              "storyPresence": "withdrawn"
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 12,
+              "position": {
+                "x": 13,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "roundEnds": 3,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-escape-guide": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 0,
+              "position": {
+                "x": 14,
+                "y": 3
+              },
+              "storyPresence": "withdrawn"
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 12,
+              "position": {
+                "x": 14,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "roundEnds": 3,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-escape-guide": 1
+          },
+          "outcome": "victory",
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 0,
+              "position": {
+                "x": 14,
+                "y": 3
+              },
+              "storyPresence": "withdrawn"
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 0,
+              "position": {
+                "x": 14,
+                "y": 7
+              },
+              "storyPresence": "withdrawn"
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 0,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 0,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 5,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        }
+      ],
+      "terminal": {
+        "round": 4,
+        "roundEnds": 3,
+        "pending": null,
+        "counts": {
+          "s02-start": 1,
+          "s02-start-exit": 1,
+          "s02-escape-guide": 1
+        },
+        "outcome": "victory",
+        "units": [
+          {
+            "unitId": "story.0-2.lorn",
+            "hp": 0,
+            "position": {
+              "x": 14,
+              "y": 3
+            },
+            "storyPresence": "withdrawn"
+          },
+          {
+            "unitId": "story.0-2.elia",
+            "hp": 0,
+            "position": {
+              "x": 14,
+              "y": 7
+            },
+            "storyPresence": "withdrawn"
+          },
+          {
+            "unitId": "story.0-2.guard1",
+            "hp": 0,
+            "position": {
+              "x": 10,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.guard2",
+            "hp": 0,
+            "position": {
+              "x": 11,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.archer",
+            "hp": 0,
+            "position": {
+              "x": 11,
+              "y": 8
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.pursuer1",
+            "hp": 100,
+            "position": {
+              "x": 5,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.pursuer2",
+            "hp": 100,
+            "position": {
+              "x": 6,
+              "y": 7
+            },
+            "storyPresence": null
+          }
+        ]
+      },
+      "acknowledged": [
+        "s02-start",
+        "s02-start-exit",
+        "s02-escape-guide"
+      ]
+    },
+    "0-2-loss": {
+      "node": "0-2",
+      "synthetic": false,
+      "commands": [
+        {
+          "type": "ackStory",
+          "presentationId": "s02-start"
+        },
+        {
+          "type": "ackStory",
+          "presentationId": "s02-start-exit"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "ackStory",
+          "presentationId": "s02-pursuer-near"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        }
+      ],
+      "steps": [
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": "s02-start",
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": "s02-start-exit",
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": "s02-pursuer-near",
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 18,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 14,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "roundEnds": 3,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 4,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 4,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 99,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 99,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "roundEnds": 3,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 4,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 4,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 99,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 99,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "roundEnds": 3,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": "defeat",
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 0,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 4,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 99,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 99,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        }
+      ],
+      "terminal": {
+        "round": 4,
+        "roundEnds": 3,
+        "pending": null,
+        "counts": {
+          "s02-start": 1,
+          "s02-start-exit": 1,
+          "s02-pursuer-near": 1
+        },
+        "outcome": "defeat",
+        "units": [
+          {
+            "unitId": "story.0-2.lorn",
+            "hp": 0,
+            "position": {
+              "x": 7,
+              "y": 4
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.elia",
+            "hp": 4,
+            "position": {
+              "x": 7,
+              "y": 7
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.guard1",
+            "hp": 12,
+            "position": {
+              "x": 10,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.guard2",
+            "hp": 12,
+            "position": {
+              "x": 11,
+              "y": 4
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.archer",
+            "hp": 12,
+            "position": {
+              "x": 11,
+              "y": 8
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.pursuer1",
+            "hp": 99,
+            "position": {
+              "x": 6,
+              "y": 4
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.pursuer2",
+            "hp": 99,
+            "position": {
+              "x": 6,
+              "y": 7
+            },
+            "storyPresence": null
+          }
+        ]
+      },
+      "acknowledged": [
+        "s02-start",
+        "s02-start-exit",
+        "s02-pursuer-near"
+      ]
+    },
+    "0-2-timeout-fixture": {
+      "node": "0-2",
+      "synthetic": true,
+      "commands": [
+        {
+          "type": "ackStory",
+          "presentationId": "s02-start"
+        },
+        {
+          "type": "ackStory",
+          "presentationId": "s02-start-exit"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "ackStory",
+          "presentationId": "s02-pursuer-near"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "ackStory",
+          "presentationId": "s02-time-warning"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.elia"
+        },
+        {
+          "type": "endHero",
+          "unitId": "story.0-2.lorn"
+        }
+      ],
+      "steps": [
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": "s02-start",
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": "s02-start-exit",
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "roundEnds": 0,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 0,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "roundEnds": 1,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 2,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": "s02-pursuer-near",
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "roundEnds": 2,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 10000,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 100,
+              "position": {
+                "x": 4,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "roundEnds": 3,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9986,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9990,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 99,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 99,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "roundEnds": 3,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9986,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9990,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 99,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 99,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "roundEnds": 4,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9972,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9980,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 98,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 98,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "roundEnds": 4,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9972,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9980,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 98,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 98,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "roundEnds": 5,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9958,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9970,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 97,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 97,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "roundEnds": 5,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9958,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9970,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 97,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 97,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "roundEnds": 6,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9944,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9960,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 96,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 96,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "roundEnds": 6,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9944,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9960,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 96,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 96,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "roundEnds": 7,
+          "pending": "s02-time-warning",
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1,
+            "s02-time-warning": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9930,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9950,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 95,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 95,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "roundEnds": 7,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1,
+            "s02-time-warning": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9930,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9950,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 95,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 95,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "roundEnds": 7,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1,
+            "s02-time-warning": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9930,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9950,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 95,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 95,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "roundEnds": 8,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1,
+            "s02-time-warning": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9916,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9940,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 94,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 94,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "roundEnds": 8,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1,
+            "s02-time-warning": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9916,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9940,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 94,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 94,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "roundEnds": 9,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1,
+            "s02-time-warning": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9902,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9930,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 93,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 93,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "roundEnds": 9,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1,
+            "s02-time-warning": 1
+          },
+          "outcome": null,
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9902,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9930,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 93,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 93,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "roundEnds": 10,
+          "pending": null,
+          "counts": {
+            "s02-start": 1,
+            "s02-start-exit": 1,
+            "s02-pursuer-near": 1,
+            "s02-time-warning": 1
+          },
+          "outcome": "defeat",
+          "units": [
+            {
+              "unitId": "story.0-2.lorn",
+              "hp": 9888,
+              "position": {
+                "x": 7,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.elia",
+              "hp": 9920,
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard1",
+              "hp": 12,
+              "position": {
+                "x": 10,
+                "y": 3
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.guard2",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.archer",
+              "hp": 12,
+              "position": {
+                "x": 11,
+                "y": 8
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer1",
+              "hp": 92,
+              "position": {
+                "x": 6,
+                "y": 4
+              },
+              "storyPresence": null
+            },
+            {
+              "unitId": "story.0-2.pursuer2",
+              "hp": 92,
+              "position": {
+                "x": 6,
+                "y": 7
+              },
+              "storyPresence": null
+            }
+          ]
+        }
+      ],
+      "terminal": {
+        "round": 11,
+        "roundEnds": 10,
+        "pending": null,
+        "counts": {
+          "s02-start": 1,
+          "s02-start-exit": 1,
+          "s02-pursuer-near": 1,
+          "s02-time-warning": 1
+        },
+        "outcome": "defeat",
+        "units": [
+          {
+            "unitId": "story.0-2.lorn",
+            "hp": 9888,
+            "position": {
+              "x": 7,
+              "y": 4
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.elia",
+            "hp": 9920,
+            "position": {
+              "x": 7,
+              "y": 7
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.guard1",
+            "hp": 12,
+            "position": {
+              "x": 10,
+              "y": 3
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.guard2",
+            "hp": 12,
+            "position": {
+              "x": 11,
+              "y": 4
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.archer",
+            "hp": 12,
+            "position": {
+              "x": 11,
+              "y": 8
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.pursuer1",
+            "hp": 92,
+            "position": {
+              "x": 6,
+              "y": 4
+            },
+            "storyPresence": null
+          },
+          {
+            "unitId": "story.0-2.pursuer2",
+            "hp": 92,
+            "position": {
+              "x": 6,
+              "y": 7
+            },
+            "storyPresence": null
+          }
+        ]
+      },
+      "acknowledged": [
+        "s02-start",
+        "s02-start-exit",
+        "s02-pursuer-near",
+        "s02-time-warning"
+      ]
+    }
+  },
+  "invalidModalCommandsRejected": 3,
+  "futureNodes": [
+    {
+      "book": "I",
+      "chapter": "I-1",
+      "section": "1-1",
+      "title": "焚毁的驿站",
+      "prerequisites": [
+        "0-2"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "0-2"
+        }
+      ],
+      "scriptId": "1-1",
+      "textStatus": "empty_script",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-1",
+      "section": "1-2",
+      "title": "黑羽断桥",
+      "prerequisites": [
+        "1-1"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "1-1"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    },
+    {
+      "book": "I",
+      "chapter": "I-1",
+      "section": "1-3",
+      "title": "暮色关口",
+      "prerequisites": [
+        "1-2"
+      ],
+      "unlockConditions": [
+        {
+          "kind": "storyCompleted",
+          "id": "1-2"
+        }
+      ],
+      "scriptId": null,
+      "textStatus": "unbound",
+      "phaseLines": {
+        "scene": 0,
+        "preBattle": 0,
+        "inBattle": 0,
+        "postBattle": 0
+      },
+      "eventLines": 0,
+      "speakers": [],
+      "castIds": [],
+      "background": null,
+      "scenarioId": null,
+      "map": null,
+      "grid": null,
+      "eventIds": [],
+      "unboundPresentationIds": [],
+      "victory": [],
+      "defeat": [],
+      "maxRounds": null,
+      "turnModeConfigured": null,
+      "accountExperience": null,
+      "globalOnFirstClear": null,
+      "productionStatus": "await_brief",
+      "approvedForRelease": false,
+      "onlineAcceptance": "not_run",
+      "visualAcceptance": "not_run"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+...............................
+----------------------------------------------------------------------
+Ran 31 tests in 30.713s
+
+OK
+R2_JOINT_HTTP_OK 22 real battle commands + newbie confirm + receipt restart

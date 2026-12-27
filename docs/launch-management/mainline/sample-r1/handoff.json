@@ -1,0 +1,112 @@
+{
+  "taskId": "A04-02-R1",
+  "owner": "A04",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "requiredPatches": [
+    "A08-01",
+    "A06-02",
+    "A02-02",
+    "A03-01",
+    "A03-02",
+    "A04-02",
+    "A06-03"
+  ],
+  "statusProposal": "review_candidate_http_failure_retry_verified",
+  "productionApproved": false,
+  "writeFiles": [
+    "tools/launch-management/test_mainline_sample.py",
+    "old/docs/launch-management/mainline/sample-v1/README.md",
+    "old/docs/launch-management/mainline/sample-r1/README.md",
+    "docs/launch-management/mainline/sample-r1/coverage.csv",
+    "docs/launch-management/mainline/sample-r1/evidence.json",
+    "docs/launch-management/mainline/sample-r1/test-log.txt",
+    "docs/launch-management/mainline/sample-r1/handoff.json"
+  ],
+  "preconditions": [
+    {
+      "path": "tools/launch-management/test_mainline_sample.py",
+      "previousSha256": "3a0d6ba8f7659e77ceacb0a2a48420215a713336da1ae840e935233b940929b1"
+    },
+    {
+      "path": "old/docs/launch-management/mainline/sample-v1/README.md",
+      "previousSha256": "57fe438610f80f2721956eebaf94977a549d8de49bc09f3c26e6958881d2c11c"
+    },
+    {
+      "path": "old/docs/launch-management/mainline/sample-r1/README.md",
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/mainline/sample-r1/coverage.csv",
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/mainline/sample-r1/evidence.json",
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/mainline/sample-r1/test-log.txt",
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/mainline/sample-r1/handoff.json",
+      "requireAbsent": true
+    }
+  ],
+  "outputHashes": {
+    "tools/launch-management/test_mainline_sample.py": "3bd0cbac2030c28dd5016c2a023f50172ffa68434bf6bd1d1181da7556b7ff28",
+    "old/docs/launch-management/mainline/sample-v1/README.md": "7cb0731b521bc8465c366e861215ff331641a52e1716d15488622bf3b5ecf01e",
+    "old/docs/launch-management/mainline/sample-r1/README.md": "d47cfd8c1b96f0f005ad1071b15b32da707e274604d6226f25ce0be52c790118",
+    "docs/launch-management/mainline/sample-r1/coverage.csv": "40b7b5cd700f998cc5205b7453109ade4584ae5080daf613f94bf63cc2bd4d47",
+    "docs/launch-management/mainline/sample-r1/evidence.json": "81cd26976298f6ce1f6e029272c66bf28989bf5cd3c04a2912c42a321c862fd7",
+    "docs/launch-management/mainline/sample-r1/test-log.txt": "35f6748e0f56d50ce27cf5b7a95895299ccb6ddcf450eb039bb0dcb1608ec8ed"
+  },
+  "newPathAssignmentRequested": [
+    "docs/launch-management/mainline/sample-r1/** -> A04"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "reviewRequired": [
+    "A00",
+    "A02",
+    "A14"
+  ],
+  "validation": {
+    "schemaVersion": 1,
+    "taskId": "A04-02-R1",
+    "productionApproved": false,
+    "priorFiles": 2828,
+    "httpTests": 2,
+    "httpPassed": 2,
+    "httpSuccessfulCommands": 63,
+    "realLossCommands": 36,
+    "originalReplayCases": 4,
+    "syntheticReplayCases": 1,
+    "runtimeFilesVerified": 62,
+    "taskLedgerCount": 58,
+    "a02BranchTestsPassed": 2,
+    "illegalModalCommandsRejectedOverHttp": 3,
+    "legacyStrictExit": 1,
+    "legacyMissingIds": [
+      "s02-pursuer-attack",
+      "s02-round2"
+    ],
+    "reproducedPriorEvidence": true,
+    "runtime": {
+      "engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6",
+      "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3"
+    },
+    "remaining": [
+      "QA-003 approval and legacy test reconciliation",
+      "original stats timeout branch not proven",
+      "full media and Creator/device acceptance",
+      "production and rewards approval"
+    ],
+    "testExitCodes": {
+      "http01": 0,
+      "http02": 0,
+      "replay": 0,
+      "branch": 0,
+      "legacy-audit": 1
+    },
+    "sourceEvidenceSha256": "8d5c80cd557fad617c95a5698835ff91dfb2ee0b4cdffa48ae9658fa471d4a15"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": "DEV1203",
+  "baseCatalogSHA256": "a4311009173e19de77e8ef9f45264f98193e409ba18389158acd1fea1607654b",
+  "roles": [
+    {
+      "actor": "ossuary_sentinel",
+      "number": 26,
+      "name": "骸生者守卫",
+      "visualRole": "战戟",
+      "donor": "runtime:kai",
+      "weaponBone": "weapon",
+      "boneCount": 19,
+      "expectedMotions": 16,
+      "expectedFrames": 394,
+      "animationSHA256": "3c884cbdf0c525d34b9a04cf8ede221688973b707a6e6d5f221b3fbd79e539d9",
+      "status": "awaiting_independent_art",
+      "notes": "Bone armor and halberd; preserve donor hierarchy, no new tracks."
+    },
+    {
+      "actor": "abyss_altered",
+      "number": 28,
+      "name": "深渊异化者",
+      "visualRole": "晶体手臂",
+      "donor": "runtime:enemy",
+      "weaponBone": "weapon_arm",
+      "boneCount": 8,
+      "expectedMotions": 16,
+      "expectedFrames": 394,
+      "animationSHA256": "c4d55709288b29145709a0253ea6d6a913f1a1b5cbb9aa76860aa5ee373ecf50",
+      "status": "awaiting_independent_art",
+      "notes": "Fixed crystal forearm on existing weapon_arm; no separate weapon, transformation or pursuit."
+    }
+  ]
+}

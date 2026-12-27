@@ -1,0 +1,53 @@
+{
+  "version": "0.8.3",
+  "artSource": "fortress_full_repair_v0_4 + fortress_scene_extras_v0_5 + fortress_ui_kit_v0_6",
+  "canvas": { "w": 1560, "h": 720 },
+  "layers": [
+    { "id": "sky", "path": "background/ft_bg_sky_01", "rect": [0, 0, 1560, 460] },
+    { "id": "rift", "path": "background/ft_bg_rift_band_01", "rect": [0, 75, 1560, 300], "opacity": 115 },
+    { "id": "cliff_far", "path": "background/ft_bg_cliff_far_01", "rect": [0, 130, 1560, 380] },
+    { "id": "crag_mid", "path": "background/ft_bg_crag_mid_01", "rect": [0, 180, 1560, 540] },
+    { "id": "ruin_left", "path": "background/ft_bg_ruin_side_01", "rect": [-280, 60, 430, 620] },
+    { "id": "ruin_right", "path": "background/ft_bg_ruin_side_01", "rect": [1410, 60, 430, 620], "flipX": true },
+    { "id": "region_prod", "path": "regions/ft_bld_region_prod", "rect": [145, 345, 350, 300], "regionId": "R02", "lockedPath": "derived/ruin_region_01", "seam": { "widthScale": 1.2, "height": 95, "bottomInset": 40, "opacity": 103 } },
+    { "id": "region_mil", "path": "regions/ft_bld_region_mil", "rect": [1055, 345, 350, 280], "regionId": "R03", "lockedPath": "derived/ruin_region_02", "seam": { "widthScale": 1.2, "height": 95, "bottomInset": 32, "opacity": 100 } },
+    { "id": "region_res", "path": "regions/ft_bld_region_res", "rect": [140, 135, 310, 190], "regionId": "R04", "lockedPath": "derived/ruin_region_03", "seam": { "widthScale": 1.17, "height": 60, "bottomInset": 22, "opacity": 78 } },
+    { "id": "region_cmd", "path": "regions/ft_bld_region_cmd", "rect": [1110, 125, 310, 210], "regionId": "R05", "lockedPath": "derived/ruin_region_01", "seam": { "widthScale": 1.17, "height": 62, "bottomInset": 25, "opacity": 78 } },
+    { "id": "region_core", "path": "regions/ft_bld_region_core", "rect": [530, 170, 500, 380], "regionId": "R01", "lockedPath": "derived/ruin_region_02", "seam": { "widthScale": 1.14, "height": 110, "bottomInset": 42, "opacity": 90 } },
+    { "id": "deco_statue_D01", "path": "bld/ft_bld_deco_pedestal_base", "rect": [692, 502, 176, 98], "decorationId": "D01" },
+    { "id": "tree_left", "path": "fg/ft_fg_tree_dead_01", "rect": [-22, 180, 220, 520] },
+    { "id": "tree_right", "path": "fg/ft_fg_tree_dead_02", "rect": [1385, 160, 260, 560] },
+    { "id": "banner", "path": "fg/ft_fg_banner_01", "rect": [60, 315, 120, 320] },
+    { "id": "iron_gate", "path": "fg/ft_fg_gate_iron_01", "rect": [390, 663, 780, 140] },
+    { "id": "fog_near_a", "path": "atm/ft_atm_fog_scroll_a", "rect": [0, 440, 1560, 280], "opacity": 105 },
+    { "id": "fog_near_b", "path": "atm/ft_atm_fog_scroll_b", "rect": [0, 520, 1560, 200], "opacity": 80 }
+  ],
+  "fogMotion": [
+    { "layerId": "fog_near_a", "speedX": -12 },
+    { "layerId": "fog_near_b", "speedX": 7 }
+  ],
+  "effects": [
+    { "id": "raven_near", "framePrefix": "derived/atm_raven_fly_", "frameCount": 8, "fps": 9, "rect": [420, 102, 100, 82], "afterLayer": "crag_mid", "phase": 0, "speedX": 30, "bobY": 5, "loopX": [-830, 830], "opacity": 222 },
+    { "id": "raven_far", "framePrefix": "derived/atm_raven_fly_", "frameCount": 8, "fps": 7, "rect": [1130, 90, 72, 62], "afterLayer": "crag_mid", "phase": 0.41, "speedX": -19, "bobY": 3, "loopX": [-830, 830], "flipX": true, "opacity": 175 },
+    { "id": "raven_perch", "framePrefix": "derived/atm_raven_idle_", "frameCount": 4, "fps": 3, "rect": [1210, 147, 64, 64], "afterLayer": "ruin_right", "phase": 0.2, "opacity": 175 },
+    { "id": "smoke_forge", "framePrefix": "derived/atm_ember_smoke_", "frameCount": 4, "fps": 3, "rect": [210, 362, 94, 116], "afterLayer": "region_core", "phase": 0.4, "bobY": 4, "opacity": 165 },
+    { "id": "smoke_arsenal", "framePrefix": "derived/atm_ember_smoke_", "frameCount": 4, "fps": 2.7, "rect": [1275, 350, 94, 116], "afterLayer": "region_core", "phase": 0.7, "bobY": 3, "opacity": 150 },
+    { "id": "embers_gate", "framePrefix": "derived/atm_ember_mote_", "frameCount": 4, "fps": 5, "rect": [770, 455, 76, 76], "afterLayer": "iron_gate", "phase": 0.2, "bobY": 8, "opacity": 193 },
+    { "id": "embers_workshop", "framePrefix": "derived/atm_ember_mote_", "frameCount": 4, "fps": 4, "rect": [286, 443, 48, 48], "afterLayer": "iron_gate", "phase": 0.6, "bobY": 5, "opacity": 139 },
+    { "id": "ash_left", "framePrefix": "derived/atm_ash_fall_", "frameCount": 4, "fps": 3, "rect": [475, 270, 78, 78], "afterLayer": "iron_gate", "phase": 0.4, "bobY": 9, "opacity": 110 },
+    { "id": "ash_right", "framePrefix": "derived/atm_ash_fall_", "frameCount": 4, "fps": 2.6, "rect": [1024, 302, 78, 78], "afterLayer": "iron_gate", "phase": 1.0, "bobY": 7, "opacity": 109 }
+  ],
+  "notPlacedByDefault": [
+    "background/ft_bg_ground_01",
+    "fg/ft_fg_fog_sheet_01",
+    "fg/ft_fg_fog_sheet_02",
+    "fx/ft_fx_collect_bubble_9s"
+  ],
+  "notes": [
+    "Layer rects are artwork placement data, not hotspot rectangles.",
+    "No sixteenth building hotspot may be created: five regionIds only; D01 is noninteractive foreground decoration.",
+    "D01 statue artwork is 176x98 at natural aspect, centered on decorations.D01 and bottom-anchored to groundY=600; clear its Graphics placeholder only on successful load.",
+    "Contact shadows are below the five normal/locked building region sprites and do not create new hotspots.",
+    "Animated fog tiles, raven loops, smoke and particles are cosmetic; frame timing is driven exclusively by FortressModule.tick(dt)."
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "taskId": "A01-02",
+  "version": "candidate-1",
+  "base": "RH-DEV1220-P09-A00-G0-CLEAN-002",
+  "realms": [
+    "cn.local-test",
+    "global.local-test"
+  ],
+  "productionReady": false,
+  "delivery": {
+    "email": "injected ContactCodeDelivery; disabled by default",
+    "phone": "existing SMS provider port; disabled by default",
+    "testCodesExposed": false
+  },
+  "challenge": {
+    "channels": [
+      "email",
+      "phone"
+    ],
+    "purposes": [
+      "register",
+      "login",
+      "bind"
+    ],
+    "ttlSeconds": 300,
+    "cooldownSeconds": 60,
+    "maxAttempts": 5,
+    "maxPerContactHour": 5,
+    "maxPerIpHour": 20,
+    "recentVerificationSeconds": 300
+  },
+  "session": {
+    "accessSeconds": 900,
+    "refreshSeconds": 2592000,
+    "refreshRotation": true,
+    "sameDeviceNewLoginRevokesPrevious": true,
+    "otherDevicesRetained": true
+  },
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/v1/auth/contact/request",
+      "auth": "recent proof for bind only",
+      "fields": [
+        "channel",
+        "purpose",
+        "identifier"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/v1/auth/contact/verify",
+      "auth": "same recent session for bind only",
+      "fields": [
+        "channel",
+        "purpose",
+        "identifier",
+        "challengeId",
+        "code"
+      ],
+      "loginExtra": [
+        "device"
+      ],
+      "loginOptional": [
+        "integrity"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/v1/account/status",
+      "auth": "access"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/auth/session/logout",
+      "auth": "access"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/auth/session/logout-all",
+      "auth": "recent proof"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/account/closure/request",
+      "auth": "recent proof",
+      "deletesData": false
+    },
+    {
+      "method": "POST",
+      "path": "/v1/account/closure/cancel",
+      "auth": "recent proof",
+      "deletesData": false
+    }
+  ],
+  "legacyOtpHttpStatus": 410,
+  "errorCodes": {
+    "INVALID_CONTACT": 1120,
+    "RECENT_VERIFICATION_REQUIRED": 1121,
+    "CONTACT_BIND_CONFLICT": 1122,
+    "CONTACT_REGISTER_CONFLICT": 1123,
+    "CONTACT_DELIVERY_UNAVAILABLE": 5302,
+    "USE_CONTACT_AUTH": 4610
+  },
+  "limitations": [
+    "No real provider or UI integration",
+    "No production database or deployment",
+    "No automatic lost-all-contact recovery, contact replacement or account merging",
+    "Closure request only; no data deletion"
+  ]
+}

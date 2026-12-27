@@ -1,0 +1,86 @@
+{
+  "id": "sanctum_examiner",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 550,
+  "files": [
+    {
+      "file": "sanctum_examiner/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        25,
+        512,
+        512
+      ],
+      "transparent_pixels": 117841,
+      "sha256": "90b17e65676574454a1ef741a74d904b45212400c29c9d1863dea78cff4e21c6"
+    },
+    {
+      "file": "sanctum_examiner/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        292,
+        31,
+        696,
+        931
+      ],
+      "transparent_pixels": 802826,
+      "sha256": "6ba7143de920a1e2afcc903a6f6ab2b58b05be6cb85bcfc0094f9fc04a89d6ca"
+    },
+    {
+      "file": "sanctum_examiner/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        77,
+        25,
+        170,
+        233
+      ],
+      "transparent_pixels": 51411,
+      "sha256": "e327b8933719adabb7950738cf46baa7953b341d9ff02c4eb4bfdaefeec23281"
+    },
+    {
+      "file": "sanctum_examiner/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        179,
+        5,
+        861,
+        1526
+      ],
+      "transparent_pixels": 883800,
+      "sha256": "40751d6f05f7c2cbe2c26b278e797a5cefb6d2283b73d60443c929c7c28876df"
+    },
+    {
+      "file": "sanctum_examiner/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        1021,
+        1536
+      ],
+      "transparent_pixels": 854083,
+      "sha256": "e2b85f6753a517398f69e7fc130f55e52172431eb49f3285e815d43d2f64181b"
+    }
+  ]
+}

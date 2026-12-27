@@ -1,0 +1,38 @@
+{
+  "media_expected_from_meta": 896,
+  "media_actual": 144,
+  "media_missing": 752,
+  "media_without_meta": 0,
+  "media_by_kind": {
+    ".png": 144
+  },
+  "png_invalid": [],
+  "actors": 28,
+  "motions": 448,
+  "rig_contract_pass": 28,
+  "parts_expected": 492,
+  "parts_present": 3,
+  "parts_meta": 492,
+  "mainline_sections": 42,
+  "script_bound": 3,
+  "nonempty_scripts": 2,
+  "compiled_offline": 2,
+  "direct_story_refs": 3,
+  "direct_story_missing_refs": [
+    {
+      "key": "ravenholdt/portraits/elia",
+      "state": "ravenholdt/portraits/elia.png:missing_file",
+      "uses": 6,
+      "locations": "0-1.scene[0].cast[0];0-1.scene[1].cast[0];0-1.scene[2].cast[0];0-1.scene[3].cast[0];0-1.scene[4].cast[0];0-2.scene[2].cast[0]"
+    },
+    {
+      "key": "ravenholdt/portraits/lorn",
+      "state": "ravenholdt/portraits/lorn.png:missing_file",
+      "uses": 2,
+      "locations": "0-1.scene[3].cast[1];0-1.scene[4].cast[1]"
+    }
+  ],
+  "issues": [],
+  "visual_status": "not_run",
+  "scope": "assets actual files + media sidecars; published story and approved actor directory; excludes drafts, caches, candidate art and license proof outside supplied materials"
+}

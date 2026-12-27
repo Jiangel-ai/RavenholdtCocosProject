@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "scenarios": {
+    "0-1": "story.0-1",
+    "0-2": "story.0-2",
+    "1-1": "story.1-1",
+    "1-2": "story.1-2",
+    "1-3": "story.1-3",
+    "2-1": "story.2-1",
+    "2-2": "story.2-2",
+    "side.ash-road.1": "story.side.ash-road.1"
+  },
+  "fingerprints": {
+    "0-1": "ab991a8d4b4d1e17c5b0dc5960b208e2bd414da73cc7c10016f29daee9b8ce95",
+    "0-2": "b7fee7fa58d8cb8ac861ca2cccf191c70454f7b4bfb12731e4f2ba3cdf0e25a2",
+    "1-1": "8bb7f5f2c7c36da54c34dc20ed2afa6fc18b40983310fdbedeaf0f4a9b30db56",
+    "1-2": "b061b96575cca041130bb8f45d05e727e23ce0de0a9454db5ca986d211035eb4",
+    "1-3": "954361747045b71deb15f29004d6aac2609c041194c22bd01c8c481dcd97d0da",
+    "2-1": "f04bced60d5cc3e52347369e6f6cbaceaec708cac6b71f16b00f94eb65696d93",
+    "2-2": "3ea5d95f722fbbae3dbe9892481e3bd5ae30e90c92febb5b7cefc8f31ef9ecaa",
+    "side.ash-road.1": "7a2acf4d1ba1ac46e24ed40917a47807daeccb646807379716c4e82fef4dbb78"
+  },
+  "packHash": "bf91a6fd3dc01cdb3698966caff176834187b00180780f7d2e6e4e4f69130463",
+  "catalogVersion": "story-2026-11-22-v2",
+  "dialogueHash": "67533a07dadecf0dc8093e9c8e175f5d462c426b18430b2f1d8ff62e776aeaa4"
+}

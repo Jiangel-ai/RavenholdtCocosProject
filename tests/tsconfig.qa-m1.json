@@ -1,0 +1,27 @@
+{
+  "//": "M1 QA 独立验证专用编译配置。刻意与 tests/tsconfig.fortress.json 分开：",
+  "//2": "① 不改工程侧构建输入（门禁 [4]/[5] 口径不变）；② 独立 outDir，产物不混进 .build-fortress。",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "outDir": ".build-qa-m1",
+    "rootDir": "..",
+    "noEmitOnError": true
+  },
+  "include": [
+    "../assets/scripts/Fortress/FortressContracts.ts",
+    "../assets/scripts/Fortress/State/**/*.ts",
+    "../assets/scripts/Fortress/Simulation/**/*.ts",
+    "qa-m1-verify.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-ui",
+    ".build-fortress",
+    ".build-qa-m1"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "nodeId": "1-2",
+  "map": "battle-maps/story-1-2/story-1-2.tmx",
+  "scenarioId": "story.1-2",
+  "seed": 3402,
+  "fixedUnitIds": [
+    "story.1-2.lorn",
+    "story.1-2.elia"
+  ],
+  "nonCombatantIds": [],
+  "reserve": [],
+  "maxRounds": 14,
+  "events": [
+    {
+      "id": "e12-start",
+      "when": {
+        "kind": "battleStart"
+      },
+      "priority": 30,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s12-start",
+      "mode": "modal",
+      "cameraPointId": "camera.bridge"
+    },
+    {
+      "id": "e12-deck",
+      "when": {
+        "kind": "unitEnterRegion",
+        "unitId": "story.1-2.lorn",
+        "regionId": "region.deck"
+      },
+      "priority": 20,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s12-deck",
+      "mode": "bubble",
+      "bubbleUnitId": "story.1-2.elia"
+    },
+    {
+      "id": "e12-round6",
+      "when": {
+        "kind": "roundAtLeast",
+        "round": 6
+      },
+      "priority": 10,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s12-round6",
+      "mode": "bubble",
+      "bubbleUnitId": "story.1-2.lorn"
+    }
+  ],
+  "victory": [
+    {
+      "kind": "allEnemiesDefeated"
+    }
+  ],
+  "defeat": [
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.1-2.lorn"
+    },
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.1-2.elia"
+    },
+    {
+      "kind": "surviveRounds",
+      "round": 14
+    }
+  ],
+  "heroBuilds": {
+    "story.1-2.lorn": {
+      "level": 5,
+      "star": 1,
+      "moveRange": 3
+    },
+    "story.1-2.elia": {
+      "level": 3,
+      "star": 1,
+      "moveRange": 2
+    }
+  },
+  "enemyAI": {
+    "story.1-2.bandit1": {
+      "kind": "guard",
+      "alertRange": 3,
+      "chaseRange": 2
+    },
+    "story.1-2.bandit2": {
+      "kind": "guard",
+      "alertRange": 3,
+      "chaseRange": 2
+    },
+    "story.1-2.leader": {
+      "kind": "guard",
+      "alertRange": 4,
+      "chaseRange": 3
+    },
+    "story.1-2.archer": {
+      "kind": "fixed"
+    }
+  },
+  "weather": "none"
+}

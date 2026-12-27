@@ -1,0 +1,14 @@
+{
+  "kind": "independent_generated_full_body",
+  "originalSize": [
+    1024,
+    1536
+  ],
+  "sourceSHA256": "ae0ced7527eaa67d35eeda463cbd74737301ca18f23e5e18c6104b6e5398460a",
+  "originalSHA256": "652e8b12efe828986802ba6b53a93971878ae81cc066e5ec49aa145b1b05e2e2",
+  "originalFile": "concept_original.png",
+  "workingAdjustment": "Manual polygon silhouette removes smoky backdrop and detached energy orb; original preserved.",
+  "artReview": "pending",
+  "roleApproval": "pending; temporary isolated validator eligibility only",
+  "description": "Female ember engineer, orange cloak, brass furnace staff and toolkit. Gender is an unapproved design choice. No new gameplay or FX track."
+}

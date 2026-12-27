@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "nodeId": "2-2",
+  "map": "battle-maps/story-2-2/story-2-2.tmx",
+  "scenarioId": "story.2-2",
+  "seed": 3502,
+  "fixedUnitIds": [
+    "story.2-2.lorn",
+    "story.2-2.elia"
+  ],
+  "nonCombatantIds": [],
+  "reserve": [],
+  "maxRounds": 12,
+  "events": [
+    {
+      "id": "e22-start",
+      "when": {
+        "kind": "battleStart"
+      },
+      "priority": 30,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s22-start",
+      "mode": "modal",
+      "cameraPointId": "camera.door"
+    },
+    {
+      "id": "e22-near",
+      "when": {
+        "kind": "unitNear",
+        "unitId": "story.2-2.pursuer1",
+        "targetUnitId": "story.2-2.elia",
+        "distance": 3
+      },
+      "priority": 20,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s22-near",
+      "mode": "bubble",
+      "bubbleUnitId": "story.2-2.lorn"
+    },
+    {
+      "id": "e22-seal",
+      "when": {
+        "kind": "unitEnterRegion",
+        "unitId": "story.2-2.lorn",
+        "regionId": "region.seal"
+      },
+      "priority": 15,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s22-seal",
+      "mode": "modal",
+      "cameraPointId": "camera.door"
+    }
+  ],
+  "victory": [
+    {
+      "kind": "unitWithdrawn",
+      "unitId": "story.2-2.lorn"
+    },
+    {
+      "kind": "unitWithdrawn",
+      "unitId": "story.2-2.elia"
+    }
+  ],
+  "defeat": [
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.2-2.lorn"
+    },
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.2-2.elia"
+    },
+    {
+      "kind": "surviveRounds",
+      "round": 12
+    }
+  ],
+  "escapeOnEnd": {
+    "story.2-2.lorn": "region.seal",
+    "story.2-2.elia": "region.seal"
+  },
+  "heroBuilds": {
+    "story.2-2.lorn": {
+      "level": 5,
+      "star": 1,
+      "moveRange": 3
+    },
+    "story.2-2.elia": {
+      "level": 3,
+      "star": 1,
+      "moveRange": 2
+    }
+  },
+  "enemyAI": {
+    "story.2-2.pursuer1": {
+      "kind": "pursuit"
+    },
+    "story.2-2.pursuer2": {
+      "kind": "pursuit"
+    },
+    "story.2-2.bandit1": {
+      "kind": "guard",
+      "alertRange": 3,
+      "chaseRange": 2
+    },
+    "story.2-2.archer": {
+      "kind": "fixed"
+    }
+  },
+  "weather": "none"
+}

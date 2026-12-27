@@ -1,0 +1,86 @@
+{
+  "id": "crimson_duelist",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 564,
+  "files": [
+    {
+      "file": "crimson_duelist/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "transparent_pixels": 86170,
+      "sha256": "94e86c05fb2aa8fe9f3ab9a1a4767edef0aac16a81077a3229a47233f8c2e9e0"
+    },
+    {
+      "file": "crimson_duelist/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        194,
+        31,
+        706,
+        931
+      ],
+      "transparent_pixels": 806674,
+      "sha256": "a86d9be65b85a83fa979a63163e907d42bd66d1e9c55cfd3dce739c513634843"
+    },
+    {
+      "file": "crimson_duelist/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        55,
+        25,
+        173,
+        233
+      ],
+      "transparent_pixels": 51549,
+      "sha256": "022fba15fd1b97d7e70bdb9776ce4ae9cce0b752d4b9bb8cf1a704a2c2cbc69b"
+    },
+    {
+      "file": "crimson_duelist/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        22,
+        0,
+        896,
+        1535
+      ],
+      "transparent_pixels": 883207,
+      "sha256": "be70e0cf677a3a225f26e72da4976c09255635e62397d015768d6df3ae45f9ac"
+    },
+    {
+      "file": "crimson_duelist/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        986,
+        1536
+      ],
+      "transparent_pixels": 856308,
+      "sha256": "79d1a78699325eeca92f0f69e23b27fd1a2e3fcc87dc6d660af6a2b28351c781"
+    }
+  ]
+}

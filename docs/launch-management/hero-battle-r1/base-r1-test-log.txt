@@ -1,0 +1,18 @@
+tsc view-run --noEmit PASS
+tsc hero-battle-client PASS
+node run-hero-battle-client PASS
+PASS: actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+PASS: local activation, event journal, command isolation, server replay parity
+.PASS: local activation, event journal, command isolation, server replay parity
+PASS: PVE transport, mode guard, durable audit retry and receipt
+.
+----------------------------------------------------------------------
+Ran 2 tests in 4.653s
+
+OK
+PASS: local activation, event journal, command isolation, server replay parity
+....
+----------------------------------------------------------------------
+Ran 4 tests in 13.623s
+
+OK

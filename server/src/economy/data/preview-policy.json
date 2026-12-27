@@ -1,0 +1,37 @@
+{
+  "auditId": "a08-audit-b6ed270b3a67b9da19486c82",
+  "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3",
+  "engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6",
+  "mutationEnabled": false,
+  "notes": [
+    "Victory only proposal for test modeling; legacy awards base even on defeat/draw. No production approval.",
+    "Repeat victory uses authored base; no automatic starting inventory or hero grants.",
+    "No permanent rewards in A02/A05 preview.",
+    "First clear eligibility must be read and committed atomically by A02/A06, independent of content release."
+  ],
+  "policyId": "a08-preview-d615eb43bcb56f8a7cb49894",
+  "productionEnabled": false,
+  "rules": {
+    "story.0-1": {
+      "assetLines": [],
+      "defeatXp": 0,
+      "drawXp": 0,
+      "firstClearBonusXp": 80,
+      "heroXp": null,
+      "nodeId": "0-1",
+      "victoryBaseXp": 20
+    },
+    "story.0-2": {
+      "assetLines": [],
+      "defeatXp": 0,
+      "drawXp": 0,
+      "firstClearBonusXp": 80,
+      "heroXp": null,
+      "nodeId": "0-2",
+      "victoryBaseXp": 20
+    }
+  },
+  "runtimeProfile": "RH-A02-AUTHORITY-V1-CANDIDATE",
+  "schemaVersion": 1,
+  "status": "unapproved_local_test_preview"
+}

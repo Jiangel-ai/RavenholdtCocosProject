@@ -1,0 +1,26 @@
+TypeScript view and client compilation passed (chained before stage test).
+PASS: 4 casts, 80 events, 8 commands
+PASS: 5 casts, 136 events, 12 commands
+PASS: 4 casts, 80 events, 8 commands
+.
+----------------------------------------------------------------------
+Ran 1 test in 7.934s
+
+OK
+
+Full regression output (outer command timed out after unittest printed OK):
+PASS: actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+PASS: local activation, event journal, command isolation, server replay parity
+.PASS: 3 casts, 65 events, 4 commands
+PASS: 3 casts, 65 events, 5 commands
+.PASS: local activation, event journal, command isolation, server replay parity
+PASS: PVE transport, mode guard, durable audit retry and receipt
+.PASS: 3 casts, 62 events, 6 commands
+PASS: 4 casts, 92 events, 9 commands
+PASS: 3 casts, 62 events, 6 commands
+.PASS: local activation, event journal, command isolation, server replay parity
+....
+----------------------------------------------------------------------
+Ran 8 tests in 34.234s
+
+OK

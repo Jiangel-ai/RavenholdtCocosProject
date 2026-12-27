@@ -1,0 +1,33 @@
+{
+  "status": "offline_draft",
+  "sourceCanvas": 768,
+  "sourceVisiblePixels": 93780,
+  "unassignedVisiblePixels": 0,
+  "approximateFillPixels": {
+    "cape": 0,
+    "upper_r": 316,
+    "forearm_r": 352,
+    "hand_r": 18,
+    "thigh_r": 705,
+    "shin_r": 718,
+    "boot_r": 15,
+    "thigh_l": 2161,
+    "shin_l": 976,
+    "boot_l": 47,
+    "pelvis": 428,
+    "torso": 1431,
+    "upper_l": 346,
+    "forearm_l": 412,
+    "head": 0,
+    "sword": 17,
+    "hand_l": 132
+  },
+  "slots": 17,
+  "bones": 18,
+  "motions": 16,
+  "notes": [
+    "Hidden pixels are nearest-part approximations, not artist-painted.",
+    "Sword and hip cloth need visual review.",
+    "No runtime binding, no Spine import, no gameplay change."
+  ]
+}

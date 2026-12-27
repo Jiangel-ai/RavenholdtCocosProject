@@ -1,0 +1,47 @@
+{
+  "status": "offline_draft",
+  "donor": "runtime:enemy",
+  "donorAnimationSHA256": "c4d55709288b29145709a0253ea6d6a913f1a1b5cbb9aa76860aa5ee373ecf50",
+  "animationReuse": "exact",
+  "jointPairs": [
+    [
+      "body",
+      "head"
+    ],
+    [
+      "body",
+      "weapon_arm"
+    ],
+    [
+      "body",
+      "thighL"
+    ],
+    [
+      "body",
+      "thighR"
+    ],
+    [
+      "thighL",
+      "shinL"
+    ],
+    [
+      "thighR",
+      "shinR"
+    ]
+  ],
+  "frames": 394,
+  "minimumJointOverlap": {
+    "body+head": 215,
+    "body+weapon_arm": 350,
+    "body+thighL": 586,
+    "body+thighR": 460,
+    "thighL+shinL": 212,
+    "thighR+shinR": 214
+  },
+  "sourceCoverage": "not_measured_external_parts",
+  "notes": [
+    "No new tracks; geometry/parts only.",
+    "Source coverage and visual acceptance still require review.",
+    "No runtime binding."
+  ]
+}

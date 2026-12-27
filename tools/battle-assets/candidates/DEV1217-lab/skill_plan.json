@@ -1,0 +1,2068 @@
+{
+  "version": "DEV1217",
+  "releaseAllowed": false,
+  "rows": [
+    {
+      "actorId": "eli",
+      "name": "伊莱·索恩",
+      "templateId": "review.dev1216.eli",
+      "profession": "warrior",
+      "visualRole": "轻装剑士",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "eli",
+      "name": "伊莱·索恩",
+      "templateId": "review.dev1216.eli",
+      "profession": "warrior",
+      "visualRole": "轻装剑士",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "eli",
+      "name": "伊莱·索恩",
+      "templateId": "review.dev1216.eli",
+      "profession": "warrior",
+      "visualRole": "轻装剑士",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "hector",
+      "name": "赫克托·索恩",
+      "templateId": "review.dev1216.hector",
+      "profession": "mage",
+      "visualRole": "研究者",
+      "slot": "basic",
+      "skillId": "rh.basic.veil",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "hector",
+      "name": "赫克托·索恩",
+      "templateId": "review.dev1216.hector",
+      "profession": "mage",
+      "visualRole": "研究者",
+      "slot": "profession_1",
+      "skillId": "rh.veil.energy_blast",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "skill.spell"
+      ]
+    },
+    {
+      "actorId": "hector",
+      "name": "赫克托·索恩",
+      "templateId": "review.dev1216.hector",
+      "profession": "mage",
+      "visualRole": "研究者",
+      "slot": "profession_2",
+      "skillId": "rh.veil.rust_weapon",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": []
+    },
+    {
+      "actorId": "marena",
+      "name": "玛蕾娜·沃德",
+      "templateId": "review.dev1216.marena",
+      "profession": "warrior",
+      "visualRole": "联盟首领",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "marena",
+      "name": "玛蕾娜·沃德",
+      "templateId": "review.dev1216.marena",
+      "profession": "warrior",
+      "visualRole": "联盟首领",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "marena",
+      "name": "玛蕾娜·沃德",
+      "templateId": "review.dev1216.marena",
+      "profession": "warrior",
+      "visualRole": "联盟首领",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "marlow",
+      "name": "马洛",
+      "templateId": "review.dev1216.marlow",
+      "profession": "warrior",
+      "visualRole": "剑盾守卫",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "marlow",
+      "name": "马洛",
+      "templateId": "review.dev1216.marlow",
+      "profession": "warrior",
+      "visualRole": "剑盾守卫",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "marlow",
+      "name": "马洛",
+      "templateId": "review.dev1216.marlow",
+      "profession": "warrior",
+      "visualRole": "剑盾守卫",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greymoor",
+      "name": "埃德蒙·格雷穆尔",
+      "templateId": "review.dev1216.greymoor",
+      "profession": "warrior",
+      "visualRole": "贵族剑士",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greymoor",
+      "name": "埃德蒙·格雷穆尔",
+      "templateId": "review.dev1216.greymoor",
+      "profession": "warrior",
+      "visualRole": "贵族剑士",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greymoor",
+      "name": "埃德蒙·格雷穆尔",
+      "templateId": "review.dev1216.greymoor",
+      "profession": "warrior",
+      "visualRole": "贵族剑士",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "morn",
+      "name": "阿德里克·莫恩",
+      "templateId": "review.dev1216.morn",
+      "profession": "priest",
+      "visualRole": "主祭",
+      "slot": "basic",
+      "skillId": "rh.basic.elia",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "morn",
+      "name": "阿德里克·莫恩",
+      "templateId": "review.dev1216.morn",
+      "profession": "priest",
+      "visualRole": "主祭",
+      "slot": "profession_1",
+      "skillId": "rh.elia.heal",
+      "casterMotion": "heal",
+      "targeting": {
+        "mode": "unit",
+        "team": "friendly",
+        "minRange": 0,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "skill.spell"
+      ]
+    },
+    {
+      "actorId": "morn",
+      "name": "阿德里克·莫恩",
+      "templateId": "review.dev1216.morn",
+      "profession": "priest",
+      "visualRole": "主祭",
+      "slot": "profession_2",
+      "skillId": "rh.elia.dispel",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": []
+    },
+    {
+      "actorId": "salvager_wanderer",
+      "name": "流浪灰烬拾荒者",
+      "templateId": "review.dev1216.salvager_wanderer",
+      "profession": "warrior",
+      "visualRole": "拾荒镐",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "salvager_wanderer",
+      "name": "流浪灰烬拾荒者",
+      "templateId": "review.dev1216.salvager_wanderer",
+      "profession": "warrior",
+      "visualRole": "拾荒镐",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "salvager_wanderer",
+      "name": "流浪灰烬拾荒者",
+      "templateId": "review.dev1216.salvager_wanderer",
+      "profession": "warrior",
+      "visualRole": "拾荒镐",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greycrest_guard",
+      "name": "灰脊联盟重装护卫",
+      "templateId": "review.dev1216.greycrest_guard",
+      "profession": "warrior",
+      "visualRole": "重锤盾牌",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greycrest_guard",
+      "name": "灰脊联盟重装护卫",
+      "templateId": "review.dev1216.greycrest_guard",
+      "profession": "warrior",
+      "visualRole": "重锤盾牌",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greycrest_guard",
+      "name": "灰脊联盟重装护卫",
+      "templateId": "review.dev1216.greycrest_guard",
+      "profession": "warrior",
+      "visualRole": "重锤盾牌",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greycrest_surveyor",
+      "name": "灰脊联盟裂隙勘探员",
+      "templateId": "review.dev1216.greycrest_surveyor",
+      "profession": "mage",
+      "visualRole": "勘探装置",
+      "slot": "basic",
+      "skillId": "rh.basic.veil",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greycrest_surveyor",
+      "name": "灰脊联盟裂隙勘探员",
+      "templateId": "review.dev1216.greycrest_surveyor",
+      "profession": "mage",
+      "visualRole": "勘探装置",
+      "slot": "profession_1",
+      "skillId": "rh.veil.energy_blast",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "skill.spell"
+      ]
+    },
+    {
+      "actorId": "greycrest_surveyor",
+      "name": "灰脊联盟裂隙勘探员",
+      "templateId": "review.dev1216.greycrest_surveyor",
+      "profession": "mage",
+      "visualRole": "勘探装置",
+      "slot": "profession_2",
+      "skillId": "rh.veil.rust_weapon",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": []
+    },
+    {
+      "actorId": "ravenholdt_guard",
+      "name": "鸦巢堡普通守卫",
+      "templateId": "review.dev1216.ravenholdt_guard",
+      "profession": "warrior",
+      "visualRole": "矛盾",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ravenholdt_guard",
+      "name": "鸦巢堡普通守卫",
+      "templateId": "review.dev1216.ravenholdt_guard",
+      "profession": "warrior",
+      "visualRole": "矛盾",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ravenholdt_guard",
+      "name": "鸦巢堡普通守卫",
+      "templateId": "review.dev1216.ravenholdt_guard",
+      "profession": "warrior",
+      "visualRole": "矛盾",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greymoor_infantry",
+      "name": "格雷穆尔重装步兵",
+      "templateId": "review.dev1216.greymoor_infantry",
+      "profession": "warrior",
+      "visualRole": "战斧",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greymoor_infantry",
+      "name": "格雷穆尔重装步兵",
+      "templateId": "review.dev1216.greymoor_infantry",
+      "profession": "warrior",
+      "visualRole": "战斧",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greymoor_infantry",
+      "name": "格雷穆尔重装步兵",
+      "templateId": "review.dev1216.greymoor_infantry",
+      "profession": "warrior",
+      "visualRole": "战斧",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greymoor_crossbow",
+      "name": "格雷穆尔军用弩手",
+      "templateId": "review.dev1216.greymoor_crossbow",
+      "profession": "ranger",
+      "visualRole": "弩",
+      "slot": "basic",
+      "skillId": "story.s33.arrow",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greymoor_crossbow",
+      "name": "格雷穆尔军用弩手",
+      "templateId": "review.dev1216.greymoor_crossbow",
+      "profession": "ranger",
+      "visualRole": "弩",
+      "slot": "profession_1",
+      "skillId": "rh.kai.shot",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "greymoor_crossbow",
+      "name": "格雷穆尔军用弩手",
+      "templateId": "review.dev1216.greymoor_crossbow",
+      "profession": "ranger",
+      "visualRole": "弩",
+      "slot": "profession_2",
+      "skillId": "rh.kai.barrage",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 3,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "sanctum_knight",
+      "name": "圣庭庇护骑士",
+      "templateId": "review.dev1216.sanctum_knight",
+      "profession": "warrior",
+      "visualRole": "钉头锤盾牌",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "sanctum_knight",
+      "name": "圣庭庇护骑士",
+      "templateId": "review.dev1216.sanctum_knight",
+      "profession": "warrior",
+      "visualRole": "钉头锤盾牌",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "sanctum_knight",
+      "name": "圣庭庇护骑士",
+      "templateId": "review.dev1216.sanctum_knight",
+      "profession": "warrior",
+      "visualRole": "钉头锤盾牌",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "sanctum_healer",
+      "name": "圣庭巡行医师",
+      "templateId": "review.dev1216.sanctum_healer",
+      "profession": "priest",
+      "visualRole": "治疗杖",
+      "slot": "basic",
+      "skillId": "rh.basic.elia",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "sanctum_healer",
+      "name": "圣庭巡行医师",
+      "templateId": "review.dev1216.sanctum_healer",
+      "profession": "priest",
+      "visualRole": "治疗杖",
+      "slot": "profession_1",
+      "skillId": "rh.elia.heal",
+      "casterMotion": "heal",
+      "targeting": {
+        "mode": "unit",
+        "team": "friendly",
+        "minRange": 0,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "skill.spell"
+      ]
+    },
+    {
+      "actorId": "sanctum_healer",
+      "name": "圣庭巡行医师",
+      "templateId": "review.dev1216.sanctum_healer",
+      "profession": "priest",
+      "visualRole": "治疗杖",
+      "slot": "profession_2",
+      "skillId": "rh.elia.dispel",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": []
+    },
+    {
+      "actorId": "sanctum_examiner",
+      "name": "圣庭巡察审查官",
+      "templateId": "review.dev1216.sanctum_examiner",
+      "profession": "priest",
+      "visualRole": "审查杖",
+      "slot": "basic",
+      "skillId": "rh.basic.elia",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "sanctum_examiner",
+      "name": "圣庭巡察审查官",
+      "templateId": "review.dev1216.sanctum_examiner",
+      "profession": "priest",
+      "visualRole": "审查杖",
+      "slot": "profession_1",
+      "skillId": "rh.elia.heal",
+      "casterMotion": "heal",
+      "targeting": {
+        "mode": "unit",
+        "team": "friendly",
+        "minRange": 0,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "skill.spell"
+      ]
+    },
+    {
+      "actorId": "sanctum_examiner",
+      "name": "圣庭巡察审查官",
+      "templateId": "review.dev1216.sanctum_examiner",
+      "profession": "priest",
+      "visualRole": "审查杖",
+      "slot": "profession_2",
+      "skillId": "rh.elia.dispel",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": []
+    },
+    {
+      "actorId": "crimson_duelist",
+      "name": "绯血贵族剑士",
+      "templateId": "review.dev1216.crimson_duelist",
+      "profession": "warrior",
+      "visualRole": "刺剑",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "crimson_duelist",
+      "name": "绯血贵族剑士",
+      "templateId": "review.dev1216.crimson_duelist",
+      "profession": "warrior",
+      "visualRole": "刺剑",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "crimson_duelist",
+      "name": "绯血贵族剑士",
+      "templateId": "review.dev1216.crimson_duelist",
+      "profession": "warrior",
+      "visualRole": "刺剑",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "crimson_sealer",
+      "name": "绯血封印术士",
+      "templateId": "review.dev1216.crimson_sealer",
+      "profession": "mage",
+      "visualRole": "封印杖",
+      "slot": "basic",
+      "skillId": "rh.basic.veil",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "crimson_sealer",
+      "name": "绯血封印术士",
+      "templateId": "review.dev1216.crimson_sealer",
+      "profession": "mage",
+      "visualRole": "封印杖",
+      "slot": "profession_1",
+      "skillId": "rh.veil.energy_blast",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "skill.spell"
+      ]
+    },
+    {
+      "actorId": "crimson_sealer",
+      "name": "绯血封印术士",
+      "templateId": "review.dev1216.crimson_sealer",
+      "profession": "mage",
+      "visualRole": "封印杖",
+      "slot": "profession_2",
+      "skillId": "rh.veil.rust_weapon",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": []
+    },
+    {
+      "actorId": "crimson_executor",
+      "name": "绯血契约执行者",
+      "templateId": "review.dev1216.crimson_executor",
+      "profession": "warrior",
+      "visualRole": "契约剑士",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "crimson_executor",
+      "name": "绯血契约执行者",
+      "templateId": "review.dev1216.crimson_executor",
+      "profession": "warrior",
+      "visualRole": "契约剑士",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "crimson_executor",
+      "name": "绯血契约执行者",
+      "templateId": "review.dev1216.crimson_executor",
+      "profession": "warrior",
+      "visualRole": "契约剑士",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ember_axe_hunter",
+      "name": "烬誓重斧猎人",
+      "templateId": "review.dev1216.ember_axe_hunter",
+      "profession": "warrior",
+      "visualRole": "重斧",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ember_axe_hunter",
+      "name": "烬誓重斧猎人",
+      "templateId": "review.dev1216.ember_axe_hunter",
+      "profession": "warrior",
+      "visualRole": "重斧",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ember_axe_hunter",
+      "name": "烬誓重斧猎人",
+      "templateId": "review.dev1216.ember_axe_hunter",
+      "profession": "warrior",
+      "visualRole": "重斧",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ember_marksman",
+      "name": "烬誓荒野猎手",
+      "templateId": "review.dev1216.ember_marksman",
+      "profession": "ranger",
+      "visualRole": "反曲弓",
+      "slot": "basic",
+      "skillId": "story.s33.arrow",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ember_marksman",
+      "name": "烬誓荒野猎手",
+      "templateId": "review.dev1216.ember_marksman",
+      "profession": "ranger",
+      "visualRole": "反曲弓",
+      "slot": "profession_1",
+      "skillId": "rh.kai.shot",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ember_marksman",
+      "name": "烬誓荒野猎手",
+      "templateId": "review.dev1216.ember_marksman",
+      "profession": "ranger",
+      "visualRole": "反曲弓",
+      "slot": "profession_2",
+      "skillId": "rh.kai.barrage",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 3,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ember_technician",
+      "name": "烬誓烈焰技师",
+      "templateId": "review.dev1216.ember_technician",
+      "profession": "mage",
+      "visualRole": "炉芯杖",
+      "slot": "basic",
+      "skillId": "rh.basic.veil",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ember_technician",
+      "name": "烬誓烈焰技师",
+      "templateId": "review.dev1216.ember_technician",
+      "profession": "mage",
+      "visualRole": "炉芯杖",
+      "slot": "profession_1",
+      "skillId": "rh.veil.energy_blast",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "skill.spell"
+      ]
+    },
+    {
+      "actorId": "ember_technician",
+      "name": "烬誓烈焰技师",
+      "templateId": "review.dev1216.ember_technician",
+      "profession": "mage",
+      "visualRole": "炉芯杖",
+      "slot": "profession_2",
+      "skillId": "rh.veil.rust_weapon",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": []
+    },
+    {
+      "actorId": "ossuary_scholar",
+      "name": "亡骸记忆学者",
+      "templateId": "review.dev1216.ossuary_scholar",
+      "profession": "mage",
+      "visualRole": "记忆杖",
+      "slot": "basic",
+      "skillId": "rh.basic.veil",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ossuary_scholar",
+      "name": "亡骸记忆学者",
+      "templateId": "review.dev1216.ossuary_scholar",
+      "profession": "mage",
+      "visualRole": "记忆杖",
+      "slot": "profession_1",
+      "skillId": "rh.veil.energy_blast",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "skill.spell"
+      ]
+    },
+    {
+      "actorId": "ossuary_scholar",
+      "name": "亡骸记忆学者",
+      "templateId": "review.dev1216.ossuary_scholar",
+      "profession": "mage",
+      "visualRole": "记忆杖",
+      "slot": "profession_2",
+      "skillId": "rh.veil.rust_weapon",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": []
+    },
+    {
+      "actorId": "ossuary_physician",
+      "name": "亡骸生命研究医师",
+      "templateId": "review.dev1216.ossuary_physician",
+      "profession": "priest",
+      "visualRole": "生命观察器",
+      "slot": "basic",
+      "skillId": "rh.basic.elia",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ossuary_physician",
+      "name": "亡骸生命研究医师",
+      "templateId": "review.dev1216.ossuary_physician",
+      "profession": "priest",
+      "visualRole": "生命观察器",
+      "slot": "profession_1",
+      "skillId": "rh.elia.heal",
+      "casterMotion": "heal",
+      "targeting": {
+        "mode": "unit",
+        "team": "friendly",
+        "minRange": 0,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "skill.spell"
+      ]
+    },
+    {
+      "actorId": "ossuary_physician",
+      "name": "亡骸生命研究医师",
+      "templateId": "review.dev1216.ossuary_physician",
+      "profession": "priest",
+      "visualRole": "生命观察器",
+      "slot": "profession_2",
+      "skillId": "rh.elia.dispel",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": []
+    },
+    {
+      "actorId": "ossuary_sentinel",
+      "name": "骸生者守卫",
+      "templateId": "review.dev1216.ossuary_sentinel",
+      "profession": "warrior",
+      "visualRole": "战戟",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ossuary_sentinel",
+      "name": "骸生者守卫",
+      "templateId": "review.dev1216.ossuary_sentinel",
+      "profession": "warrior",
+      "visualRole": "战戟",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "ossuary_sentinel",
+      "name": "骸生者守卫",
+      "templateId": "review.dev1216.ossuary_sentinel",
+      "profession": "warrior",
+      "visualRole": "战戟",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "abyss_researcher",
+      "name": "独立深渊研究者",
+      "templateId": "review.dev1216.abyss_researcher",
+      "profession": "mage",
+      "visualRole": "测量杖",
+      "slot": "basic",
+      "skillId": "rh.basic.veil",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 2,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "abyss_researcher",
+      "name": "独立深渊研究者",
+      "templateId": "review.dev1216.abyss_researcher",
+      "profession": "mage",
+      "visualRole": "测量杖",
+      "slot": "profession_1",
+      "skillId": "rh.veil.energy_blast",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 3,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "skill.spell"
+      ]
+    },
+    {
+      "actorId": "abyss_researcher",
+      "name": "独立深渊研究者",
+      "templateId": "review.dev1216.abyss_researcher",
+      "profession": "mage",
+      "visualRole": "测量杖",
+      "slot": "profession_2",
+      "skillId": "rh.veil.rust_weapon",
+      "casterMotion": "cast",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": []
+    },
+    {
+      "actorId": "abyss_altered",
+      "name": "深渊异化者",
+      "templateId": "review.dev1216.abyss_altered",
+      "profession": "warrior",
+      "visualRole": "晶体手臂",
+      "slot": "basic",
+      "skillId": "story.bandit.slash",
+      "casterMotion": "attack",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 0,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "abyss_altered",
+      "name": "深渊异化者",
+      "templateId": "review.dev1216.abyss_altered",
+      "profession": "warrior",
+      "visualRole": "晶体手臂",
+      "slot": "profession_1",
+      "skillId": "rh.lorn.guard",
+      "casterMotion": "guard",
+      "targeting": {
+        "mode": "self",
+        "team": "self",
+        "minRange": 0,
+        "maxRange": 0,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 2,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    },
+    {
+      "actorId": "abyss_altered",
+      "name": "深渊异化者",
+      "templateId": "review.dev1216.abyss_altered",
+      "profession": "warrior",
+      "visualRole": "晶体手臂",
+      "slot": "profession_2",
+      "skillId": "rh.lorn.bash",
+      "casterMotion": "attack_heavy",
+      "targeting": {
+        "mode": "unit",
+        "team": "enemy",
+        "minRange": 1,
+        "maxRange": 1,
+        "lock": "lock_unit"
+      },
+      "cooldownRounds": 1,
+      "timeline": {
+        "mode": "instant"
+      },
+      "initialCosts": [],
+      "requiredCapabilities": [
+        "attack.weapon"
+      ]
+    }
+  ],
+  "bindings": {
+    "review.dev1216.eli": {
+      "story.bandit.slash": "attack",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.hector": {
+      "rh.basic.veil": "cast",
+      "rh.veil.energy_blast": "cast",
+      "rh.veil.rust_weapon": "cast"
+    },
+    "review.dev1216.marena": {
+      "story.bandit.slash": "attack",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.marlow": {
+      "story.bandit.slash": "attack",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.greymoor": {
+      "story.bandit.slash": "attack",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.morn": {
+      "rh.basic.elia": "cast",
+      "rh.elia.heal": "heal",
+      "rh.elia.dispel": "cast"
+    },
+    "review.dev1216.salvager_wanderer": {
+      "story.bandit.slash": "attack",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.greycrest_guard": {
+      "story.bandit.slash": "attack_heavy",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.greycrest_surveyor": {
+      "rh.basic.veil": "cast",
+      "rh.veil.energy_blast": "cast",
+      "rh.veil.rust_weapon": "cast"
+    },
+    "review.dev1216.ravenholdt_guard": {
+      "story.bandit.slash": "attack",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.greymoor_infantry": {
+      "story.bandit.slash": "attack_heavy",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.greymoor_crossbow": {
+      "story.s33.arrow": "attack",
+      "rh.kai.shot": "attack",
+      "rh.kai.barrage": "attack_heavy"
+    },
+    "review.dev1216.sanctum_knight": {
+      "story.bandit.slash": "attack_heavy",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.sanctum_healer": {
+      "rh.basic.elia": "cast",
+      "rh.elia.heal": "heal",
+      "rh.elia.dispel": "cast"
+    },
+    "review.dev1216.sanctum_examiner": {
+      "rh.basic.elia": "cast",
+      "rh.elia.heal": "heal",
+      "rh.elia.dispel": "cast"
+    },
+    "review.dev1216.crimson_duelist": {
+      "story.bandit.slash": "attack",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.crimson_sealer": {
+      "rh.basic.veil": "cast",
+      "rh.veil.energy_blast": "cast",
+      "rh.veil.rust_weapon": "cast"
+    },
+    "review.dev1216.crimson_executor": {
+      "story.bandit.slash": "attack",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.ember_axe_hunter": {
+      "story.bandit.slash": "attack_heavy",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.ember_marksman": {
+      "story.s33.arrow": "attack",
+      "rh.kai.shot": "attack",
+      "rh.kai.barrage": "attack_heavy"
+    },
+    "review.dev1216.ember_technician": {
+      "rh.basic.veil": "cast",
+      "rh.veil.energy_blast": "cast",
+      "rh.veil.rust_weapon": "cast"
+    },
+    "review.dev1216.ossuary_scholar": {
+      "rh.basic.veil": "cast",
+      "rh.veil.energy_blast": "cast",
+      "rh.veil.rust_weapon": "cast"
+    },
+    "review.dev1216.ossuary_physician": {
+      "rh.basic.elia": "cast",
+      "rh.elia.heal": "heal",
+      "rh.elia.dispel": "cast"
+    },
+    "review.dev1216.ossuary_sentinel": {
+      "story.bandit.slash": "attack_heavy",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    },
+    "review.dev1216.abyss_researcher": {
+      "rh.basic.veil": "cast",
+      "rh.veil.energy_blast": "cast",
+      "rh.veil.rust_weapon": "cast"
+    },
+    "review.dev1216.abyss_altered": {
+      "story.bandit.slash": "attack",
+      "rh.lorn.guard": "guard",
+      "rh.lorn.bash": "attack_heavy"
+    }
+  }
+}

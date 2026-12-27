@@ -1,0 +1,4 @@
+{
+ "compilerOptions":{"target":"ES2020","module":"CommonJS","moduleResolution":"node","strict":true,"skipLibCheck":true,"esModuleInterop":true,"outDir":".build-p2","rootDir":"..","noEmitOnError":true},
+ "include":["../assets/scripts/Battle/Online/OnlineBattleClient.ts","run-p2-online.ts"]
+}

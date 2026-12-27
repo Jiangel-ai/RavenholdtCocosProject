@@ -1,0 +1,62 @@
+===== special-final.log =====
+test_active_battle_fortress_lock (server.src.fortress.test_story_fortress_v1.JointTests.test_active_battle_fortress_lock) ... ok
+test_backup_restore (server.src.fortress.test_story_fortress_v1.JointTests.test_backup_restore) ... ok
+test_concurrent_same_settlement (server.src.fortress.test_story_fortress_v1.JointTests.test_concurrent_same_settlement) ... ok
+test_defeat_forfeit_and_repeat (server.src.fortress.test_story_fortress_v1.JointTests.test_defeat_forfeit_and_repeat) ... ok
+test_empty_economy_and_zero_resource_unlock (server.src.fortress.test_story_fortress_v1.JointTests.test_empty_economy_and_zero_resource_unlock) ... ok
+test_fault_rolls_back_everything (server.src.fortress.test_story_fortress_v1.JointTests.test_fault_rolls_back_everything) ... ok
+test_global_separate_and_cross_account (server.src.fortress.test_story_fortress_v1.JointTests.test_global_separate_and_cross_account) ... ok
+test_manifest_validation (server.src.fortress.test_story_fortress_v1.JointTests.test_manifest_validation) ... ok
+test_mode_and_manifest_boundaries (server.src.fortress.test_story_fortress_v1.JointTests.test_mode_and_manifest_boundaries) ... ok
+test_real_http_unlock_upgrade_restart (server.src.fortress.test_story_fortress_v1.JointTests.test_real_http_unlock_upgrade_restart) ... ok
+test_ticket_joint_hash_tamper (server.src.fortress.test_story_fortress_v1.JointTests.test_ticket_joint_hash_tamper) ... ok
+test_unlock_cannot_commit_without_settlement (server.src.fortress.test_story_fortress_v1.JointTests.test_unlock_cannot_commit_without_settlement) ... ok
+test_zero_grants_unlock_and_second_clear (server.src.fortress.test_story_fortress_v1.JointTests.test_zero_grants_unlock_and_second_clear) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 23.144s
+
+OK
+
+===== regression.log =====
+...................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 163 tests in 36.660s
+
+OK
+
+===== reward-regression.log =====
+................
+----------------------------------------------------------------------
+Ran 16 tests in 23.854s
+
+OK
+
+===== client-regression.log =====
+test_compiled_client_real_http_and_view (tests.test_a03_growth_preview.GrowthHttp.test_compiled_client_real_http_and_view) ... ok
+test_configured_ascension_atomic (tests.test_a03_growth_preview.GrowthHttp.test_configured_ascension_atomic) ... ok
+test_intent_validation_version_and_lock (tests.test_a03_growth_preview.GrowthHttp.test_intent_validation_version_and_lock) ... ok
+test_transport_guards (tests.test_a03_growth_preview.GrowthHttp.test_transport_guards) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 7.809s
+
+OK
+A03_GROWTH_REAL_HTTP_OK: real battle reward, exact outbox replay, ownership, view equip/unequip/essence, reward detail
+
+===== receipt.log =====
+A07_JOINT_RECEIPT_OK: 3 assertions
+
+===== cli.log =====
+CLI start/restart, realm discovery and fortress CORS passed 1
+CLI start/restart, realm discovery and fortress CORS passed 2
+
+===== runtime.log =====
+{"engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6", "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3", "files": 62, "productionEnabled": false}
+
+===== ledger.log =====
+{"tasks": 58, "errors": []}
+
+===== Earlier test iteration =====
+Clock advance expired access token (401); test harness reauthenticated; final real HTTP two-stage test passed.
+TypeScript 5.8.3: view and view-run compilation completed; fresh compiled Node receipt and A03 integration executed.

@@ -1,0 +1,29 @@
+{
+  "kind": "isolated_generated_triptych_figure_provisional",
+  "originalSize": [
+    1536,
+    1024
+  ],
+  "nativeSize": [
+    502,
+    831
+  ],
+  "workingSize": [
+    1024,
+    1536
+  ],
+  "originalCrop": [
+    1034,
+    0,
+    1536,
+    831
+  ],
+  "originalSHA256": "abd6ca0f5e8c7a1d6d7d8599a2fce0b8489adcc4f8b0fff74fba7a7798c51959",
+  "inputCropSHA256": "d7845fcfd06219856ee646493aec9656a96e75316c29805d0a00f1a50c740ebb",
+  "nativeSHA256": "a99cd9f95ccc798aef8a7832c4ab068e4cb98d0a323308308982253207655015",
+  "sourceSHA256": "cd006eeca55396a2b6085b7274c11b393952ec9c2d260fb6d63c225d95f6f89c",
+  "workingAdjustment": "Manual silhouette extraction from right-hand concept panel; interpolation only. All panel text and footer excluded. Not independent HD art.",
+  "artReview": "pending_low_resolution",
+  "roleApproval": "pending; temporary isolated validator eligibility only",
+  "description": "Silver-haired physician, bone-white cloak, sage-gray inner robe and green life observation staff. No new gameplay or FX track."
+}

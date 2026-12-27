@@ -1,0 +1,12 @@
+{
+  "rewardSha256": "90e6ac32fbc4587a56d795deae17baf53670f8decdc35e532ba23a18a99eeaf6",
+  "verifiedRules": [
+    "story.0-1",
+    "story.0-2"
+  ],
+  "summonOrShardLines": [],
+  "liveTicketIncomeApproved": false,
+  "expeditionImplemented": false,
+  "starCostsApprovedForAllHeroes": false,
+  "sourceNote": "Current compiled sample, not all future mainline/expedition rewards. Test newbie eligible after 0-2."
+}

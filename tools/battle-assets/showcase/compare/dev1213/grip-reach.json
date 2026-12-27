@@ -1,0 +1,33 @@
+{
+  "version": "DEV1213",
+  "method": "101 interpolated poses per grip motion; 4-unit budget, 1-unit residual, center-chain length proxy (not anatomical joint IK or proof of reachability). No action or texture changes.",
+  "actors": [
+    {
+      "actor": "greymoor_infantry",
+      "poses": 303,
+      "overFourUnits": 303,
+      "withinFourUnits": 0,
+      "afterWithinOne": 0,
+      "proxyBeyondChain": 303,
+      "maxResidual": 66.55812461387619
+    },
+    {
+      "actor": "ember_axe_hunter",
+      "poses": 303,
+      "overFourUnits": 212,
+      "withinFourUnits": 91,
+      "afterWithinOne": 101,
+      "proxyBeyondChain": 186,
+      "maxResidual": 22.035253060817453
+    },
+    {
+      "actor": "ossuary_sentinel",
+      "poses": 303,
+      "overFourUnits": 303,
+      "withinFourUnits": 0,
+      "afterWithinOne": 0,
+      "proxyBeyondChain": 303,
+      "maxResidual": 41.8840303538668
+    }
+  ]
+}

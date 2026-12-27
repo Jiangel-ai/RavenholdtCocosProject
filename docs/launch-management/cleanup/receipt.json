@@ -1,0 +1,70 @@
+{
+  "status": "cleaned",
+  "files": 4936,
+  "bytes": 176481080,
+  "backupSha256": "4a20409f442aa178da25a2cab6592711445aed8de39a181d9348dedf87c62544",
+  "planDigest": "bcd605678a88937fbfd4b74d6a087b18ff8a135fab1b418af07c289e45bff20b",
+  "baseline": "not automatically rewritten; request A00 review for local differences",
+  "backup": "Ravenholdt_Cleanup_Full_ABC_Backup.zip",
+  "baselineId": "RH-DEV1220-P09-A00-G0-CLEAN-002",
+  "previousBaselineId": "RH-DEV1220-P09-A00-G0-CLEAN-001",
+  "sourceDiff": {
+    "missing": [
+      "assets/scripts/BattleView/presentation/Dev1220ActorInspector.ts1",
+      "assets/scripts/BattleView/presentation/Dev1220ActorInspector.ts1.meta",
+      "resource_check.json"
+    ],
+    "added": [
+      "server/src/assets/README.md",
+      "server/src/assets/__init__.py",
+      "server/src/assets/contract.json",
+      "server/src/assets/handoff.json",
+      "server/src/assets/ledger.py",
+      "server/src/assets/migration.md",
+      "server/src/assets/test_ledger.py",
+      "server/src/online/architecture/ADR-001.md",
+      "server/src/online/architecture/API-v1.md",
+      "server/src/online/architecture/README.md",
+      "server/src/online/architecture/handoff.json",
+      "server/src/online/architecture/realm-contract.json",
+      "server/src/online/realm_boundary.py",
+      "server/src/online/realm_server.py",
+      "server/src/online/test_realm_boundary.py"
+    ],
+    "changed": [
+      "server/src/online/service.py"
+    ]
+  },
+  "productionGate": "unchanged; not passed",
+  "userApproval": "A类10处、B/C类9处均批准；本地原图及缓存已备份。",
+  "archiveAC": {
+    "file": "Ravenholdt_Cleanup_AC_Archive.zip",
+    "sha256": "c1388999522647c99197d11867ac78e56445e37ba393ff49d966159e17c4c18b",
+    "files": 347
+  },
+  "additionalAClass": {
+    "files": 323,
+    "bytes": 4771580
+  },
+  "sourceDiffFromClean001": {
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "preservation": {
+    "originalFiles": 7665,
+    "removedFiles": 4936,
+    "unapprovedRemoved": 0,
+    "modifiedGovernanceFiles": [
+      "AGENTS.md",
+      "docs/launch-management/README.md",
+      "docs/launch-management/baseline.json",
+      "docs/launch-management/file_owners.csv",
+      "docs/launch-management/ownership.json",
+      "docs/launch-management/tasks.json",
+      "docs/launch-management/validation.md"
+    ],
+    "draftPreserved": true,
+    "nonGovernanceChanged": 0
+  }
+}

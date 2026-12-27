@@ -1,0 +1,32 @@
+/** M3-10 full route: fortress -> hero/bag -> Lorn ascension -> fortress. */
+const assert=require('assert'),path=require('path'),Module=require('module');
+const build=path.join(__dirname,'.build-view-run'),ccPath=path.join(build,'tests/cc-runtime-stub.js');
+const original=Module._load;Module._load=function(name,parent,isMain){return original.call(this,name==='cc'?ccPath:name,parent,isMain)};
+const cc=require(ccPath);
+const {GameLauncher}=require(path.join(build,'assets/scripts/Entry/GameLauncher.js'));
+cc.ResolutionPolicy={FIXED_HEIGHT:1,SHOW_ALL:2};
+cc.Widget.prototype.updateAlignment=function(){};
+cc.view.getFrameSize=()=>({width:1560,height:720});
+const find=(n,name)=>n.name===name?n:n.children.map(c=>find(c,name)).find(Boolean);
+const press=(root,name)=>{const n=find(root,name);assert(n,'missing '+name);assert(n.emit(cc.Button.EventType.CLICK),'unwired '+name)};
+const flush=async()=>{for(let i=0;i<30;i++)await Promise.resolve()};
+(async()=>{
+ cc.sys.localStorage.clear();cc.director.__setScene(new cc.Node('Scene'));
+ const launcher=new GameLauncher();launcher.sceneRole='fortress';launcher.node=new cc.Node('Root');
+ cc.director.getScene().addChild(launcher.node);launcher.onLoad();launcher.start();await flush();
+ await launcher.openHeroRosterPanel('heroes');await flush();
+ const view=launcher.heroRosterPanel;assert(view,'fortress opened hero page');
+ const acc=launcher.developmentAccount(),id=acc.snapshot().roster.heroes.find(h=>h.build.heroId==='lorn').instanceId;
+ assert.equal(acc.quantity('rh.material.soulfeather.lorn'),180,'launcher seeded fragments');
+ press(view.root,'HeroStarUpgrade');press(view.root,'ProgressConfirm');
+ assert.equal(acc.snapshot().roster.heroes.find(h=>h.instanceId===id).build.star,4,'launcher star-up connected to real account');
+ assert.equal(acc.quantity('rh.material.soulfeather.lorn'),120,'launcher deducted 60 shards');
+ press(view.root,'ProgressClose');press(view.root,'BottomBag');
+ assert.equal(view.tab,'bag','hero footer switches to backpack');
+ const shard=find(view.root,'SoulfeatherItemSelect');assert(shard&&shard.emit(cc.Node.EventType.TOUCH_END));
+ assert(find(view.root,'SoulfeatherOwned').getComponent(cc.Label).string.includes('120'),'bag shows updated shard quantity');
+ press(view.root,'CloseCollection');assert(!launcher.heroRosterPanel,'return closes hero/bag overlay');
+ await launcher.openHeroRosterPanel('heroes');await flush();
+ assert.equal(launcher.developmentAccount().snapshot().roster.heroes.find(h=>h.instanceId===id).build.star,4,'star persists after return');
+ launcher.onDestroy();console.log('M310_LAUNCHER_ROUTE_OK 9 assertions');
+})().catch(e=>{console.error(e.stack||e);process.exitCode=1});

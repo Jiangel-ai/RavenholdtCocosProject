@@ -1,0 +1,67 @@
+{
+  "taskId": "A08-02",
+  "base": "INTEGRATED-001 + all 11 patches through A07-01",
+  "status": "candidate_review_only",
+  "owner": "A08",
+  "preexistingFiles": 2857,
+  "changes": [
+    {
+      "path": "server/src/economy/longitudinal.py",
+      "beforeSha256": null,
+      "afterSha256": "194225751b38d4518d34ce616e042bfee6706d0615a4f60b35d8ae1c213ee7e5"
+    },
+    {
+      "path": "server/src/economy/test_longitudinal.py",
+      "beforeSha256": null,
+      "afterSha256": "a162b68e4183c30116238da660dc3b3cac0161c64d7749ea16bbab6a31946e59"
+    },
+    {
+      "path": "old/server/src/economy/longitudinal-v1/README.md",
+      "beforeSha256": null,
+      "afterSha256": "1ef5e3569e393b44a24b41892e1ffa98b8b5640f9bdedb53ca7d52a8e58a8995"
+    },
+    {
+      "path": "server/src/economy/longitudinal-v1/contract.json",
+      "beforeSha256": null,
+      "afterSha256": "e42189d8024e3aa6912a5e691b91ff96fb2ad8a3153b1b5320e0fe451984c767"
+    },
+    {
+      "path": "server/src/economy/longitudinal-v1/data/fortress.csv",
+      "beforeSha256": null,
+      "afterSha256": "49c7a93e005eefa27f08765b92a97125f210056235cdf273609e321f1de44b7a"
+    },
+    {
+      "path": "server/src/economy/longitudinal-v1/data/longitudinal.json",
+      "beforeSha256": null,
+      "afterSha256": "dd01140b4657dce1d52937b6653b29d26b677eeaa792ebdad343357faa61c820"
+    },
+    {
+      "path": "server/src/economy/longitudinal-v1/data/resources.csv",
+      "beforeSha256": null,
+      "afterSha256": "a595e37b92668012168e90aa7e7799c3f9d96d47f1557c38cabce518e1fcf5ab"
+    },
+    {
+      "path": "server/src/economy/longitudinal-v1/data/stamina.csv",
+      "beforeSha256": null,
+      "afterSha256": "37fb27aa75f4c4111d0c3525fa5d1ddaa9c9f5257002f1969cb01318e9eea112"
+    },
+    {
+      "path": "server/src/economy/longitudinal-v1/data/story.csv",
+      "beforeSha256": null,
+      "afterSha256": "de75312fa15a941694515367767b126aa6fc0c3ea422cd7a7b7f8b67a2238d3c"
+    },
+    {
+      "path": "server/src/economy/longitudinal-v1/risk-review.csv",
+      "beforeSha256": null,
+      "afterSha256": "91349e035187dddfcde517a7adaf6bd971267ddab029110e6e75031479fa11ba"
+    }
+  ],
+  "tests": {
+    "new": 15,
+    "regression": 115,
+    "runtimeFiles": 62,
+    "ledgerTasks": 58,
+    "fullReleaseGatesRun": false
+  },
+  "assumptions": "See README and report; no production approval or existing file changes."
+}

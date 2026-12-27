@@ -1,0 +1,35 @@
+{
+  "sourceCanvas": [
+    1024,
+    1536
+  ],
+  "sourceVisiblePixels": 569290,
+  "beforeNearestAssignment": 15430,
+  "unassignedVisiblePixels": 0,
+  "ownedPixels": {
+    "thighR": 31897,
+    "shinR": 47235,
+    "thighL": 36008,
+    "shinL": 44792,
+    "body": 307075,
+    "head": 48865,
+    "bow": 28655,
+    "weapon_arm": 24763
+  },
+  "approximateFillPixels": {
+    "thighR": 11796,
+    "shinR": 2522,
+    "thighL": 8759,
+    "shinL": 3146,
+    "body": 58382,
+    "head": 2833,
+    "bow": 5922,
+    "weapon_arm": 13520
+  },
+  "sourceCoverage": "all_visible_pixels_assigned_before_overlap_fill",
+  "referenceScale": 0.09765625,
+  "root": [
+    488,
+    1526
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "taskId": "A02-02",
+  "status": "candidate_local_test_only",
+  "productionEnabled": false,
+  "prefix": "/v1/preview/story-settlement-v1/battle",
+  "release": "a02-story-settlement-v1-local-test",
+  "database": "dedicated realm-bound SQLite; fresh identity database only, no old A02/A05/asset database",
+  "policyId": "a08-preview-d615eb43bcb56f8a7cb49894",
+  "runtimeProfile": "RH-A02-AUTHORITY-V1-CANDIDATE",
+  "engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6",
+  "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3",
+  "scenarioNext": {
+    "story.0-1": "0-2",
+    "story.0-2": "1-1"
+  },
+  "rules": {
+    "story.0-1": {
+      "assetLines": [],
+      "defeatXp": 0,
+      "drawXp": 0,
+      "firstClearBonusXp": 80,
+      "heroXp": null,
+      "nodeId": "0-1",
+      "victoryBaseXp": 20
+    },
+    "story.0-2": {
+      "assetLines": [],
+      "defeatXp": 0,
+      "drawXp": 0,
+      "firstClearBonusXp": 80,
+      "heroXp": null,
+      "nodeId": "0-2",
+      "victoryBaseXp": 20
+    }
+  },
+  "authorization": {
+    "identity": "dev",
+    "realmHeader": "X-RH-Realm",
+    "bearer": true,
+    "explicitFlag": "--story-settlement-preview",
+    "mutuallyExclusiveWith": "--battle-preview"
+  },
+  "routes": {
+    "GET progress": {},
+    "GET active": {},
+    "POST entry": {
+      "requestId": "uuid4",
+      "scenarioId": "server known",
+      "expectedRevision": "decimal string"
+    },
+    "POST action": {
+      "requestId": "uuid4",
+      "sessionId": "server UUID",
+      "expectedStep": "int",
+      "command": "A02 intent"
+    },
+    "POST presentation-sync": {
+      "sessionId": "server UUID",
+      "cursor": "optional",
+      "limit": "optional"
+    },
+    "POST settle": {
+      "requestId": "uuid4",
+      "sessionId": "server UUID",
+      "expectedStep": "int"
+    },
+    "POST forfeit": {
+      "requestId": "uuid4",
+      "sessionId": "server UUID"
+    }
+  },
+  "settlementResponseAdditions": [
+    "policyId",
+    "testProgressionEnabled",
+    "accountProgress",
+    "storyProgress",
+    "assetRewardStatus",
+    "heroXpStatus"
+  ],
+  "transaction": [
+    "dev113_account_story_xp",
+    "player_story_clear",
+    "player_progress",
+    "player_state_head (one revision)",
+    "rh_story_candidate_receipt",
+    "battle_settle_log",
+    "battle_session",
+    "battle_request_log"
+  ],
+  "receiptPolicy": "same requestId + identical payload returns same receipt; new ID on settled session rejected; one first clear per account/node independent of request ID",
+  "unconfiguredRewards": "reject nonempty assetLines or non-null heroXp; no ledger call for empty reward",
+  "deferred": [
+    "production approval and DB adapter",
+    "approved nonempty reward and common batch revision",
+    "account hero snapshot deployment",
+    "A05 cross-version shared account progression",
+    "client integration",
+    "1-1 and later battle content"
+  ]
+}

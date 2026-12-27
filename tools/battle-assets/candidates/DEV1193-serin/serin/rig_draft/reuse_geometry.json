@@ -1,0 +1,349 @@
+{
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "pelvis",
+      "parent": "root",
+      "x": 1.269531,
+      "y": 92.382812
+    },
+    {
+      "name": "torso",
+      "parent": "pelvis",
+      "x": -0.683594,
+      "y": 10.449219
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "x": -1.171875,
+      "y": 26.855469
+    },
+    {
+      "name": "pack",
+      "parent": "torso",
+      "x": -11.230469,
+      "y": -29.394531
+    },
+    {
+      "name": "coat_l",
+      "parent": "pelvis",
+      "x": -9.277344,
+      "y": -0.585938
+    },
+    {
+      "name": "coat_r",
+      "parent": "pelvis",
+      "x": 10.058594,
+      "y": -0.585938
+    },
+    {
+      "name": "upper_l",
+      "parent": "torso",
+      "x": -15.039062,
+      "y": 11.914062
+    },
+    {
+      "name": "forearm_l",
+      "parent": "upper_l",
+      "x": -5.273438,
+      "y": -23.925781
+    },
+    {
+      "name": "hand_l",
+      "parent": "forearm_l",
+      "x": -5.664062,
+      "y": -15.429688
+    },
+    {
+      "name": "upper_r",
+      "parent": "torso",
+      "x": 11.132812,
+      "y": 13.378906
+    },
+    {
+      "name": "forearm_r",
+      "parent": "upper_r",
+      "x": 7.8125,
+      "y": -20.800781
+    },
+    {
+      "name": "hand_r",
+      "parent": "forearm_r",
+      "x": -6.152344,
+      "y": 7.226562
+    },
+    {
+      "name": "staff",
+      "parent": "hand_r",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "name": "thigh_l",
+      "parent": "pelvis",
+      "x": -8.300781,
+      "y": -17.1875
+    },
+    {
+      "name": "shin_l",
+      "parent": "thigh_l",
+      "x": -2.050781,
+      "y": -34.179688
+    },
+    {
+      "name": "boot_l",
+      "parent": "shin_l",
+      "x": -3.320312,
+      "y": -24.414062
+    },
+    {
+      "name": "thigh_r",
+      "parent": "pelvis",
+      "x": 5.371094,
+      "y": -17.1875
+    },
+    {
+      "name": "shin_r",
+      "parent": "thigh_r",
+      "x": 1.953125,
+      "y": -34.179688
+    },
+    {
+      "name": "boot_r",
+      "parent": "shin_r",
+      "x": 0.976562,
+      "y": -24.414062
+    }
+  ],
+  "slots": [
+    {
+      "name": "thigh_r",
+      "bone": "thigh_r",
+      "x": 1.416016,
+      "y": -16.943359,
+      "width": 12.597656,
+      "height": 41.503906
+    },
+    {
+      "name": "shin_r",
+      "bone": "shin_r",
+      "x": 0.488281,
+      "y": -12.060547,
+      "width": 11.523438,
+      "height": 30.957031
+    },
+    {
+      "name": "boot_r",
+      "bone": "boot_r",
+      "x": 0.78125,
+      "y": 5.126953,
+      "width": 23.242188,
+      "height": 41.699219
+    },
+    {
+      "name": "thigh_l",
+      "bone": "thigh_l",
+      "x": -1.220703,
+      "y": -16.943359,
+      "width": 12.011719,
+      "height": 41.503906
+    },
+    {
+      "name": "shin_l",
+      "bone": "shin_l",
+      "x": -1.318359,
+      "y": -12.060547,
+      "width": 13.183594,
+      "height": 30.957031
+    },
+    {
+      "name": "boot_l",
+      "bone": "boot_l",
+      "x": 4.003906,
+      "y": 3.90625,
+      "width": 16.796875,
+      "height": 44.140625
+    },
+    {
+      "name": "coat_r",
+      "bone": "coat_r",
+      "x": 1.757812,
+      "y": -35.546875,
+      "width": 32.421875,
+      "height": 79.6875
+    },
+    {
+      "name": "coat_l",
+      "bone": "coat_l",
+      "x": -9.863281,
+      "y": -35.595703,
+      "width": 33.984375,
+      "height": 90.136719
+    },
+    {
+      "name": "pelvis",
+      "bone": "pelvis",
+      "x": 0.585938,
+      "y": -2.783203,
+      "width": 27.734375,
+      "height": 36.621094
+    },
+    {
+      "name": "torso",
+      "bone": "torso",
+      "x": -3.955078,
+      "y": -1.318359,
+      "width": 37.792969,
+      "height": 63.183594
+    },
+    {
+      "name": "satchel",
+      "bone": "pack",
+      "x": -1.416016,
+      "y": -0.878906,
+      "width": 20.019531,
+      "height": 23.632812
+    },
+    {
+      "name": "upper_l",
+      "bone": "upper_l",
+      "x": -1.318359,
+      "y": -11.914062,
+      "width": 15.722656,
+      "height": 31.835938
+    },
+    {
+      "name": "forearm_l",
+      "bone": "forearm_l",
+      "x": -2.001953,
+      "y": -7.177734,
+      "width": 12.597656,
+      "height": 21.972656
+    },
+    {
+      "name": "upper_r",
+      "bone": "upper_r",
+      "x": 3.857422,
+      "y": -9.033203,
+      "width": 14.746094,
+      "height": 30.371094
+    },
+    {
+      "name": "forearm_r",
+      "bone": "forearm_r",
+      "x": -1.660156,
+      "y": 0.830078,
+      "width": 13.671875,
+      "height": 17.480469
+    },
+    {
+      "name": "head",
+      "bone": "head",
+      "x": -1.269531,
+      "y": 7.617188,
+      "width": 23.828125,
+      "height": 22.265625
+    },
+    {
+      "name": "book",
+      "bone": "staff",
+      "x": 2.099609,
+      "y": 3.90625,
+      "width": 17.675781,
+      "height": 23.828125
+    },
+    {
+      "name": "hand_r",
+      "bone": "hand_r",
+      "x": 0.292969,
+      "y": 0.097656,
+      "width": 11.328125,
+      "height": 9.960938
+    },
+    {
+      "name": "hand_l",
+      "bone": "hand_l",
+      "x": -0.195312,
+      "y": -5.517578,
+      "width": 6.445312,
+      "height": 16.308594
+    }
+  ],
+  "jointPairs": [
+    [
+      "pelvis",
+      "torso"
+    ],
+    [
+      "torso",
+      "head"
+    ],
+    [
+      "torso",
+      "upper_l"
+    ],
+    [
+      "upper_l",
+      "forearm_l"
+    ],
+    [
+      "forearm_l",
+      "hand_l"
+    ],
+    [
+      "torso",
+      "upper_r"
+    ],
+    [
+      "upper_r",
+      "forearm_r"
+    ],
+    [
+      "forearm_r",
+      "hand_r"
+    ],
+    [
+      "hand_r",
+      "book"
+    ],
+    [
+      "torso",
+      "satchel"
+    ],
+    [
+      "pelvis",
+      "coat_l"
+    ],
+    [
+      "pelvis",
+      "coat_r"
+    ],
+    [
+      "pelvis",
+      "thigh_l"
+    ],
+    [
+      "pelvis",
+      "thigh_r"
+    ],
+    [
+      "thigh_l",
+      "shin_l"
+    ],
+    [
+      "thigh_r",
+      "shin_r"
+    ],
+    [
+      "shin_l",
+      "boot_l"
+    ],
+    [
+      "shin_r",
+      "boot_r"
+    ]
+  ]
+}

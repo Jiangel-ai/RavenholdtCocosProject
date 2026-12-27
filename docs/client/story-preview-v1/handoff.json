@@ -1,0 +1,147 @@
+{
+  "taskId": "A03-01",
+  "owner": "A03",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "requiredPatches": [
+    "A08-01",
+    "A06-02",
+    "A02-02"
+  ],
+  "statusProposal": "review_partial_local_candidate",
+  "mergeAuthorization": "pending_A00_A01_A02_A14",
+  "writeFiles": [
+    "assets/scripts/Battle/Online/OnlineBattleClient.ts",
+    "assets/scripts/Entry/GameLauncher.ts",
+    "server/src/online/realm_server.py",
+    "assets/scripts/Entry/StoryPreviewClient.ts",
+    "assets/scripts/Entry/StoryPreviewClient.ts.meta",
+    "assets/scripts/Entry/StoryPreviewView.ts",
+    "assets/scripts/Entry/StoryPreviewView.ts.meta",
+    "tests/run-a03-story-preview.js",
+    "tests/test_a03_story_preview.py",
+    "old/docs/client/story-preview-v1/README.md",
+    "docs/client/story-preview-v1/handoff.json"
+  ],
+  "requestedCrossOwnerFiles": [
+    "assets/scripts/Battle/Online/OnlineBattleClient.ts",
+    "server/src/online/realm_server.py",
+    "tests/run-a03-story-preview.js",
+    "tests/test_a03_story_preview.py"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "requestedProtectedFiles": [],
+  "approvedProtectedFiles": [],
+  "preconditions": [
+    {
+      "path": "assets/scripts/Battle/Online/OnlineBattleClient.ts",
+      "previousSha256": "c2e69c100fe686bd7bf25da862b069abd7920e6b9dc003059c638e7219431a75",
+      "requireAbsent": false
+    },
+    {
+      "path": "assets/scripts/Entry/GameLauncher.ts",
+      "previousSha256": "f8a7b8e3717c71a542271c879376445d591fec2ce3065d9300b553ae09fb77fd",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "previousSha256": "0123964bd6216d3cbee5fcb5e3570e97f321c2a510a4d7fe56523049749426a8",
+      "requireAbsent": false
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewClient.ts",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewClient.ts.meta",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewView.ts",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewView.ts.meta",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tests/run-a03-story-preview.js",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tests/test_a03_story_preview.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/docs/client/story-preview-v1/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/client/story-preview-v1/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputs": [
+    {
+      "path": "assets/scripts/Battle/Online/OnlineBattleClient.ts",
+      "sha256": "6197989a37191c587926e7d8fed25c7583e68f63ef48b16772770c31b05fb7b0"
+    },
+    {
+      "path": "assets/scripts/Entry/GameLauncher.ts",
+      "sha256": "60ad590a09f3635230eb95f73ba087e66caa23029adb2462a8f7789cd8a37f3c"
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "sha256": "463a7c31c497f9b0410964c25dd4ff787078a102dcde2f6bb75e1a8dc7039077"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewClient.ts",
+      "sha256": "ada7eec99bfedc53d75bcc076a097d554eeecc8c1e9c8c250d99440b54a75c18"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewClient.ts.meta",
+      "sha256": "b4c5fccd5b6b5fc4aee88586ac8c72772b16fe374f638063ac28bb479d0a4a7b"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewView.ts",
+      "sha256": "e23661cd8d91204cba8e509e1bdd6e8d8aafffd56c96c69ace7d660924e41ec0"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewView.ts.meta",
+      "sha256": "cd63dd866caebe9d51d18f5ed144742fd3cd215f424eae82aec0f2a4d8a7b251"
+    },
+    {
+      "path": "tests/run-a03-story-preview.js",
+      "sha256": "fe6e928be79cd99bcb49d705f0918e152b1c127ccabfefa2ff199744c1a417f1"
+    },
+    {
+      "path": "tests/test_a03_story_preview.py",
+      "sha256": "5ab483a3dab27fc730a6157a725aa46a7d79cf5cbbe676d93afeb9c6e4e4df32"
+    },
+    {
+      "path": "old/docs/client/story-preview-v1/README.md",
+      "sha256": "c7311fb3cd51e92fe3e2dd66187f9c5a7219e7e767c450e184047b6d06b346cf"
+    }
+  ],
+  "outputHashNote": "handoff itself excluded from self-reference",
+  "tests": [
+    "TypeScript 5.8.3 view typecheck and build: pass",
+    "final scene routing: 15 pass",
+    "A03 real HTTP: 2 pass",
+    "A01 account/realm: 31 pass",
+    "runtime archive: 62 verified",
+    "ledger: 58 tasks, zero errors"
+  ],
+  "limitations": [
+    "local-test only; native secure port and real OTP providers absent",
+    "manual tactical UI, production login, actual device, full gates not verified",
+    "all original freeze rules and approved resources unchanged"
+  ]
+}

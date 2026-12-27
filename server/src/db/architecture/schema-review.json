@@ -1,0 +1,2073 @@
+{
+  "scope": "synthetic union; not actual deployed schema; table-name coverage only",
+  "productionReady": false,
+  "proposals": [
+    "schema.sql",
+    "p1a_mysql8_proposal.sql",
+    "p1b_identity_mysql8_proposal.sql",
+    "p1b2_fortress_mysql8_proposal.sql",
+    "p1b2c_content_mysql8.sql",
+    "p2_battle_mysql8_proposal.sql",
+    "a06_gacha_mysql8_proposal.sql"
+  ],
+  "tables": [
+    {
+      "table": "account",
+      "columns": [
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "status",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "7e0f0b6c60a972e24c5d869b9f5a1b7eaaa6cb3e87ae8ace251a8841f0456eea",
+      "mysqlProposal": "p1a_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "account_identity",
+      "columns": [
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "provider",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "provider_subject",
+          "sqliteType": "TEXT",
+          "pkOrder": 2
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "694773480df4eaa2d09acbe53defa30f92836fb5113b551226ec643938eab1df",
+      "mysqlProposal": "p1a_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "account_phone",
+      "columns": [
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "phone_lookup_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "phone_ciphertext",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "phone_last4",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "verified_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "f37b92449af983ea76a82a03973a7dd460a81892441686eae0e6b373cc532f3e",
+      "mysqlProposal": "p1b_identity_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "auth_session",
+      "columns": [
+        {
+          "name": "session_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "device_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "access_token_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "refresh_token_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "access_expires_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "refresh_expires_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "revoked_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "c2adeb9cc2af849bfe43191165cc7563c25fa69a571a5f71e3d892be5ebbf977",
+      "mysqlProposal": "p1b_identity_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "battle_presentation_batch",
+      "columns": [
+        {
+          "name": "session_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "step",
+          "sqliteType": "INTEGER",
+          "pkOrder": 2
+        },
+        {
+          "name": "engine_cursor",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "session_cursor",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "batch_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "c8a3331c441b197b21ff4ff636ba025c5d0076609a885cc3f9d72a93b49bc52f",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "battle_presentation_checkpoint",
+      "columns": [
+        {
+          "name": "session_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "step",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "engine_cursor",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "session_cursor",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "fe636eb04c3a2ca519854b4481f4dcd2e8ad7d1acce1c3cd8967274382492acb",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "battle_request_log",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "request_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 2
+        },
+        {
+          "name": "endpoint",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "fingerprint",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "response_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "25d3096fb47c741990f603d6df59eab4936e2b36e73685a4684ba782348fabce",
+      "mysqlProposal": "p2_battle_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "battle_session",
+      "columns": [
+        {
+          "name": "session_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "scenario_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "mode",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "story_node_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "content_sha256",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "engine_sha256",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "content_release_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "reward_spec_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "steps_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "step_count",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "status",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "outcome",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "expires_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "finished_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "266eba13f45e8c35e0830a33d9fe18b43a5689d6401bf65a68bf78b2f4100301",
+      "mysqlProposal": "p2_battle_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "battle_settle_log",
+      "columns": [
+        {
+          "name": "ticket_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "scenario_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "result",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "rewards",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "credited",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "actions_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "settled_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "d921611f1fbcc4fef7d0ebb4fddac91c80c85844893f4157ddcdd9fd91b7322e",
+      "mysqlProposal": "schema.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "build_queue",
+      "columns": [
+        {
+          "name": "id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "task_type",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "queue_slot",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "building_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "tech_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "target_level",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "started_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "complete_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "status",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "idempotency_key",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "active_slot",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "f4e7c4d311c3d2a7a8314955bc1a240b1e4ded37a0dd8564d79fc3ea37ebfe75",
+      "mysqlProposal": "schema.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "building_instance",
+      "columns": [
+        {
+          "name": "id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "building_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "level",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "8b43c5eaa3666234a348819783d4e87d5841e6c23867e978464d9b4b46cdb140",
+      "mysqlProposal": "schema.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "dev113_account_story_xp",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "account_level",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "account_experience",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "e7f36803bceef4aa68154b0c832ec6879490f6bf1a4eb36183b895a98169a9c4",
+      "mysqlProposal": null,
+      "status": "legacy_acceptance_review"
+    },
+    {
+      "table": "dev113p_equipment",
+      "columns": [
+        {
+          "name": "instance_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "template_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "level",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "enhancement_level",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "quality",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "equipped_hero_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "1c38e91dc93457d8833e7bff8750c15ed60971f6aafcf0045670ebe47515f6b4",
+      "mysqlProposal": null,
+      "status": "legacy_acceptance_review"
+    },
+    {
+      "table": "fortress",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "level",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "content_version",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "last_settled_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "version",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "9d5eab4e064a3783cb3bf0bcd2c8daf1779f9c434007ba189de14c8d33602795",
+      "mysqlProposal": "schema.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "fortress_content_migration",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "from_version",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "to_version",
+          "sqliteType": "INTEGER",
+          "pkOrder": 2
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "6e703a6324bd8a98f981cf2b39a9626efdd53178c402a1b3ccec0c9ea6f3546b",
+      "mysqlProposal": "p1b2c_content_mysql8.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "fortress_resource",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "resource_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 2
+        },
+        {
+          "name": "amount",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "3f21f02fc3b941b4a9d79dad5227b7cf6918abb85a42dcc42ebbf69c865f4550",
+      "mysqlProposal": "schema.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "fortress_runtime",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "cap_offline_h",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "queue_base",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "queue_paid_ext",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "queue_monthly_card",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "stamina_current",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "stamina_last_regen_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "stamina_cards_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "bcf06f6e58c0ce7feb6c69b7664552c9507f515ca5b56479e15d955b39eab7a9",
+      "mysqlProposal": "p1b2_fortress_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "fortress_storage_cap",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "resource_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 2
+        },
+        {
+          "name": "amount",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "349f2f3ade7edba1770ebfc94c48bd57384363111776f5c0f796563cdfe1cca5",
+      "mysqlProposal": "p1b2_fortress_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "idempotency_log",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "idempotency_key",
+          "sqliteType": "TEXT",
+          "pkOrder": 2
+        },
+        {
+          "name": "endpoint",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "cmd_fingerprint",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "response_code",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "response_body",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "595cc675e5a7133766841c7dbb964137e5040be004c9a817196f39cd38263f15",
+      "mysqlProposal": "schema.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "player_entitlement",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "paid_queue_ext",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "monthly_card_until",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "b2e4e6a617bde85cbc30c9065f3321b2845bb7082050ea27c46eb30c82e5e6e8",
+      "mysqlProposal": "schema.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "player_hero",
+      "columns": [
+        {
+          "name": "hero_instance_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "hero_template_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "level",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "obtained_by",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "obtained_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "4cf6cfe07a7b42dd9e91247105766aab6e2cf84b63e331090ed0e9c1931b6b79",
+      "mysqlProposal": "p1a_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "player_hero_global",
+      "columns": [
+        {
+          "name": "hero_instance_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "star",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "experience",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "unlocked_skills_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "equipped_skills_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "slot_count",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "equipment_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "class_tech_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "breakthroughs_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "expedition_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "injury",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "recover_world_turn",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "light_injury_count",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "retirement_count",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "fatigue_until_ms",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "0fd2ac3299394499583e439d8fdeb24bacdc32ae99feedabf28847c4fb3af352",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "player_item",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "item_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 2
+        },
+        {
+          "name": "quantity",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "038b6114b206d76b700d6614102c8f7864b8ee375c334724e421047cea6c70fe",
+      "mysqlProposal": "p1a_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "player_profile",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "display_name",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "84eec3b998543bf8206ff5eff1f283deacb4619e35843de9f59e5254356e1061",
+      "mysqlProposal": "p1a_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "player_progress",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "active_node_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "fortress_unlocked",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "repeat_expedition_unlocked",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "c714fcb268fb0ec6231d5a1fe75368b23547d2a1ccbc08cd91c241ee88b69f28",
+      "mysqlProposal": "p1a_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "player_state_head",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "revision",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "schema_version",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "content_release_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "ab3dcd5d64c49e819c12b35b1269ab33b4a55a32e65e4b1ee5ed40182e780068",
+      "mysqlProposal": "p1a_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "player_story_clear",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "node_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 2
+        },
+        {
+          "name": "first_cleared_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "9e6d235e1d8d44b4bfea1dbf9a9f824d217b23effa133f53bedb1e221d5b0682",
+      "mysqlProposal": "p1a_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "production_settle_log",
+      "columns": [
+        {
+          "name": "id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "settle_from",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "settle_to",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "detail",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "total",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "317ec6a86949e748a84e0275460dcfe48b75bbdf1f7725a960b9968959932af5",
+      "mysqlProposal": "schema.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "resource_ledger",
+      "columns": [
+        {
+          "name": "id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "resource_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "delta",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "balance_after",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "source",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "ref_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "535997c77d51f735656f4e13954d17ed3b6ef0c50d6fa21722227adf441cc513",
+      "mysqlProposal": "schema.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "rh_account_audit",
+      "columns": [
+        {
+          "name": "event_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "kind",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "7059026e24bb068cb266b6f006191e9afa48770e8bf5fc4ae3797af8a77c9dda",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "rh_account_challenge",
+      "columns": [
+        {
+          "name": "challenge_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "channel",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "purpose",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "lookup_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "ip_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "target_session",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "digest",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "issued_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "expires_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "attempts",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "consumed_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "delivery",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "bb0214cd063ac8b208afa06ebce051afd0695d5ed1c43a6d58df7692cc38ee7a",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "rh_account_closure",
+      "columns": [
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "requested_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "cancelled_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "70da0418a4576481fd20baff4fb3a457790d8370a4e732d6b8f76a8729801e40",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "rh_account_email",
+      "columns": [
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "lookup_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "ciphertext",
+          "sqliteType": "BLOB",
+          "pkOrder": 0
+        },
+        {
+          "name": "verified_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "23689376721496173d26cce25b979ae7478c91cd332e3b768b93080fb086d7eb",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "rh_asset_line",
+      "columns": [
+        {
+          "name": "transaction_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "line_no",
+          "sqliteType": "INTEGER",
+          "pkOrder": 2
+        },
+        {
+          "name": "kind",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "template_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "instance_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "delta",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "before_quantity",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "after_quantity",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "903608d441af55dc5670298a03d97832c723b3964b3cfb66918b9496303d0a3e",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "rh_asset_receipt",
+      "columns": [
+        {
+          "name": "transaction_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "realm_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "operation",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "request_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "source",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "source_ref",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "reason",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "content_version",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "payload_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "revision_before",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "revision_after",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "result_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "ef773d918a80d6305d8b96fb0d8e2cd1afad1059f30b27862ed573142cdec815",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "rh_gacha_binding",
+      "columns": [
+        {
+          "name": "singleton",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "realm_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "reward_sha256",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "joint_manifest_sha256",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "policy_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "policy_sha256",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "catalog_version",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "production_enabled",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "3692223d37836ab4f5e0eaed491d9ed03a8be9c522d678ffda335f611385f17b",
+      "mysqlProposal": "a06_gacha_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "rh_gacha_history",
+      "columns": [
+        {
+          "name": "draw_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "request_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "draw_index",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "pool_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "hero_template_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "roll_value",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "fragment_delta",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "fragment_balance",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "result_kind",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "hero_instance_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "f3f118a3ac6d1e0335a071759939f1bce594be877c90e3ee5dff81c4c72cfd85",
+      "mysqlProposal": "a06_gacha_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "rh_gacha_receipt",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "request_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 2
+        },
+        {
+          "name": "pool_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "payload_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "asset_transaction_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "result_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "adf20a504c19d310451bdbc508d227f7de5eed4600086093c89c50ca946f6e05",
+      "mysqlProposal": "a06_gacha_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "rh_hero_fragment_balance",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "hero_template_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 2
+        },
+        {
+          "name": "quantity",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "843e266cf085086025f8f278f0f4f982ad7dd726cebf536d7e47535aa5c5525f",
+      "mysqlProposal": "a06_gacha_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "rh_owned_equipment",
+      "columns": [
+        {
+          "name": "instance_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "template_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "quality",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "level",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "enhancement_level",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "consumed_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "bf4b5900d22611840dc7ccf39e9f03d6e20c4d9029ad9e339413f98e7cf6445a",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "rh_realm_binding",
+      "columns": [
+        {
+          "name": "singleton",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "realm_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "shard_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "auth_check",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "phone_check",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "test_auth",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "enc_check",
+          "sqliteType": "BLOB",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "9901f0c8365b13c71f4fd52eac96bf958ed0da0ede82005069e6d96873f55a90",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "rh_schema_migration",
+      "columns": [
+        {
+          "name": "version",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "ddl_sha256",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "applied_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "02d7ef7762176ff1cfcfbadb59dc1766600ef59281d3f948b1706bce4f2cbc0a",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "rh_verified_session",
+      "columns": [
+        {
+          "name": "session_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "verified_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "941320f6bf6112170e85e0a5fcedfee31193cba03c6c506e94689bfb24ae2809",
+      "mysqlProposal": null,
+      "status": "missing_proposal"
+    },
+    {
+      "table": "security_event",
+      "columns": [
+        {
+          "name": "event_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "kind",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "device_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "risk_level",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "details_json",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "f8fb321a7d4b92509ab844edc935a43cde51ae1868be15700705b0aec19a8233",
+      "mysqlProposal": "p1b_identity_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "security_sms_outbox",
+      "columns": [
+        {
+          "name": "event_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "kind",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "delivery_state",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "attempts",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "0416587107e35dafd95b98a3b2539bc1121b22716eff4bd8924396ee949457ef",
+      "mysqlProposal": "p1b_identity_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "sms_challenge",
+      "columns": [
+        {
+          "name": "challenge_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "purpose",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "phone_lookup_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "target_account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "code_digest",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "issued_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "expires_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "attempts",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "consumed_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "delivery_status",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "71a9ededbaa59a004edac7cc8e5e1b8ce9b458d1e2ce9e0a85c5ef445f325c57",
+      "mysqlProposal": "p1b_identity_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "sms_send_audit",
+      "columns": [
+        {
+          "name": "id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "phone_lookup_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "ip_lookup_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "purpose",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "11a32f44c3c75cda04c59576d4bd0baf77de54bf1c00998d2e553c825da4ca0b",
+      "mysqlProposal": "p1b_identity_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "tech_node_state",
+      "columns": [
+        {
+          "name": "player_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 1
+        },
+        {
+          "name": "tech_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 2
+        },
+        {
+          "name": "status",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "research_done_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "created_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "updated_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "df0b41c08a515af3421a94ce83e7f120412aeea694dc8823101d8e632420a58a",
+      "mysqlProposal": "schema.sql",
+      "status": "existing_proposal_unverified"
+    },
+    {
+      "table": "trusted_device",
+      "columns": [
+        {
+          "name": "device_id",
+          "sqliteType": "TEXT",
+          "pkOrder": 1
+        },
+        {
+          "name": "account_id",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "fingerprint_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "install_id_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "signals_hash",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "trusted_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "last_seen_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        },
+        {
+          "name": "last_geo_region",
+          "sqliteType": "TEXT",
+          "pkOrder": 0
+        },
+        {
+          "name": "revoked_at",
+          "sqliteType": "INTEGER",
+          "pkOrder": 0
+        }
+      ],
+      "sqliteDdlSha256": "71c4c38a41a02eb4a2e1712a02a4b402db354fd7056aca3ac7ea84f0d33a34b4",
+      "mysqlProposal": "p1b_identity_mysql8_proposal.sql",
+      "status": "existing_proposal_unverified"
+    }
+  ],
+  "counts": {
+    "existing_proposal_unverified": 34,
+    "missing_proposal": 13,
+    "legacy_acceptance_review": 2
+  },
+  "proposalOnlyTables": []
+}

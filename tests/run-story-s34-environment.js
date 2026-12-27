@@ -1,0 +1,10 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+const core=require('../tools/story-studio/core'),{createServer}=require('../tools/story-studio/server');
+(async()=>{const dir=fs.mkdtempSync(path.join(os.tmpdir(),'rh-environment-'));const server=createServer({...core,STATE:dir});try{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port+'/api/';const req=async (route,body,header=true)=>{const r=await fetch(base+route,body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json',...(header?{'X-Story-Studio':'1'}:{})},body:JSON.stringify(body)});return {status:r.status,data:await r.json()};};let r=await req('environment');assert.equal(r.status,200);assert.ok(r.data.python);assert.ok(r.data.typescript);const exe=r.data.python.path;
+assert.equal((await req('environment',{python:exe},false)).status,403);assert.equal((await req('environment',{python:'not absolute'})).status,400);
+r=await req('environment',{python:exe});assert.equal(r.status,200);assert.equal(r.data.saved,true);assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'environment.json'))).python,exe);
+assert.equal((await req('environment')).data.configured,exe);assert.equal((await req('battlefields')).status,200);assert.equal((await req('scenario?node=0-2')).status,200);
+assert.equal((await req('environment',{python:path.join(dir,'python3')})).status,422);assert.equal((await req('environment')).data.configured,exe);
+r=await req('environment',{python:''});assert.equal(r.status,200);assert.equal((await req('environment')).data.configured,'');console.log('S34_ENVIRONMENT_OK 15');
+}finally{await new Promise(r=>server.close(r));fs.rmSync(dir,{recursive:true,force:true});}})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,1777 @@
+{
+  "version": "DEV1209",
+  "packHashes": {
+    "playtest-tactical.json": "e07b9cd844e5b809dba1cde96661f57fb4916ac88c9abfc4992e9a4df69708a3",
+    "story-battles.json": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3",
+    "story-dev101-candidate.json": "b03a9d63434df80b57019a2ec9c4f8b73b3324e16c5186f4221c9681325f6e7d",
+    "story-dev113-approved.json": "8be3f0ecd3c92d90376a1782f3d2cfef963e4d270f4493fcc2db900e08a02f59"
+  },
+  "units": [
+    {
+      "id": "frost_mage",
+      "occurrences": [
+        {
+          "pack": "playtest-tactical.json",
+          "name": "霜冻学者",
+          "profession": "mage",
+          "definitionSha256": "6b010dc1f1f47fede44b338ea58eedc50299c03b972b5fbf2860cea64bef7144",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 1
+    },
+    {
+      "id": "guardian",
+      "occurrences": [
+        {
+          "pack": "playtest-tactical.json",
+          "name": "圣光守卫",
+          "profession": "guardian",
+          "definitionSha256": "e39535f9a18089df4802cef0b141840902c2c4af8f6f5855faa987f7e2458546",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 1
+    },
+    {
+      "id": "mage",
+      "occurrences": [
+        {
+          "pack": "playtest-tactical.json",
+          "name": "烈焰术士",
+          "profession": "mage",
+          "definitionSha256": "bdd2ff34d37ab08fd7d6d5fe27dd1865227cfd3e6de0d64da438dda06cf5d20e",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 1
+    },
+    {
+      "id": "marauder",
+      "occurrences": [
+        {
+          "pack": "playtest-tactical.json",
+          "name": "鲜血掠夺者",
+          "profession": "warrior",
+          "definitionSha256": "1b53db416cc9b2829fa84ef7a43c67907b6972d8c96f628c06c82793927bf383",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-battles.json",
+          "name": "鲜血掠夺者",
+          "profession": "warrior",
+          "definitionSha256": "3b2fdc4a5ef2a4ff3c617383bc835f805f1f7c4f3bf047660eaba2831c52b94f",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "occultist",
+      "occurrences": [
+        {
+          "pack": "playtest-tactical.json",
+          "name": "深渊祭司",
+          "profession": "priest",
+          "definitionSha256": "1e49ebaf3fd66663abd68c65185d49de752ae2d82b2283c21afecec5e1b6dbd5",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-battles.json",
+          "name": "深渊祭司",
+          "profession": "priest",
+          "definitionSha256": "5f94a3a925552ce8b39e750be1d49e49f9c2832cfd6f2d19659629fcfad432b3",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "rh.elia",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "艾莉亚·行旅圣烛",
+          "profession": "priest",
+          "definitionSha256": "5700efa528910a36a454185ecb6e738df0dbc062334d591415a672941b31a627",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "艾莉亚·行旅圣烛",
+          "profession": "priest",
+          "definitionSha256": "7e8a867e06d6d6fca370d8e49f66448f680b9fef9715c6c915f6731143908078",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "艾莉亚·行旅圣烛",
+          "profession": "priest",
+          "definitionSha256": "7e8a867e06d6d6fca370d8e49f66448f680b9fef9715c6c915f6731143908078",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "rh.elia__story__story.0-2.elia",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "艾莉亚·行旅圣烛",
+          "profession": "priest",
+          "definitionSha256": "68330ff1c8d5cf70ed964e596d09bd4e557550cf1b411f349e057d2fbd0941cd",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "艾莉亚·行旅圣烛",
+          "profession": "priest",
+          "definitionSha256": "082b456409ab8ba48997e5b2bbacc36abd71db3468f5fd817b9653e5f93e4c64",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "艾莉亚·行旅圣烛",
+          "profession": "priest",
+          "definitionSha256": "082b456409ab8ba48997e5b2bbacc36abd71db3468f5fd817b9653e5f93e4c64",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "rh.kai",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "凯伊·暮鸦斥候",
+          "profession": "ranger",
+          "definitionSha256": "b925bbcdc070669e66c878ddb28f338334c74bfd5a3937ea1cc60c0d06d92bc7",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "strength",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "凯伊·暮鸦斥候",
+          "profession": "ranger",
+          "definitionSha256": "914c8595fddc693fb56e6c19c95984bfe2a81fc0c617b7135983e2d189a3ac78",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "strength",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "凯伊·暮鸦斥候",
+          "profession": "ranger",
+          "definitionSha256": "914c8595fddc693fb56e6c19c95984bfe2a81fc0c617b7135983e2d189a3ac78",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "strength",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "rh.lorn",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "洛恩·荒原之盾",
+          "profession": "warrior",
+          "definitionSha256": "02305f5ccb6e542918a38ed65631bb7d130bb529984bcb1fcfe2fc7cf71e509e",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "洛恩·荒原之盾",
+          "profession": "warrior",
+          "definitionSha256": "e5d2bb5e72fa210c43666e8c80723aecf3e0acf8324ac9690150a7479230a3c2",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "洛恩·荒原之盾",
+          "profession": "warrior",
+          "definitionSha256": "e5d2bb5e72fa210c43666e8c80723aecf3e0acf8324ac9690150a7479230a3c2",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "rh.lorn__story__story.0-2.lorn",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "洛恩·荒原之盾",
+          "profession": "warrior",
+          "definitionSha256": "2b30f86af35ed436264eb95708416799476f01d656c22e471e6e3c72d86bc740",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "洛恩·荒原之盾",
+          "profession": "warrior",
+          "definitionSha256": "6423fcc9554f9a85b5305d1f2cf40605d11277af0f4ff78d9ad24ff1f06eda4e",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "洛恩·荒原之盾",
+          "profession": "warrior",
+          "definitionSha256": "6423fcc9554f9a85b5305d1f2cf40605d11277af0f4ff78d9ad24ff1f06eda4e",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "rh.training.marauder",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "试炼·鲜血掠夺者",
+          "profession": "warrior",
+          "definitionSha256": "3ef834f1bc1bdfb92a9534b38c78921e7496c30e3026e08bb9e6bd9e6f0e574e",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 1
+    },
+    {
+      "id": "rh.training.occultist",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "试炼·深渊祭司",
+          "profession": "priest",
+          "definitionSha256": "9d1e048645fd1df2cfd684b599745217d820d1e1df723c34953857faf9ee774d",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 1
+    },
+    {
+      "id": "rh.veil",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "薇尔·灰烬学者",
+          "profession": "mage",
+          "definitionSha256": "d7e3883033137584d5755a0bdfff1665bf961e7eea8fadd5b730607fa1d13041",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "薇尔·灰烬学者",
+          "profession": "mage",
+          "definitionSha256": "06bc90bc8b6c7d0f721531b5d43a52074821140e51fbf5d7c45cc01ea33b182d",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "薇尔·灰烬学者",
+          "profession": "mage",
+          "definitionSha256": "06bc90bc8b6c7d0f721531b5d43a52074821140e51fbf5d7c45cc01ea33b182d",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats",
+            "terminalEffects",
+            "weaponAttackBonus"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "story.bandit",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "驿道劫掠者",
+          "profession": "warrior",
+          "definitionSha256": "f61fe25c6cde90a1a8641fd763c25bcffadae580421c478d86a38755ab678f68",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "驿道劫掠者",
+          "profession": "warrior",
+          "definitionSha256": "abc71f747bdff099c6cdced99213cffea10266b9947c98da407a23241af502a4",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "驿道劫掠者",
+          "profession": "warrior",
+          "definitionSha256": "abc71f747bdff099c6cdced99213cffea10266b9947c98da407a23241af502a4",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "story.bandit.leader",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "劫掠者首领",
+          "profession": "warrior",
+          "definitionSha256": "6873e9056c5e19b7f242894f18ba54f3a764db6bcd69fe1f5aad01ccdb8cbaec",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "劫掠者首领",
+          "profession": "warrior",
+          "definitionSha256": "3801ef0cefd8e491d10e2d90646e56867dd3b48a3a6e1561033c00c624c2528f",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "劫掠者首领",
+          "profession": "warrior",
+          "definitionSha256": "3801ef0cefd8e491d10e2d90646e56867dd3b48a3a6e1561033c00c624c2528f",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "story.bandit__story__story.0-2.guard1",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "驿道劫掠者",
+          "profession": "warrior",
+          "definitionSha256": "daa10e779c2e9ac9dc66bddb6ee0ba0b445eecb80c4d2c2e89590653a7aa5cbe",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "驿道劫掠者",
+          "profession": "warrior",
+          "definitionSha256": "e3b5163e7014453b04e01959ca1e0b305e0ee45a0e142cd58767efc21088e6b3",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "驿道劫掠者",
+          "profession": "warrior",
+          "definitionSha256": "e3b5163e7014453b04e01959ca1e0b305e0ee45a0e142cd58767efc21088e6b3",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "story.bandit__story__story.0-2.guard2",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "驿道劫掠者",
+          "profession": "warrior",
+          "definitionSha256": "89c0908eb37b55b1193120e0d2987daf7ce2fff11a06bde3552e8dd36bf9d226",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "驿道劫掠者",
+          "profession": "warrior",
+          "definitionSha256": "1eaf4a998d502c69d60022d5935e9919b4ee1cba65005768704148bb4d14d99f",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "驿道劫掠者",
+          "profession": "warrior",
+          "definitionSha256": "1eaf4a998d502c69d60022d5935e9919b4ee1cba65005768704148bb4d14d99f",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "story.driver",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "受伤车夫",
+          "profession": "warrior",
+          "definitionSha256": "1c1f72b606f16f087b4478f96d4c4deb2743693dd736d638974dd94fda723209",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "受伤车夫",
+          "profession": "warrior",
+          "definitionSha256": "f8e639f10f12d3ce6f95bc871540701981d310c1759473d6ac3429aa94af1fc4",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "受伤车夫",
+          "profession": "warrior",
+          "definitionSha256": "f8e639f10f12d3ce6f95bc871540701981d310c1759473d6ac3429aa94af1fc4",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "story.s33.archer",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "林间弓手",
+          "profession": "warrior",
+          "definitionSha256": "1d2a2258a0365b88ac0d70229c297f47d7570e2fdfafef7313c2d4e4b02865b9",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 1
+    },
+    {
+      "id": "story.s33.archer__story__story.0-2.archer",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "林间弓手",
+          "profession": "warrior",
+          "definitionSha256": "38d27db2fcf9974255e89f9b0bdaeec18c08ef60ac82260b80710cc9a39bbe35",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "林间弓手",
+          "profession": "warrior",
+          "definitionSha256": "79a08b6e1398a718f1631a2a478907eb898feceef492bb663a167bd5b07bd127",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "林间弓手",
+          "profession": "warrior",
+          "definitionSha256": "79a08b6e1398a718f1631a2a478907eb898feceef492bb663a167bd5b07bd127",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "story.s33.pursuer",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "精锐追兵",
+          "profession": "warrior",
+          "definitionSha256": "373819406df6bdd2eca5fe6802d0684502ed591a9ad3e4826e3aadcb966ac5e8",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 1
+    },
+    {
+      "id": "story.s33.pursuer__story__story.0-2.pursuer1",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "精锐追兵",
+          "profession": "warrior",
+          "definitionSha256": "c1f68b6c737770a49c07e95bd2d8d0f412cded8cfb0478593c510f55e41ee714",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "精锐追兵",
+          "profession": "warrior",
+          "definitionSha256": "6244114d713cf30ed4268df0977b5ac933cc40416265c170838c76842162b114",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "精锐追兵",
+          "profession": "warrior",
+          "definitionSha256": "6244114d713cf30ed4268df0977b5ac933cc40416265c170838c76842162b114",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    },
+    {
+      "id": "story.s33.pursuer__story__story.0-2.pursuer2",
+      "occurrences": [
+        {
+          "pack": "story-battles.json",
+          "name": "精锐追兵",
+          "profession": "warrior",
+          "definitionSha256": "fea9a986983ce9d53052d17223fbb26957b7731e606e5f0b2467834117d08347",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev101-candidate.json",
+          "name": "精锐追兵",
+          "profession": "warrior",
+          "definitionSha256": "d4c9bfb3601c4d125dcd1e80397570b7ae76649c043c11afcf396aa5d174707a",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        },
+        {
+          "pack": "story-dev113-approved.json",
+          "name": "精锐追兵",
+          "profession": "warrior",
+          "definitionSha256": "d4c9bfb3601c4d125dcd1e80397570b7ae76649c043c11afcf396aa5d174707a",
+          "fields": [
+            "baseElement",
+            "basicAttackSkillId",
+            "equippedSkillIds",
+            "genderId",
+            "id",
+            "name",
+            "professionId",
+            "reactionIds",
+            "resources",
+            "skillIds",
+            "skillSlotCapacity",
+            "stats"
+          ]
+        }
+      ],
+      "definitionVariants": 2
+    }
+  ],
+  "actors": [
+    {
+      "actor": "eli",
+      "name": "伊莱·索恩",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 21,
+      "rawVerified": 21,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "轻装剑士",
+      "bindingEligible": false
+    },
+    {
+      "actor": "hector",
+      "name": "赫克托·索恩",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "研究者",
+      "bindingEligible": false
+    },
+    {
+      "actor": "marena",
+      "name": "玛蕾娜·沃德",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "联盟首领",
+      "bindingEligible": false
+    },
+    {
+      "actor": "marlow",
+      "name": "马洛",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 22,
+      "rawVerified": 22,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "剑盾守卫",
+      "bindingEligible": false
+    },
+    {
+      "actor": "serin",
+      "name": "瑟琳",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "档案员",
+      "bindingEligible": false
+    },
+    {
+      "actor": "severin",
+      "name": "塞弗林·维斯",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 22,
+      "rawVerified": 22,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "剧情NPC",
+      "bindingEligible": false
+    },
+    {
+      "actor": "greymoor",
+      "name": "埃德蒙·格雷穆尔",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "贵族剑士",
+      "bindingEligible": false
+    },
+    {
+      "actor": "morn",
+      "name": "阿德里克·莫恩",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "主祭",
+      "bindingEligible": false
+    },
+    {
+      "actor": "salvager_wanderer",
+      "name": "流浪灰烬拾荒者",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "拾荒镐",
+      "bindingEligible": false
+    },
+    {
+      "actor": "greycrest_guard",
+      "name": "灰脊联盟重装护卫",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "重锤盾牌",
+      "bindingEligible": false
+    },
+    {
+      "actor": "greycrest_surveyor",
+      "name": "灰脊联盟裂隙勘探员",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "勘探装置",
+      "bindingEligible": false
+    },
+    {
+      "actor": "ravenholdt_guard",
+      "name": "鸦巢堡普通守卫",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "矛盾",
+      "bindingEligible": false
+    },
+    {
+      "actor": "greymoor_infantry",
+      "name": "格雷穆尔重装步兵",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 21,
+      "rawVerified": 21,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "战斧",
+      "bindingEligible": false
+    },
+    {
+      "actor": "greymoor_crossbow",
+      "name": "格雷穆尔军用弩手",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 13,
+      "rawVerified": 13,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "弩",
+      "bindingEligible": false
+    },
+    {
+      "actor": "sanctum_knight",
+      "name": "圣庭庇护骑士",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "钉头锤盾牌",
+      "bindingEligible": false
+    },
+    {
+      "actor": "sanctum_healer",
+      "name": "圣庭巡行医师",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "治疗杖",
+      "bindingEligible": false
+    },
+    {
+      "actor": "sanctum_examiner",
+      "name": "圣庭巡察审查官",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "审查杖",
+      "bindingEligible": false
+    },
+    {
+      "actor": "crimson_duelist",
+      "name": "绯血贵族剑士",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "刺剑",
+      "bindingEligible": false
+    },
+    {
+      "actor": "crimson_sealer",
+      "name": "绯血封印术士",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "封印杖",
+      "bindingEligible": false
+    },
+    {
+      "actor": "crimson_executor",
+      "name": "绯血契约执行者",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "契约剑士",
+      "bindingEligible": false
+    },
+    {
+      "actor": "ember_axe_hunter",
+      "name": "烬誓重斧猎人",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 21,
+      "rawVerified": 21,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "重斧",
+      "bindingEligible": false
+    },
+    {
+      "actor": "ember_marksman",
+      "name": "烬誓荒野猎手",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 12,
+      "rawVerified": 12,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "反曲弓",
+      "bindingEligible": false
+    },
+    {
+      "actor": "ember_technician",
+      "name": "烬誓烈焰技师",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "炉芯杖",
+      "bindingEligible": false
+    },
+    {
+      "actor": "ossuary_scholar",
+      "name": "亡骸记忆学者",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "记忆杖",
+      "bindingEligible": false
+    },
+    {
+      "actor": "ossuary_physician",
+      "name": "亡骸生命研究医师",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "生命观察器",
+      "bindingEligible": false
+    },
+    {
+      "actor": "ossuary_sentinel",
+      "name": "骸生者守卫",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 21,
+      "rawVerified": 21,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "战戟",
+      "bindingEligible": false
+    },
+    {
+      "actor": "abyss_researcher",
+      "name": "独立深渊研究者",
+      "conceptReview": "approved",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 23,
+      "rawVerified": 23,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "测量杖",
+      "bindingEligible": false
+    },
+    {
+      "actor": "abyss_altered",
+      "name": "深渊异化者",
+      "conceptReview": "pending",
+      "templateId": null,
+      "exactIdMatches": [],
+      "exactNameMatch": false,
+      "expectedFiles": 11,
+      "rawVerified": 11,
+      "metadataVerified": 0,
+      "blockers": [
+        "authority_id_missing",
+        "creator_metadata_pending",
+        "facing_pending",
+        "native_render_and_authority_signoff_required",
+        "review_pending"
+      ],
+      "visualRole": "晶体手臂",
+      "bindingEligible": false
+    }
+  ],
+  "rawVerified": 601,
+  "metadataVerified": 0,
+  "bindingCandidates": [],
+  "nativeRenderVerified": false,
+  "note": "Read-only identity and definition inventory; no authority creation, approval or binding application."
+}

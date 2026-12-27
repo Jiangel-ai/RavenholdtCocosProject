@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "outDir": ".build-ui",
+    "rootDir": "..",
+    "noEmitOnError": true,
+    "experimentalDecorators": true
+  },
+  "include": [
+    "cc-unified-shim.d.ts",
+    "../assets/scripts/Entry/GameLauncher.ts",
+    "../assets/scripts/Battle/Engine/Adapters/CocosBattleLoaderV11.ts",
+    "../assets/scripts/BattleView/V11TacticalBattleView.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-ui"
+  ]
+}

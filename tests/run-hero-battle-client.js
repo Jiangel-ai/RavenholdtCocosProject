@@ -1,0 +1,8 @@
+const assert=require('node:assert/strict');
+const {HeroBattlePreviewClient}=require('./.build-hero-battle-client/assets/scripts/Battle/Online/HeroBattlePreviewClient.js');
+const map=new Map(),store={getItem:k=>map.get(k)||null,setItem:(k,v)=>map.set(k,v)};
+const sid='12345678-1234-1234-1234-123456789abc';let seq=0,status='active',drop=true,original,actions=0;
+const view=()=>({sessionId:sid,sequence:seq,status,buildSha256:'a'.repeat(64),expiresAt:123,rewardPolicy:'test',battle:{phase:'player',outcome:null,state:{}}});
+const wire=async(path,body)=>{const op=path.split('/').pop();if(op==='entry'){if(drop){drop=false;original=JSON.stringify(body);throw Error('lost');}assert.equal(JSON.stringify(body),original);}if(op==='action'){if(body.sequence===seq){seq++;actions++;throw Error('lost action');}assert.equal(body.sequence,seq-1);}if(op==='forfeit')status='forfeited';return view();};
+const make=(key='alice')=>new HeroBattlePreviewClient(key,store,wire,()=>sid);
+(async()=>{let c=make();await assert.rejects(c.entry('1'),/lost/);assert(c.hasPending);assert(!make('bob').hasPending);c=make();await assert.rejects(c.entry('1'),/RETRY/);await c.retry();assert.equal(c.session.sequence,0);await assert.rejects(c.action({type:'endHero',unitId:'blue-1'}),/lost action/);c=make();await c.retry();assert.equal(actions,1);assert.equal(c.session.sequence,1);await c.resume();await c.forfeit();assert.equal(c.session.status,'forfeited');assert(!c.hasPending);console.log('PASS: entry/action response loss, durable retry, account isolation, resume, forfeit');})().catch(e=>{console.error(e);process.exitCode=1});

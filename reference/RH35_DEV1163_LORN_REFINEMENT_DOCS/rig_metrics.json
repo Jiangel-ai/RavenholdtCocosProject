@@ -1,0 +1,29 @@
+[
+  {
+    "hero": "lorn",
+    "atlas_size": [
+      1024,
+      512
+    ],
+    "previous_atlas_size": [
+      2048,
+      1024
+    ],
+    "parts": 18,
+    "bones": 19,
+    "animations": 16,
+    "sampling_count": 101,
+    "support_plane": -0.09386726590908623,
+    "before_max_abs_error": 1.867153072895082,
+    "after_max_abs_error": 0.00564699694874804,
+    "before_min_error": -1.362932110302987,
+    "after_min_error": -0.00564699694874804,
+    "before_max_error": 1.867153072895082,
+    "after_max_error": 4.1054666688467023e-07,
+    "files": {
+      "lorn.atlas": "c7a085e2d1c1a03687900e27ac8826e5139e6032b812cbac4ada47f3c778582b",
+      "lorn.json": "76cc7376baae63f166a7bd4dea3ddf0bef34b118e2f6afefc11d13529a367070",
+      "lorn.png": "35b9ec558d2a6c61aa62448a55142a2aaf668f8e3b951061bacf5f6daa7510f7"
+    }
+  }
+]

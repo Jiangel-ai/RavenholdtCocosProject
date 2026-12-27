@@ -1,0 +1,605 @@
+{
+  "status": "approved_by_user",
+  "release_authorized": true,
+  "note": "用户确认 J01～J07 现有开发方案；玩法批准与生产部署验收分离。",
+  "items": [
+    {
+      "id": "J01",
+      "topic": "职业攻击元素来源",
+      "candidate": "猛击、射击、连珠射击、能量冲击：施术者当前有效元素（含无属性）",
+      "decision": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "J02",
+      "topic": "连珠射击数值",
+      "candidate": "三段各0.6，新公式先元素扣防再乘倍率；力气按实际HP损失",
+      "decision": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "J03",
+      "topic": "减速触发门",
+      "candidate": "断路重斩、截路箭：LANDED，闪避/特殊免疫不附加；次数盾/数值盾仍命中；目标下一次行动结束到期",
+      "decision": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "J04",
+      "topic": "余烬扇流",
+      "candidate": "0.7倍，中心射程1–3，菱形半径1（十字5格）",
+      "decision": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "J05",
+      "topic": "固有技能补全参数",
+      "candidate": "按原工程补全方案：暮鸦穿心射程1–3、灰烬熔解1.7倍、圣烛固定holy等；行旅祝祷射程0–3，中心十字",
+      "decision": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "J06",
+      "topic": "技能成长",
+      "candidate": "当前仅等级1；不推导等级2+",
+      "decision": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "J07",
+      "topic": "剧情NPC基础攻击迁移",
+      "candidate": "取消固定+1与半物防，按统一普通伤害公式；保留原攻击倍率、射程及人物属性；未平衡",
+      "decision": "APPROVED_AS_PROPOSED"
+    }
+  ],
+  "skills": [
+    {
+      "id": "rh.lorn.guard",
+      "name": "护卫",
+      "ownership": {
+        "type": "PROFESSION",
+        "professionId": "warrior"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 2,
+        "targeting": {
+          "mode": "self",
+          "team": "self",
+          "minRange": 0,
+          "maxRange": 0,
+          "lock": "lock_unit"
+        },
+        "capability": "attack.weapon",
+        "effects": [
+          {
+            "op": "APPLY_STATUS",
+            "target": "self",
+            "status": "GUARD"
+          }
+        ]
+      },
+      "reviewNotes": [
+        "职业技能可由任何战士装备；守路誓言仅在护卫同时装备时升级"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.lorn.bash",
+      "name": "猛击",
+      "ownership": {
+        "type": "PROFESSION",
+        "professionId": "warrior"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 1,
+        "targeting": {
+          "mode": "unit",
+          "team": "enemy",
+          "minRange": 1,
+          "maxRange": 1,
+          "lock": "lock_unit"
+        },
+        "capability": "attack.weapon",
+        "effects": [
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "physical",
+            "channel": "physical",
+            "element": null,
+            "elementMode": "CASTER_EFFECTIVE",
+            "coefficientBp": 13000
+          }
+        ]
+      },
+      "reviewNotes": [
+        "职业攻击按施术者当前有效元素：开发选择，需确认"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.lorn.road_sunder",
+      "name": "断路重斩",
+      "ownership": {
+        "type": "HERO",
+        "heroId": "lorn"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 1,
+        "targeting": {
+          "mode": "unit",
+          "team": "enemy",
+          "minRange": 1,
+          "maxRange": 1,
+          "lock": "lock_unit"
+        },
+        "capability": "attack.weapon",
+        "effects": [
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "physical",
+            "channel": "physical",
+            "element": "blood",
+            "elementMode": "EXPLICIT",
+            "coefficientBp": 15000
+          },
+          {
+            "op": "APPLY_STATUS",
+            "target": "selected",
+            "status": "SLOW_NEXT_ACTION"
+          }
+        ]
+      },
+      "reviewNotes": [
+        "补全方案，下一次自身行动结束时移除；LANDED 附加条件为开发选择"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.lorn.guard_oath",
+      "name": "守路誓言",
+      "ownership": {
+        "type": "HERO",
+        "heroId": "lorn"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 0,
+        "targeting": {
+          "mode": "self",
+          "team": "self",
+          "minRange": 0,
+          "maxRange": 0,
+          "lock": "lock_unit"
+        },
+        "capability": null,
+        "effects": [],
+        "passive": "GUARD_UPGRADE"
+      },
+      "reviewNotes": [
+        "补全方案；护卫同时装备才生效"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.kai.shot",
+      "name": "射击",
+      "ownership": {
+        "type": "PROFESSION",
+        "professionId": "ranger"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 1,
+        "targeting": {
+          "mode": "unit",
+          "team": "enemy",
+          "minRange": 1,
+          "maxRange": 3,
+          "lock": "lock_unit"
+        },
+        "capability": "attack.weapon",
+        "effects": [
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "physical",
+            "channel": "physical",
+            "element": null,
+            "elementMode": "CASTER_EFFECTIVE",
+            "coefficientBp": 13000
+          }
+        ]
+      },
+      "reviewNotes": [
+        "职业攻击按施术者当前有效元素：开发选择，需确认"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.kai.barrage",
+      "name": "连珠射击",
+      "ownership": {
+        "type": "PROFESSION",
+        "professionId": "ranger"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 3,
+        "targeting": {
+          "mode": "unit",
+          "team": "enemy",
+          "minRange": 1,
+          "maxRange": 3,
+          "lock": "lock_unit"
+        },
+        "capability": "attack.weapon",
+        "effects": [
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "physical",
+            "channel": "physical",
+            "element": null,
+            "elementMode": "CASTER_EFFECTIVE",
+            "coefficientBp": 6000
+          },
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "physical",
+            "channel": "physical",
+            "element": null,
+            "elementMode": "CASTER_EFFECTIVE",
+            "coefficientBp": 6000
+          },
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "physical",
+            "channel": "physical",
+            "element": null,
+            "elementMode": "CASTER_EFFECTIVE",
+            "coefficientBp": 6000
+          }
+        ]
+      },
+      "reviewNotes": [
+        "原表旧版每段完整扣防文字与V3.5公式不一致；采用已确认V3.5公式，倍率不改，待数值复核",
+        "职业攻击按施术者当前有效元素：开发选择，需确认"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.kai.block_arrow",
+      "name": "截路箭",
+      "ownership": {
+        "type": "HERO",
+        "heroId": "kai"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 1,
+        "targeting": {
+          "mode": "unit",
+          "team": "enemy",
+          "minRange": 1,
+          "maxRange": 3,
+          "lock": "lock_unit"
+        },
+        "capability": "attack.weapon",
+        "effects": [
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "physical",
+            "channel": "physical",
+            "element": "fire",
+            "elementMode": "EXPLICIT",
+            "coefficientBp": 15000
+          },
+          {
+            "op": "APPLY_STATUS",
+            "target": "selected",
+            "status": "SLOW_NEXT_ACTION"
+          }
+        ]
+      },
+      "reviewNotes": [
+        "补全方案，下一次自身行动结束时移除；LANDED 附加条件为开发选择"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.kai.raven_pierce",
+      "name": "暮鸦穿心",
+      "ownership": {
+        "type": "HERO",
+        "heroId": "kai"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 3,
+        "targeting": {
+          "mode": "unit",
+          "team": "enemy",
+          "minRange": 1,
+          "maxRange": 3,
+          "lock": "lock_unit"
+        },
+        "capability": "attack.weapon",
+        "effects": [
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "physical",
+            "channel": "physical",
+            "element": "fire",
+            "elementMode": "EXPLICIT",
+            "coefficientBp": 18000
+          }
+        ],
+        "strengthCost": 3
+      },
+      "reviewNotes": [
+        "射程3及清空力气为原表设计细则，保留开发审核"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.veil.energy_blast",
+      "name": "能量冲击",
+      "ownership": {
+        "type": "PROFESSION",
+        "professionId": "mage"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 1,
+        "targeting": {
+          "mode": "unit",
+          "team": "enemy",
+          "minRange": 1,
+          "maxRange": 3,
+          "lock": "lock_unit"
+        },
+        "capability": "skill.spell",
+        "effects": [
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "magic",
+            "channel": "fire",
+            "element": null,
+            "elementMode": "CASTER_EFFECTIVE",
+            "coefficientBp": 13000
+          }
+        ]
+      },
+      "reviewNotes": [
+        "职业攻击按施术者当前有效元素：开发选择，需确认"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.veil.rust_weapon",
+      "name": "锈武",
+      "ownership": {
+        "type": "PROFESSION",
+        "professionId": "mage"
+      },
+      "originalReviewStatus": "SOURCE_DEFINED_DEVELOPMENT_ONLY",
+      "candidateConfig": {
+        "cooldown": 0,
+        "targeting": {
+          "mode": "self",
+          "team": "self",
+          "minRange": 0,
+          "maxRange": 0,
+          "lock": "lock_unit"
+        },
+        "capability": null,
+        "effects": [],
+        "passive": "RUST_ON_HIT"
+      },
+      "reviewNotes": [],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.veil.ember_fan",
+      "name": "余烬扇流",
+      "ownership": {
+        "type": "HERO",
+        "heroId": "veil"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 2,
+        "targeting": {
+          "mode": "tile",
+          "team": "enemy",
+          "minRange": 1,
+          "maxRange": 3,
+          "lock": "resolve_area"
+        },
+        "capability": "skill.spell",
+        "effects": [
+          {
+            "op": "DAMAGE",
+            "target": "area",
+            "attackKind": "magic",
+            "channel": "fire",
+            "element": "fire",
+            "elementMode": "EXPLICIT",
+            "coefficientBp": 7000
+          }
+        ],
+        "areaRadius": 1
+      },
+      "reviewNotes": [
+        "0.7倍与十字5格为待单项确认方案，仅预览"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.veil.ash_melt",
+      "name": "灰烬熔解",
+      "ownership": {
+        "type": "HERO",
+        "heroId": "veil"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 3,
+        "targeting": {
+          "mode": "unit",
+          "team": "enemy",
+          "minRange": 1,
+          "maxRange": 3,
+          "lock": "lock_unit"
+        },
+        "capability": "skill.spell",
+        "effects": [
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "magic",
+            "channel": "fire",
+            "element": "fire",
+            "elementMode": "EXPLICIT",
+            "coefficientBp": 17000
+          }
+        ]
+      },
+      "reviewNotes": [
+        "补全方案，保留原参数待审核"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.elia.heal",
+      "name": "治疗",
+      "ownership": {
+        "type": "PROFESSION",
+        "professionId": "priest"
+      },
+      "originalReviewStatus": "SOURCE_DEFINED_DEVELOPMENT_ONLY",
+      "candidateConfig": {
+        "cooldown": 0,
+        "targeting": {
+          "mode": "unit",
+          "team": "friendly",
+          "minRange": 0,
+          "maxRange": 3,
+          "lock": "lock_unit"
+        },
+        "capability": "skill.spell",
+        "effects": [
+          {
+            "op": "HEAL",
+            "target": "selected",
+            "coefficientBp": 10000
+          }
+        ]
+      },
+      "reviewNotes": [],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.elia.dispel",
+      "name": "驱散",
+      "ownership": {
+        "type": "PROFESSION",
+        "professionId": "priest"
+      },
+      "originalReviewStatus": "SOURCE_DEFINED_DEVELOPMENT_ONLY",
+      "candidateConfig": {
+        "cooldown": 0,
+        "targeting": {
+          "mode": "self",
+          "team": "self",
+          "minRange": 0,
+          "maxRange": 0,
+          "lock": "lock_unit"
+        },
+        "capability": null,
+        "effects": [],
+        "passive": "HEAL_CLEANSE",
+        "maxCleanse": 2
+      },
+      "reviewNotes": [],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.elia.travel_prayer",
+      "name": "行旅祝祷",
+      "ownership": {
+        "type": "HERO",
+        "heroId": "elia"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 2,
+        "targeting": {
+          "mode": "tile",
+          "team": "friendly",
+          "minRange": 0,
+          "maxRange": 3,
+          "lock": "resolve_area"
+        },
+        "capability": "skill.spell",
+        "effects": [
+          {
+            "op": "HEAL",
+            "target": "area",
+            "coefficientBp": 4000
+          },
+          {
+            "op": "APPLY_STATUS",
+            "target": "area",
+            "status": "PRAYER_ATK"
+          }
+        ],
+        "areaRadius": 1
+      },
+      "reviewNotes": [
+        "中心射程3等为补全方案，待审核"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    },
+    {
+      "id": "rh.elia.candle_reflection",
+      "name": "圣烛照影",
+      "ownership": {
+        "type": "HERO",
+        "heroId": "elia"
+      },
+      "originalReviewStatus": "REVIEW_REQUIRED",
+      "candidateConfig": {
+        "cooldown": 1,
+        "targeting": {
+          "mode": "unit",
+          "team": "enemy",
+          "minRange": 1,
+          "maxRange": 3,
+          "lock": "lock_unit"
+        },
+        "capability": "skill.spell",
+        "effects": [
+          {
+            "op": "DAMAGE",
+            "target": "selected",
+            "attackKind": "magic",
+            "channel": "holy",
+            "element": "holy",
+            "elementMode": "EXPLICIT",
+            "coefficientBp": 13000
+          }
+        ]
+      },
+      "reviewNotes": [
+        "补全方案，保留固定圣光元素待审核"
+      ],
+      "formalApproval": "APPROVED_AS_PROPOSED"
+    }
+  ],
+  "approvedSkillCount": 16
+}

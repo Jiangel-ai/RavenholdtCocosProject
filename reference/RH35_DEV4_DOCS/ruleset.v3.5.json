@@ -1,0 +1,473 @@
+{
+  "schema_version": "3.5",
+  "ruleset_id": "ravenholdt-v35-dev4",
+  "runtime_compatibility": {
+    "baseline": "BattleContentPackV11 / unified-effects-v2",
+    "new_version_required": true,
+    "old_pack_unchanged": true,
+    "release_allowed": false,
+    "implementation_profile": "ravenholdt-v35-dev4",
+    "activation": "explicit development_only content pack; existing packs untouched",
+    "full_runtime_complete": false,
+    "previous_profiles_preserved": [
+      "ravenholdt-v35-dev3",
+      "ravenholdt-v35-dev2",
+      "ravenholdt-v35-dev1",
+      "ravenholdt-m1-provisional"
+    ]
+  },
+  "confirmed": {
+    "F01": 7000,
+    "F02": "ELEMENT_THEN_DEFENSE_THEN_SKILL",
+    "F03": "NULL_ELEMENT_ALLOWED",
+    "F04": "STRICT_FIFO",
+    "F05": "SUPERSEDED_BY_DEV3_NO_FOLLOWUP",
+    "F06": "LEGAL_DUEL_NOT_HP_LOSS",
+    "F06B": "NON_DUEL_NO_ORDINARY_COUNTER",
+    "F07": "CASTERLESS_DOT_NUMERIC_SNAPSHOT_ALLOWED",
+    "F08": "FINITE_DETERMINISTIC_EVASION",
+    "F09": "EXISTING_THREE_CLOCKS_SEQUENTIAL",
+    "F10": "ONE_DYNAMIC_TERRAIN_PER_TILE_CONFIGURABLE_WINDOWS",
+    "F12": "RESISTANCE_INTERFACE_DISABLED_BY_DEFAULT",
+    "U01": "MULTI_HIT_REPLACES_COMBO",
+    "U02": "EVADE_THEN_HIT_SHIELD_PER_SEGMENT",
+    "U03": "EXPLICIT_DUEL_NON_DUEL",
+    "G01": "ALL_EVADED_DUEL_COUNTER_ALLOWED",
+    "G02": "EVASION_IMMUNITY_HIT_SHIELD_AMOUNT_SHIELD_HP",
+    "G03": "ATTACK_CLASS_DUEL_AND_NON_DUEL_EVADE_NO_DOT_TERRAIN",
+    "G04": "PER_HIT_SHIELD_DAMAGE_CLASS_FILTER",
+    "G06": "EVADED_NO_HIT_EFFECT_HIT_SHIELD_LANDED_IMMUNITY_LEGACY",
+    "G07": "PER_STATUS_NUMERIC_SNAPSHOT_POLICY_PER_LAYER_ALLOWED",
+    "G08": "HOLDER_CLOCK_COMPLETE_THEN_TERRAIN",
+    "DEV3_01": "NO_FOLLOWUP_PRIMARY_MULTIHIT_ONLY",
+    "DEV3_02": "GUARD_MANHATTAN_DIAMOND",
+    "DEV4_SCOPE": "FREEZE_FORMATION_SKILL_REPLACEMENT_FORM_CHANGE"
+  },
+  "element": {
+    "ids": [
+      "holy",
+      "fire",
+      "blood",
+      "bone",
+      "abyss",
+      null
+    ],
+    "advantage_bp": 13000,
+    "disadvantage_bp": 7000,
+    "neutral_bp": 10000,
+    "matrix": [
+      {
+        "attacker": "holy",
+        "defender": "holy",
+        "bp": 10000
+      },
+      {
+        "attacker": "holy",
+        "defender": "fire",
+        "bp": 10000
+      },
+      {
+        "attacker": "holy",
+        "defender": "blood",
+        "bp": 13000
+      },
+      {
+        "attacker": "holy",
+        "defender": "bone",
+        "bp": 7000
+      },
+      {
+        "attacker": "holy",
+        "defender": "abyss",
+        "bp": 10000
+      },
+      {
+        "attacker": "holy",
+        "defender": null,
+        "bp": 10000
+      },
+      {
+        "attacker": "fire",
+        "defender": "holy",
+        "bp": 10000
+      },
+      {
+        "attacker": "fire",
+        "defender": "fire",
+        "bp": 10000
+      },
+      {
+        "attacker": "fire",
+        "defender": "blood",
+        "bp": 10000
+      },
+      {
+        "attacker": "fire",
+        "defender": "bone",
+        "bp": 13000
+      },
+      {
+        "attacker": "fire",
+        "defender": "abyss",
+        "bp": 7000
+      },
+      {
+        "attacker": "fire",
+        "defender": null,
+        "bp": 10000
+      },
+      {
+        "attacker": "blood",
+        "defender": "holy",
+        "bp": 7000
+      },
+      {
+        "attacker": "blood",
+        "defender": "fire",
+        "bp": 10000
+      },
+      {
+        "attacker": "blood",
+        "defender": "blood",
+        "bp": 10000
+      },
+      {
+        "attacker": "blood",
+        "defender": "bone",
+        "bp": 10000
+      },
+      {
+        "attacker": "blood",
+        "defender": "abyss",
+        "bp": 13000
+      },
+      {
+        "attacker": "blood",
+        "defender": null,
+        "bp": 10000
+      },
+      {
+        "attacker": "bone",
+        "defender": "holy",
+        "bp": 13000
+      },
+      {
+        "attacker": "bone",
+        "defender": "fire",
+        "bp": 7000
+      },
+      {
+        "attacker": "bone",
+        "defender": "blood",
+        "bp": 10000
+      },
+      {
+        "attacker": "bone",
+        "defender": "bone",
+        "bp": 10000
+      },
+      {
+        "attacker": "bone",
+        "defender": "abyss",
+        "bp": 10000
+      },
+      {
+        "attacker": "bone",
+        "defender": null,
+        "bp": 10000
+      },
+      {
+        "attacker": "abyss",
+        "defender": "holy",
+        "bp": 10000
+      },
+      {
+        "attacker": "abyss",
+        "defender": "fire",
+        "bp": 13000
+      },
+      {
+        "attacker": "abyss",
+        "defender": "blood",
+        "bp": 7000
+      },
+      {
+        "attacker": "abyss",
+        "defender": "bone",
+        "bp": 10000
+      },
+      {
+        "attacker": "abyss",
+        "defender": "abyss",
+        "bp": 10000
+      },
+      {
+        "attacker": "abyss",
+        "defender": null,
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": "holy",
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": "fire",
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": "blood",
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": "bone",
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": "abyss",
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": null,
+        "bp": 10000
+      }
+    ],
+    "generation_affects_combat": false
+  },
+  "normal_damage": {
+    "formula": "max(1,floor(max(0,atk*elementBp/10000-defense)*skillBp/10000*product(groupsBp/10000)))",
+    "defense_by_kind": {
+      "physical": "def",
+      "magic": "mdef"
+    },
+    "rounding": "floor_final",
+    "minimum": 1,
+    "can_crit": false,
+    "resistance_enabled": false,
+    "flat_plus_scaled_policy": null,
+    "penetration_policy": null,
+    "fixed_damage_policy": null
+  },
+  "combat": {
+    "relations": [
+      "DUEL",
+      "NON_DUEL"
+    ],
+    "duel_target_count": 1,
+    "order": [
+      "BEFORE_SELF",
+      "GUARD_LOCK",
+      "ASSIST_BEFORE",
+      "PREEMPT_WINDOW",
+      "ASSIST_DURING",
+      "PRIMARY_SEGMENTS",
+      "COUNTER_WINDOW",
+      "ASSIST_AFTER",
+      "AFTER"
+    ],
+    "counter_limit_per_round": 1,
+    "counter_range": "effective_basic_attack_min_max",
+    "counter_requires_hp_loss": false,
+    "counter_on_full_shield": true,
+    "counter_on_immunity": true,
+    "counter_on_all_evaded": true,
+    "counter_on_non_duel": false,
+    "guard_lock": "existing cast guard lock",
+    "death_interrupt": true,
+    "ordinary_counter_no_recursion": true,
+    "assist_windows": [
+      "combat.assist.before",
+      "combat.assist.during",
+      "combat.assist.after"
+    ],
+    "assist_default_new_combat": false,
+    "per_segment_barrier": true,
+    "followup_enabled": false,
+    "guard": {
+      "distance": "MANHATTAN",
+      "center": "actual guard position",
+      "targets": "allied units within configured range",
+      "selection": "distance ASC, north clockwise, stable unit id and grant sequence",
+      "only_duel": true,
+      "one_redirect_per_cast": true
+    },
+    "preempt": {
+      "event": "combat.preempt",
+      "shared_counter_quota": true,
+      "default_counter_fallback": "separate ordinary grant required",
+      "conditions": "existing tag/element predicates",
+      "development_boundary": "no priority resolver for attacker suppression or conflicting preempt"
+    },
+    "assist_dev3": {
+      "before_during": "support selected active attacker; during is once before first segment",
+      "after": "attack locked actual defender if both duel participants alive",
+      "eligibility": "ally of attacker, explicit range, per-grant limits, no recursive DUEL",
+      "development_only": true
+    },
+    "dev3_phased_plan": {
+      "marker": "PHASED_V1",
+      "ordered_phases": [
+        "BEFORE",
+        "PRIMARY",
+        "AFTER"
+      ],
+      "followup_rejected": true
+    },
+    "reaction_policies_dev4": {
+      "status": "development_only_explicit_policy_precedence_pending_approval",
+      "kinds": [
+        "COUNTER",
+        "PREEMPT",
+        "GUARD",
+        "ASSIST"
+      ],
+      "scopes": [
+        "SELF",
+        "ENEMY",
+        "ALLY"
+      ],
+      "precedence": "DENY blocks unless IGNORE_DENY exists and CANCEL_IGNORE absent; ALLOW does not grant",
+      "counter_includes_preempt": true,
+      "providers": [
+        "active_duel_skill",
+        "active_status",
+        "existing_source_effect_context"
+      ],
+      "participants": [
+        "active_caster",
+        "candidate"
+      ],
+      "hard_checks": "unchanged: grants, capability restrictions, range, life, resources, usage, conditions",
+      "preview": "same candidate resolver; potential scan is not future simulation"
+    }
+  },
+  "protection": {
+    "confirmed_order": [
+      "evasion",
+      "damage_immunity",
+      "hit_shield",
+      "amount_shield",
+      "hp"
+    ],
+    "counted_shield_consumes_one_per_landed_eligible_segment": true,
+    "evasion_consumes_one_per_eligible_segment": true,
+    "evaded_no_hit_event": true,
+    "counted_shield_absorbs_full_segment": true,
+    "special_immunity_before_amount_shield": "existing V11",
+    "amount_shield_fifo": true,
+    "counted_vs_amount_order": "COUNT_FIRST",
+    "eligibility_dot_fixed_aoe": {
+      "evasion": [
+        "attack"
+      ],
+      "hit_shield": "per_definition_damage_class_filter"
+    },
+    "refresh_merge_policy": null,
+    "damage_classes": [
+      "attack",
+      "direct",
+      "dot",
+      "terrain"
+    ],
+    "on_hit_effects": {
+      "evaded": "no hit event or hit-dependent effects",
+      "hit_shield": "landed",
+      "damage_immunity": "legacy behavior"
+    }
+  },
+  "status": {
+    "cleanse_order": "createdSequence_ASC",
+    "skip_undispellable_and_wrong_category": true,
+    "remove_whole_instance": true,
+    "refresh_preserve_sequence": true,
+    "clocks": [
+      "holder_action_end",
+      "holder_activation_end",
+      "round_end",
+      "permanent"
+    ],
+    "clock_order": "existing EffectDurationScheduler per effect trigger/drain/decrement/drain, then shields then sources",
+    "dot_source_identity": false,
+    "dot_capture_numeric": true,
+    "dot_snapshot_refresh": {
+      "policy_by_status": true,
+      "per_layer_allowed": true,
+      "required_policy": null,
+      "no_caster_identity": true,
+      "runtime_status": "DEV3 aggregate ATK snapshot fixed bridge",
+      "policies": [
+        "KEEP_FIRST",
+        "REPLACE_LATEST",
+        "PER_LAYER"
+      ],
+      "at_cap": "explicit keep_existing or replace_oldest (PER_LAYER)",
+      "tick": "one aggregate fixed hit per status clock; floor ATK sum x coefficient before existing fixed pipeline; zero skip; not final fixed damage policy"
+    }
+  },
+  "strength": {
+    "runtime_field": "resources.strength",
+    "kai_capacity": 3,
+    "gain_hp_loss_only": true,
+    "multihit_per_segment": true,
+    "aoe_source_once_per_cast": true,
+    "dot_source_gain": false,
+    "dot_receiver_gain": true,
+    "spending_skill_no_refund": true
+  },
+  "terrain": {
+    "one_dynamic_per_tile": true,
+    "windows": [
+      "ENTER",
+      "LEAVE",
+      "HOLDER_ACTION_END",
+      "HOLDER_ACTIVATION_END",
+      "ROUND_END"
+    ],
+    "window_order_with_status": "holder action/activation clock including expiry and source effects, then terrain window; round-end order unchanged"
+  },
+  "transaction": {
+    "business_failure": "retain successes, continue/stop",
+    "program_error": "rollback entire authoritative execute",
+    "preview": "clone authoritative state"
+  },
+  "pending": [
+    "G05 保护状态刷新叠加未确认",
+    "协力范围与共享次数、对战临时修正、战后死亡边界",
+    "DOT通用公式、独立逐层计时/减少层数和正式固定伤害公式",
+    "地形离格、技能编译器、16原创技能与候选审核、客户端/服务端新版验收",
+    "DEV4资格试验规则优先级待正式批准；动态授予、范围覆盖、通行/目标资格未接入",
+    "状态反转/偷取/转移、保护刷新、DOT任意公式与逐层独立计时未接入"
+  ],
+  "revision": "DEV4",
+  "implementation_scope": {
+    "inherited_dev1_dev2": "旧版保留；DEV3拒绝FOLLOWUP",
+    "implemented_dev3": [
+      "无追击的复合对战",
+      "防守方先攻共用反击额度",
+      "显式三阶段协力",
+      "曼哈顿护卫范围和排序",
+      "三种DOT攻击快照与存档校验"
+    ],
+    "not_implemented": [
+      "逐层独立DOT期限/减少层数",
+      "任意表达式DOT（如移动距离动态系数）",
+      "正式内容切换、编译器、UI和服务端生产验收",
+      "动态资格授予、射程覆盖、第三方独立资格策略及正式优先级批准"
+    ],
+    "implemented_dev4": [
+      "explicit candidate policy arbitration",
+      "same candidate resolver for preview and execution",
+      "schema validation and old profile rejection"
+    ],
+    "frozen": [
+      "formation",
+      "skill replacement",
+      "form switching"
+    ]
+  }
+}

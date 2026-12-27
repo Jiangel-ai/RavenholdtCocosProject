@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "taskId": "A06-02",
+  "status": "candidate_local_test_only",
+  "productionEnabled": false,
+  "publicMutationEndpoints": [],
+  "dependencies": ["A06-01", "A01-01", "A08-01"],
+  "entrypoint": "server.src.assets.growth.GrowthService",
+  "storage": {
+    "heroLevel": "player_hero.level",
+    "heroExperienceAndStar": "player_hero_global",
+    "equipmentIdentity": "rh_owned_equipment",
+    "equipmentEnhancementAndWear": "rh_equipment_growth",
+    "growthReceipt": "rh_growth_receipt",
+    "costReceipt": "rh_asset_receipt",
+    "costLines": "rh_asset_line",
+    "revision": "player_state_head"
+  },
+  "commands": {
+    "useEssence": ["heroId", "count"],
+    "ascend": ["heroId"],
+    "equip": ["equipmentId", "heroId"],
+    "unequip": ["equipmentId"],
+    "enhance": ["equipmentId"]
+  },
+  "trustedOnly": "award_xp_in_txn; one hero per command; sourceRef must be server-fixed; not wired to current battle preview",
+  "policy": "Verified A08 audit; no implicit enhancement cost, hero grant or gear grant. Test-only positive material schedules require explicit injection.",
+  "revisionSemantics": "One increment per growth command; costs and domain state and growth receipt atomic; multi-hero/battle/account XP batch coordination not implemented",
+  "readModel": "GrowthService.snapshot; AssetLedger.snapshot returns effective equipment state if extension installed; legacy hero_roster is not equipment authority",
+  "idempotency": "player and request UUID; stable source uniqueness; original receipt replay before revision and current eligibility checks",
+  "frozenMechanisms": ["formation", "skillReplacement", "formSwitch"],
+  "followupEnabled": false,
+  "pvp": "deferred"
+}

@@ -1,0 +1,745 @@
+{
+  "schema_version": "3.5",
+  "ruleset_id": "ravenholdt-v35-dev82",
+  "runtime_compatibility": {
+    "baseline": "BattleContentPackV11 / unified-effects-v2",
+    "new_version_required": true,
+    "old_pack_unchanged": true,
+    "release_allowed": false,
+    "implementation_profile": "ravenholdt-v35-dev83p",
+    "activation": "explicit development_only content pack; existing packs untouched",
+    "full_runtime_complete": false,
+    "previous_profiles_preserved": [
+      "ravenholdt-v35-dev83",
+      "ravenholdt-v35-dev82",
+      "ravenholdt-v35-dev81",
+      "ravenholdt-v35-dev567",
+      "ravenholdt-v35-dev56",
+      "ravenholdt-v35-dev4",
+      "ravenholdt-v35-dev3",
+      "ravenholdt-v35-dev2",
+      "ravenholdt-v35-dev1",
+      "ravenholdt-m1-provisional"
+    ]
+  },
+  "confirmed": {
+    "F01": 7000,
+    "F02": "ELEMENT_THEN_DEFENSE_THEN_SKILL",
+    "F03": "NULL_ELEMENT_ALLOWED",
+    "F04": "STRICT_FIFO",
+    "F05": "SUPERSEDED_BY_DEV3_NO_FOLLOWUP",
+    "F06": "LEGAL_DUEL_NOT_HP_LOSS",
+    "F06B": "NON_DUEL_NO_ORDINARY_COUNTER",
+    "F07": "CASTERLESS_DOT_NUMERIC_SNAPSHOT_ALLOWED",
+    "F08": "FINITE_DETERMINISTIC_EVASION",
+    "F09": "EXISTING_THREE_CLOCKS_SEQUENTIAL",
+    "F10": "ONE_DYNAMIC_TERRAIN_PER_TILE_CONFIGURABLE_WINDOWS",
+    "F12": "RESISTANCE_INTERFACE_DISABLED_BY_DEFAULT",
+    "U01": "MULTI_HIT_REPLACES_COMBO",
+    "U02": "EVADE_THEN_HIT_SHIELD_PER_SEGMENT",
+    "U03": "EXPLICIT_DUEL_NON_DUEL",
+    "G01": "ALL_EVADED_DUEL_COUNTER_ALLOWED",
+    "G02": "EVASION_IMMUNITY_HIT_SHIELD_AMOUNT_SHIELD_HP",
+    "G03": "ATTACK_CLASS_DUEL_AND_NON_DUEL_EVADE_NO_DOT_TERRAIN",
+    "G04": "PER_HIT_SHIELD_DAMAGE_CLASS_FILTER",
+    "G06": "EVADED_NO_HIT_EFFECT_HIT_SHIELD_LANDED_IMMUNITY_LEGACY",
+    "G07": "PER_STATUS_NUMERIC_SNAPSHOT_POLICY_PER_LAYER_ALLOWED",
+    "G08": "HOLDER_CLOCK_COMPLETE_THEN_TERRAIN",
+    "DEV3_01": "NO_FOLLOWUP_PRIMARY_MULTIHIT_ONLY",
+    "DEV3_02": "GUARD_MANHATTAN_DIAMOND",
+    "DEV4_SCOPE": "FREEZE_FORMATION_SKILL_REPLACEMENT_FORM_CHANGE"
+  },
+  "element": {
+    "ids": [
+      "holy",
+      "fire",
+      "blood",
+      "bone",
+      "abyss",
+      null
+    ],
+    "advantage_bp": 13000,
+    "disadvantage_bp": 7000,
+    "neutral_bp": 10000,
+    "matrix": [
+      {
+        "attacker": "holy",
+        "defender": "holy",
+        "bp": 10000
+      },
+      {
+        "attacker": "holy",
+        "defender": "fire",
+        "bp": 10000
+      },
+      {
+        "attacker": "holy",
+        "defender": "blood",
+        "bp": 13000
+      },
+      {
+        "attacker": "holy",
+        "defender": "bone",
+        "bp": 7000
+      },
+      {
+        "attacker": "holy",
+        "defender": "abyss",
+        "bp": 10000
+      },
+      {
+        "attacker": "holy",
+        "defender": null,
+        "bp": 10000
+      },
+      {
+        "attacker": "fire",
+        "defender": "holy",
+        "bp": 10000
+      },
+      {
+        "attacker": "fire",
+        "defender": "fire",
+        "bp": 10000
+      },
+      {
+        "attacker": "fire",
+        "defender": "blood",
+        "bp": 10000
+      },
+      {
+        "attacker": "fire",
+        "defender": "bone",
+        "bp": 13000
+      },
+      {
+        "attacker": "fire",
+        "defender": "abyss",
+        "bp": 7000
+      },
+      {
+        "attacker": "fire",
+        "defender": null,
+        "bp": 10000
+      },
+      {
+        "attacker": "blood",
+        "defender": "holy",
+        "bp": 7000
+      },
+      {
+        "attacker": "blood",
+        "defender": "fire",
+        "bp": 10000
+      },
+      {
+        "attacker": "blood",
+        "defender": "blood",
+        "bp": 10000
+      },
+      {
+        "attacker": "blood",
+        "defender": "bone",
+        "bp": 10000
+      },
+      {
+        "attacker": "blood",
+        "defender": "abyss",
+        "bp": 13000
+      },
+      {
+        "attacker": "blood",
+        "defender": null,
+        "bp": 10000
+      },
+      {
+        "attacker": "bone",
+        "defender": "holy",
+        "bp": 13000
+      },
+      {
+        "attacker": "bone",
+        "defender": "fire",
+        "bp": 7000
+      },
+      {
+        "attacker": "bone",
+        "defender": "blood",
+        "bp": 10000
+      },
+      {
+        "attacker": "bone",
+        "defender": "bone",
+        "bp": 10000
+      },
+      {
+        "attacker": "bone",
+        "defender": "abyss",
+        "bp": 10000
+      },
+      {
+        "attacker": "bone",
+        "defender": null,
+        "bp": 10000
+      },
+      {
+        "attacker": "abyss",
+        "defender": "holy",
+        "bp": 10000
+      },
+      {
+        "attacker": "abyss",
+        "defender": "fire",
+        "bp": 13000
+      },
+      {
+        "attacker": "abyss",
+        "defender": "blood",
+        "bp": 7000
+      },
+      {
+        "attacker": "abyss",
+        "defender": "bone",
+        "bp": 10000
+      },
+      {
+        "attacker": "abyss",
+        "defender": "abyss",
+        "bp": 10000
+      },
+      {
+        "attacker": "abyss",
+        "defender": null,
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": "holy",
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": "fire",
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": "blood",
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": "bone",
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": "abyss",
+        "bp": 10000
+      },
+      {
+        "attacker": null,
+        "defender": null,
+        "bp": 10000
+      }
+    ],
+    "generation_affects_combat": false
+  },
+  "normal_damage": {
+    "formula": "max(1,floor(max(0,atk*elementBp/10000-defense)*skillBp/10000*product(groupsBp/10000)))",
+    "defense_by_kind": {
+      "physical": "def",
+      "magic": "mdef"
+    },
+    "rounding": "floor_final",
+    "minimum": 1,
+    "can_crit": false,
+    "resistance_enabled": false,
+    "flat_plus_scaled_policy": null,
+    "penetration_policy": null,
+    "fixed_damage_policy": null
+  },
+  "combat": {
+    "relations": [
+      "DUEL",
+      "NON_DUEL"
+    ],
+    "duel_target_count": 1,
+    "order": [
+      "BEFORE_SELF",
+      "GUARD_LOCK",
+      "ASSIST_BEFORE",
+      "PREEMPT_WINDOW",
+      "ASSIST_DURING",
+      "PRIMARY_SEGMENTS",
+      "COUNTER_WINDOW",
+      "ASSIST_AFTER",
+      "AFTER"
+    ],
+    "counter_limit_per_round": 1,
+    "counter_range": "effective_basic_attack_min_max",
+    "counter_requires_hp_loss": false,
+    "counter_on_full_shield": true,
+    "counter_on_immunity": true,
+    "counter_on_all_evaded": true,
+    "counter_on_non_duel": false,
+    "guard_lock": "existing cast guard lock",
+    "death_interrupt": true,
+    "ordinary_counter_no_recursion": true,
+    "assist_windows": [
+      "combat.assist.before",
+      "combat.assist.during",
+      "combat.assist.after"
+    ],
+    "assist_default_new_combat": false,
+    "per_segment_barrier": true,
+    "followup_enabled": false,
+    "guard": {
+      "distance": "MANHATTAN",
+      "center": "actual guard position",
+      "targets": "allied units within configured range",
+      "selection": "distance ASC, north clockwise, stable unit id and grant sequence",
+      "only_duel": true,
+      "one_redirect_per_cast": true
+    },
+    "preempt": {
+      "event": "combat.preempt",
+      "shared_counter_quota": true,
+      "default_counter_fallback": "separate ordinary grant required",
+      "conditions": "existing tag/element predicates",
+      "development_boundary": "no priority resolver for attacker suppression or conflicting preempt"
+    },
+    "assist_dev3": {
+      "before_during": "support selected active attacker; during is once before first segment",
+      "after": "attack locked actual defender if both duel participants alive",
+      "eligibility": "ally of attacker, explicit range, per-grant limits, no recursive DUEL",
+      "development_only": true
+    },
+    "dev3_phased_plan": {
+      "marker": "PHASED_V1",
+      "ordered_phases": [
+        "BEFORE",
+        "PRIMARY",
+        "AFTER"
+      ],
+      "followup_rejected": true
+    },
+    "reaction_policies_dev4": {
+      "status": "development_only_explicit_policy_precedence_pending_approval",
+      "kinds": [
+        "COUNTER",
+        "PREEMPT",
+        "GUARD",
+        "ASSIST"
+      ],
+      "scopes": [
+        "SELF",
+        "ENEMY",
+        "ALLY"
+      ],
+      "precedence": "DENY blocks unless IGNORE_DENY exists and CANCEL_IGNORE absent; ALLOW does not grant",
+      "counter_includes_preempt": true,
+      "providers": [
+        "active_duel_skill",
+        "active_status",
+        "existing_source_effect_context"
+      ],
+      "participants": [
+        "active_caster",
+        "candidate"
+      ],
+      "hard_checks": "unchanged: grants, capability restrictions, range, life, resources, usage, conditions",
+      "preview": "same candidate resolver; potential scan is not future simulation"
+    }
+  },
+  "protection": {
+    "confirmed_order": [
+      "evasion",
+      "damage_immunity",
+      "hit_shield",
+      "amount_shield",
+      "hp"
+    ],
+    "counted_shield_consumes_one_per_landed_eligible_segment": true,
+    "evasion_consumes_one_per_eligible_segment": true,
+    "evaded_no_hit_event": true,
+    "counted_shield_absorbs_full_segment": true,
+    "special_immunity_before_amount_shield": "existing V11",
+    "amount_shield_fifo": true,
+    "counted_vs_amount_order": "COUNT_FIRST",
+    "eligibility_dot_fixed_aoe": {
+      "evasion": [
+        "attack"
+      ],
+      "hit_shield": "per_definition_damage_class_filter"
+    },
+    "refresh_merge_policy": null,
+    "damage_classes": [
+      "attack",
+      "direct",
+      "dot",
+      "terrain"
+    ],
+    "on_hit_effects": {
+      "evaded": "no hit event or hit-dependent effects",
+      "hit_shield": "landed",
+      "damage_immunity": "legacy behavior"
+    }
+  },
+  "status": {
+    "cleanse_order": "createdSequence_ASC",
+    "skip_undispellable_and_wrong_category": true,
+    "remove_whole_instance": true,
+    "refresh_preserve_sequence": true,
+    "clocks": [
+      "holder_action_end",
+      "holder_activation_end",
+      "round_end",
+      "permanent"
+    ],
+    "clock_order": "existing EffectDurationScheduler per effect trigger/drain/decrement/drain, then shields then sources",
+    "dot_source_identity": false,
+    "dot_capture_numeric": true,
+    "dot_snapshot_refresh": {
+      "policy_by_status": true,
+      "per_layer_allowed": true,
+      "required_policy": null,
+      "no_caster_identity": true,
+      "runtime_status": "DEV56 bounded dynamic formula; retains DEV3 compatibility for no dynamic config",
+      "policies": [
+        "KEEP_FIRST",
+        "REPLACE_LATEST",
+        "PER_LAYER"
+      ],
+      "at_cap": "explicit keep_existing or replace_oldest (PER_LAYER)",
+      "tick": "explicit aggregate/per_layer: floor sum or each layer, then existing fixed protection path; zero skip; no final fixed damage policy",
+      "dynamic_formula": "per layer numerator = atkSnapshot*max(0,coefficientBp-movePenaltyBp*movedTilesSinceAction) + current holder maxHp*holderMaxHpBp; /10000; holder values snapshot at status trigger",
+      "independent_layer_timers": "optional layerDuration=independent; requires PER_LAYER + add_stacks + refresh none + finite matching clock. Snapshot and timer arrays aligned; new layer not eligible before its own tick; expire individual layers, retain queue; displayed remainingDuration=max remaining, eligibleFromClockTick=min eligible. Shared duration remains existing default when absent.",
+      "move_count": "actual voluntary tile entry count since previous action, reset at beginActivation and after finishAction; transit recovery not a new entry; movement coefficient supported only on holder.action_end",
+      "source_identity": "no original unit or cast identity on captured DOT; transfer does not recapture"
+    },
+    "status_management_dev56": {
+      "status": "development_only_explicit_config",
+      "selector": "same selectCleanseV11 FIFO; opt-in operation, category, dispel tags; maxCount counts selected instances; failed selections are not replaced by later instances",
+      "ops": [
+        "REVERSE",
+        "STEAL",
+        "TRANSFER",
+        "REDUCE_STACKS",
+        "EXTEND_DURATION",
+        "REDUCE_DURATION"
+      ],
+      "eligible": "finite, global, dispellable, explicitly opted in; excludes control, element overrides, charge protection, special immunity, grantReactionIds, policies, weapon penalties, immunity providers, replace_stronger",
+      "move": "STEAL selected buff -> caster; TRANSFER caster -> selected; REVERSE same holder, explicit opposite-polarity map; create new instance at destination tail; keep stacks and remaining duration; transfer retains source metadata, DOT remains source-free; reverse source reset to definition identity; conflicts/immune/cap/clock mismatches skip; no implicit merging or fallback",
+      "arithmetic": "layer order oldest/newest explicit; same instance and sequence; zero layers or duration removes; explicit maxDuration; independent layer time arithmetic per layer; layer durations share one authored clock",
+      "surfaces": "instant active single-target or self support / supported phased DUEL support; not passive/reaction/AOE manage"
+    }
+  },
+  "strength": {
+    "runtime_field": "resources.strength",
+    "kai_capacity": 3,
+    "gain_hp_loss_only": true,
+    "multihit_per_segment": true,
+    "aoe_source_once_per_cast": true,
+    "dot_source_gain": false,
+    "dot_receiver_gain": true,
+    "spending_skill_no_refund": true
+  },
+  "terrain": {
+    "one_dynamic_per_tile": true,
+    "windows": [
+      "ENTER",
+      "LEAVE",
+      "HOLDER_ACTION_END",
+      "HOLDER_ACTIVATION_END",
+      "ROUND_END"
+    ],
+    "window_order_with_status": "holder action/activation clock including expiry and source effects, then terrain window; round-end order unchanged"
+  },
+  "transaction": {
+    "business_failure": "retain successes, continue/stop",
+    "program_error": "rollback entire authoritative execute",
+    "preview": "clone authoritative state"
+  },
+  "pending": [
+    "G05 保护刷新叠加待定",
+    "资格试验优先级、动态授予、射程覆盖、第三方规则、先攻/协力细节和死亡边界待定",
+    "状态反转/转移/偷取策略（继承期限及层数、目标冲突跳过、操作范围）为开发配置，待具体技能批准",
+    "任意公式AST、其他动态量、独立期限刷新/叠加更多模式、固定伤害正式规则待完善",
+    "通用目标查询扩展至被动/反应及特殊几何、被动/反应/范围共享计数、冷却动态免疫、特殊再行动/额外移动条件、地形离格、编译器、正式英雄/候选迁移、UI及服务器验收",
+    "DEV82 位移方向、碰撞、地形触发、DOT计数、战后条件、己方传送双目标及特殊复合位移待具体规则批准。"
+  ],
+  "revision": "DEV83P",
+  "implementation_scope": {
+    "inherited_dev1_dev2": "旧版保留；DEV3拒绝FOLLOWUP",
+    "implemented_dev3": [
+      "无追击的复合对战",
+      "防守方先攻共用反击额度",
+      "显式三阶段协力",
+      "曼哈顿护卫范围和排序",
+      "三种DOT攻击快照与存档校验"
+    ],
+    "not_implemented": [
+      "arbitrary expression AST or additional DOT variables",
+      "status management for passives/reactions/AOE and special/control/protection states",
+      "other independent layer refresh modes",
+      "final fixed damage semantics and protection refresh G05",
+      "dynamic eligibility grants and range overrides",
+      "compiler, production content migration, UI/server/device acceptance",
+      "compound forced movement/ally teleport/retreat and reactivation special movement/status-clock constraints",
+      "production cooldown UI and dynamic cooldown immunity",
+      "query in passive/reaction/terrain/DUEL/charge/channel, special geometry and class/element filters; targeting UI/AI extensions",
+      "logical cast IDs spanning multiple transactions, distinct event/target count expressions, success-only general trigger semantics",
+      "terminal/terrain/unsupported passive surfaces, generic trigger queries and compiler",
+      "UI/server/device acceptance",
+      "per-source or per-reaction grant instance quotas",
+      "instance period scopes beyond lifetime",
+      "transfer/reversal quota inheritance",
+      "cross-transaction logical cast quota",
+      "success predicates for arbitrary triggers or reactions",
+      "terminal and terrain quotas",
+      "production 16 skill migration and UI/server integration"
+    ],
+    "implemented_dev4": [
+      "explicit candidate policy arbitration",
+      "same candidate resolver for preview and execution",
+      "schema validation and old profile rejection"
+    ],
+    "frozen": [
+      "formation",
+      "skill replacement",
+      "form switching"
+    ],
+    "implemented_dev56": [
+      "FIFO shared selector and explicit status operations",
+      "portable status transfer and explicit reversal map",
+      "stack/time arithmetic and snapshot alignment",
+      "bounded DOT HP/movement formula with aggregate or per-layer packets",
+      "optional independent per-layer timers, snapshot validation and transaction audit"
+    ],
+    "implemented_dev567": [
+      "quota-bound active cooldown reduction/increase/reset",
+      "explicit target skill opt-in cooldownMutable",
+      "same-round self/ally reactivation on authoritative credit and alternating host",
+      "extra voluntary movement command with path/range limit; no new action",
+      "per acting unit shared successful-operation ACTION/ROUND/BATTLE quota persisted and rolled back"
+    ],
+    "implemented_dev81": [
+      "pure target selector; caster/unit/tile anchor; Manhattan ring or explicit global",
+      "team, HP ratio, live effect ids/tags/categories; stable multi-key sort using effective stats",
+      "snapshot ordered candidate IDs per step; revalidate membership before application and after targeted reaction",
+      "instant active NON_DUEL damage/heal/apply/cleanse/amount shield; no guard/counter; existing full preview parity",
+      "explicit multi-target query damage strength cap per cast"
+    ],
+    "implemented_dev82": [
+      "explicit active push/pull, atomic caster-target swap, self teleport to locked tile",
+      "axis-only or dominant-axis X tie; mandatory entry terrain policy; collision stops without damage",
+      "move.forced live permission; no voluntary move budget, reaction, story-region or movement DOT count",
+      "query push/pull and unconditional phased DUEL AFTER displacement; preview/snapshot rollback"
+    ],
+    "implemented_dev83": [
+      "shared admitted trigger quota for existing status, equipment, equipped hit/heal passive hooks and reaction definitions",
+      "owner/holder root transaction, round and battle scope; round/battle compatible with active operation groups",
+      "candidate gate, atomic pre-admission and snapshot validation"
+    ],
+    "implemented_dev83p": [
+      "status instance lifetime quota and snapshot validation",
+      "explicit SUCCESS for synchronous heal and supported equipped passives with admission reservation/refund",
+      "profession owned-skill materialization without automatic equipment"
+    ]
+  },
+  "action_management_dev567": {
+    "status": "development_only_explicit_config",
+    "step": "action.manage",
+    "scope": "instant active single/self or supported PHASED_V1 steps, reactivation/extra move AFTER only in phased plan",
+    "quota": {
+      "group": "q:<1..64 ASCII letters/digits/underscore/dot/hyphen>",
+      "scope": [
+        "ACTION",
+        "ROUND",
+        "BATTLE"
+      ],
+      "maxUses": [
+        1,
+        99
+      ],
+      "owner": "acting unit; group shared across authored steps and skills; group scope and maxUses identical across content pack",
+      "charge": "only when operation changes authoritative state, no charge on business no-op",
+      "stamp": "ACTION=actionEnds+1 while active, ROUND=current round, BATTLE=1; reactivation does not reset round/battle counters"
+    },
+    "cooldown": {
+      "ops": [
+        "REDUCE_COOLDOWN",
+        "INCREASE_COOLDOWN",
+        "RESET_COOLDOWN"
+      ],
+      "target": "explicit named owned/equipped active skill (basic exception), cooldownMutable:true; otherwise skip or reject invalid authored content",
+      "reduction": "subtract rounds from pending readyRound; floor current round; no change if already ready",
+      "increase": "max(current round,readyRound)+rounds; ceiling current round+99, never shorten existing longer CD",
+      "reset": "pending readyRound=current round; already-ready no-op",
+      "do_not_modify": "charges, max uses, cost, active cast or reaction cooldown"
+    },
+    "reactivation": {
+      "target": "living same-team unit already activated this round (self or ally)",
+      "credit": 1,
+      "hard_limit": "one granted extra activation per recipient per round in DEV567; expires at round end; no implicit new full turn",
+      "quota_scope": "ROUND or BATTLE only",
+      "schedule": "existing alternating picker; mark completed ready and consume credit at next legal selection; new activation uses base action/move allowance, normal state clocks and CD unchanged"
+    },
+    "extra_move": {
+      "target": "self",
+      "range": [
+        1,
+        32
+      ],
+      "hard_limit": "2 awarded commands per activation; no carry",
+      "execution": "base movement commands first, then granted ranges FIFO; min(current effective voluntary move range, granted range); actual path; normal obstacles and terrain; no action opportunity, no action-end clock; movement tracked for DOT",
+      "unused": "discard at activation end"
+    },
+    "runtime_limits": "explicit development choices not user-frozen; ordinary no-op retains successful effects and committed cast cost, exceptions rollback entire transaction"
+  },
+  "target_query_dev81": {
+    "schema": "target_query.dev81.schema.json",
+    "profile": "ravenholdt-v35-dev81",
+    "selection": "step-start snapshot; next step fresh; fixed center within step",
+    "revalidate": "current life, presence, team, position, HP ratio and effects before effect and after targeted reaction; never refill or rerank",
+    "tie": "ascending exact unit ID (UTF-16 code unit order); development policy pending per-skill approval",
+    "team": "ally excludes caster, friendly includes caster",
+    "range_null": "whole battlefield explicitly",
+    "limit_null": "all eligible",
+    "empty": "business no-op; committed cast costs retained",
+    "damage_aoe": "query damage limit null or >1 marks cast multi-target for strength even if only one candidate",
+    "scope": "instant active non-DUEL supported unit effects only; legacy target/area unchanged"
+  },
+  "displacement_dev82": {
+    "profile": "ravenholdt-v35-dev82",
+    "state": "development_only",
+    "schema": "displacement.dev82.schema.json",
+    "operations": {
+      "PUSH": "away from caster, fixed cardinal direction",
+      "PULL": "toward caster, strictly decreasing Manhattan distance, never overlaps caster",
+      "SWAP": "atomic caster and selected unit positions, each must pass move.forced, terrain source then target",
+      "TELEPORT": "self only, selected locked tile, cast range revalidated, landing only"
+    },
+    "direction": [
+      "axis_only",
+      "dominant_axis_x_tie"
+    ],
+    "distance_max_dev": 32,
+    "collision": "boundary/blocked/present units/nonattached interactables stop before illegal entry; no collision damage",
+    "terrainEntry": [
+      "trigger",
+      "ignore"
+    ],
+    "terrain_order": "on actual entry, existing terrain effect then damage; drain triggers before next step; swap both positions commit before terrain",
+    "permissions": "live move.forced; voluntary forbidden is independent",
+    "voluntary_budget": false,
+    "movement_dot_count": false,
+    "movement_reactions": false,
+    "story_region_events": false,
+    "events": [
+      "unit.displaced",
+      "unit.displacement.resolved"
+    ],
+    "scope": "instant active NON_DUEL selected push/pull/swap, query push/pull, self teleport; or PHASED_V1 DUEL AFTER selected ALWAYS nonteleport. No new reaction windows.",
+    "remaining": "ally teleport dual binding, self retreat, combined pull-and-retreat, collision damage, displacement bypass, hit-dependent AFTER gate, special battlefield/terrain reaction, UI animation and AI destination targeting pending",
+    "approval": "all specific displacement policy choices provisional unless user confirms"
+  },
+  "trigger_quota_dev83": {
+    "profile": "ravenholdt-v35-dev83",
+    "state": "development_only",
+    "schema": "trigger_quota.dev83.schema.json",
+    "placement": [
+      "effects[].triggers[].triggerQuota",
+      "sourceEffects[].triggers[].triggerQuota",
+      "skills[].passive.triggerQuota (onHitApplyEffectId/onHealCleanse)",
+      "reactions[].triggerQuota"
+    ],
+    "scope": {
+      "ROOT_ACTION": "one execute() root transaction, including queued descendants; transient and cleared on transaction exit; not entire multi-transaction cast",
+      "ROUND": "shared by owner/holder unit+group, absolute battle round",
+      "BATTLE": "shared by owner/holder unit+group for whole battle"
+    },
+    "consumption": "admit after trigger conditions and eligibility, before steps/normal reaction usage/costs; no-op still consumes admitted trigger; failed condition does not consume; exception rolls back",
+    "active_operations": "existing action.manage quota success-only semantics retained; ROUND/BATTLE can share group if scope/maxUses identical; ACTION owner-action stamp remains distinct",
+    "group": "q: followed by 1..64 ASCII alnum/underscore/dot/hyphen; scope and maxUses identical across authored group; maxUses 1..99",
+    "storage": "ROUND/BATTLE reuse actionQuotaUsage; ROOT_ACTION transaction-local map keyed by unit and group; snapshot validation rejects unknown or excessive persistent entries",
+    "status_tick": "skipping trigger never stops ordinary duration decrement",
+    "hard_limits": "normal reaction usage/cooldown/permission/range/cost/ordinary counter quota unchanged; new quota only additional gate",
+    "audit_change": "trigger.quota.used",
+    "remaining": [
+      "instance-specific quota ownership and reset on application/removal",
+      "logical cast IDs spanning multiple transactions, distinct event/target count expressions, success-only general trigger semantics",
+      "terminal/terrain/unsupported passive surfaces, generic trigger queries and compiler",
+      "UI/server/device acceptance"
+    ],
+    "approval": "admission semantics and scope conventions are explicit development choices; not final gameplay defaults"
+  },
+  "trigger_quota_dev83p": {
+    "profile": "ravenholdt-v35-dev83p",
+    "prior": "ravenholdt-v35-dev83",
+    "INSTANCE": {
+      "owner": "status instance ID + group",
+      "duration": "lifetime only",
+      "refresh": "preserve count on same instance; new instance starts empty; expiry removes count",
+      "storage": "EffectInstanceV11.instanceTriggerUsage, optional map; validated against effect definition",
+      "gate": "status triggers only; status definitions with REVERSE/STEAL/TRANSFER authorization rejected until transfer policy decided"
+    },
+    "consumption": {
+      "ADMISSION": "legacy default, reserve on admission",
+      "SUCCESS": "reserve then refund on synchronous no-op; only single heal status/source trigger, equipped hit apply and heal cleanse passive; success for hit apply = accepted application/refresh/stack/replacement, not necessarily numerical change; blocked/ignored free; heal = positive actual HP delta; cleanse = at least one removed instance",
+      "audit": [
+        "trigger.quota.used",
+        "trigger.quota.refunded"
+      ],
+      "other_surfaces": "reaction, multi-effect trigger, arbitrary expressions reject SUCCESS; old action.manage success-only stays unchanged"
+    },
+    "class_ownership": "optional professionSkillGrants materializes owned skillIds while preserving explicit equippedSkillIds; missing explicit loadout rejected; no production migration; test data only, actual 8 IDs in source manifest",
+    "remaining": [
+      "per-source or per-reaction grant instance quotas",
+      "instance period scopes beyond lifetime",
+      "transfer/reversal quota inheritance",
+      "cross-transaction logical cast quota",
+      "success predicates for arbitrary triggers or reactions",
+      "terminal and terrain quotas",
+      "production 16 skill migration and UI/server integration"
+    ]
+  },
+  "current_development_scope": {
+    "active_original_skill_ids": [
+      "rh.elia.candle_reflection",
+      "rh.elia.dispel",
+      "rh.elia.heal",
+      "rh.elia.travel_prayer",
+      "rh.kai.barrage",
+      "rh.kai.block_arrow",
+      "rh.kai.raven_pierce",
+      "rh.kai.shot",
+      "rh.lorn.bash",
+      "rh.lorn.guard",
+      "rh.lorn.guard_oath",
+      "rh.lorn.road_sunder",
+      "rh.veil.ash_melt",
+      "rh.veil.ember_fan",
+      "rh.veil.energy_blast",
+      "rh.veil.rust_weapon"
+    ],
+    "active_original_count": 16,
+    "profession_skill_count": 8,
+    "hero_skill_count": 8,
+    "reference_active_count": 0,
+    "reference_paused_count": 115,
+    "reference_frozen_count": 7,
+    "reference_excluded_count": 65,
+    "reference_held_count": 8,
+    "reference_database_policy": "preserve historical schema, effects and coverage without edits; latest scope overrides historical active labels in development_scope.dev4.csv; use development_scope.dev83p.csv",
+    "frozen": [
+      "formation",
+      "skill replacement",
+      "form switching"
+    ],
+    "disabled": [
+      "followup"
+    ]
+  }
+}

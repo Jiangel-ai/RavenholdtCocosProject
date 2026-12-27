@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "nodeId": "side.ash-road.1",
+  "map": "battle-maps/story-side-ash-road-1/story-side-ash-road-1.tmx",
+  "scenarioId": "story.side.ash-road.1",
+  "seed": 3601,
+  "fixedUnitIds": [
+    "story.side.ash-road.1.lorn",
+    "story.side.ash-road.1.elia"
+  ],
+  "nonCombatantIds": [],
+  "reserve": [],
+  "maxRounds": 15,
+  "events": [
+    {
+      "id": "e-ash1-start",
+      "when": {
+        "kind": "battleStart"
+      },
+      "priority": 30,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s-ash1-start",
+      "mode": "modal",
+      "cameraPointId": "camera.ruin"
+    },
+    {
+      "id": "e-ash1-round3",
+      "when": {
+        "kind": "roundAtLeast",
+        "round": 3
+      },
+      "priority": 10,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s-ash1-round3",
+      "mode": "bubble",
+      "bubbleUnitId": "story.side.ash-road.1.elia"
+    }
+  ],
+  "victory": [
+    {
+      "kind": "allEnemiesDefeated"
+    }
+  ],
+  "defeat": [
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.side.ash-road.1.lorn"
+    },
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.side.ash-road.1.elia"
+    }
+  ],
+  "heroBuilds": {
+    "story.side.ash-road.1.lorn": {
+      "level": 5,
+      "star": 1,
+      "moveRange": 3
+    },
+    "story.side.ash-road.1.elia": {
+      "level": 3,
+      "star": 1,
+      "moveRange": 2
+    }
+  },
+  "enemyAI": {
+    "story.side.ash-road.1.bandit1": {
+      "kind": "guard",
+      "alertRange": 4,
+      "chaseRange": 4
+    },
+    "story.side.ash-road.1.bandit2": {
+      "kind": "guard",
+      "alertRange": 4,
+      "chaseRange": 4
+    },
+    "story.side.ash-road.1.bandit3": {
+      "kind": "guard",
+      "alertRange": 4,
+      "chaseRange": 4
+    },
+    "story.side.ash-road.1.leader": {
+      "kind": "guard",
+      "alertRange": 5,
+      "chaseRange": 5
+    }
+  },
+  "weather": "none"
+}

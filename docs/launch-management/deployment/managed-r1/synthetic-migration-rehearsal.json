@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "scope": "test.cn.f51685dce3e67c44c210cc0c58ccb775b62784dd8e111a63106710ac3a6f693a",
+  "sourceSha256": "e136b25882ba7f5399a2f782c11b8fcb69f57d5c3ee0144d1e72162c7fb84b46",
+  "shadowSha256": "7aa38e45965d62f03d18cf3c41382d3e7856d04207472b249def492c76ba826e",
+  "schemaSha256": "4244bb605145eb2cd420ea1f749ad00cda3ef7abea08e524130d5da5aa5434e6",
+  "tablesVerified": 57,
+  "rowsVerified": 70,
+  "invalidatedAuth": {
+    "auth_session": 1,
+    "sms_challenge": 0,
+    "rh_account_challenge": 0,
+    "rh_verified_session": 0
+  },
+  "businessTablesUnchanged": true,
+  "productionReady": false,
+  "activationAllowed": false,
+  "mysqlExecuted": false,
+  "crossReleaseMigrated": false
+}

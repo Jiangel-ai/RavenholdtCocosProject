@@ -1,0 +1,50 @@
+{
+  "taskId": "A07-01-R1",
+  "status": "candidate_review_only",
+  "productionEnabled": false,
+  "environment": "local-test",
+  "unlockOnFirstClear": "0-1",
+  "fixedResourceGrants": [
+    "story.0-1",
+    "story.0-2"
+  ],
+  "resourceIds": [
+    "wood",
+    "stone",
+    "material",
+    "soul",
+    "gold"
+  ],
+  "manifestBinding": [
+    "region",
+    "rewardSha256",
+    "fortressContentSha256",
+    "hotspotsSha256",
+    "canonicalManifestSha256"
+  ],
+  "newTables": [
+    "rh_story_fortress_binding",
+    "rh_story_fortress_unlock"
+  ],
+  "reuses": [
+    "rh_fortress_economy_binding",
+    "rh_fortress_asset_link",
+    "rh_story_candidate_binding",
+    "rh_story_reward_release_binding",
+    "rh_reward_batch_receipt",
+    "fortress_resource",
+    "player_state_head"
+  ],
+  "maximumAssetLines": 100,
+  "noAutomaticHeroGrants": true,
+  "frozenMechanismsChanged": false,
+  "pursuitEnabledChanged": false,
+  "officialBalanceChanged": false,
+  "limitations": [
+    "no production database or migration",
+    "candidate 0-1 unlock not approved",
+    "first-upgrade grant insufficient to reach level five",
+    "no full fortress UI integration",
+    "old launch blockers unchanged"
+  ]
+}

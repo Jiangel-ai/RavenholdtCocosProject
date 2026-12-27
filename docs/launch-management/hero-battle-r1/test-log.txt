@@ -1,0 +1,22 @@
+test_actual_joint_http_two_battles (server.src.assets.test_gacha_r2.JointR2Tests.test_actual_joint_http_two_battles) ... ok
+test_all_sr_exception_and_soft_pity (server.src.assets.test_gacha_r2.R2Tests.test_all_sr_exception_and_soft_pity) ... ok
+test_concurrent_and_rollback (server.src.assets.test_gacha_r2.R2Tests.test_concurrent_and_rollback) ... ok
+test_direct_hero_and_duplicate_shared_ledger (server.src.assets.test_gacha_r2.R2Tests.test_direct_hero_and_duplicate_shared_ledger) ... ok
+test_equipment_projection_and_battle_lock (server.src.assets.test_gacha_r2.R2Tests.test_equipment_projection_and_battle_lock) ... ok
+test_launch_constraints (server.src.assets.test_gacha_r2.R2Tests.test_launch_constraints) ... ok
+test_newbie_claim_and_stale_draft (server.src.assets.test_gacha_r2.R2Tests.test_newbie_claim_and_stale_draft) ... ok
+test_request_conflict_and_cross_account (server.src.assets.test_gacha_r2.R2Tests.test_request_conflict_and_cross_account) ... ok
+test_team_isolated_and_not_applied_to_battle (server.src.assets.test_gacha_r2.R2Tests.test_team_isolated_and_not_applied_to_battle) ... ok
+test_ten_s_and_single_independent (server.src.assets.test_gacha_r2.R2Tests.test_ten_s_and_single_independent) ... ok
+test_unlock_and_ascend_uses_shared_inventory (server.src.assets.test_gacha_r2.R2Tests.test_unlock_and_ascend_uses_shared_inventory) ... ok
+test_up_period_and_replay (server.src.assets.test_gacha_r2.R2Tests.test_up_period_and_replay) ... ok
+test_wish_lock_after_success_not_failed (server.src.assets.test_gacha_r2.R2Tests.test_wish_lock_after_success_not_failed) ... ok
+test_empty_and_stale (server.src.battle.test_hero_build_v1.HeroBuildTests.test_empty_and_stale) ... ok
+test_foreign_and_unavailable (server.src.battle.test_hero_build_v1.HeroBuildTests.test_foreign_and_unavailable) ... ok
+test_snapshot_and_growth (server.src.battle.test_hero_build_v1.HeroBuildTests.test_snapshot_and_growth) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 20.198s
+
+OK
+R2_JOINT_HTTP_OK 22 real battle commands + newbie confirm + receipt restart

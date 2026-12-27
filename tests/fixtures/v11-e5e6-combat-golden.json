@@ -1,0 +1,92 @@
+{
+  "reaction": {
+    "status": "completed",
+    "snapshotSha256": "a72136afcff88aebd6859a379aa770131ab3f573c7801aa7f500cd1703b4b8f8",
+    "events": [
+      "skill.cast.started",
+      "skill.cast.released",
+      "reaction.window.opened",
+      "damage.applied",
+      "reaction.window.opened",
+      "reaction.executed",
+      "damage.applied",
+      "reaction.window.opened",
+      "reaction.executed",
+      "damage.applied",
+      "reaction.executed",
+      "damage.applied",
+      "skill.step.resolved",
+      "skill.cast.completed",
+      "action.finished"
+    ],
+    "reactionIds": [
+      "retaliate",
+      "assist_counter",
+      "assist_counter"
+    ]
+  },
+  "backlash": {
+    "status": "terminated",
+    "reason": "caster_dead",
+    "snapshotSha256": "d9ca3f61991bdac49b86aae78b0b77b7f95da1c74ff67f4228870c0922ab0600",
+    "events": [
+      "skill.cast.started",
+      "skill.cast.released",
+      "reaction.window.opened",
+      "reaction.executed",
+      "reaction.intercepted",
+      "damage.applied",
+      "unit.died",
+      "terminal.effect.triggered",
+      "damage.applied",
+      "skill.cast.terminated",
+      "unit.died",
+      "reaction.window.opened",
+      "action.finished"
+    ],
+    "guardianHp": 0,
+    "guardHp": 0
+  },
+  "killHeal": {
+    "status": "terminated",
+    "reason": "guard_killed",
+    "snapshotSha256": "70e6a9f6995d89d28dcea9f9dd382cdc20b501d03ff702c5e9cabe82ad2b4ec3",
+    "events": [
+      "skill.cast.started",
+      "skill.cast.released",
+      "reaction.window.opened",
+      "reaction.executed",
+      "reaction.intercepted",
+      "damage.applied",
+      "unit.died",
+      "terminal.effect.triggered",
+      "healing.applied",
+      "reaction.window.opened",
+      "skill.cast.terminated",
+      "action.finished"
+    ],
+    "guardianHp": 90,
+    "guardHp": 0
+  },
+  "terrain": {
+    "moveStatus": "completed",
+    "afterMoveSha256": "aee14fef6b764e07ed8a61895031a824a79c077384586e2bac2337c3df590597",
+    "finalSha256": "e2a1da1faf30af0b1a46ef7bb0b6a2537de76b520b54449a6a6b0f314656996a",
+    "events": [
+      "unit.enter.tile",
+      "effect.applied",
+      "damage.applied",
+      "reaction.window.opened",
+      "reaction.executed",
+      "damage.applied",
+      "reaction.window.opened",
+      "reaction.window.opened",
+      "unit.movement.finished",
+      "terrain.changed",
+      "terrain.changed",
+      "terrain.changed"
+    ],
+    "terrainCount": 0,
+    "hp": 95
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "nodeId": "1-1",
+  "map": "battle-maps/story-1-1/story-1-1.tmx",
+  "scenarioId": "story.1-1",
+  "seed": 3401,
+  "fixedUnitIds": [
+    "story.1-1.lorn",
+    "story.1-1.elia"
+  ],
+  "nonCombatantIds": [],
+  "reserve": [],
+  "maxRounds": 15,
+  "events": [
+    {
+      "id": "e11-start",
+      "when": {
+        "kind": "battleStart"
+      },
+      "priority": 30,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s11-start",
+      "mode": "modal",
+      "cameraPointId": "camera.ruin"
+    },
+    {
+      "id": "e11-ash",
+      "when": {
+        "kind": "unitEnterRegion",
+        "unitId": "story.1-1.elia",
+        "regionId": "region.ruin"
+      },
+      "priority": 20,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s11-ash",
+      "mode": "bubble",
+      "bubbleUnitId": "story.1-1.elia"
+    },
+    {
+      "id": "e11-round3",
+      "when": {
+        "kind": "roundAtLeast",
+        "round": 3
+      },
+      "priority": 10,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s11-round3",
+      "mode": "bubble",
+      "bubbleUnitId": "story.1-1.lorn"
+    }
+  ],
+  "victory": [
+    {
+      "kind": "allEnemiesDefeated"
+    }
+  ],
+  "defeat": [
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.1-1.lorn"
+    },
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.1-1.elia"
+    }
+  ],
+  "heroBuilds": {
+    "story.1-1.lorn": {
+      "level": 5,
+      "star": 1,
+      "moveRange": 3
+    },
+    "story.1-1.elia": {
+      "level": 3,
+      "star": 1,
+      "moveRange": 2
+    }
+  },
+  "enemyAI": {
+    "story.1-1.bandit1": {
+      "kind": "guard",
+      "alertRange": 4,
+      "chaseRange": 4
+    },
+    "story.1-1.bandit2": {
+      "kind": "guard",
+      "alertRange": 4,
+      "chaseRange": 4
+    },
+    "story.1-1.bandit3": {
+      "kind": "guard",
+      "alertRange": 4,
+      "chaseRange": 4
+    },
+    "story.1-1.leader": {
+      "kind": "guard",
+      "alertRange": 5,
+      "chaseRange": 5
+    }
+  },
+  "weather": "none"
+}

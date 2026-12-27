@@ -1,0 +1,257 @@
+===== g1-final.log =====
+test_signed_candidate_two_battles_to_hall5 (__main__.G1Http.test_signed_candidate_two_battles_to_hall5) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 24.187s
+
+OK
+G1_HTTP_OK two_real_battles=2 commands=22 tasks=4 hall=5 gold=720 restart=ok recovery=ok
+===== regression.log =====
+test_actual_cli_starter_start_restart (server.src.online.test_managed_release.ManagedTests.test_actual_cli_starter_start_restart) ... ok
+test_asset_cache_namespace_and_no_publish (server.src.online.test_managed_release.ManagedTests.test_asset_cache_namespace_and_no_publish) ... ok
+test_backup_restore_and_cross_release_refusal (server.src.online.test_managed_release.ManagedTests.test_backup_restore_and_cross_release_refusal) ... ok
+test_db_symlink_and_hardlink_rejected (server.src.online.test_managed_release.ManagedTests.test_db_symlink_and_hardlink_rejected) ... ok
+test_dev_test_and_region_token_and_database_isolation (server.src.online.test_managed_release.ManagedTests.test_dev_test_and_region_token_and_database_isolation) ... ok
+test_duplicate_json_and_no_overwrite (server.src.online.test_managed_release.ManagedTests.test_duplicate_json_and_no_overwrite) ... ok
+test_http_health_metrics_redaction_and_failure_alert (server.src.online.test_managed_release.ManagedTests.test_http_health_metrics_redaction_and_failure_alert) ... ok
+test_marker_removed_or_changed_on_open_connection (server.src.online.test_managed_release.ManagedTests.test_marker_removed_or_changed_on_open_connection) ... ok
+test_matrix_and_nonlocal_sign_refusal (server.src.online.test_managed_release.ManagedTests.test_matrix_and_nonlocal_sign_refusal) ... ok
+test_path_and_bytecode_protection (server.src.online.test_managed_release.ManagedTests.test_path_and_bytecode_protection) ... ok
+test_secret_missing_duplicate_and_cross_scope (server.src.online.test_managed_release.ManagedTests.test_secret_missing_duplicate_and_cross_scope) ... ok
+test_signature_pin_and_tamper (server.src.online.test_managed_release.ManagedTests.test_signature_pin_and_tamper) ... ok
+test_source_changed_added_removed (server.src.online.test_managed_release.ManagedTests.test_source_changed_added_removed) ... ok
+test_active_battle_fortress_lock (server.src.fortress.test_story_fortress_v1.JointTests.test_active_battle_fortress_lock) ... ok
+test_backup_restore (server.src.fortress.test_story_fortress_v1.JointTests.test_backup_restore) ... ok
+test_concurrent_same_settlement (server.src.fortress.test_story_fortress_v1.JointTests.test_concurrent_same_settlement) ... ok
+test_defeat_forfeit_and_repeat (server.src.fortress.test_story_fortress_v1.JointTests.test_defeat_forfeit_and_repeat) ... ok
+test_empty_economy_and_zero_resource_unlock (server.src.fortress.test_story_fortress_v1.JointTests.test_empty_economy_and_zero_resource_unlock) ... ok
+test_fault_rolls_back_everything (server.src.fortress.test_story_fortress_v1.JointTests.test_fault_rolls_back_everything) ... ok
+test_global_separate_and_cross_account (server.src.fortress.test_story_fortress_v1.JointTests.test_global_separate_and_cross_account) ... ok
+test_manifest_validation (server.src.fortress.test_story_fortress_v1.JointTests.test_manifest_validation) ... ok
+test_mode_and_manifest_boundaries (server.src.fortress.test_story_fortress_v1.JointTests.test_mode_and_manifest_boundaries) ... ok
+test_real_http_unlock_upgrade_restart (server.src.fortress.test_story_fortress_v1.JointTests.test_real_http_unlock_upgrade_restart) ... ok
+test_ticket_joint_hash_tamper (server.src.fortress.test_story_fortress_v1.JointTests.test_ticket_joint_hash_tamper) ... ok
+test_unlock_cannot_commit_without_settlement (server.src.fortress.test_story_fortress_v1.JointTests.test_unlock_cannot_commit_without_settlement) ... ok
+test_zero_grants_unlock_and_second_clear (server.src.fortress.test_story_fortress_v1.JointTests.test_zero_grants_unlock_and_second_clear) ... ok
+test_conservation (server.src.economy.test_starter_review.StarterReviewTests.test_conservation) ... ok
+test_control_stalls (server.src.economy.test_starter_review.StarterReviewTests.test_control_stalls) ... ok
+test_delayed_second_clear (server.src.economy.test_starter_review.StarterReviewTests.test_delayed_second_clear) ... ok
+test_exact_source_costs (server.src.economy.test_starter_review.StarterReviewTests.test_exact_source_costs) ... ok
+test_invalid_inputs (server.src.economy.test_starter_review.StarterReviewTests.test_invalid_inputs) ... ok
+test_lean_and_full (server.src.economy.test_starter_review.StarterReviewTests.test_lean_and_full) ... ok
+test_manifest_contract_and_regions (server.src.economy.test_starter_review.StarterReviewTests.test_manifest_contract_and_regions) ... ok
+test_missing_history_and_cancelled (server.src.economy.test_starter_review.StarterReviewTests.test_missing_history_and_cancelled) ... ok
+test_multiple_tech_and_advanced_projection (server.src.economy.test_starter_review.StarterReviewTests.test_multiple_tech_and_advanced_projection) ... ok
+test_optional_spend_stalls (server.src.economy.test_starter_review.StarterReviewTests.test_optional_spend_stalls) ... ok
+test_real_joint_two_battles_to_hall5 (server.src.economy.test_starter_review.StarterReviewTests.test_real_joint_two_battles_to_hall5) ... ok
+test_timing_boundaries (server.src.economy.test_starter_review.StarterReviewTests.test_timing_boundaries) ... ok
+test_assets_only (server.src.assets.test_reward_batch.BatchTests.test_assets_only) ... ok
+test_assets_only_closes_legacy_hero_source (server.src.assets.test_reward_batch.BatchTests.test_assets_only_closes_legacy_hero_source) ... ok
+test_default_listener_unchanged (server.src.assets.test_reward_batch.BatchTests.test_default_listener_unchanged) ... ok
+test_defeat_draw_and_unfinished_no_batch (server.src.assets.test_reward_batch.BatchTests.test_defeat_draw_and_unfinished_no_batch) ... ok
+test_expired_and_forfeited (server.src.assets.test_reward_batch.BatchTests.test_expired_and_forfeited) ... ok
+test_first_clear_fixture_repeat_has_no_assets (server.src.assets.test_reward_batch.BatchTests.test_first_clear_fixture_repeat_has_no_assets) ... ok
+test_growth_source_conflict (server.src.assets.test_reward_batch.BatchTests.test_growth_source_conflict) ... ok
+test_hero_xp_only (server.src.assets.test_reward_batch.BatchTests.test_hero_xp_only) ... ok
+test_inner_savepoint_rollback_even_caught (server.src.assets.test_reward_batch.BatchTests.test_inner_savepoint_rollback_even_caught) ... ok
+test_invalid_hero_and_version_and_nonvictory (server.src.assets.test_reward_batch.BatchTests.test_invalid_hero_and_version_and_nonvictory) ... ok
+test_legacy_asset_source_conflict (server.src.assets.test_reward_batch.BatchTests.test_legacy_asset_source_conflict) ... ok
+test_locked_hero_rejects_whole_batch (server.src.assets.test_reward_batch.BatchTests.test_locked_hero_rejects_whole_batch) ... ok
+test_max_hero_xp (server.src.assets.test_reward_batch.BatchTests.test_max_hero_xp) ... ok
+test_ordinary_growth_remains_locked (server.src.assets.test_reward_batch.BatchTests.test_ordinary_growth_remains_locked) ... ok
+test_other_player_and_region (server.src.assets.test_reward_batch.BatchTests.test_other_player_and_region) ... ok
+test_outer_rollback_includes_story_account_and_reward (server.src.assets.test_reward_batch.BatchTests.test_outer_rollback_includes_story_account_and_reward) ... ok
+test_parallel_same_session (server.src.assets.test_reward_batch.BatchTests.test_parallel_same_session) ... ok
+test_real_story_settlement_combines_everything (server.src.assets.test_reward_batch.BatchTests.test_real_story_settlement_combines_everything) ... ok
+test_recovery_preserves_batch_and_child_receipts (server.src.assets.test_reward_batch.BatchTests.test_recovery_preserves_batch_and_child_receipts) ... ok
+test_repeat_and_conflicting_payload (server.src.assets.test_reward_batch.BatchTests.test_repeat_and_conflicting_payload) ... ok
+test_unattached_batch_cannot_commit (server.src.assets.test_reward_batch.BatchTests.test_unattached_batch_cannot_commit) ... ok
+test_unregistered_or_negative_grants_rejected (server.src.assets.test_reward_batch.BatchTests.test_unregistered_or_negative_grants_rejected) ... ok
+test_wrong_database_and_policy (server.src.assets.test_reward_batch.BatchTests.test_wrong_database_and_policy) ... ok
+test_xp_only_closes_legacy_asset_source (server.src.assets.test_reward_batch.BatchTests.test_xp_only_closes_legacy_asset_source) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 64.068s
+
+OK
+===== governance.log =====
+test_archive_tampering (test_verify_integration.IntegrationTests.test_archive_tampering) ... ok
+test_bad_prior (test_verify_integration.IntegrationTests.test_bad_prior) ... ok
+test_duplicate_case (test_verify_integration.IntegrationTests.test_duplicate_case) ... ok
+test_duplicate_task (test_verify_integration.IntegrationTests.test_duplicate_task) ... ok
+test_invalid_path (test_verify_integration.IntegrationTests.test_invalid_path) ... ok
+test_order (test_verify_integration.IntegrationTests.test_order) ... ok
+test_real_candidate (test_verify_integration.IntegrationTests.test_real_candidate) ... ok
+test_sequential_overlap (test_verify_integration.IntegrationTests.test_sequential_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.672s
+
+OK
+test_bad_paths (test_manage.GovernanceTests.test_bad_paths) ... ok
+test_collision_and_protection (test_manage.GovernanceTests.test_collision_and_protection) ... ok
+test_deferred_pvp_and_cycle (test_manage.GovernanceTests.test_deferred_pvp_and_cycle) ... ok
+test_drift (test_manage.GovernanceTests.test_drift) ... ok
+test_ledger (test_manage.GovernanceTests.test_ledger) ... ok
+test_path_owner (test_manage.GovernanceTests.test_path_owner) ... ok
+test_real_baseline (test_manage.GovernanceTests.test_real_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.341s
+
+OK
+===== runtime.log =====
+{"engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6", "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3", "files": 62, "productionEnabled": false}
+===== legacy.log =====
+current source: mismatch ['assets/scripts/Battle/Engine/V11/AlternatingTurnController.ts', 'assets/scripts/Battle/Engine/V11/ContentValidator.ts', 'assets/scripts/Battle/Engine/V11/Contracts.ts', 'assets/scripts/Battle/Engine/V11/TacticalPlaytestController.ts']
+===== mainline-strict.log =====
+{
+  "summary": {
+    "sections": 42,
+    "withText": 2,
+    "emptyScript": 1,
+    "unbound": 39,
+    "registeredOffline": 2,
+    "approvedForRelease": 0
+  },
+  "base03": {
+    "test": "tests/run-story-s34-battle.js",
+    "expectedIds": [
+      "s02-pursuer-attack",
+      "s02-pursuer-near",
+      "s02-round2",
+      "s02-start"
+    ],
+    "missingCurrentIds": [
+      "s02-pursuer-attack",
+      "s02-round2"
+    ],
+    "decision": "await_producer",
+    "note": "Presence is not reachability. Do not change legacy test or event source without approved intent."
+  },
+  "structuralErrors": []
+}
+===== asset-gate.log =====
+{
+  "media_expected_from_meta": 896,
+  "media_actual": 475,
+  "media_missing": 421,
+  "media_without_meta": 0,
+  "media_by_kind": {
+    ".png": 475
+  },
+  "png_invalid": [],
+  "actors": 28,
+  "motions": 448,
+  "rig_contract_pass": 28,
+  "parts_expected": 492,
+  "parts_present": 286,
+  "parts_meta": 492,
+  "mainline_sections": 42,
+  "script_bound": 3,
+  "nonempty_scripts": 2,
+  "compiled_offline": 2,
+  "direct_story_refs": 3,
+  "direct_story_missing_refs": [
+    {
+      "key": "ravenholdt/portraits/elia",
+      "state": "ravenholdt/portraits/elia.png:missing_file",
+      "uses": 6,
+      "locations": "0-1.scene[0].cast[0];0-1.scene[1].cast[0];0-1.scene[2].cast[0];0-1.scene[3].cast[0];0-1.scene[4].cast[0];0-2.scene[2].cast[0]"
+    },
+    {
+      "key": "ravenholdt/portraits/lorn",
+      "state": "ravenholdt/portraits/lorn.png:missing_file",
+      "uses": 2,
+      "locations": "0-1.scene[3].cast[1];0-1.scene[4].cast[1]"
+    }
+  ],
+  "issues": [],
+  "visual_status": "not_run",
+  "scope": "assets actual files + media sidecars; published story and approved actor directory; excludes drafts, caches, candidate art and license proof outside supplied materials"
+}
+===== client.log =====
+Version 5.8.3
+A14_MANAGED_CLIENT_OK: deployment header, four outbox namespaces, old endpoint rejection, legacy isolation
+===== mainline.log =====
+{
+  "events": [
+    [
+      "round2",
+      "real"
+    ],
+    [
+      "s02-start",
+      "real"
+    ],
+    [
+      "s02-start-exit",
+      "real"
+    ],
+    [
+      "s02-pursuer-near",
+      "real"
+    ],
+    [
+      "s02-escape-guide",
+      "real"
+    ],
+    [
+      "s02-time-warning",
+      "synthetic_only"
+    ]
+  ],
+  "cases": {
+    "0-1-win": [
+      "victory",
+      2
+    ],
+    "0-1-loss": [
+      "defeat",
+      12
+    ],
+    "0-2-win": [
+      "victory",
+      4
+    ],
+    "0-2-loss": [
+      "defeat",
+      4
+    ],
+    "0-2-timeout-fixture": [
+      "defeat",
+      11
+    ]
+  },
+  "legacyBlockers": {
+    "test": "tests/run-story-s34-battle.js",
+    "expectedIds": [
+      "s02-pursuer-attack",
+      "s02-pursuer-near",
+      "s02-round2",
+      "s02-start"
+    ],
+    "missingCurrentIds": [
+      "s02-pursuer-attack",
+      "s02-round2"
+    ],
+    "decision": "await_producer",
+    "note": "Presence is not reachability. Do not change legacy test or event source without approved intent."
+  },
+  "productionApproved": false
+}
+===== integration-final.log =====
+{
+  "baseline": "RH-A00-G1-INTEGRATED-002-CANDIDATE",
+  "trackedFiles": 2648,
+  "patches": 20,
+  "patchMembers": 191,
+  "uniquePaths": 157,
+  "originalPatchBytesVerified": true,
+  "ledgerTasks": 58,
+  "productionApproved": false,
+  "result": "candidate_integrity_ok",
+  "preGovernanceFiles": 3285,
+  "fullPatchMembers": 554,
+  "governanceExceptions": 12
+}

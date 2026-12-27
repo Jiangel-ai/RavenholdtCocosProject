@@ -1,0 +1,2 @@
+tsc -p tests/tsconfig.hero-battle-client.json: PASS
+python -m unittest server.src.battle.test_hero_session_adapter_v1.AdapterTests: PASS (1 test, 3.684s); Node local and online adapter assertions passed; full local victory terminal state equals archived server replay.

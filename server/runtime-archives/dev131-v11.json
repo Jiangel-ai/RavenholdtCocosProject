@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "purpose": "OFFLINE_LEGACY_REPLAY_ONLY",
+  "source": "DEV131 clean TypeScript build",
+  "archiveSha256": "b249617a2ac7e1b54f4372f7c7b7d94263653c8d469876bc05b8a66432adc3e2",
+  "files": {
+    "server/src/battle/replay_dev112.js": "4e5889645d4daff25cfc76f0e7de6e99cd16c1cba9cb8270e5c1249534e34d5d",
+    "server/src/battle/replay_dev113p.js": "ac4d16ef3e546c5c77b4771e73c5f2235d497a3d582376c91f9bf0e05109d731",
+    "server/src/battle/replay_v11.js": "f370bd73079dc22a6479904bbcd3b6638bfb958edbbd2f72f2a79b6349b081e1",
+    "tests/.build/assets/scripts/Battle/Engine/V11/ActionScheduler.js": "e9bd292b0877446b7ac89aaa60a36005ec50cc8d0f0fadceed1ea024ce4b8c94",
+    "tests/.build/assets/scripts/Battle/Engine/V11/AlternatingTurnController.js": "9646cb41c807ba719b86d3ee3301ebcb211a4d170290db7c2b26bc123807c075",
+    "tests/.build/assets/scripts/Battle/Engine/V11/AuthoritativeBattle.js": "8e786225fdb47f05134ba87528434f9130c36f716f9009888e3aa90c3d6551ac",
+    "tests/.build/assets/scripts/Battle/Engine/V11/BattlefieldUnitPresence.js": "ab74de1238b555b4bf17246412f36be6b670d2c79bc00b16a5694064dd04e169",
+    "tests/.build/assets/scripts/Battle/Engine/V11/CombatMath.js": "49e0e020bb05bb0f9942bd8d5fb7f5ac844e7e3a1695beac56547be76c28e46c",
+    "tests/.build/assets/scripts/Battle/Engine/V11/ContentValidator.js": "ec4a9b5ca6d7cf7cbcd48d6d4fa296c11302b971f45ff5be7e24e6f0bb0a45b8",
+    "tests/.build/assets/scripts/Battle/Engine/V11/Contracts.js": "70db2394ffd1f3a1b05f630cec1e37eccf33140559fe1e2a0b2f0eacf02f0b97",
+    "tests/.build/assets/scripts/Battle/Engine/V11/DeploymentSession.js": "6daf6b4b285569c30d3e4fc869b7e3d4b5bfbe33af894b5353bb20f4038b60ea",
+    "tests/.build/assets/scripts/Battle/Engine/V11/DisplacementRH35.js": "1c7370ea41770ebf6849b92c7a6807ff7ee086d71c0f66c352a636ee86d35a27",
+    "tests/.build/assets/scripts/Battle/Engine/V11/EffectRules.js": "23299d2ea2b2918aecf638343da466b4f351810e356a88f1b3f3758323b4bd88",
+    "tests/.build/assets/scripts/Battle/Engine/V11/EffectiveDamagePolicyRH.js": "9d938c9b0ef887df7bdcf5aeb95f617a072623ba3f2ac9b68a6a5568484c080b",
+    "tests/.build/assets/scripts/Battle/Engine/V11/GridPathfinder.js": "d4c154f51e38da59e5172ed6aaee14207b3a35ad76c6a498ef50bbd0b38cc16e",
+    "tests/.build/assets/scripts/Battle/Engine/V11/HeroBattleAssemblerRH.js": "eeea67d06407df495ade3ffcd2a75bd3d9fcc82ba093564909a19fceb8cb39bd",
+    "tests/.build/assets/scripts/Battle/Engine/V11/HeroGrowthResolver.js": "31ff474e5d36f4fb70a153031b7233fc22e80cac210dc400714c3141e35765b7",
+    "tests/.build/assets/scripts/Battle/Engine/V11/MovementScheduler.js": "7ce476f30d7269f494279e6a147e04e62b1595ae95ffb5dfec822be8b004fca4",
+    "tests/.build/assets/scripts/Battle/Engine/V11/ReactionCandidatePreview.js": "608c602b6f6c0cb125333d63c1961344f6d439d911c63c8ccd0679e98104162a",
+    "tests/.build/assets/scripts/Battle/Engine/V11/ReactionRules.js": "27e9d39dddfc23774ef1d844b514c085dc19bbc44fca4be471c4fdf691734d54",
+    "tests/.build/assets/scripts/Battle/Engine/V11/ReactionScheduler.js": "32d2357426941ca5c1dd6c7e97c380ddf7817d97940f678a9e5cb78d083327a6",
+    "tests/.build/assets/scripts/Battle/Engine/V11/SkillArea.js": "a77e936cd51585c5a6634d8b3fccae97487ceffd889376169a2ed59f7a11f453",
+    "tests/.build/assets/scripts/Battle/Engine/V11/SnapshotCodec.js": "51acafd4be35f551dc4a19fb4473b3a25e9327ff86065cf0d121065f903aec92",
+    "tests/.build/assets/scripts/Battle/Engine/V11/StatResolver.js": "5e6d7800b71b4fb5c10dcbcc9c4fe70253813d80d49998822240840554c5e16c",
+    "tests/.build/assets/scripts/Battle/Engine/V11/StoryAccountSnapshot.js": "894d0e96dff9d97eec7c73c84030c8302849f0b2910047202aec5c85ee5b8852",
+    "tests/.build/assets/scripts/Battle/Engine/V11/StoryBattleRules.js": "4e4830942bba789b0004506d0198dc918af7bad4d54ff5ebfcda67f3da6d07cc",
+    "tests/.build/assets/scripts/Battle/Engine/V11/TacticalPlaytestController.js": "e1d638f2ef0af9d82379a12cd273d882734d884cf39d709bdb052fc4f0cc83d0",
+    "tests/.build/assets/scripts/Battle/Engine/V11/TagRegistry.js": "87bac0cdcda0a39aa56bee511ac394187341ca2743a9005967d41ab87acde0bf",
+    "tests/.build/assets/scripts/Battle/Engine/V11/TargetQueryRH35.js": "e7c0b9edae64bbacecf96ccd728deaf23d5c34e6d41f6b49617ac988ba0e59f8",
+    "tests/.build/assets/scripts/Battle/Engine/V11/conditions/ConditionEvaluator.js": "00ede1e7f4ea7d5fec31ce4327d975d7752080dc42a0188cee07b3726af3c3c7",
+    "tests/.build/assets/scripts/Battle/Engine/V11/effects/CombatEffectExecutor.js": "96d1194fa5ef51c419876a4450547ac385cad82830dba896a5d39d542b8952eb",
+    "tests/.build/assets/scripts/Battle/Engine/V11/effects/EffectDurationScheduler.js": "54e5ae12f49f2503ca36f393293e99f9ee9358f77825cb51ec4ed97b2f11841c",
+    "tests/.build/assets/scripts/Battle/Engine/V11/index.js": "8cf1a2aa5f659bb4062edcc1393c97e3bf846b5d5721891c0fd12493fc53aeac",
+    "tests/.build/assets/scripts/Battle/Engine/V11/reactions/ReactionExecutionPolicy.js": "aa24de085818fe8df78cdcdec38c15e8dc33f620b891cb08a91320f45d9805af",
+    "tests/.build/assets/scripts/Battle/Engine/V11/reactions/ReactionTriggerIndex.js": "c21bf9d7ad6b5b17fcde56fd7cc9c62a8b1166235c792c56250566191e95ea7a",
+    "tests/.build/assets/scripts/Battle/Engine/V11/reactions/ReactionTriggerResolver.js": "4b5b156463848cf609ae327f55be28f92dad869940d0bae5ba90b0b856306891",
+    "tests/.build/assets/scripts/Battle/Engine/V11/terminal/TerminalEffectResolver.js": "e4d519a516b2b2c093f5b0710d620d08c81e6bfbc1287e5daf91fb57e442fc73",
+    "tests/.build/assets/scripts/Battle/Engine/V11/terrain/TerrainEffectResolver.js": "8213b363ecbc299b2e027c3609e7e19413d3866c6fa0b4fdfd74ff2461afd989",
+    "tests/.build/assets/scripts/Battle/Engine/V11/triggers/CombatTimingRegistry.js": "2031b5333adef661a9510131dc9071acf20438dafec72ba8d1fa6ad1df993e04",
+    "tests/.build/assets/scripts/Battle/Engine/V11/triggers/EffectTriggerResolver.js": "0b5731cbcea1a9e0c76eeb6c251122aee9f15a92794a6073a4ad129aad57aa1e",
+    "tests/.build/assets/scripts/Battle/Engine/V11/triggers/TriggerDefinitionIndex.js": "dd463ea0adedb47c6f3e6b480a2c2b175d61f8f0550d20218acf3cb8c43de77d",
+    "tests/.build/assets/scripts/BattleView/TacticalAreaPresentationV11.js": "1bec465f8533566b9619442e7f2b51612b14be065846ccbd73ac573f400b1542",
+    "tests/.build/assets/scripts/BattleView/TacticalCombatPresentationV11.js": "796441ba8a0aa86dd9b620bd471492cd1339ace11eb6d4a3321de6f630041952",
+    "tests/.build/assets/scripts/BattleView/TacticalInspectionPreviewV11.js": "66abef30cf12f54ecf92db3d2af3d43bdb65428cb3f6bfe71682490d2e380135",
+    "tests/.build/assets/scripts/BattleView/TacticalTouchCoordinatesV11.js": "0063bb934450a5c282c15f50260e6a5503f2d0e95bd7d91601c4519344b1218f",
+    "tests/.build/assets/scripts/BattleView/TacticalUILayoutV11.js": "4b2439de42037aaef738d282fc79ca542d6f0b3510c57996fb1dae664970a590",
+    "tests/.build/assets/scripts/BattleView/core/TacticalSceneCoordinator.js": "c75e2a530000c9aff2060bd8bf04698c6a29125be82f5633864f452d8605ca8c",
+    "tests/.build/assets/scripts/BattleView/core/TacticalViewState.js": "f394324fba9b5932ffefb6702d737fd3a5d8692a8cc5fd646955faef7da83688",
+    "tests/.build/assets/scripts/BattleView/input/TacticalGeometry.js": "fd491f900a6095a28cd49024ef23f9fe58f84597333469b67a01c3949cce7460",
+    "tests/.build/assets/scripts/BattleView/input/TacticalMapPanController.js": "0a486dd7d297b31d7d1ef1545717ae268a8845671015a41ca19062e587c6e889",
+    "tests/.build/assets/scripts/BattleView/map/TacticalMapProjection.js": "3b65c0024cc4c0f710cfa655b790c97621b8aa3f612bdd7822fefd03ae1825e2",
+    "tests/.build/assets/scripts/HeroState/EquipmentCatalogRH.js": "0059a8706bccad68161484af4b11a23bd79ab190cba335a19b86bc6f8245163e",
+    "tests/.build/assets/scripts/HeroState/EquipmentGrowth16RH.js": "2b1da52dea2dd29ffdadbbe0550a6d684f7f48f45d0a90d6b407809791929f87",
+    "tests/.build/assets/scripts/HeroState/GlobalHeroStateRH.js": "274412897c69ef7f81ef67c3e97108bb6abb394672eed84eddb4ff5cc616176f",
+    "tests/.build/assets/scripts/HeroState/HeroBattleBridgeRH.js": "64bbce6f67118c9f110ad605cc1608a9dafda6f24c84f79304f98d25e3f849d9",
+    "tests/.build/assets/scripts/HeroState/HeroDevelopmentAccountRH.js": "dbedd0f02e84b0c6c3ac62685836be1a9c2537961667a1de748f7eef0ce0eb7b",
+    "tests/.build/assets/scripts/HeroState/HeroRosterStorageRH.js": "34ff7f5565e5110ac54ccf3b07241d9cf6cb189d229401afa59c3de0f824121b",
+    "tests/.build/assets/scripts/Inventory/InventoryPersistence.js": "39b5af1cbe52d143dbd3ab0ab5a563fd3e22818f301f43e90b9dca2a626b34d4",
+    "tests/.build/assets/scripts/Inventory/ScopedInventory.js": "c023f62810b39cab593426ef6d708a0424cf6569905b8172e7fb3aa41f31075b"
+  },
+  "engineIds": {
+    "629d973ad96970c6db76a46b251964726a7a7b1553ee4ce2093cde8bafccb9d6": {
+      "runner": "server/src/battle/replay_v11.js",
+      "pathStyle": "posix",
+      "training": false
+    },
+    "e425318e64218fadf3c1b48e7fbaec8213eeda8437f2e93c0547b67a747dc2e9": {
+      "runner": "server/src/battle/replay_v11.js",
+      "pathStyle": "windows",
+      "training": false
+    },
+    "862e6203cc1174aad1191f706b8d6f6d90326fc5f74e8ef04bf5aca26ab651a5": {
+      "runner": "server/src/battle/replay_dev112.js",
+      "pathStyle": "posix",
+      "training": false
+    },
+    "e9dca23dbca7c8defa4bacd83e133b31781cd07c9444adcb3bbd92cb6e8439b0": {
+      "runner": "server/src/battle/replay_dev112.js",
+      "pathStyle": "windows",
+      "training": false
+    },
+    "77e68435d38caa9468ee0b3f9fb78269b34ba99b74e84bd9bebf56325b087efe": {
+      "runner": "server/src/battle/replay_dev113p.js",
+      "pathStyle": "posix",
+      "training": true
+    },
+    "f42ad0638adfc43c1e2c42f101e51bc0e4b5bb0cbbffba1013ef5e6f87d76781": {
+      "runner": "server/src/battle/replay_dev113p.js",
+      "pathStyle": "windows",
+      "training": true
+    }
+  }
+}

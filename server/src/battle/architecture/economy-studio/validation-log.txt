@@ -1,0 +1,67 @@
+=== special ===
+test_bad_costs (server.src.battle.test_economy_studio.EconomyStudioTests.test_bad_costs) ... ok
+test_binding_and_audit_drift (server.src.battle.test_economy_studio.EconomyStudioTests.test_binding_and_audit_drift) ... ok
+test_bound_studio_versions_and_rollback (server.src.battle.test_economy_studio.EconomyStudioTests.test_bound_studio_versions_and_rollback) ... ok
+test_catalog_independent_of_validation_context (server.src.battle.test_economy_studio.EconomyStudioTests.test_catalog_independent_of_validation_context) ... ok
+test_compiled_reward_and_cost_with_a06_fixture (server.src.battle.test_economy_studio.EconomyStudioTests.test_compiled_reward_and_cost_with_a06_fixture) ... ok
+test_costs (server.src.battle.test_economy_studio.EconomyStudioTests.test_costs) ... ok
+test_determinism_and_copy (server.src.battle.test_economy_studio.EconomyStudioTests.test_determinism_and_copy) ... ok
+test_empty_default (server.src.battle.test_economy_studio.EconomyStudioTests.test_empty_default) ... ok
+test_fixed_rewards_merge_and_instances (server.src.battle.test_economy_studio.EconomyStudioTests.test_fixed_rewards_merge_and_instances) ... ok
+test_frozen_fields_and_approval_rejected (server.src.battle.test_economy_studio.EconomyStudioTests.test_frozen_fields_and_approval_rejected) ... ok
+test_immutable_artifact_and_tamper (server.src.battle.test_economy_studio.EconomyStudioTests.test_immutable_artifact_and_tamper) ... ok
+test_invalid_values (server.src.battle.test_economy_studio.EconomyStudioTests.test_invalid_values) ... ok
+test_pool_determinism_and_no_grant_loss (server.src.battle.test_economy_studio.EconomyStudioTests.test_pool_determinism_and_no_grant_loss) ... ok
+test_pool_exact_budget_and_repeat (server.src.battle.test_economy_studio.EconomyStudioTests.test_pool_exact_budget_and_repeat) ... ok
+test_pool_validation (server.src.battle.test_economy_studio.EconomyStudioTests.test_pool_validation) ... ok
+test_rehashed_forgery_not_valid (server.src.battle.test_economy_studio.EconomyStudioTests.test_rehashed_forgery_not_valid) ... ok
+test_strict_json (server.src.battle.test_economy_studio.EconomyStudioTests.test_strict_json) ... ok
+test_unknown_equipment_quality (server.src.battle.test_economy_studio.EconomyStudioTests.test_unknown_equipment_quality) ... ok
+test_unknown_item (server.src.battle.test_economy_studio.EconomyStudioTests.test_unknown_item) ... ok
+test_unknown_scenario (server.src.battle.test_economy_studio.EconomyStudioTests.test_unknown_scenario) ... ok
+test_worst_case_line_limit (server.src.battle.test_economy_studio.EconomyStudioTests.test_worst_case_line_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 4.276s
+
+OK
+
+
+=== regression ===
+.....................................................
+----------------------------------------------------------------------
+Ran 53 tests in 5.841s
+
+OK
+
+
+=== batch ===
+test_default_listener_unchanged (server.src.assets.test_reward_batch.BatchTests.test_default_listener_unchanged) ... ok
+test_real_story_settlement_combines_everything (server.src.assets.test_reward_batch.BatchTests.test_real_story_settlement_combines_everything) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.448s
+
+OK
+
+
+=== joint ===
+actual A05 joint release staged, reward file verified; inactive; no session db 97624504a3e29d3d7fd7703cce5fa280ebd6fbf76d5ff91a1e3f8583855a763a 2 7962eace44a417bf785eb0388249f5c151b2c1580a882964d5dba7d7a177595f.json
+
+
+=== http ===
+HTTP 200 /economy-studio.html
+HTTP 200 /economy-studio.js
+HTTP 200 /joint-release.html
+
+
+=== editor ===
+editor stub: import, read catalog, edit, phase switch, invalid draft block, export passed
+
+
+=== runtime ===
+{"engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6", "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3", "files": 62, "productionEnabled": false}
+
+
+=== ledger ===
+{"tasks": 58, "errors": []}

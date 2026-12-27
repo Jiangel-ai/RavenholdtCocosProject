@@ -1,0 +1,31 @@
+{
+  "$comment": "M1 修复轮 / QA D4：命令体指纹（幂等表第二半个键）的跨语言**单一来源**。TS 侧 run-fortress-simulation.ts 的 E 段与 Python 侧 tests/test_fortress_content.py 各写一条断言读它——谁改了规范形谁红，不许两侧各抄一份。",
+  "canonicalRule": "键名按字典序、无空白、缺省字段省略；不做哈希（命令体只有 1~2 个字段，原串可跨语言肉眼对拍）。等价实现：TS = JSON.stringify 逐字段拼接；Python = json.dumps(sort_keys=True, separators=(',',':'))。",
+  "cases": [
+    {
+      "why": "upgrade 带 buildingId（真实最常见的命令）",
+      "cmd": { "kind": "upgrade", "buildingId": "PR01" },
+      "fingerprint": "{\"buildingId\":\"PR01\",\"kind\":\"upgrade\"}"
+    },
+    {
+      "why": "cancel 带 queueId：数字必须裸写（不能加引号，否则两端分叉）",
+      "cmd": { "kind": "cancel", "queueId": 7 },
+      "fingerprint": "{\"kind\":\"cancel\",\"queueId\":7}"
+    },
+    {
+      "why": "claim 带 queueId：与 cancel 同形但 kind 不同 → 指纹必须不同（防 kind 被漏进规范形）",
+      "cmd": { "kind": "claim", "queueId": 3 },
+      "fingerprint": "{\"kind\":\"claim\",\"queueId\":3}"
+    },
+    {
+      "why": "collect 无参数：缺省字段省略，不能出现 null / undefined 占位",
+      "cmd": { "kind": "collect" },
+      "fingerprint": "{\"kind\":\"collect\"}"
+    },
+    {
+      "why": "claimProduction 无参数（伐木场产出闭环的入账口）",
+      "cmd": { "kind": "claimProduction" },
+      "fingerprint": "{\"kind\":\"claimProduction\"}"
+    }
+  ]
+}

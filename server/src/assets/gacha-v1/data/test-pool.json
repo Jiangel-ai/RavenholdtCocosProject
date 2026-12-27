@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "policyId": "a06-04-test-gacha-v1",
+  "approvalStatus": "test_only_unapproved",
+  "productionEnabled": false,
+  "pool": {
+    "id": "test.standard",
+    "name": "测试标准召唤池",
+    "drawCounts": [1, 10],
+    "currencyItemId": "rh.test.gacha_ticket",
+    "costPerDraw": 1,
+    "fragmentsPerDraw": 10,
+    "unlockFragments": 30,
+    "pity": null,
+    "directHeroDrop": false,
+    "entries": [
+      { "heroTemplateId": "lorn", "weight": 2500 },
+      { "heroTemplateId": "kai", "weight": 2500 },
+      { "heroTemplateId": "veil", "weight": 2500 },
+      { "heroTemplateId": "elia", "weight": 2500 }
+    ]
+  }
+}

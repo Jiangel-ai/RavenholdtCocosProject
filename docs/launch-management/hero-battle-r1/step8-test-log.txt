@@ -1,0 +1,13 @@
+tsc -p tests/tsconfig.hero-battle-client.json: exit 0 (5.8.3)
+PASS: entry/action response loss, durable retry, account isolation, resume, forfeit
+PASS: actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.907s
+
+OK
+.
+----------------------------------------------------------------------
+Ran 1 test in 8.148s
+
+OK

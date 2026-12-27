@@ -1,0 +1,35 @@
+{
+  "status": "offline_draft",
+  "sourceCanvas": 768,
+  "sourceVisiblePixels": 142800,
+  "unassignedVisiblePixels": 0,
+  "approximateFillPixels": {
+    "pack": 709,
+    "thigh_r": 3699,
+    "shin_r": 529,
+    "boot_r": 0,
+    "thigh_l": 3917,
+    "shin_l": 529,
+    "boot_l": 0,
+    "coat_r": 709,
+    "coat_l": 709,
+    "pelvis": 806,
+    "torso": 1847,
+    "upper_l": 559,
+    "forearm_l": 431,
+    "hand_l": 0,
+    "upper_r": 545,
+    "forearm_r": 339,
+    "head": 0,
+    "staff": 437,
+    "hand_r": 0
+  },
+  "slots": 19,
+  "bones": 20,
+  "motions": 16,
+  "notes": [
+    "Hidden pixels are nearest-part approximations, not artist-painted.",
+    "Staff grip, coat and occluded legs need visual review.",
+    "No runtime binding, no Spine import, no gameplay change."
+  ]
+}

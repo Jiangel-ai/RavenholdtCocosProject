@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "baselineId": "RH-A00-G1-INTEGRATED-005-CANDIDATE",
+  "scope": "候选整合授权不等于正式共享合同/生产授权",
+  "decisions": [
+    {
+      "id": "A00-ADR-002-01",
+      "status": "candidate_recorded",
+      "decision": "精确按 handoff 前置哈希串行重建；保留历史交接与父基线；不覆盖用户本地变更。"
+    },
+    {
+      "id": "A00-ADR-002-02",
+      "status": "candidate_recorded",
+      "decision": "A05 负责新建测试发布模块和合同；A02 负责 authority_v1.py、战斗会话及权威归档；A01 负责 realm_server.py。原跨岗申请仍保留历史证据。"
+    },
+    {
+      "id": "A00-ADR-002-03",
+      "status": "pending_production_approval",
+      "decision": "旧 DEV1143 门禁保持原样；A02 新 profile 仅本地验收；历史版本不可覆盖。"
+    },
+    {
+      "id": "A00-ADR-002-04",
+      "status": "candidate_recorded",
+      "decision": "阵法、绝学替换、形态切换保持冻结，追击禁用；PVP/赛季延期；地区账号隔离及主线优先。"
+    },
+    {
+      "id": "A00-ADR-002-05",
+      "status": "pending_product_approval",
+      "decision": "A08 只提供现有经济盘点及候选奖励合同；不把历史差异或未批准奖励参数推广到正式游戏。"
+    },
+    {
+      "id": "A00-ADR-003-01",
+      "status": "candidate_recorded",
+      "decision": "20个累计补丁独立按原始字节顺序重建；冲突路径逐次哈希登记；不是共享合同正式审批。"
+    },
+    {
+      "id": "A00-ADR-003-02",
+      "status": "pending_production_approval",
+      "decision": "G1本地功能证据与正式发布门禁分开；保留原有经济、冻结机制及正式运行时。"
+    },
+    {
+      "id": "A00-ADR-003-03",
+      "status": "candidate_recorded",
+      "decision": "order 35 为合成治理补丁（synthetic=true、file=null、无原始 ZIP 实体、不伪造 ZIP；sha256 为其 files+archiveFiles 行规范 JSON 摘要）：以 deleted 删除语义吸收 42 个 tracked 删除（96 个 md 归档 old/）与 15 个 full-only 删除，并登记 79 tracked 新增、65 tracked 变更与 3 个 full-only 变更（profiles）；历史补丁 order 1–34、父基线 001/002 与 old/ 不改写。"
+    },
+    {
+      "id": "A00-ADR-003-04",
+      "status": "candidate_recorded",
+      "decision": "runtime-registry 的 RH-A02-AUTHORITY-V1-CANDIDATE.contentSha256=c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3 为 publish 前快照记录字段，不参与 verify_integration 校验；publish 后 assets/resources/v11packs/story-battles.json 为 8a0b38fcb779c30376d5fed192142f89dac1010a0b7de8d1db59ae0e490bab82；不改写历史 profile 字段。"
+    },
+    {
+      "id": "A00-ADR-003-05",
+      "status": "candidate_recorded",
+      "decision": "4 条跨所有者 / 受保护文件审批按候选/待验收口径登记于 fileApprovals，不构成生产批准；productionApproved=false，58 项任务均未 accepted，A08/A11 经济参数未 approved。"
+    },
+    {
+      "id": "A00-ADR-004-01",
+      "status": "candidate_recorded",
+      "decision": "order 36 为合成治理补丁（synthetic=true、file=null、无原始 ZIP 实体、不伪造 ZIP；sha256 为其 files+archiveFiles 行规范 JSON 摘要）：吸收多故事线 P1（P1-A/P1-C）发布与文档改动导致的漂移 —— tracked 新增 7、变更 25（21 项 P1 工具/数据/运行时/测试 + 本轮文档 4 份）、删除 0，以及 full-only 变更 3 项（profiles/v2/packages/{preview,reference-image,scene}.json）；重建 full 3314 文件 / patch members 409 / full members 793 / 治理排除项 21（新增 sample-evidence.json、tools/launch-management/audit_mainline.py）；历史补丁 order 1–35、父基线 001、priorBaselineId 003 与 old/ 不改写。"
+    },
+    {
+      "id": "A00-ADR-004-02",
+      "status": "candidate_recorded",
+      "decision": "多故事线 P1 独立 QA 复验 PASS（0 阻断、10 项非阻断，限定「离线/无头数据层闭环 + 发布产物」）；按用户 2026-12-27 决定，非阻断观察 C7（core.js 线级 unlockConditions 自引用线 id 未拦）、C8（run-story-s35-side-line.js 缺 ash.road.bridge 回写断言）、C10（纯剧情对话节端到端路由无无头断言）全部留 P2，本轮不改代码/测试，仅登记入文档遗留清单。"
+    },
+    {
+      "id": "A00-ADR-004-03",
+      "status": "candidate_recorded",
+      "decision": "sample-evidence.json（主线样板链签署证据，docs/launch-management/mainline/sample-v1/）按用户 2026-12-27 决定（D8）显式标记失效：status=superseded_stale_evidence、supersededBy=P1、supersededAt=2026-12-27（5/10 sourceHashes 与 runtime.contentSha256 已被 P1 发布击穿），不重签；test_mainline_sample.py 保持原有 stale 判定，不弱化校验。"
+    },
+    {
+      "id": "A00-ADR-004-04",
+      "status": "candidate_recorded",
+      "decision": "server/src/battle/studio_release.py 的支线 id 放宽为候选级改动、待 A05 会审（正则不误放行已由 P1 与独立 QA 复核）；productionApproved=false，58 项任务 0 accepted，A08/A11 经济参数未 approved。"
+    },
+    {
+      "id": "A00-ADR-005-01",
+      "status": "candidate_recorded",
+      "decision": "order 37 为合成治理补丁（synthetic=true、file=null、无原始 ZIP 实体、不伪造 ZIP；sha256 为其 files+archiveFiles 行规范 JSON 摘要）：吸收多故事线 P2 与文档改动导致的漂移 —— tracked 变更 10（P2 工坊 core.js/public/app.js/p1-storyline.test.js、运行时 StoryModel.ts/StoryStageController.ts/StorySelectView.ts、tests/run-story-s35-side-line.js 共 7 项 + 文档 README.md/docs/CURRENT_STATUS.md/docs/ENGINEERING_GATES.md 3 份）、新增 0、删除 0、无 full-only 项；重建后 23 补丁、syntheticPatches 3、patchMembers 419、full members 803、full 3314 文件、uniquePaths 277→278（tools/story-studio/public/app.js 首次进入写集）、治理排除 21 项（不变）；历史补丁 order 1–36、父基线 001、priorBaselineId 004 与 old/ 不改写。"
+    },
+    {
+      "id": "A00-ADR-005-02",
+      "status": "candidate_recorded",
+      "decision": "多故事线 P2 按「尽量减少验证 / 测试」做轻量收口（未重跑全套、未 publish、未 spawn QA、未新增 tracked 测试/脚本）：工坊新增「多故事线（支线）」编辑器（线/章/节点增删、线级与节点级 contentReady、条件编辑复用 openAccountConditions(null,line)、节点 id 自动分配 side.<线名>.<n> 与线内前置、battle/dialogue 切换、支线节点可选中编对白脚本；legacy allSections 仍只列主线节）；core.js 补线级自引用禁令（含 and/or 递归）与节级 contentReady 布尔校验；运行时线级 contentReady=false 隐藏整线、节级 false 未完成→locked「🔒 内容制作中」+ 结算抛 STORY_CONTENT_NOT_READY（已完成单调保留）；QA 观察 C7 已修、C8 已补（ash.road.bridge===true 断言）、C10 仅 headless 部分覆盖（GameLauncher.afterStoryScene 场景路由仍留待后续）。验证：工坊 tests 88/88（p1-storyline 14）、run-story-s35-side-line 114、run-story-s35-route 15、typecheck:view 与 build:fortress-view 通过；工坊编辑器无头冒烟 45/45 为工程外脚本（_RH_sample_plan/tools/p2a/app_smoke.js）。"
+    },
+    {
+      "id": "A00-ADR-005-03",
+      "status": "candidate_recorded",
+      "decision": "P2 未关闭任何真实阻断：productionApproved=false、58 项任务仍 0 accepted、A08/A11 经济参数未 approved；遗留保持 open —— draw/和局无专属文案与失败原因提示（C1/C4）、studio_release.py 支线 id 放宽待 A05 会审、5 张新图无专属 HD 背景、实机 / 运行期未验证（Creator 进支线关、TMX/背景渲染、catalogVersion v2 缓存刷新；线级/节级 contentReady 暂停仅在测试内存副本验证，已发布 story_catalog.json 仍单线且节点无 contentReady 字段）、sample-evidence.json 保持 supersededBy=P1 不重签、全量 launch_gate.py 与 gate.py release 仍待在独立可丢弃副本执行。"
+    }
+  ],
+  "pendingFileApprovals": [
+    {
+      "taskId": "A02-01",
+      "path": "server/src/online/realm_server.py",
+      "kind": "cross_owner",
+      "requiredOwner": "A01",
+      "status": "pending"
+    },
+    {
+      "taskId": "A05-01",
+      "path": "server/src/battle/authority_v1.py",
+      "kind": "cross_owner",
+      "requiredOwner": "A02",
+      "status": "pending"
+    },
+    {
+      "taskId": "A02-01",
+      "path": "server/runtime-archives/a02-authority-v1.json",
+      "kind": "protected",
+      "requiredOwner": "A02",
+      "status": "pending"
+    },
+    {
+      "taskId": "A02-01",
+      "path": "server/runtime-archives/a02-authority-v1.zip",
+      "kind": "protected",
+      "requiredOwner": "A02",
+      "status": "pending"
+    }
+  ],
+  "contractReview": [
+    {
+      "id": "ACCOUNT-API-V1",
+      "owner": "A01",
+      "reviewers": [
+        "A03",
+        "A00"
+      ],
+      "state": "candidate"
+    },
+    {
+      "id": "ASSET-LEDGER",
+      "owner": "A06",
+      "reviewers": [
+        "A01",
+        "A08",
+        "A02"
+      ],
+      "state": "candidate"
+    },
+    {
+      "id": "AUTHORITY-V1",
+      "owner": "A02",
+      "reviewers": [
+        "A01",
+        "A14",
+        "A00"
+      ],
+      "state": "candidate"
+    },
+    {
+      "id": "STUDIO-RELEASE",
+      "owner": "A05",
+      "reviewers": [
+        "A02",
+        "A14",
+        "A08"
+      ],
+      "state": "candidate"
+    }
+  ],
+  "fileApprovals": [
+    {
+      "taskId": "A02-01",
+      "path": "server/src/online/realm_server.py",
+      "kind": "cross_owner",
+      "requiredOwner": "A01",
+      "status": "candidate_recorded_pending_acceptance_not_production_approved",
+      "baselineId": "RH-A00-G1-INTEGRATED-003-CANDIDATE"
+    },
+    {
+      "taskId": "A05-01",
+      "path": "server/src/battle/authority_v1.py",
+      "kind": "cross_owner",
+      "requiredOwner": "A02",
+      "status": "candidate_recorded_pending_acceptance_not_production_approved",
+      "baselineId": "RH-A00-G1-INTEGRATED-003-CANDIDATE"
+    },
+    {
+      "taskId": "A02-01",
+      "path": "server/runtime-archives/a02-authority-v1.json",
+      "kind": "protected",
+      "requiredOwner": "A02",
+      "status": "candidate_recorded_pending_acceptance_not_production_approved",
+      "baselineId": "RH-A00-G1-INTEGRATED-003-CANDIDATE"
+    },
+    {
+      "taskId": "A02-01",
+      "path": "server/runtime-archives/a02-authority-v1.zip",
+      "kind": "protected",
+      "requiredOwner": "A02",
+      "status": "candidate_recorded_pending_acceptance_not_production_approved",
+      "baselineId": "RH-A00-G1-INTEGRATED-003-CANDIDATE"
+    }
+  ],
+  "fileApprovalsNote": "4 条跨所有者 / 受保护文件审批按候选/待验收口径登记（RH-STAGE-A 2026-12-26 用户授权；非生产批准）；原 pendingFileApprovals 保留为历史待审批记录，未关闭。"
+}

@@ -1,0 +1,217 @@
+{
+  "taskId": "A03-02",
+  "owner": "A03",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "requiredPatches": [
+    "A08-01",
+    "A06-02",
+    "A02-02",
+    "A03-01"
+  ],
+  "statusProposal": "review_partial_local_candidate",
+  "mergeAuthorization": "pending_A00_A02_A14",
+  "writeFiles": [
+    "assets/scripts/Battle/Online/OnlineBattleClient.ts",
+    "assets/scripts/Battle/Online/OnlineBattleSessionAdapter.ts",
+    "assets/scripts/BattleView/V11TacticalBattleView.ts",
+    "assets/scripts/Entry/StoryPreviewView.ts",
+    "assets/scripts/Entry/StoryPreviewBattleView.ts",
+    "assets/scripts/Entry/StoryPreviewBattleView.ts.meta",
+    "tests/run-a03-battle-view.js",
+    "tests/run-a03-end-faction.js",
+    "tests/test_a03_battle_view.py",
+    "old/docs/client/story-battle-preview-v1/README.md",
+    "docs/client/story-battle-preview-v1/handoff.json"
+  ],
+  "requestedCrossOwnerFiles": [
+    "assets/scripts/Battle/Online/OnlineBattleClient.ts",
+    "assets/scripts/Battle/Online/OnlineBattleSessionAdapter.ts",
+    "tests/run-a03-battle-view.js",
+    "tests/run-a03-end-faction.js",
+    "tests/test_a03_battle_view.py"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "requestedProtectedFiles": [],
+  "approvedProtectedFiles": [],
+  "newPathAssignmentRequested": [
+    "docs/client/story-battle-preview-v1/* -> A03"
+  ],
+  "preconditions": [
+    {
+      "path": "assets/scripts/Battle/Online/OnlineBattleClient.ts",
+      "previousSha256": "6197989a37191c587926e7d8fed25c7583e68f63ef48b16772770c31b05fb7b0",
+      "requireAbsent": false
+    },
+    {
+      "path": "assets/scripts/Battle/Online/OnlineBattleSessionAdapter.ts",
+      "previousSha256": "fb554180a96d1c55455e5ffbd1de4bdf3e89d388d8a3d7205e03390cbc05db56",
+      "requireAbsent": false
+    },
+    {
+      "path": "assets/scripts/BattleView/V11TacticalBattleView.ts",
+      "previousSha256": "a0d75bee55a00082b542aecfbd2d3db7eaf469a69f863dccea037e21a9518e10",
+      "requireAbsent": false
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewView.ts",
+      "previousSha256": "e23661cd8d91204cba8e509e1bdd6e8d8aafffd56c96c69ace7d660924e41ec0",
+      "requireAbsent": false
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewBattleView.ts",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewBattleView.ts.meta",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tests/run-a03-battle-view.js",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tests/run-a03-end-faction.js",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tests/test_a03_battle_view.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/docs/client/story-battle-preview-v1/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/client/story-battle-preview-v1/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputs": [
+    {
+      "path": "assets/scripts/Battle/Online/OnlineBattleClient.ts",
+      "sha256": "6fb0ae5054df83f13b670250c24c2464bcd7628eff2bf4e69bb7d3fb42a68ce1"
+    },
+    {
+      "path": "assets/scripts/Battle/Online/OnlineBattleSessionAdapter.ts",
+      "sha256": "15bac658f10ef1c0ab26f393cb503e514647ea71cb5d37ece4248d53815d5dd9"
+    },
+    {
+      "path": "assets/scripts/BattleView/V11TacticalBattleView.ts",
+      "sha256": "2d3be98d3a61ba8b7ad18d4e3a2ac2978bbbd06a96299e56c66053b037e37d33"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewView.ts",
+      "sha256": "1aef6974ac4ae2c8fbdbe3a9e493e775365175f162efd77881f96f9fec72a427"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewBattleView.ts",
+      "sha256": "6792b6df9a036f9f5474dba15cf8ba4705bd93cd7263a0a1b3fd01b53222b369"
+    },
+    {
+      "path": "assets/scripts/Entry/StoryPreviewBattleView.ts.meta",
+      "sha256": "91c9e5d4928cf2a7d2df5c70f09d1d4cf78976d4abb14ea577c32a13fc869866"
+    },
+    {
+      "path": "tests/run-a03-battle-view.js",
+      "sha256": "88e2b627b02b81e46b8d4d9ef6353a6ecb773cdea5b1eae1fc976be8cf50da61"
+    },
+    {
+      "path": "tests/run-a03-end-faction.js",
+      "sha256": "d46b734ea87868b755b19c394d03f1fb6ae561b21e8d7196fbdee308cacd3273"
+    },
+    {
+      "path": "tests/test_a03_battle_view.py",
+      "sha256": "0124306210d5a46814faee7093fb63f8ed7b7b550a6e72e728c4d3e21b0ad6f8"
+    },
+    {
+      "path": "old/docs/client/story-battle-preview-v1/README.md",
+      "sha256": "f0f123222d0380908a181c97a622b2c26f89f76be694f90160bcedb92191737b"
+    }
+  ],
+  "outputHashNote": "handoff itself excluded from self-reference",
+  "tests": [
+    {
+      "name": "真实主线战棋视图",
+      "status": "pass",
+      "evidence": "Cocos headless + 真实本地HTTP，176断言，0-1/0-2均通关"
+    },
+    {
+      "name": "阵营按钮正向",
+      "status": "pass",
+      "evidence": "合成视图事件源，一条endFaction指令，停在待确认剧情"
+    },
+    {
+      "name": "权威引擎四组合",
+      "status": "pass",
+      "evidence": "实际归档 runner，四种回合及先手组合"
+    },
+    {
+      "name": "A03-01回归",
+      "status": "pass",
+      "evidence": "2项真实HTTP及地区Origin测试"
+    },
+    {
+      "name": "正式场景路由",
+      "status": "pass",
+      "evidence": "15项"
+    },
+    {
+      "name": "双回合机制",
+      "status": "pass",
+      "evidence": "161项"
+    },
+    {
+      "name": "M0冻结机制",
+      "status": "pass",
+      "evidence": "31项"
+    },
+    {
+      "name": "正式角色注册",
+      "status": "pass",
+      "evidence": "28角色、448动作、28剧情挂载；合成纹理"
+    },
+    {
+      "name": "新权威运行时",
+      "status": "pass",
+      "evidence": "62文件校验"
+    },
+    {
+      "name": "治理任务台账",
+      "status": "pass",
+      "evidence": "58项，无错误"
+    },
+    {
+      "name": "核心及视图编译",
+      "status": "pass",
+      "evidence": "系统TypeScript 5.8.3"
+    },
+    {
+      "name": "旧重击特效绘制断言",
+      "status": "fail",
+      "evidence": "前版和本版同一断言失败，未修改测试"
+    },
+    {
+      "name": "真实Creator/手机及Spine",
+      "status": "not_run",
+      "evidence": "缺图、未安装Creator运行环境"
+    },
+    {
+      "name": "生产账号与奖励",
+      "status": "not_run",
+      "evidence": "仍仅开发测试身份及候选奖励"
+    }
+  ],
+  "limitations": [
+    "No production, actual Creator rendering, native authentication, real actor art, arbitrary roster or new story content",
+    "Existing gates remain open; old blood impact assertion failed before and after",
+    "Candidate real maps alternating; faction positive client test synthetic"
+  ],
+  "preservedOriginalFiles": 2804
+}

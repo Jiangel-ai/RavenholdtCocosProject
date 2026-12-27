@@ -1,0 +1,134 @@
+{
+  "taskId": "A06-01",
+  "owner": "A06",
+  "baselineId": "RH-DEV1220-P05-A00-G0-001",
+  "requiredPatches": [
+    "A00-01_A13-01",
+    "A04-01",
+    "A01-01"
+  ],
+  "statusProposal": "review",
+  "mergeAuthorization": "pending_A00_and_A01",
+  "dependencyStatus": {
+    "A00-01": "review",
+    "A01-01": "delivered_not_accepted"
+  },
+  "writeFiles": [
+    "server/src/assets/__init__.py",
+    "server/src/assets/ledger.py",
+    "server/src/assets/test_ledger.py",
+    "old/server/src/assets/README.md",
+    "old/server/src/assets/migration.md",
+    "server/src/assets/contract.json",
+    "server/src/assets/handoff.json"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "ownershipProposal": {
+    "owner": "A06",
+    "patterns": [
+      "server/src/assets",
+      "server/src/assets/*"
+    ],
+    "consult": [
+      "A01",
+      "A02",
+      "A07",
+      "A08",
+      "A14"
+    ],
+    "insertBefore": "A00 historical/unclassified fallback",
+    "note": "Current fallback belongs to A00 and is protected; no shared ownership file edited. A00 must approve new namespace before merge."
+  },
+  "preconditions": [
+    {
+      "path": "server/src/assets/__init__.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/assets/ledger.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/assets/test_ledger.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/server/src/assets/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/server/src/assets/migration.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/assets/contract.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/assets/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "dependencyHashes": {
+    "server/src/online/realm_boundary.py": "5081b101df87b02ef3c1e5b373bea32a4f05bfdefb97751a3064a731c0cdddeb",
+    "server/src/online/service.py": "718591e56b2737a1d8376762838b09e779bb97e391b52078e9b748904d7edb97",
+    "server/src/online/architecture/realm-contract.json": "1020c4fc93a522a1997cb419ac4798542b2f9c6dbf1a5dccab339f68d16958a2"
+  },
+  "outputSha256": {
+    "server/src/assets/__init__.py": "34bb334341b5d987b75bac7a92137775911d250e9354694699a0aa3a5c6240eb",
+    "server/src/assets/ledger.py": "e7b0ea71e3df80110157d91403b345548ee5a435b7e8a40e4197c50b12a1a261",
+    "server/src/assets/test_ledger.py": "13d2304e156614bc2ce12cc43d28e2064cfdd49734f84b92268fbfc5f3a8290c",
+    "old/server/src/assets/README.md": "1fff9658a7e1ffa9443d5df743eec939b31937c46b6bcfa5d17711a7314f1168",
+    "old/server/src/assets/migration.md": "01ef635fbeb33c6e6e68ad72c53b6499089ea5fdfd89ae122c3894bd525ccb4a",
+    "server/src/assets/contract.json": "3d957808696581712a5a03e66ff5dc4efa1de66652a53cf8cc4fe521c318720b"
+  },
+  "evidence": [
+    {
+      "command": "python -m unittest server.src.assets.test_ledger -q",
+      "passed": 16
+    },
+    {
+      "command": "python -m unittest server.src.online.test_realm_boundary -q",
+      "passed": 9
+    },
+    {
+      "command": "python -m unittest discover -s tests -p 'test_online*.py' -q",
+      "passed": 14
+    },
+    {
+      "command": "python -m unittest discover -s tests -p 'test_p1b2*.py' -q",
+      "passed": 19
+    },
+    {
+      "command": "tsc -p tests/tsconfig.core.json",
+      "result": "pass"
+    },
+    {
+      "command": "python -m unittest tests.test_global_hero_roster -q",
+      "passed": 4
+    },
+    {
+      "command": "python tools/launch-management/manage.py ledger",
+      "result": "58 tasks, no errors"
+    }
+  ],
+  "blockers": [
+    "A00 and A01 acceptance, new namespace ownership registration pending",
+    "No approved economic catalog or production migration",
+    "Legacy writers, fortress, XP, equip/enhancement and snapshots not migrated",
+    "No formal API or production environment validation"
+  ],
+  "mergeNotes": [
+    "Review new directory ownership rule, exact writeFiles, prior dependency hashes and path absence. Register cross-owner approval or new rule before using check-patch.",
+    "Apply only in isolated candidate after dependency approval. Rerun tests. Do not modify baseline/ledger to conceal pending gates.",
+    "No auto install; no changes to old files. If rollback before use remove candidate module after approval. Never delete used asset ledger or reactivate legacy grant paths without reconciliation."
+  ],
+  "protectedResourcesChanged": false
+}

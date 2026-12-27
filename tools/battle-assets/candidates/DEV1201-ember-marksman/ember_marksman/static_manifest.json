@@ -1,0 +1,86 @@
+{
+  "id": "ember_marksman",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 488,
+  "files": [
+    {
+      "file": "ember_marksman/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "transparent_pixels": 60732,
+      "sha256": "c326c47d9dede82314d6e3004f423f1cdbf508483d718540b1fec4c416d62751"
+    },
+    {
+      "file": "ember_marksman/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        255,
+        31,
+        803,
+        931
+      ],
+      "transparent_pixels": 845958,
+      "sha256": "f7b3143a67ae64eb28173e48c5ac6c6ed7dc2aaa80653ce8985b60f14e81a36c"
+    },
+    {
+      "file": "ember_marksman/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        69,
+        25,
+        196,
+        233
+      ],
+      "transparent_pixels": 53209,
+      "sha256": "863bd79c5ba74ea9d4e9975cfc7f040f1a8fa7c815605528595faf0302955ac0"
+    },
+    {
+      "file": "ember_marksman/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        50,
+        0,
+        984,
+        1535
+      ],
+      "transparent_pixels": 1003574,
+      "sha256": "dc4c76c195147feb9fdd691031382ffde75eb6b4ccf7bd8402d62cf5965e37bc"
+    },
+    {
+      "file": "ember_marksman/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        994,
+        1536
+      ],
+      "transparent_pixels": 965465,
+      "sha256": "d4fd004a53ee97040582e53358c83eb391cbe05fa6ad1fbd1faec0b9bfd3452b"
+    }
+  ]
+}

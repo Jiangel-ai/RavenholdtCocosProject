@@ -1,0 +1,198 @@
+{
+  "assumptions": {
+    "allBattlesVictorious": true,
+    "allFiveProducersHypotheticallyAvailableAtLv1": true,
+    "baseStorageCapsOnly": true,
+    "battlesPerDay": 3,
+    "collectionWindowHours": 6,
+    "collectionsPerDay": 2,
+    "creditedHoursPerDay": 12,
+    "heroXpPerBattleFromDevConfig": 120,
+    "noPaidEntitlements": true,
+    "noSpendingOrUpgrades": true,
+    "notActualFortressSettlement": true
+  },
+  "rows": [
+    {
+      "day": 1,
+      "hero": {
+        "discardedXp": 0,
+        "experience": 110,
+        "level": 3
+      },
+      "heroXpGross": 360,
+      "resources": {
+        "gold": {
+          "gross": 1440,
+          "overflow": 0,
+          "stored": 1440
+        },
+        "material": {
+          "gross": 360,
+          "overflow": 0,
+          "stored": 360
+        },
+        "soul": {
+          "gross": 240,
+          "overflow": 0,
+          "stored": 240
+        },
+        "stone": {
+          "gross": 540,
+          "overflow": 0,
+          "stored": 540
+        },
+        "wood": {
+          "gross": 720,
+          "overflow": 0,
+          "stored": 720
+        }
+      }
+    },
+    {
+      "day": 7,
+      "hero": {
+        "discardedXp": 0,
+        "experience": 320,
+        "level": 9
+      },
+      "heroXpGross": 2520,
+      "resources": {
+        "gold": {
+          "gross": 10080,
+          "overflow": 80,
+          "stored": 10000
+        },
+        "material": {
+          "gross": 2520,
+          "overflow": 520,
+          "stored": 2000
+        },
+        "soul": {
+          "gross": 1680,
+          "overflow": 680,
+          "stored": 1000
+        },
+        "stone": {
+          "gross": 3780,
+          "overflow": 780,
+          "stored": 3000
+        },
+        "wood": {
+          "gross": 5040,
+          "overflow": 40,
+          "stored": 5000
+        }
+      }
+    },
+    {
+      "day": 14,
+      "hero": {
+        "discardedXp": 0,
+        "experience": 540,
+        "level": 13
+      },
+      "heroXpGross": 5040,
+      "resources": {
+        "gold": {
+          "gross": 20160,
+          "overflow": 10160,
+          "stored": 10000
+        },
+        "material": {
+          "gross": 5040,
+          "overflow": 3040,
+          "stored": 2000
+        },
+        "soul": {
+          "gross": 3360,
+          "overflow": 2360,
+          "stored": 1000
+        },
+        "stone": {
+          "gross": 7560,
+          "overflow": 4560,
+          "stored": 3000
+        },
+        "wood": {
+          "gross": 10080,
+          "overflow": 5080,
+          "stored": 5000
+        }
+      }
+    },
+    {
+      "day": 30,
+      "hero": {
+        "discardedXp": 0,
+        "experience": 350,
+        "level": 20
+      },
+      "heroXpGross": 10800,
+      "resources": {
+        "gold": {
+          "gross": 43200,
+          "overflow": 33200,
+          "stored": 10000
+        },
+        "material": {
+          "gross": 10800,
+          "overflow": 8800,
+          "stored": 2000
+        },
+        "soul": {
+          "gross": 7200,
+          "overflow": 6200,
+          "stored": 1000
+        },
+        "stone": {
+          "gross": 16200,
+          "overflow": 13200,
+          "stored": 3000
+        },
+        "wood": {
+          "gross": 21600,
+          "overflow": 16600,
+          "stored": 5000
+        }
+      }
+    },
+    {
+      "day": 90,
+      "hero": {
+        "discardedXp": 0,
+        "experience": 950,
+        "level": 35
+      },
+      "heroXpGross": 32400,
+      "resources": {
+        "gold": {
+          "gross": 129600,
+          "overflow": 119600,
+          "stored": 10000
+        },
+        "material": {
+          "gross": 32400,
+          "overflow": 30400,
+          "stored": 2000
+        },
+        "soul": {
+          "gross": 21600,
+          "overflow": 20600,
+          "stored": 1000
+        },
+        "stone": {
+          "gross": 48600,
+          "overflow": 45600,
+          "stored": 3000
+        },
+        "wood": {
+          "gross": 64800,
+          "overflow": 59800,
+          "stored": 5000
+        }
+      }
+    }
+  ],
+  "status": "illustrative_development_only"
+}

@@ -1,0 +1,1399 @@
+{
+  "__version__": "1.0.3",
+  "builder": {},
+  "gizmos-infos": {
+    "is2D": true,
+    "is3DIcon": false,
+    "iconSize": 2,
+    "gridVisible": true,
+    "originAxis2D": {
+      "x_visible": true,
+      "y_visible": true,
+      "z_visible": false
+    },
+    "originAxis3D": {
+      "x_visible": true,
+      "y_visible": false,
+      "z_visible": true
+    },
+    "gridColor": [
+      166,
+      166,
+      166,
+      255
+    ],
+    "transformToolName": "position",
+    "pivot": "pivot",
+    "coordinate": "local",
+    "toolsVisibility3d": true
+  },
+  "snap-configs": {
+    "position": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "rotation": 1,
+    "scale": 1,
+    "isPositionSnapEnabled": false,
+    "isRotationSnapEnabled": false,
+    "isScaleSnapEnabled": false
+  },
+  "rect-snap-configs": {
+    "enableSnapping": true,
+    "snapThreshold": 4
+  },
+  "camera-infos": {
+    "dfcdc6dc-262e-4797-b3f0-cd5245b956cd": {
+      "position": {
+        "x": 16.578600467733537,
+        "y": 16.578600467733537,
+        "z": 16.578600467733537
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 865
+      },
+      "scale": 1
+    },
+    "abbb7166-afe4-4e71-8586-db6df4072d3b": {
+      "position": {
+        "x": 16.578600467733537,
+        "y": 16.578600467733537,
+        "z": 16.578600467733537
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 865
+      },
+      "scale": 1
+    },
+    "1b96af03-1d59-4518-8247-85cb6330e42d": {
+      "position": {
+        "x": 15.354498345441385,
+        "y": 15.354498345441385,
+        "z": 15.354498345441378
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "0b901b62-9806-4451-ab74-f525506dbbde": {
+      "position": {
+        "x": 15.354498345441385,
+        "y": 15.354498345441385,
+        "z": 15.354498345441378
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "b05cb077-19c8-4f34-92c5-9d9a83a258fc": {
+      "position": {
+        "x": 15.354498345441385,
+        "y": 15.354498345441385,
+        "z": 15.354498345441378
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "8a5b9cc9-ac7d-47b6-a8e4-31aa99cda571": {
+      "position": {
+        "x": 21.74466865061553,
+        "y": 21.74466865061553,
+        "z": 21.744668650615523
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "0ad03449-62fa-461b-9a95-ed5b5c0f11a9": {
+      "position": {
+        "x": 18.626573501705252,
+        "y": 18.626573501705252,
+        "z": 18.626573501705245
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "ab3358d0-d260-477a-9cf9-53e9f555ce76": {
+      "position": {
+        "x": 15.354498345441385,
+        "y": 15.354498345441385,
+        "z": 15.354498345441378
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "181f1ecf-80d9-4deb-bb26-998df9c2acfd": {
+      "position": {
+        "x": 15.354498345441385,
+        "y": 15.354498345441385,
+        "z": 15.354498345441378
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "eff0cdb2-39b9-4a61-854b-b42b575869ff": {
+      "position": {
+        "x": 15.354498345441385,
+        "y": 15.354498345441385,
+        "z": 15.354498345441378
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "cc07c989-554d-4af7-b94a-55e27572172c": {
+      "position": {
+        "x": 15.354498345441385,
+        "y": 15.354498345441385,
+        "z": 15.354498345441378
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "9d2e4b3f-fff9-42c0-a158-640a160c05cc": {
+      "position": {
+        "x": 15.354498345441385,
+        "y": 15.354498345441385,
+        "z": 15.354498345441378
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "718a5e07-ef49-4461-b97b-a4f7c5ecef91": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "742e9212-8024-4b60-91eb-aad28a315c63": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "bce35bdb-9738-40f8-9e71-f2df5719e7fa": {
+      "position": {
+        "x": 0.42513884634433907,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": -796.5748611536559,
+        "y": -467.0000000000001,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 0.9999999999999998
+    },
+    "f6bf6c66-3080-44bd-9d2a-97b80e71fa07": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "3968e918-4fa5-4853-83ec-97a49b2a6ab4": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "499b3752-2bda-4ad8-a756-a9d02aa16085": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "031ed4a1-d041-4666-9b67-19f6a234b133": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "1cbd1cfd-c561-417d-a376-275b7c0f8cd7": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": -797,
+        "y": -467,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "938ff51c-bba8-47c8-aa95-0388eae1cfee": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "92c21a77-33c9-4be5-830a-39e198ce0255": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "05adb4f9-962b-455c-871c-d1bd1a9a0e6d": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 934
+      },
+      "scale": 1
+    },
+    "ce01ea1d-bde6-4d6c-8d14-edf5e37a9882": {
+      "position": {
+        "x": 519.308909838664,
+        "y": 298.7138925194905,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 366.53843407859114,
+        "y": 228.23343454136483,
+        "width": 1216,
+        "height": 561
+      },
+      "scale": 3.97982657954714
+    },
+    "46c82952-3ad3-4bb2-98b7-85ef58166f15": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "350bcc98-3b85-4614-bd9e-8b91aa746fd3": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": -797,
+        "y": -306,
+        "width": 1594,
+        "height": 612
+      },
+      "scale": 1
+    },
+    "6a6ab628-627e-47c2-a5ea-c259a4abab61": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1594,
+        "height": 612
+      },
+      "scale": 1
+    },
+    "1973fc49-f08e-4120-800f-966d0ec6bb6a": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "b3bbe6d6-a110-455e-a49b-e6e604550404": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1356,
+        "height": 612
+      },
+      "scale": 1
+    },
+    "c425e8e2-f780-495d-b4ab-8d161f0c3cf3": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": -678,
+        "y": -306,
+        "width": 450,
+        "height": 225
+      },
+      "scale": 1
+    },
+    "6e0d26d9-6797-4ee6-ab29-7addad5980bd": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": -678,
+        "y": -306,
+        "width": 1356,
+        "height": 612
+      },
+      "scale": 1
+    },
+    "bc557bf1-418a-4ba9-9021-59b590fd6f7c": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1356,
+        "height": 612
+      },
+      "scale": 1
+    },
+    "2d17e85d-5f5a-4459-b06d-78fb8cf73b81": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1356,
+        "height": 612
+      },
+      "scale": 1
+    },
+    "cb500650-d997-458e-8dae-867e531d4bd6": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "066e3deb-56e5-45d8-91fc-83ab339d2b6f": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "2f8d55dc-b2b9-44b8-af97-9943cf45e939": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "5ee53ded-8100-4fd0-8bf4-cc0b1c5dac1c": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": -678,
+        "y": -306,
+        "width": 1356,
+        "height": 612
+      },
+      "scale": 1
+    },
+    "db900aff-e890-40f2-b67c-9986b9ce3530": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1356,
+        "height": 612
+      },
+      "scale": 1
+    },
+    "938763b0-ef91-4723-9f93-69cbbed38b74": {
+      "position": {
+        "x": -1784,
+        "y": -2151,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": -2909,
+        "y": -2901,
+        "width": 1216,
+        "height": 561
+      },
+      "scale": 1
+    },
+    "a50563fd-f493-4905-89ab-2a811ad0d1cd": {
+      "position": {
+        "x": -2822,
+        "y": -2819.5,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": -3430,
+        "y": -3100,
+        "width": 1216,
+        "height": 561
+      },
+      "scale": 1
+    },
+    "7ddeaf56-bedb-4c64-8993-aee6bbf7d79b": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": -678,
+        "y": -306,
+        "width": 1356,
+        "height": 612
+      },
+      "scale": 1
+    },
+    "6d98efdb-7d1d-4ce4-87a9-629bed95623f": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "65e9f7c8-3674-4366-9ab6-2021ded1f0bd": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "ce15e2be-68cd-4def-b3e7-e596337f94d2": {
+      "position": {
+        "x": 678,
+        "y": 306,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1356,
+        "height": 612
+      },
+      "scale": 1
+    },
+    "5a06d5dc-97e4-4449-9e48-87d064d6a82c": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "5e63226a-5199-4cfb-8309-8c598111fc87": {
+      "position": {
+        "x": 608,
+        "y": 280.5,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1216,
+        "height": 561
+      },
+      "scale": 1
+    },
+    "607c4a60-4e21-4fce-b650-9e9348ea2724": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "ce29b53f-0af9-43b3-8856-4105e66a1db1": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "fe7dd915-841c-4ae1-a633-e6bfa8974cd0": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "scale": 1
+    },
+    "ad21ca97-9eac-4284-ace3-0afe8e41b23c": {
+      "position": {
+        "x": -3102,
+        "y": -2817,
+        "z": 5000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": -3710,
+        "y": -3097.5,
+        "width": 1216,
+        "height": 561
+      },
+      "scale": 1
+    }
+  },
+  "camera-uuids": [
+    "dfcdc6dc-262e-4797-b3f0-cd5245b956cd",
+    "abbb7166-afe4-4e71-8586-db6df4072d3b",
+    "1b96af03-1d59-4518-8247-85cb6330e42d",
+    "0b901b62-9806-4451-ab74-f525506dbbde",
+    "b05cb077-19c8-4f34-92c5-9d9a83a258fc",
+    "8a5b9cc9-ac7d-47b6-a8e4-31aa99cda571",
+    "0ad03449-62fa-461b-9a95-ed5b5c0f11a9",
+    "ab3358d0-d260-477a-9cf9-53e9f555ce76",
+    "181f1ecf-80d9-4deb-bb26-998df9c2acfd",
+    "eff0cdb2-39b9-4a61-854b-b42b575869ff",
+    "cc07c989-554d-4af7-b94a-55e27572172c",
+    "9d2e4b3f-fff9-42c0-a158-640a160c05cc",
+    "718a5e07-ef49-4461-b97b-a4f7c5ecef91",
+    "742e9212-8024-4b60-91eb-aad28a315c63",
+    "bce35bdb-9738-40f8-9e71-f2df5719e7fa",
+    "f6bf6c66-3080-44bd-9d2a-97b80e71fa07",
+    "3968e918-4fa5-4853-83ec-97a49b2a6ab4",
+    "499b3752-2bda-4ad8-a756-a9d02aa16085",
+    "031ed4a1-d041-4666-9b67-19f6a234b133",
+    "1cbd1cfd-c561-417d-a376-275b7c0f8cd7",
+    "938ff51c-bba8-47c8-aa95-0388eae1cfee",
+    "92c21a77-33c9-4be5-830a-39e198ce0255",
+    "05adb4f9-962b-455c-871c-d1bd1a9a0e6d",
+    "ce01ea1d-bde6-4d6c-8d14-edf5e37a9882",
+    "46c82952-3ad3-4bb2-98b7-85ef58166f15",
+    "350bcc98-3b85-4614-bd9e-8b91aa746fd3",
+    "6a6ab628-627e-47c2-a5ea-c259a4abab61",
+    "1973fc49-f08e-4120-800f-966d0ec6bb6a",
+    "b3bbe6d6-a110-455e-a49b-e6e604550404",
+    "c425e8e2-f780-495d-b4ab-8d161f0c3cf3",
+    "6e0d26d9-6797-4ee6-ab29-7addad5980bd",
+    "bc557bf1-418a-4ba9-9021-59b590fd6f7c",
+    "2d17e85d-5f5a-4459-b06d-78fb8cf73b81",
+    "cb500650-d997-458e-8dae-867e531d4bd6",
+    "066e3deb-56e5-45d8-91fc-83ab339d2b6f",
+    "2f8d55dc-b2b9-44b8-af97-9943cf45e939",
+    "5ee53ded-8100-4fd0-8bf4-cc0b1c5dac1c",
+    "db900aff-e890-40f2-b67c-9986b9ce3530",
+    "938763b0-ef91-4723-9f93-69cbbed38b74",
+    "a50563fd-f493-4905-89ab-2a811ad0d1cd",
+    "7ddeaf56-bedb-4c64-8993-aee6bbf7d79b",
+    "6d98efdb-7d1d-4ce4-87a9-629bed95623f",
+    "65e9f7c8-3674-4366-9ab6-2021ded1f0bd",
+    "ce15e2be-68cd-4def-b3e7-e596337f94d2",
+    "5a06d5dc-97e4-4449-9e48-87d064d6a82c",
+    "5e63226a-5199-4cfb-8309-8c598111fc87",
+    "607c4a60-4e21-4fce-b650-9e9348ea2724",
+    "ce29b53f-0af9-43b3-8856-4105e66a1db1",
+    "fe7dd915-841c-4ae1-a633-e6bfa8974cd0",
+    "ad21ca97-9eac-4284-ace3-0afe8e41b23c"
+  ],
+  "camera": {
+    "color": [
+      48,
+      48,
+      48,
+      255
+    ],
+    "fov": 45,
+    "far": 10000,
+    "near": 0.01,
+    "wheelSpeed": 0.01,
+    "wanderSpeed": 10,
+    "enableAcceleration": true,
+    "size": "__default_design__",
+    "far2D": 10000,
+    "near2D": 1,
+    "wheelSpeed2D": 6,
+    "iso": 0,
+    "aperture": 19,
+    "shutter": 7
+  },
+  "scene_view": {
+    "isSceneLightOn": true,
+    "output_device": "__default_design__"
+  },
+  "game-view": {
+    "devicesInfo": {
+      "name": "设备名称1560×720",
+      "type": "device",
+      "width": 1560,
+      "height": 720
+    },
+    "rotate": false,
+    "scaleValue": 78,
+    "sliderValue": 38
+  },
+  "float-window": {
+    "position": {
+      "cc": {
+        "Camera": {
+          "dock": false,
+          "top": null,
+          "bottom": 10,
+          "left": null,
+          "right": 10
+        }
+      }
+    }
+  }
+}

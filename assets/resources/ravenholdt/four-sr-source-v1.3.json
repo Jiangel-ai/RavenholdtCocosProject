@@ -1,0 +1,1178 @@
+{
+  "title": "鸦巢堡：暗潮余烬｜四名剧情SR设计交接 V1.3",
+  "revision_date": "2026-11-23",
+  "replaces": "鸦巢堡_四名剧情SR_设计交接说明_V1.2.md；更新驱散群体结算、连珠射击逐段获取力气、等级升级不得四维零增长",
+  "source_priority": [
+    "当前对话用户最新明确决定",
+    "世界观与第一篇剧情设计V2.4（人物、剧情）",
+    "游戏策划文档V2.3（机制背景；有冲突以新规则为准）",
+    "本版助手补全的待验收提案"
+  ],
+  "attributes_order": [
+    "HP",
+    "ATK",
+    "PDEF",
+    "MDEF"
+  ],
+  "growth_constraints": {
+    "six_star_level1_total_range": [
+      40,
+      50
+    ],
+    "six_star_level65_total_range": [
+      225,
+      250
+    ],
+    "level1_total_delta_per_star": 2,
+    "level65_adjacent_star_target_increase_percent": {
+      "6_over_5": 5,
+      "5_over_4": 3,
+      "4_over_3": 2,
+      "3_over_2": 2,
+      "2_over_1": 2
+    },
+    "level_up_single_attribute_max": 1,
+    "star_growth_method": "每星级独立初始四维+四个模板ID；无独立星级倍率、阶段补正",
+    "level_up_single_attribute_max_explanation": "仅指32位模板控制的裸装基础升级；装备/科技/等级突破独立结算。若突破自动随升级触发，须再澄清绝对+1限制。",
+    "no_empty_level_up": true,
+    "no_empty_level_up_explanation": "每次等级升级四维模板位之和>=1；2—33与34—65两段均必须成立；原样重复同一32位模板。",
+    "template_variant_rule": "模板编号Tn由(65级-1级)/2确定；同Tn的.1/.2变体popcount不变，仅改变1的分布；.1前密后疏，.2前疏后密。"
+  },
+  "templates": {
+    "T17": {
+      "bits": "10101010101010110101010101010101",
+      "uint32_hex": "0xAAAB5555",
+      "ones": 17
+    },
+    "T18": {
+      "bits": "10101011010101011010101101010101",
+      "uint32_hex": "0xAB55AB55",
+      "ones": 18
+    },
+    "T19": {
+      "bits": "10101101011010110101011010110101",
+      "uint32_hex": "0xAD6B56B5",
+      "ones": 19
+    },
+    "T20": {
+      "bits": "10110101101101011011010110110101",
+      "uint32_hex": "0xB5B5B5B5",
+      "ones": 20
+    },
+    "T21": {
+      "bits": "10110110110110110101101101101101",
+      "uint32_hex": "0xB6DB5B6D",
+      "ones": 21
+    },
+    "T22": {
+      "bits": "10110111011011011011011101101101",
+      "uint32_hex": "0xB76DB76D",
+      "ones": 22
+    },
+    "T23": {
+      "bits": "10111011011101110110111011011101",
+      "uint32_hex": "0xBB776EDD",
+      "ones": 23
+    },
+    "T24": {
+      "bits": "11011101110111011101110111011101",
+      "uint32_hex": "0xDDDDDDDD",
+      "ones": 24
+    },
+    "T25": {
+      "bits": "11011101111011110111011110111011",
+      "uint32_hex": "0xDDEF77BB",
+      "ones": 25
+    },
+    "T26": {
+      "bits": "11011111011110111101111101111011",
+      "uint32_hex": "0xDF7BDF7B",
+      "ones": 26
+    },
+    "T27": {
+      "bits": "11101111101111110111110111110111",
+      "uint32_hex": "0xEFBF7DF7",
+      "ones": 27
+    },
+    "T28": {
+      "bits": "11110111111101111111011111110111",
+      "uint32_hex": "0xF7F7F7F7",
+      "ones": 28
+    },
+    "T29": {
+      "bits": "11111011111111110111111111011111",
+      "uint32_hex": "0xFBFF7FDF",
+      "ones": 29
+    },
+    "T17.1": {
+      "bits": "11011011011101101001010010010100",
+      "uint32_hex": "0xDB769494",
+      "ones": 17,
+      "variant_of": "T17",
+      "distribution": "前密后疏",
+      "first_16_ones": 11,
+      "last_16_ones": 6
+    },
+    "T17.2": {
+      "bits": "10010100100101001101101101110110",
+      "uint32_hex": "0x9494DB76",
+      "ones": 17,
+      "variant_of": "T17",
+      "distribution": "前疏后密",
+      "first_16_ones": 6,
+      "last_16_ones": 11
+    },
+    "T19.1": {
+      "bits": "01110111011101110100101010100101",
+      "uint32_hex": "0x77774AA5",
+      "ones": 19,
+      "variant_of": "T19",
+      "distribution": "前密后疏",
+      "first_16_ones": 12,
+      "last_16_ones": 7
+    },
+    "T19.2": {
+      "bits": "01001010101001010111011101110111",
+      "uint32_hex": "0x4AA57777",
+      "ones": 19,
+      "variant_of": "T19",
+      "distribution": "前疏后密",
+      "first_16_ones": 7,
+      "last_16_ones": 12
+    },
+    "T20.1": {
+      "bits": "11101110111011101010101010101010",
+      "uint32_hex": "0xEEEEAAAA",
+      "ones": 20,
+      "variant_of": "T20",
+      "distribution": "前密后疏",
+      "first_16_ones": 12,
+      "last_16_ones": 8
+    },
+    "T20.2": {
+      "bits": "10101010101010101110111011101110",
+      "uint32_hex": "0xAAAAEEEE",
+      "ones": 20,
+      "variant_of": "T20",
+      "distribution": "前疏后密",
+      "first_16_ones": 8,
+      "last_16_ones": 12
+    },
+    "T21.1": {
+      "bits": "11110111101111011010101010101010",
+      "uint32_hex": "0xF7BDAAAA",
+      "ones": 21,
+      "variant_of": "T21",
+      "distribution": "前密后疏",
+      "first_16_ones": 13,
+      "last_16_ones": 8
+    },
+    "T21.2": {
+      "bits": "10101010101010101111011110111101",
+      "uint32_hex": "0xAAAAF7BD",
+      "ones": 21,
+      "variant_of": "T21",
+      "distribution": "前疏后密",
+      "first_16_ones": 8,
+      "last_16_ones": 13
+    },
+    "T22.1": {
+      "bits": "10111101111011110101101010101101",
+      "uint32_hex": "0xBDEF5AAD",
+      "ones": 22,
+      "variant_of": "T22",
+      "distribution": "前密后疏",
+      "first_16_ones": 13,
+      "last_16_ones": 9
+    },
+    "T22.2": {
+      "bits": "01011010101011011011110111101111",
+      "uint32_hex": "0x5AADBDEF",
+      "ones": 22,
+      "variant_of": "T22",
+      "distribution": "前疏后密",
+      "first_16_ones": 9,
+      "last_16_ones": 13
+    },
+    "T23.1": {
+      "bits": "10111111101111110101101010101101",
+      "uint32_hex": "0xBFBF5AAD",
+      "ones": 23,
+      "variant_of": "T23",
+      "distribution": "前密后疏",
+      "first_16_ones": 14,
+      "last_16_ones": 9
+    },
+    "T23.2": {
+      "bits": "01011010101011011011111110111111",
+      "uint32_hex": "0x5AADBFBF",
+      "ones": 23,
+      "variant_of": "T23",
+      "distribution": "前疏后密",
+      "first_16_ones": 9,
+      "last_16_ones": 14
+    },
+    "T26.1": {
+      "bits": "11111111111101111101101101110110",
+      "uint32_hex": "0xFFF7DB76",
+      "ones": 26,
+      "variant_of": "T26",
+      "distribution": "前密后疏",
+      "first_16_ones": 15,
+      "last_16_ones": 11
+    },
+    "T26.2": {
+      "bits": "11011011011101101111111111110111",
+      "uint32_hex": "0xDB76FFF7",
+      "ones": 26,
+      "variant_of": "T26",
+      "distribution": "前疏后密",
+      "first_16_ones": 11,
+      "last_16_ones": 15
+    },
+    "T27.1": {
+      "bits": "11111111111111111101101101110110",
+      "uint32_hex": "0xFFFFDB76",
+      "ones": 27,
+      "variant_of": "T27",
+      "distribution": "前密后疏",
+      "first_16_ones": 16,
+      "last_16_ones": 11
+    },
+    "T27.2": {
+      "bits": "11011011011101101111111111111111",
+      "uint32_hex": "0xDB76FFFF",
+      "ones": 27,
+      "variant_of": "T27",
+      "distribution": "前疏后密",
+      "first_16_ones": 11,
+      "last_16_ones": 16
+    }
+  },
+  "level_rule": {
+    "start_level": 1,
+    "max_level": 65,
+    "bit_index": "(new_level-2)%32; MSB is index 0",
+    "per_level_gain": "(uint32_mask >> (31-((new_level-2)%32))) & 1",
+    "level33_formula": "initial+popcount(mask)",
+    "level65_formula": "initial+2*popcount(mask)",
+    "segments": [
+      "2..33",
+      "34..65"
+    ],
+    "stage_adjustment": null,
+    "separate_star_growth_multiplier": null,
+    "per_level_total_gain_min": 1,
+    "per_level_total_gain_max": 4,
+    "validation": "对每个英雄每个星级枚举2—65级：单项0/1、总增长>=1、65级结果正确；并校验高星级同等级四维不低于低星级（额外质量检查）。"
+  },
+  "breakthrough_hp": {
+    "10": 2,
+    "20": 2,
+    "30": 3,
+    "40": 3,
+    "50": 4,
+    "60": 4
+  },
+  "max_class_tech": {
+    "战士": [
+      20,
+      8,
+      10,
+      10
+    ],
+    "游侠": [
+      16,
+      14,
+      8,
+      8
+    ],
+    "法师": [
+      16,
+      14,
+      6,
+      10
+    ],
+    "祭司": [
+      20,
+      8,
+      10,
+      10
+    ]
+  },
+  "equipment": {
+    "max_legendary_upgrade": 18,
+    "one_hand_atk": {
+      "plus_0": 5,
+      "per_level": 1,
+      "plus_18": 23
+    },
+    "two_hand_atk": {
+      "plus_0": 9,
+      "cycle": [
+        1,
+        1,
+        2
+      ],
+      "plus_18": 33
+    },
+    "shield_pdef": {
+      "plus_0": 4,
+      "per_level": 1,
+      "plus_18": 22
+    },
+    "armor": {
+      "plus_18_hp": 24,
+      "plus_18_total_pdef_mdef": 33,
+      "distribution_by_hero": {
+        "lorn": [
+          22,
+          11
+        ],
+        "kai": [
+          17,
+          16
+        ],
+        "veil": [
+          11,
+          22
+        ],
+        "elia": [
+          16,
+          17
+        ]
+      }
+    },
+    "accessory": {
+      "default_stat_bonus": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "design_principle": "大部分饰品提供特殊机制而非四维；例如护卫范围+1；特殊饰品逐件定义，禁止自动添加HP/双防",
+      "equipped_mechanism_in_current_panel": false
+    }
+  },
+  "combat": {
+    "turn_order": "玩家交替选择本轮尚未行动的己方角色，每角色每轮1次；先选权逐轮规则未定",
+    "damage_formula": "(ATK * skill_multiplier * element_multiplier - corresponding_DEF) * other_modifiers",
+    "element_advantage": 1.3,
+    "element_disadvantage": 0.8,
+    "element_cycle_advantage": [
+      "圣光>鲜血",
+      "鲜血>深渊",
+      "深渊>烈焰",
+      "烈焰>白骨",
+      "白骨>圣光"
+    ],
+    "element_cycle_synergy": [
+      "圣光>烈焰",
+      "烈焰>鲜血",
+      "鲜血>白骨",
+      "白骨>深渊",
+      "深渊>圣光"
+    ],
+    "rounding": "floor/min1 were simulation assumptions, not formally confirmed",
+    "cooldown": "CD1不能连续相邻两轮使用；CD2跳过接下来两轮",
+    "counterattack": "每完整回合最多1次，须在攻击范围内",
+    "skill_slots_initial": 2,
+    "skill_slots_late": 3,
+    "passives_use_slots": true,
+    "basic_attack_coefficient": 1.0,
+    "strength_gauge": "仅装备力气技时显示，上限3；普通单次有效攻击或实际承伤+1；凯伊连珠射击特殊：每段有效伤害各+1，一次施法最多+3，满槽可下一行动使用已装备的暮鸦穿心；AOE施法仍按一次主动事件+1，其他多段及受击逐段规则待明确。",
+    "aoe_damage_multiplier_general_range": [
+      0.5,
+      0.8
+    ],
+    "aoe_size_rule": "通常命中范围越大，单目标倍率越低；普通范围伤害建议2—3格0.8、十字5格0.7、7—9格0.6、10格以上0.5（仅参考分档）",
+    "aoe_and_healing": "此规则针对伤害型范围技能，不适用于群体治疗；凯伊多段单体攻击也不是AOE",
+    "previous_simulations": "旧版余烬扇流1.1倍率及饰品属性模拟不能用于新版本伤害/胜负结论；本版不重新模拟",
+    "strength_gauge_multihit_exception": {
+      "skill": "连珠射击",
+      "per_effective_hit": 1,
+      "max_per_cast": 3,
+      "gauge_cap": 3,
+      "note": "同一施法三段均造成有效伤害即可+3；不等于每次施法无条件+3"
+    },
+    "dispel_on_heal": {
+      "skill": "驱散",
+      "per_healed_ally_max": 2,
+      "aoe_targets": "每名被治疗友军分别移除最多2个可驱散减益",
+      "requires_passive_equipped": true
+    }
+  },
+  "heroes": [
+    {
+      "id": "lorn",
+      "name": "洛恩·荒原之盾",
+      "class": "战士",
+      "element": "鲜血",
+      "gender": "男",
+      "race": "人类",
+      "join": "I·0-1",
+      "role": "护卫、阻断、承伤",
+      "stars": {
+        "6": {
+          "initial": [
+            19,
+            9,
+            9,
+            5
+          ],
+          "level65": [
+            61,
+            59,
+            57,
+            49
+          ],
+          "level65_total": 226,
+          "template_ids": [
+            "T21",
+            "T25",
+            "T24",
+            "T22"
+          ]
+        },
+        "5": {
+          "initial": [
+            18,
+            8,
+            9,
+            5
+          ],
+          "level65": [
+            58,
+            56,
+            55,
+            47
+          ],
+          "level65_total": 216,
+          "template_ids": [
+            "T20",
+            "T24",
+            "T23.2",
+            "T21"
+          ]
+        },
+        "4": {
+          "initial": [
+            17,
+            8,
+            8,
+            5
+          ],
+          "level65": [
+            57,
+            54,
+            54,
+            45
+          ],
+          "level65_total": 210,
+          "template_ids": [
+            "T20",
+            "T23",
+            "T23.2",
+            "T20"
+          ]
+        },
+        "3": {
+          "initial": [
+            17,
+            7,
+            7,
+            5
+          ],
+          "level65": [
+            55,
+            53,
+            53,
+            45
+          ],
+          "level65_total": 206,
+          "template_ids": [
+            "T19",
+            "T23",
+            "T23.2",
+            "T20"
+          ]
+        },
+        "2": {
+          "initial": [
+            16,
+            6,
+            7,
+            5
+          ],
+          "level65": [
+            54,
+            52,
+            51,
+            45
+          ],
+          "level65_total": 202,
+          "template_ids": [
+            "T19",
+            "T23",
+            "T22.2",
+            "T20"
+          ]
+        },
+        "1": {
+          "initial": [
+            16,
+            6,
+            5,
+            5
+          ],
+          "level65": [
+            54,
+            52,
+            49,
+            43
+          ],
+          "level65_total": 198,
+          "template_ids": [
+            "T19",
+            "T23",
+            "T22",
+            "T19.2"
+          ]
+        }
+      },
+      "max_geared_six_star": [
+        123,
+        90,
+        111,
+        70
+      ],
+      "skills": [
+        {
+          "name": "护卫",
+          "origin": "职业",
+          "type": "主动",
+          "range": 2,
+          "cd": 2,
+          "effect": "保护2格内友军，持续2回合，每轮拦截最多2次非范围攻击，不可驱散",
+          "status": "既定"
+        },
+        {
+          "name": "猛击",
+          "origin": "职业",
+          "type": "主动",
+          "range": 1,
+          "cd": 1,
+          "multiplier": 1.3,
+          "effect": "单体物理伤害",
+          "status": "既定"
+        },
+        {
+          "name": "断路重斩",
+          "origin": "固有",
+          "type": "主动",
+          "range": 1,
+          "cd": 1,
+          "multiplier": 1.5,
+          "effect": "单体物理伤害，目标下一次行动移动力-1，不叠加",
+          "status": "补全方案"
+        },
+        {
+          "name": "守路誓言",
+          "origin": "固有",
+          "type": "被动",
+          "effect": "携带护卫时，护卫每轮拦截上限+1（2→3）；占技能槽",
+          "status": "补全方案"
+        }
+      ]
+    },
+    {
+      "id": "kai",
+      "name": "凯伊·暮鸦斥候",
+      "class": "游侠",
+      "element": "烈焰",
+      "gender": "男",
+      "race": "人类",
+      "join": "I·1-2",
+      "role": "远程物理、追击、斩杀",
+      "stars": {
+        "6": {
+          "initial": [
+            17,
+            11,
+            8,
+            6
+          ],
+          "level65": [
+            55,
+            67,
+            50,
+            54
+          ],
+          "level65_total": 226,
+          "template_ids": [
+            "T19",
+            "T28",
+            "T21",
+            "T24"
+          ]
+        },
+        "5": {
+          "initial": [
+            16,
+            10,
+            8,
+            6
+          ],
+          "level65": [
+            52,
+            64,
+            48,
+            52
+          ],
+          "level65_total": 216,
+          "template_ids": [
+            "T18",
+            "T27",
+            "T20",
+            "T23"
+          ]
+        },
+        "4": {
+          "initial": [
+            15,
+            10,
+            7,
+            6
+          ],
+          "level65": [
+            51,
+            62,
+            47,
+            50
+          ],
+          "level65_total": 210,
+          "template_ids": [
+            "T18",
+            "T26",
+            "T20",
+            "T22"
+          ]
+        },
+        "3": {
+          "initial": [
+            15,
+            9,
+            7,
+            5
+          ],
+          "level65": [
+            49,
+            61,
+            47,
+            49
+          ],
+          "level65_total": 206,
+          "template_ids": [
+            "T17",
+            "T26",
+            "T20",
+            "T22"
+          ]
+        },
+        "2": {
+          "initial": [
+            14,
+            9,
+            6,
+            5
+          ],
+          "level65": [
+            48,
+            61,
+            46,
+            47
+          ],
+          "level65_total": 202,
+          "template_ids": [
+            "T17",
+            "T26",
+            "T20",
+            "T21"
+          ]
+        },
+        "1": {
+          "initial": [
+            13,
+            8,
+            6,
+            5
+          ],
+          "level65": [
+            47,
+            60,
+            44,
+            47
+          ],
+          "level65_total": 198,
+          "template_ids": [
+            "T17",
+            "T26.2",
+            "T19",
+            "T21"
+          ]
+        }
+      },
+      "max_geared_six_star": [
+        113,
+        114,
+        75,
+        78
+      ],
+      "skills": [
+        {
+          "name": "射击",
+          "origin": "职业",
+          "type": "主动",
+          "range": 3,
+          "cd": 1,
+          "multiplier": 1.3,
+          "effect": "单体物理伤害",
+          "status": "既定"
+        },
+        {
+          "name": "连珠射击",
+          "origin": "职业",
+          "type": "主动",
+          "range": 3,
+          "cd": 3,
+          "hits": 3,
+          "multiplier_per_hit": 0.6,
+          "effect": "3段×0.6倍单体物理攻击，每段分别扣除目标完整物防；每段造成有效伤害时凯伊获得1点力气，三段全部有效伤害最多获得3点（力气槽上限3），可在下一次行动使用已装备的暮鸦穿心",
+          "status": "用户本次明确：每段有效伤害分别获得1点力气；3段×0.6倍、CD3及每段完整扣物防沿用既定",
+          "strength_gain_per_effective_hit": 1,
+          "max_strength_gain_per_cast": 3
+        },
+        {
+          "name": "截路箭",
+          "origin": "固有",
+          "type": "主动",
+          "range": 3,
+          "cd": 1,
+          "multiplier": 1.5,
+          "effect": "单体物理伤害，目标下一次行动移动力-1，不叠加",
+          "status": "补全方案"
+        },
+        {
+          "name": "暮鸦穿心",
+          "origin": "固有",
+          "type": "力气主动",
+          "range": 3,
+          "cd": 3,
+          "strength_cost": 3,
+          "multiplier": 1.8,
+          "effect": "单体物理伤害，释放清空力气槽",
+          "status": "消耗3点力气、1.8倍、CD3为用户明确；射程3与释放清空力气为当前设计细则"
+        }
+      ]
+    },
+    {
+      "id": "veil",
+      "name": "薇尔·灰烬学者",
+      "class": "法师",
+      "element": "烈焰",
+      "gender": "女",
+      "race": "人类",
+      "join": "I·1-1",
+      "role": "范围魔法、武器削弱、单体爆发",
+      "stars": {
+        "6": {
+          "initial": [
+            16,
+            11,
+            7,
+            8
+          ],
+          "level65": [
+            52,
+            69,
+            49,
+            58
+          ],
+          "level65_total": 228,
+          "template_ids": [
+            "T18",
+            "T29",
+            "T21",
+            "T25"
+          ]
+        },
+        "5": {
+          "initial": [
+            15,
+            10,
+            7,
+            8
+          ],
+          "level65": [
+            49,
+            66,
+            47,
+            56
+          ],
+          "level65_total": 218,
+          "template_ids": [
+            "T17",
+            "T28",
+            "T20",
+            "T24"
+          ]
+        },
+        "4": {
+          "initial": [
+            14,
+            10,
+            6,
+            8
+          ],
+          "level65": [
+            48,
+            64,
+            46,
+            54
+          ],
+          "level65_total": 212,
+          "template_ids": [
+            "T17",
+            "T27",
+            "T20",
+            "T23"
+          ]
+        },
+        "3": {
+          "initial": [
+            14,
+            9,
+            6,
+            7
+          ],
+          "level65": [
+            48,
+            63,
+            44,
+            53
+          ],
+          "level65_total": 208,
+          "template_ids": [
+            "T17",
+            "T27.2",
+            "T19",
+            "T23"
+          ]
+        },
+        "2": {
+          "initial": [
+            13,
+            9,
+            6,
+            6
+          ],
+          "level65": [
+            47,
+            63,
+            44,
+            50
+          ],
+          "level65_total": 204,
+          "template_ids": [
+            "T17",
+            "T27.2",
+            "T19",
+            "T22"
+          ]
+        },
+        "1": {
+          "initial": [
+            12,
+            8,
+            6,
+            6
+          ],
+          "level65": [
+            46,
+            62,
+            44,
+            48
+          ],
+          "level65_total": 200,
+          "template_ids": [
+            "T17",
+            "T27.2",
+            "T19",
+            "T21"
+          ]
+        }
+      },
+      "max_geared_six_star": [
+        110,
+        116,
+        66,
+        90
+      ],
+      "skills": [
+        {
+          "name": "能量冲击",
+          "origin": "职业",
+          "type": "主动",
+          "range": 3,
+          "cd": 1,
+          "multiplier": 1.3,
+          "effect": "单体魔法伤害",
+          "status": "既定"
+        },
+        {
+          "name": "锈武",
+          "origin": "职业",
+          "type": "被动",
+          "effect": "携带后伤害技能命中敌人，使其武器攻击加成-5，持续2回合，不叠加可刷新；占槽",
+          "status": "既定（固定-5，后期是否需成长待定）"
+        },
+        {
+          "name": "余烬扇流",
+          "origin": "固有",
+          "type": "主动",
+          "range": 3,
+          "cd": 2,
+          "multiplier": 0.7,
+          "shape": "中心+上下左右1格",
+          "effect": "十字5格范围魔法伤害；每个命中目标分别按0.7倍率和目标魔防结算",
+          "status": "AOE通用倍率0.5—0.8为用户新确认原则；十字5格0.7倍为本版建议，待单项确认"
+        },
+        {
+          "name": "灰烬熔解",
+          "origin": "固有",
+          "type": "主动",
+          "range": 3,
+          "cd": 3,
+          "multiplier": 1.7,
+          "effect": "单体魔法伤害，不耗力气",
+          "status": "补全方案"
+        }
+      ]
+    },
+    {
+      "id": "elia",
+      "name": "艾莉亚·行旅圣烛",
+      "class": "祭司",
+      "element": "圣光",
+      "gender": "女",
+      "race": "人类",
+      "join": "I·0-1",
+      "role": "单体治疗、十字群疗、攻击增益、驱散",
+      "stars": {
+        "6": {
+          "initial": [
+            17,
+            9,
+            9,
+            7
+          ],
+          "level65": [
+            57,
+            55,
+            53,
+            61
+          ],
+          "level65_total": 226,
+          "template_ids": [
+            "T20",
+            "T23",
+            "T22",
+            "T27"
+          ]
+        },
+        "5": {
+          "initial": [
+            16,
+            8,
+            9,
+            7
+          ],
+          "level65": [
+            54,
+            52,
+            51,
+            59
+          ],
+          "level65_total": 216,
+          "template_ids": [
+            "T19",
+            "T22",
+            "T21",
+            "T26"
+          ]
+        },
+        "4": {
+          "initial": [
+            15,
+            8,
+            8,
+            7
+          ],
+          "level65": [
+            53,
+            50,
+            50,
+            57
+          ],
+          "level65_total": 210,
+          "template_ids": [
+            "T19",
+            "T21",
+            "T21.2",
+            "T25"
+          ]
+        },
+        "3": {
+          "initial": [
+            15,
+            7,
+            8,
+            6
+          ],
+          "level65": [
+            53,
+            49,
+            48,
+            56
+          ],
+          "level65_total": 206,
+          "template_ids": [
+            "T19",
+            "T21",
+            "T20.2",
+            "T25"
+          ]
+        },
+        "2": {
+          "initial": [
+            14,
+            7,
+            7,
+            6
+          ],
+          "level65": [
+            52,
+            49,
+            47,
+            54
+          ],
+          "level65_total": 202,
+          "template_ids": [
+            "T19",
+            "T21",
+            "T20.2",
+            "T24"
+          ]
+        },
+        "1": {
+          "initial": [
+            13,
+            7,
+            6,
+            6
+          ],
+          "level65": [
+            51,
+            47,
+            46,
+            54
+          ],
+          "level65_total": 198,
+          "template_ids": [
+            "T19",
+            "T20",
+            "T20.2",
+            "T24"
+          ]
+        }
+      },
+      "max_geared_six_star": [
+        119,
+        86,
+        101,
+        88
+      ],
+      "skills": [
+        {
+          "name": "治疗",
+          "origin": "职业",
+          "type": "主动",
+          "range": 3,
+          "cd": 0,
+          "multiplier": 1.0,
+          "effect": "恢复施法者魔法攻击×1.0的HP，可自疗",
+          "status": "既定"
+        },
+        {
+          "name": "驱散",
+          "origin": "职业",
+          "type": "被动",
+          "effect": "被动占槽：携带后每次使用治疗类技能，所有被治疗的友军各自移除最多2个可驱散减益；单疗作用于该目标，群疗对每名被治疗友军分别结算",
+          "status": "用户本次明确：群疗为所有被治疗友军各驱散最多2个减益；不再限制仅一人",
+          "max_debuffs_removed_per_healed_ally": 2,
+          "applies_to_all_healed_allies": true
+        },
+        {
+          "name": "行旅祝祷",
+          "origin": "固有",
+          "type": "主动",
+          "range": 3,
+          "cd": 2,
+          "shape": "中心格+上下左右1格",
+          "heal_multiplier": 0.4,
+          "atk_buff": 5,
+          "buff_duration_rounds": 2,
+          "effect": "十字范围内所有友军各恢复施法者魔法攻击×0.4的HP，攻击+5持续2回合；同名不叠加只刷新",
+          "status": "治疗/增益/CD/十字范围为用户明确确定；可指定中心射程3等细则为补全方案"
+        },
+        {
+          "name": "圣烛照影",
+          "origin": "固有",
+          "type": "主动",
+          "range": 3,
+          "cd": 1,
+          "multiplier": 1.3,
+          "effect": "单体圣光魔法伤害",
+          "status": "补全方案"
+        }
+      ]
+    }
+  ],
+  "open_items": [
+    "余烬扇流十字5格的具体0.7倍率是本版建议；用户确认的是范围攻击一般0.5—0.8且范围越大倍率越低",
+    "AOE在当前整额防御减算下可能对高魔防目标造成极低伤害；不要未经确认更改伤害公式或暗加穿防",
+    "每轮首选方如何确定（固定、轮换或其他）",
+    "群疗可指定中心的射程3细则尚未由用户单独确认",
+    "伤害/治疗取整与最低伤害尚未正式定稿",
+    "护甲物魔防分配仍为示例；饰品具体特殊机制逐件设计，当前面板未启用",
+    "技能树附加属性不得在未重算面板时直接叠加",
+    "技能等级成长/解锁条件、AI决策、技能标签与视觉资源后续设计",
+    "其他星级面板为满足星级差距的设计建议，用户尚未逐项确认",
+    "暮鸦穿心射程3、释放清空力气是当前方案，用户直接锁定的参数为消耗3、1.8倍、CD3",
+    "满血目标处于群疗范围内但实际恢复HP为0时，是否视为被治疗目标并触发驱散，待战斗规则Agent明确；不能据此把群疗驱散限制回一名目标",
+    "连珠射击每段必须造成有效伤害才获得1力气；被护盾完全吸收、免疫、闪避、目标提前阵亡等情形的有效伤害判定待战斗规则Agent定义",
+    "凯伊连珠射击对其他英雄力气获取的受击侧规则尚未确认，本版只确定凯伊攻击侧逐段获得力气",
+    "成长模板变体必须逐级验证四维合计至少+1；本版额外执行高星级同等级属性不低于低星级的质量检查"
+  ],
+  "growth_validation": {
+    "scope": "四名英雄×六档星级×每档64次升级",
+    "level_up_checks": 1536,
+    "old_v12_zero_gain_events": 38,
+    "old_v12_affected_hero_star_records": 11,
+    "v13_zero_gain_events": 0,
+    "v13_star_attribute_inversions": 0,
+    "changed_growth_template_bindings": 13,
+    "six_star_template_bindings_changed": 0,
+    "validated_at": "2026-11-23"
+  }
+}

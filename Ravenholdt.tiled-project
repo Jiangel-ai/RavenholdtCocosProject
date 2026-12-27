@@ -1,0 +1,133 @@
+{
+  "folders": [
+    "assets/resources/battle-maps"
+  ],
+  "propertyTypes": [
+    {
+      "id": 1,
+      "name": "UnitSpawn",
+      "type": "class",
+      "color": "#ffa86e4a",
+      "drawFill": true,
+      "useAs": [
+        "object"
+      ],
+      "members": [
+        {
+          "name": "templateId",
+          "type": "string",
+          "value": ""
+        },
+        {
+          "name": "teamId",
+          "type": "string",
+          "value": "red"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "HeroSlot",
+      "type": "class",
+      "color": "#ffa86e4a",
+      "drawFill": true,
+      "useAs": [
+        "object"
+      ],
+      "members": []
+    },
+    {
+      "id": 3,
+      "name": "ReinforcementSpawn",
+      "type": "class",
+      "color": "#ffa86e4a",
+      "drawFill": true,
+      "useAs": [
+        "object"
+      ],
+      "members": [
+        {
+          "name": "unitId",
+          "type": "string",
+          "value": ""
+        },
+        {
+          "name": "templateId",
+          "type": "string",
+          "value": ""
+        },
+        {
+          "name": "teamId",
+          "type": "string",
+          "value": "red"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "TriggerRegion",
+      "type": "class",
+      "color": "#ffa86e4a",
+      "drawFill": true,
+      "useAs": [
+        "object"
+      ],
+      "members": []
+    },
+    {
+      "id": 5,
+      "name": "EscapeRegion",
+      "type": "class",
+      "color": "#ffa86e4a",
+      "drawFill": true,
+      "useAs": [
+        "object"
+      ],
+      "members": []
+    },
+    {
+      "id": 6,
+      "name": "CameraPoint",
+      "type": "class",
+      "color": "#ffa86e4a",
+      "drawFill": true,
+      "useAs": [
+        "object"
+      ],
+      "members": []
+    },
+    {
+      "id": 7,
+      "name": "PatrolPath",
+      "type": "class",
+      "color": "#ffa86e4a",
+      "drawFill": true,
+      "useAs": [
+        "object"
+      ],
+      "members": []
+    },
+    {
+      "id": 8,
+      "name": "Interactable",
+      "type": "class",
+      "color": "#ffa86e4a",
+      "drawFill": true,
+      "useAs": [
+        "object"
+      ],
+      "members": [
+        {
+          "name": "displayName",
+          "type": "string",
+          "value": ""
+        },
+        {
+          "name": "actionsJson",
+          "type": "string",
+          "value": "[]"
+        }
+      ]
+    }
+  ]
+}

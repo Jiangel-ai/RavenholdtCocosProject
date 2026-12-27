@@ -1,0 +1,86 @@
+{
+  "id": "serin",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 512,
+  "files": [
+    {
+      "file": "serin/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "transparent_pixels": 95993,
+      "sha256": "f15f18e86c87926a00eb44e375879df31939ba82a4649549f3c517309ee76270"
+    },
+    {
+      "file": "serin/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        303,
+        31,
+        688,
+        931
+      ],
+      "transparent_pixels": 837447,
+      "sha256": "b00dd948991c17d7647abca75ea77954284b8f430ea01c359fc27e649ae78f28"
+    },
+    {
+      "file": "serin/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        80,
+        26,
+        169,
+        233
+      ],
+      "transparent_pixels": 53424,
+      "sha256": "b8446211102b62fc7e9bd80d8277af5c996e95625714bd12ab32a0d0588d07aa"
+    },
+    {
+      "file": "serin/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        155,
+        0,
+        812,
+        1536
+      ],
+      "transparent_pixels": 968449,
+      "sha256": "5f7906b5fea33b2f09d1d3961d62acea213f8b476824fe9d847feb30f16631a3"
+    },
+    {
+      "file": "serin/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        39,
+        0,
+        1000,
+        1536
+      ],
+      "transparent_pixels": 948378,
+      "sha256": "1932a1380c8812af0eca134ec679c22be6af3fb68ed1e8ab9c975dd596d9e12a"
+    }
+  ]
+}

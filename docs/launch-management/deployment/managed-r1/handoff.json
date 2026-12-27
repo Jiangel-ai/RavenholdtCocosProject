@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "taskId": "A14-02-R1",
+  "baselineId": "RH-A00-G1-INTEGRATED-002-CANDIDATE",
+  "status": "candidate_partial",
+  "productionApproved": false,
+  "userDeferred": [
+    "A13-02-R1",
+    "A04-03"
+  ],
+  "next": "A06-04",
+  "before": {
+    "tools/engineering/managed_ci.py": "82394e11e6648f6cda09a289083afc09b48c81d38fd5d0b182ba191256bda0f2"
+  },
+  "evidence": {
+    "ci": {
+      "blocked": 1,
+      "fail": 1,
+      "not_run": 3,
+      "pass": 11
+    },
+    "pythonTestsPassed": 94,
+    "mysqlTableAudit": {
+      "tables": 56,
+      "nameMatches": 29,
+      "missingProposals": 27
+    },
+    "logicalTablesVerified": 57,
+    "logicalRowsVerified": 70
+  },
+  "blockers": [
+    "production MySQL adapter and live target",
+    "cross-release data and key migration",
+    "external CI / infrastructure / provider approvals",
+    "421 missing PNG, mobile, historical contracts",
+    "A00 source ownership review"
+  ]
+}

@@ -1,0 +1,6 @@
+﻿测试,节点,是否合成,结果,轮次,已完成轮数,指令数,已确认事件
+0-1-win,0-1,False,victory,2,1,5,round2
+0-1-loss,0-1,False,defeat,12,11,25,round2
+0-2-win,0-2,False,victory,4,3,17,s02-start;s02-start-exit;s02-escape-guide
+0-2-loss,0-2,False,defeat,4,3,11,s02-start;s02-start-exit;s02-pursuer-near
+0-2-timeout-fixture,0-2,True,defeat,11,10,24,s02-start;s02-start-exit;s02-pursuer-near;s02-time-warning

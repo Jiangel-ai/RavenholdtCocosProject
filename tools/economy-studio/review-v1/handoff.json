@@ -1,0 +1,44 @@
+{
+  "taskId": "A05-02-R1",
+  "parentDelivery": "A08-02-R1",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "status": "candidate_review",
+  "productionEnabled": false,
+  "requiresApproval": [
+    "A00",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A14"
+  ],
+  "writeFiles": [
+    "server/src/battle/economy_review_studio.py",
+    "server/src/battle/test_economy_review_studio.py",
+    "old/tools/economy-studio/review-v1/README.md",
+    "tools/economy-studio/review-v1/contract.json",
+    "tools/economy-studio/review-v1/data/6b21ccfac02c6ba141e6bd1484fe3a400651216fea7af325a55748ac53632ce1.json",
+    "tools/economy-studio/review-v1/data/budget.csv",
+    "tools/economy-studio/review-v1/data/catalog-review.csv",
+    "tools/economy-studio/review-v1/data/catalog.json",
+    "tools/economy-studio/review-v1/data/empty-draft.json",
+    "tools/economy-studio/review-v1/data/example-draft.json",
+    "tools/economy-studio/review-v1/data/lean-manifest.json",
+    "tools/economy-studio/review-v1/data/tasks.csv",
+    "tools/economy-studio/review-v1/handoff.json",
+    "tools/economy-studio/test-review-editor.js",
+    "tools/economy-studio/test_review_browser.py",
+    "tools/story-studio/public/economy-review.html",
+    "tools/story-studio/public/economy-review.js",
+    "tools/story-studio/public/economy-studio.html"
+  ],
+  "testEvidence": {
+    "new": 28,
+    "regression": 86,
+    "browser": "blocked_by_environment_administrator",
+    "domStub": "pass",
+    "staticHttp": 3,
+    "preflight": "blocked_pending_governance"
+  },
+  "rollback": "Restore prior economy-studio.html and remove only listed new files; no database migration or mutation."
+}

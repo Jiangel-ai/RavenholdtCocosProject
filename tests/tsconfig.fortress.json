@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "outDir": ".build-fortress",
+    "rootDir": "..",
+    "noEmitOnError": true
+  },
+  "include": [
+    "../assets/scripts/Fortress/FortressContracts.ts",
+    "../assets/scripts/Fortress/State/**/*.ts",
+    "../assets/scripts/Fortress/Simulation/**/*.ts",
+    "run-fortress-simulation.ts",
+    "run-fortress-content-validate.ts",
+    "run-fortress-authority.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-ui",
+    ".build-fortress"
+  ]
+}

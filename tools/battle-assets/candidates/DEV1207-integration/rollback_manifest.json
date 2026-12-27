@@ -1,0 +1,205 @@
+{
+  "version": "DEV1207",
+  "status": "offline_payload_rollback_not_live",
+  "actors": [
+    {
+      "actor": "serin",
+      "files": {
+        "ravenholdt/battle-cutout-characters/serin/rig.json": {
+          "hdSHA256": "377ceded01d50aa00add1ce3075997f810b6dc3adffa16424350a4addae61420",
+          "priorSHA256": "a79e7635a9d1d2947e3d33a8687c4d6cc3866d0a3060d9ed38eec4893c94094d"
+        },
+        "ravenholdt/battle-cutout-characters/serin/thigh_r.png": {
+          "hdSHA256": "95dc8bd6fb4b6cf8872884a649405e15a2d2dd7531332977d0ac1546618a4f1c",
+          "priorSHA256": "9565cabe863f8780697ab6701758623a35b5a48687f9264bea153555b05f0b5d"
+        },
+        "ravenholdt/battle-cutout-characters/serin/shin_r.png": {
+          "hdSHA256": "dbb9b26ed89f22fce218d2831a584d04ea3fcf7f6f4e5a5f9db564738ad7f18e",
+          "priorSHA256": "6e42142ae1b8d7f29a9607153ab459581ae2f07f6616e3969b9d68a04d4ebaa0"
+        },
+        "ravenholdt/battle-cutout-characters/serin/boot_r.png": {
+          "hdSHA256": "6d99acf55ddb3b6a9c6d5b1b0427ce50853e10dcd7f9fa0d2bc588eb6ed5305b",
+          "priorSHA256": "bfb208a9bc7930f500e7e5e8364c04e75b568d53955f7e6da9458256a066087e"
+        },
+        "ravenholdt/battle-cutout-characters/serin/thigh_l.png": {
+          "hdSHA256": "4d9f08392004eab39aa79a192d20378e9db57a809099ac6154e08bad12e9e357",
+          "priorSHA256": "c5806012cbac825530ac703670cf3925d5ede10f776fbd37fc8c1601b854ec25"
+        },
+        "ravenholdt/battle-cutout-characters/serin/shin_l.png": {
+          "hdSHA256": "1650552773f44e099683873db2603a585c3164d5dca1c7c19df686d7926f9fa7",
+          "priorSHA256": "436e8db5c84e8b2a38a02d14db23dd75e84e82610c9c41a26735ca0f36f6ecad"
+        },
+        "ravenholdt/battle-cutout-characters/serin/boot_l.png": {
+          "hdSHA256": "55be842febae691d680f99639ed62fd598ec952a21e9ba56ea2b40e17f44b7cc",
+          "priorSHA256": "3c7a822eb71285a755b42b07a09aef87c11fdc1c5e120c49a65a94b26cfb4822"
+        },
+        "ravenholdt/battle-cutout-characters/serin/coat_r.png": {
+          "hdSHA256": "7a8f1e7c00c023ffde1f49fd1686b708a3eb60edbf4d72b4b9b0d8117d65754c",
+          "priorSHA256": "7defd82219078a1274043a7661c1e68e6ff69513d8077c45fca20a6d7bc1deed"
+        },
+        "ravenholdt/battle-cutout-characters/serin/coat_l.png": {
+          "hdSHA256": "73db65d26423fb7ae4dbcede1b2f9cd8595ac85025c3154fe3fd2b9a888db0c1",
+          "priorSHA256": "f7e4e4b13696463dc8f0d38fc75c307278e00f164ead166e0ed82d4187ecbe28"
+        },
+        "ravenholdt/battle-cutout-characters/serin/pelvis.png": {
+          "hdSHA256": "120b8a541c1ff982f674528443538fe20c7f77aa2132864636781a5d0a8910af",
+          "priorSHA256": "14709bd45823820209a4a92a5a60486c6b81716f2e12f0be8ee9c28824a35c86"
+        },
+        "ravenholdt/battle-cutout-characters/serin/torso.png": {
+          "hdSHA256": "92acc79b75c9331dcad6d862c1c829bc3dcc993eb61dd12e017aaafaab2c0797",
+          "priorSHA256": "320358c1ed2b9c1d6249865140a25bc536eac4b4ff8b716f7c7a6bbb1cd73ce4"
+        },
+        "ravenholdt/battle-cutout-characters/serin/satchel.png": {
+          "hdSHA256": "8ee7a921dfcb6316302ca245be0e5c68554309f8d302dd6dd7d8f43f96937d6b",
+          "priorSHA256": "9ff918d6a01bd2f84f653eba5092c808a61daceaa5c639451032e1508b312c30"
+        },
+        "ravenholdt/battle-cutout-characters/serin/upper_l.png": {
+          "hdSHA256": "902fe0fd467c5ebeeea958a165179b61364249cedf18b2086731091056cfe8f9",
+          "priorSHA256": "42f0730782bd44577bead87b050670af3970a51e52d20f2853def3c0160dbfad"
+        },
+        "ravenholdt/battle-cutout-characters/serin/forearm_l.png": {
+          "hdSHA256": "2682a5fb13e0cadf77cecc8ce5ad5daf0536a9086bf36a39b0726b8fd25a6783",
+          "priorSHA256": "d4f8ad727154d26473a58a4838e0410d9778701b249e6e05b01bfd9c76949751"
+        },
+        "ravenholdt/battle-cutout-characters/serin/upper_r.png": {
+          "hdSHA256": "f4efe0a1c461eeaa15da040320911e0a48e2f3e8b2d14cff47680029da559ddd",
+          "priorSHA256": "cfe6006ab0f63d33901017e490b303eb912520bd28e0da6c1f6a33f4ccc0bfd6"
+        },
+        "ravenholdt/battle-cutout-characters/serin/forearm_r.png": {
+          "hdSHA256": "d23f580816f331d6358161643ae41d1ca2d229c3e019e0b6af911e4f97f1e215",
+          "priorSHA256": "e574f49cfc5a5dd194999206e3f542fea57eba85818a1289378f393e95aa4b8a"
+        },
+        "ravenholdt/battle-cutout-characters/serin/head.png": {
+          "hdSHA256": "34c56c11907142d7f65c72a234247f9f8ff0b0a95ba60dea7d983ae36ea3daef",
+          "priorSHA256": "75f836f7386632a43ad08bfa1a618f6c3103c015d63b5417c63911c31366837c"
+        },
+        "ravenholdt/battle-cutout-characters/serin/book.png": {
+          "hdSHA256": "96cb1ac586eb8b354d567b7600a7c6c5d0451b78cf22f742c95a79c55696af54",
+          "priorSHA256": "811346bfc18f976ecb45be29613185a73ce6c50b83051c94fb18e25cf342e3ca"
+        },
+        "ravenholdt/battle-cutout-characters/serin/hand_r.png": {
+          "hdSHA256": "6d50affe01ded2d7b9f5f7f61cbb1565fbc64aa30a83aaf9ae2f0392303b8652",
+          "priorSHA256": "3689b3a90da977a4cf0727f3d0bb419e7a9efb47b46e6f2033e2e4d041c56f22"
+        },
+        "ravenholdt/battle-cutout-characters/serin/hand_l.png": {
+          "hdSHA256": "f1e4406128413219ae4b04ac78d3cdf03e1fad5e4ccf1852aa5ba0425d5b266b",
+          "priorSHA256": "6971e9d290e566ebd27270ea56ee27df8c59602cc86595379afb351686c5d0b9"
+        },
+        "ravenholdt/battle-art/actor/serin.png": {
+          "hdSHA256": "b8446211102b62fc7e9bd80d8277af5c996e95625714bd12ab32a0d0588d07aa",
+          "priorSHA256": "599767e08d54cad070ac7fcc86d2fefa6d54f39f41eed1ff6cce61ad905f829d"
+        },
+        "ravenholdt/portraits/serin.png": {
+          "hdSHA256": "5f7906b5fea33b2f09d1d3961d62acea213f8b476824fe9d847feb30f16631a3",
+          "priorSHA256": "72b387bab8305537ffe2008f4132973ce8a82c82e46ba0263e6569f90b7dbaa6"
+        },
+        "ravenholdt/character-avatars/serin.png": {
+          "hdSHA256": "f15f18e86c87926a00eb44e375879df31939ba82a4649549f3c517309ee76270",
+          "priorSHA256": "36e06942b61d8d457fdcffab45a6117b80fd37b2024d4b26b6d1cd7da99e9e8b"
+        }
+      },
+      "priorSource": "tools/battle-assets/characters/serin",
+      "hdSource": "tools/battle-assets/candidates/DEV1193-serin/serin"
+    },
+    {
+      "actor": "ossuary_physician",
+      "files": {
+        "ravenholdt/battle-cutout-characters/ossuary_physician/rig.json": {
+          "hdSHA256": "99f656f31203754e4b87679f84252dd41000928354c84e80ba6d2d3d9f051290",
+          "priorSHA256": "6e4fa9a3cab4786c92e151dca55094f004711925c3026000d19d4dde27290303"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/thigh_r.png": {
+          "hdSHA256": "5a2e95df3cda1fb5ba5053e780aa64f3a4599628bed481b876f75eafd036db56",
+          "priorSHA256": "ea8a8cf72df66c7968ebab2ae08ec9b1485558bbba0cbd68519154320b327063"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/shin_r.png": {
+          "hdSHA256": "d171d8103fdfe0cbf4f412bbc6d8bd3c8afa6a6d1acc0a970160b851b1e0ff91",
+          "priorSHA256": "92694b078f60db85699f6b63e7bd47dabb5a947824502a5228abbb90f4f1a605"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/boot_r.png": {
+          "hdSHA256": "3153eb0b165f49fbbe707c025e64c8394ad8ca0ff87310e1f57c2379eb0f0c98",
+          "priorSHA256": "61a0ac8f22ac75a9d61345bc3cb87beade3d3061bb6d3cc0cd16bed4cff38fb3"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/thigh_l.png": {
+          "hdSHA256": "deb4ff2ea6112e13778460b4bb8f5bce7682ba1e03948c4821f35087c9b5378b",
+          "priorSHA256": "8d48fbfc1336206a64fc0bedfb9ba68fa92a9f257e58f40be6a35f82668a0e88"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/shin_l.png": {
+          "hdSHA256": "1b2e9d9d1b314dbefc7d6cbdb6e5fc7d8d6b3fac9a481c29ef6cc4a9c52caf10",
+          "priorSHA256": "4e0161ee27a14a01cc25e2031370f7784d94f97597072c01de702bef49acf7b2"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/boot_l.png": {
+          "hdSHA256": "677ebdf7de7900e413d48bd497e21faa60b5ac868b2408b67d656a890423f96d",
+          "priorSHA256": "18608021499ffe38a0820287d7b13982dc94b3d17ee967d5eb80fdafedf97abd"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/coat_r.png": {
+          "hdSHA256": "dac1269421e3af844741c96ed9985ac0678555692d27ed99eb8cd12287a1a452",
+          "priorSHA256": "e50179ca2950f394a3ad2f3f220d25851cf9aa13ce697b610695f6f4af183058"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/coat_l.png": {
+          "hdSHA256": "17ea35ac9a094d94d3555aa10f231ddbfbb6c3eff060f94f797287a4812f66ab",
+          "priorSHA256": "7fb8f88409d5f4f45da28d016d1168a87bc90fefab032acd310d67b78633ba84"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/pelvis.png": {
+          "hdSHA256": "8c19af8d1c763639234dec3df89ffbd284975b9f21ef093daab24659e91f0438",
+          "priorSHA256": "0300959b018e1155d0cc74076d8ed3087bc9e83fe4023773cf2d6aff284c58a6"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/torso.png": {
+          "hdSHA256": "f9438918e47ac763e75923fdf30da1ab65807a20df793c859c7d3b9ebf92fe80",
+          "priorSHA256": "d6843d03ee829362b625502253cb8e724df557169db412afbcf8c6a21151ff15"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/pack.png": {
+          "hdSHA256": "077805c22c9b303e67ad7650e57ca5700fb23ced5ffa4ffa28999cdea2442bea",
+          "priorSHA256": "8cae678541ced778f6cd9c8c2e65b8a94cbb6929db532bfa6b23217bffcd594b"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/upper_l.png": {
+          "hdSHA256": "8ee0c91528fc4d5a583b9552e8eee990cb4bbf0d735479696605958cc1760c8b",
+          "priorSHA256": "c864f66260538f3edcfa2e6e465d2b9393ee29af5371e834a9a52ef3a655842c"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/forearm_l.png": {
+          "hdSHA256": "61af444b13bce82f1f8f0ea71010a1b5a31c7e8d8d9820bc4df75923d3318d9d",
+          "priorSHA256": "48f88ebf0dbdaf97d4a27aa7b778d0c45e07c5ddfc54dc808c6104c802c96d84"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/hand_l.png": {
+          "hdSHA256": "a839be1f8856105c9305f8ba2734a1a46225b16c933045fd6b210d7d4918398f",
+          "priorSHA256": "11806f6d98713cfe874a6d127c54faa4fc5ff3b4e8f2d69498a5ac5f6bffe442"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/upper_r.png": {
+          "hdSHA256": "fa87efa54aff319176c57a3bcefef97d1864caaf0344dc439973625fd85f2145",
+          "priorSHA256": "9728366f334cfb6afc4e1c03c527ecfb267d35e332a4f7504d75f49b3e445c8f"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/forearm_r.png": {
+          "hdSHA256": "3925e68376af86d3035d277a9fdd3d5580e3c0ef2f0bf4bf5327c27588748f08",
+          "priorSHA256": "f417bd3fabc356b200a4f91cb4d92e010fe2b62133501909093ab970ec71c87b"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/head.png": {
+          "hdSHA256": "bca6f230ea784d6b08053c02cc45a9d5d637c34c392c2da629c8e9b6c8d0f282",
+          "priorSHA256": "35ac9fbd27a24073e7500d066d8b38a5f9b060168615045855f0a0a5ca0e787f"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/staff.png": {
+          "hdSHA256": "422b931dbba5bc5efd89d64aed66a770ce96f47d0b54dfb50e20488769b9947f",
+          "priorSHA256": "4f9e7fbb4f804266770a21e2f881ed1e3fbb377a9f44b50a42af5d72a381cc22"
+        },
+        "ravenholdt/battle-cutout-characters/ossuary_physician/hand_r.png": {
+          "hdSHA256": "399c773e8949d80121468848be90190ec1d6e4117f291cebdb8ef181d25161a9",
+          "priorSHA256": "0c4b2e72e4d647c11cd8a0acf6a987f8106f22771074ef7d61c0c480a9e928af"
+        },
+        "ravenholdt/battle-art/actor/ossuary_physician.png": {
+          "hdSHA256": "a746880371c5e26f59fd7c0880b1207ae0b502567f6f8dd8902385a8971eb54f",
+          "priorSHA256": "266ed5a9e38b8b4b59725930b6aecc3d86b98336933c5e9cef9f9eb9713ffc4c"
+        },
+        "ravenholdt/portraits/ossuary_physician.png": {
+          "hdSHA256": "1426a3fec42185931c6c4ac99e1258dde43808b10a6d4de0952fc73fd5cf528a",
+          "priorSHA256": "3c1d0ecb25e7c920c2ec0cfcb63214683f22c6f2eaa7e1c521be30d8abaabcee"
+        },
+        "ravenholdt/character-avatars/ossuary_physician.png": {
+          "hdSHA256": "927747c89ad1aa2e11c2b7faba716cfd20ce894e16f1b983d4c1421ce6ee6e7f",
+          "priorSHA256": "797330d2a98118b54a13ec57c168c893a1b3be37c3a9d78f3a4dbc2393db1ea4"
+        }
+      },
+      "priorSource": "tools/battle-assets/candidates/DEV1203-ossuary-physician/ossuary_physician",
+      "hdSource": "tools/battle-assets/candidates/DEV1206-ossuary-physician-hd/ossuary_physician"
+    }
+  ],
+  "files": 46
+}

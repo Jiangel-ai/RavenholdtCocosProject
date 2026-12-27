@@ -1,0 +1,10 @@
+{
+  "version": "DEV1193",
+  "status": "text_concepts_pending_visual_and_user_review",
+  "candidates": [
+    {"id":"sanctum_healer","role":"治疗杖","name":"圣庭巡行医师","visual":"象牙白与浅古金朴素祭礼长衣，灰色内袍，成年女性巡行医师，皮质药箱与短柄治疗杖；避免重甲和华丽高阶纹章。","donor":"draft:hector","alternativeDonor":"runtime:elia","imageStatus":"missing_independent_source"},
+    {"id":"sanctum_examiner","role":"审查杖","name":"圣庭巡察审查官","visual":"成年巡察官，象牙白短披肩、深灰蓝内袍、古金纹饰，带封蜡卷宗与审查权杖；突出文书身份，避免新增战斗职业。","donor":"draft:hector","imageStatus":"not_generated"}
+  ],
+  "approval":"pending; no catalog status or runtime changes",
+  "limits":"No new gameplay, no copied report screenshots or fake test imagery. Independent PNGs required before resource production."
+}

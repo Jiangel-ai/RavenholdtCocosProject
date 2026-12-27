@@ -1,0 +1,5 @@
+﻿id,title,trigger,value,prerequisites,rewardCount,executionEnabled
+newbie.first_clear,首次通关0-1,firstClear,story.0-1,,0,False
+newbie.hall_five,建立金币自主生产,hallAtLeast,5,newbie.hall_two;newbie.second_clear,0,False
+newbie.hall_two,黑鸦大厅达到2级,hallAtLeast,2,newbie.first_clear,0,False
+newbie.second_clear,首次通关0-2,firstClear,story.0-2,newbie.first_clear,0,False

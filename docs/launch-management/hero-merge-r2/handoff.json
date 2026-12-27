@@ -1,0 +1,48 @@
+{
+  "task": "A06-04/A06-04-R1/A03-05/A08-03",
+  "status": "integrated_local_candidate_partial",
+  "base": "uploaded A06-04 cumulative split archive",
+  "productionApproved": false,
+  "testsPassed": 92,
+  "userRosterPending": true,
+  "battleInheritanceEnabled": false,
+  "pending": [
+    "27 actual heroes and 4 story gifts",
+    "newbie chapter approval",
+    "star costs missing",
+    "max-star conversion rates",
+    "free ticket and expedition income",
+    "battle assembly and immutable authority content",
+    "Creator/mobile",
+    "cross-owner review"
+  ],
+  "previousSha256": {
+    "assets/scripts/Entry/StoryPreviewClient.ts": "880dded6ec2305d3f9f47a58e5e7fac3672bc64f7d06d1285997baacab6431ec",
+    "assets/scripts/Entry/StoryPreviewView.ts": "25d6b821dac076a81b566e8aa60ba71658ae51218b1d546e094ed0d57e296a25",
+    "server/src/fortress/story_fortress_v1.py": "1ffa7b815d12711c756bd43554caafe495af3dbe560aa259f4a81c6f0c08de03",
+    "server/src/online/managed_release.py": "12056b79aecfd9536f2145577f0eb8652593c108008f2d18c2b6e6f0d2ac8798",
+    "server/src/online/realm_server.py": "02df0b31604712438d7afc8203ca42068cb92ca055f432754d7458423ced7f97",
+    "tools/engineering/managed_ci.py": "8f739c3b5209c9addd918e7f8887c0554db0db4afdaa9308ee95b6b79e7bf662"
+  },
+  "newPaths": [
+    "assets/scripts/Entry/StoryGachaR2Client.ts",
+    "assets/scripts/Entry/StoryGachaR2Client.ts.meta",
+    "old/docs/launch-management/hero-merge-r2/README.md",
+    "docs/launch-management/hero-merge-r2/confirmed-policy.json",
+    "docs/launch-management/hero-merge-r2/economy.csv",
+    "docs/launch-management/hero-merge-r2/launch-roster-template.csv",
+    "docs/launch-management/hero-merge-r2/source-audit.json",
+    "docs/launch-management/hero-merge-r2/test-log.txt",
+    "docs/launch-management/hero-merge-r2/test-policy.json",
+    "server/src/assets/gacha_r2.py",
+    "server/src/assets/gacha_r2_preview.py",
+    "server/src/assets/summon_rules/__init__.py",
+    "server/src/assets/summon_rules/catalog.py",
+    "server/src/assets/summon_rules/growth_contract.py",
+    "server/src/assets/summon_rules/summon.py",
+    "server/src/assets/test_gacha_r2.py",
+    "server/src/economy/summon_r2_economy.py",
+    "tests/run-gacha-r2-client.js",
+    "docs/launch-management/hero-merge-r2/handoff.json"
+  ]
+}

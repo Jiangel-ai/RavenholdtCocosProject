@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_local_test_only",
+  "dependsOn": [
+    "A01-01",
+    "A00-01"
+  ],
+  "publicMutationEndpoints": [],
+  "identity": {
+    "realm": "A01 fixed server realm",
+    "account": "verified server session",
+    "player": "account lookup",
+    "instanceId": "server UUID"
+  },
+  "storage": {
+    "stack": "player_item",
+    "heroGrant": "player_hero",
+    "equipment": "rh_owned_equipment",
+    "receipt": "rh_asset_receipt",
+    "lines": "rh_asset_line",
+    "revision": "player_state_head"
+  },
+  "command": {
+    "operation": "restricted ASCII ID",
+    "requestId": "canonical lower-case UUID",
+    "source": "restricted ASCII ID",
+    "sourceRef": "stable trusted domain event ID",
+    "reason": "restricted ASCII ID",
+    "contentVersion": "trusted catalog version",
+    "expectedRevision": "positive decimal string",
+    "lines": {
+      "min": 1,
+      "max": 100,
+      "variants": {
+        "stack": {
+          "templateId": "approved item or currency ID",
+          "delta": "nonzero signed safe integer"
+        },
+        "heroGrant": {
+          "templateId": "approved hero template ID"
+        },
+        "equipmentGrant": {
+          "templateId": "approved equipment template ID",
+          "quality": "approved quality"
+        },
+        "equipmentSpend": {
+          "templateId": "approved equipment template ID",
+          "instanceId": "owned unconsumed equipment UUID"
+        }
+      }
+    }
+  },
+  "idempotency": {
+    "requestKey": [
+      "realm",
+      "player",
+      "operation",
+      "requestId"
+    ],
+    "businessKey": [
+      "realm",
+      "player",
+      "source",
+      "sourceRef"
+    ],
+    "samePayload": "original committed receipt",
+    "changedPayload": "ASSET_IDEMPOTENCY_CONFLICT",
+    "newRequestSameSource": "ASSET_SOURCE_ALREADY_SETTLED",
+    "lookup": [
+      "receipt",
+      "receipt_for_source"
+    ],
+    "retention": "no automatic deletion"
+  },
+  "limits": {
+    "maxSafeInteger": 9007199254740991,
+    "maxIdLength": 128,
+    "maxLines": 100
+  },
+  "errors": {
+    "400": [
+      "ASSET_INVALID_ID",
+      "ASSET_INVALID_QUANTITY",
+      "ASSET_INVALID_REVISION",
+      "ASSET_INVALID_REQUEST_ID",
+      "ASSET_INVALID_CATALOG",
+      "ASSET_INVALID_LINES",
+      "ASSET_INVALID_KIND",
+      "ASSET_DUPLICATE_LINE",
+      "ASSET_TEMPLATE_NOT_ALLOWED"
+    ],
+    "403": [
+      "ACCOUNT_DISABLED"
+    ],
+    "404": [
+      "PLAYER_NOT_BOOTSTRAPPED",
+      "ASSET_RECEIPT_NOT_FOUND"
+    ],
+    "409": [
+      "ASSET_IDEMPOTENCY_CONFLICT",
+      "ASSET_SOURCE_ALREADY_SETTLED",
+      "CONTENT_VERSION_MISMATCH",
+      "CONFLICT_VERSION",
+      "ASSET_REVISION_OVERFLOW",
+      "ASSET_INSUFFICIENT",
+      "ASSET_OVERFLOW",
+      "ASSET_INSTANCE_UNAVAILABLE"
+    ]
+  },
+  "deferred": [
+    "fortress resource adapter",
+    "legacy rewards cutover",
+    "production DB migration",
+    "equipment enhancement/equip",
+    "hero XP/skills",
+    "refund and cross-player order deduplication",
+    "approved catalog",
+    "HTTP mapping",
+    "production deployment"
+  ]
+}

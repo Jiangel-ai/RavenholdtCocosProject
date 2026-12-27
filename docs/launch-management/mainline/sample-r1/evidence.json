@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "taskId": "A04-02-R1",
+  "productionApproved": false,
+  "priorFiles": 2828,
+  "httpTests": 2,
+  "httpPassed": 2,
+  "httpSuccessfulCommands": 63,
+  "realLossCommands": 36,
+  "originalReplayCases": 4,
+  "syntheticReplayCases": 1,
+  "runtimeFilesVerified": 62,
+  "taskLedgerCount": 58,
+  "a02BranchTestsPassed": 2,
+  "illegalModalCommandsRejectedOverHttp": 3,
+  "legacyStrictExit": 1,
+  "legacyMissingIds": [
+    "s02-pursuer-attack",
+    "s02-round2"
+  ],
+  "reproducedPriorEvidence": true,
+  "runtime": {
+    "engineSha256": "a5215ac9013f9022b9663cb1da15803d622713ac51b640f9b22eb621914c41c6",
+    "contentSha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3"
+  },
+  "remaining": [
+    "QA-003 approval and legacy test reconciliation",
+    "original stats timeout branch not proven",
+    "full media and Creator/device acceptance",
+    "production and rewards approval"
+  ],
+  "testExitCodes": {
+    "http01": 0,
+    "http02": 0,
+    "replay": 0,
+    "branch": 0,
+    "legacy-audit": 1
+  },
+  "sourceEvidenceSha256": "8d5c80cd557fad617c95a5698835ff91dfb2ee0b4cdffa48ae9658fa471d4a15"
+}

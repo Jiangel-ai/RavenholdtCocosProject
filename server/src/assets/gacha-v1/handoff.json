@@ -1,0 +1,132 @@
+{
+  "taskId": "A06-04",
+  "status": "candidate_local_test_only",
+  "productionEnabled": false,
+  "sourceFiles": [
+    "server/src/assets/gacha.py",
+    "server/src/assets/gacha_preview.py",
+    "server/src/assets/gacha-v1/data/test-pool.json",
+    "server/src/assets/gacha-v1/contract.json",
+    "old/server/src/assets/gacha-v1/README.md",
+    "server/src/db/a06_gacha_mysql8_proposal.sql",
+    "server/src/assets/test_gacha.py",
+    "server/src/fortress/test_story_fortress_v1.py",
+    "server/src/fortress/story_fortress_v1.py",
+    "server/src/online/realm_server.py",
+    "server/src/online/http_server.py",
+    "server/src/online/managed_release.py",
+    "server/src/online/test_managed_release.py",
+    "tools/engineering/managed_ci.py",
+    "package.json",
+    "old/AGENTS.md",
+    "old/Ravenholdt_Launch_Development_Plan_V2.md",
+    "old/server/src/assets/README.md",
+    "old/server/src/assets/growth-v1/README.md",
+    "old/server/src/fortress/story-fortress-v1/README.md",
+    "server/src/db/schema_review.py",
+    "server/src/db/test_recovery.py",
+    "server/src/db/architecture/schema-review.json"
+  ],
+  "runtimeBoundary": "Only explicit local-test JointStoryFortressPreview instances expose gacha routes. Staging/production remain blocked.",
+  "currentHeroTemplates": [
+    "lorn",
+    "kai",
+    "veil",
+    "elia"
+  ],
+  "nextDependencies": [
+    "A06-04-R1: hero roster/formation, battle snapshot and star-up fragment integration",
+    "A03-05: summon, fragment inventory and roster UI",
+    "A08: approve probability, pity, fragment and economy rules",
+    "A11: paid currency, products and payment only after explicit approval"
+  ],
+  "notImplemented": [
+    "official summon probabilities",
+    "pity",
+    "paid currency",
+    "purchase flow",
+    "limited-time banners",
+    "all-hero star-up fragment costs",
+    "Creator UI",
+    "production MySQL migration execution"
+  ],
+  "baseline": {
+    "baselineId": "RH-A00-G1-INTEGRATED-002-CANDIDATE",
+    "baselineRewritten": false,
+    "note": "A00基线未擅自改写；当前tracked-source verify显示13 added、14 changed、0 missing。13项新增中4项来自上一轮A14-02-R1迁移/证据工具、9项为A06-04；14项变更包含A06、A07、A01、A14等共享文件，AGENTS/路线规划文件另按A00所有权复核。"
+  },
+  "crossOwnerReview": {
+    "status": "pending_review_not_silently_merged",
+    "A00": [
+      "old/AGENTS.md",
+      "old/Ravenholdt_Launch_Development_Plan_V2.md"
+    ],
+    "A01": [
+      "server/src/db/a06_gacha_mysql8_proposal.sql",
+      "server/src/online/http_server.py",
+      "server/src/online/managed_release.py",
+      "server/src/online/realm_server.py",
+      "server/src/online/test_managed_release.py",
+      "server/src/db/schema_review.py",
+      "server/src/db/test_recovery.py",
+      "server/src/db/architecture/schema-review.json"
+    ],
+    "A07": [
+      "server/src/fortress/story_fortress_v1.py",
+      "server/src/fortress/test_story_fortress_v1.py",
+      "old/server/src/fortress/story-fortress-v1/README.md"
+    ],
+    "A14": [
+      "package.json",
+      "tools/engineering/managed_ci.py"
+    ]
+  },
+  "verification": {
+    "passedSuites": [
+      {
+        "suite": "server.src.assets.test_gacha",
+        "passed": 12
+      },
+      {
+        "suite": "server.src.fortress.test_story_fortress_v1",
+        "passed": 14
+      },
+      {
+        "suite": "server.src.assets.test_growth + test_ledger + test_reward_batch",
+        "passed": 64
+      },
+      {
+        "suite": "server.src.battle.test_story_reward_release_v1",
+        "passed": 16
+      },
+      {
+        "suite": "server.src.db.test_managed_migration",
+        "passed": 7
+      },
+      {
+        "suite": "server.src.online.test_managed_release",
+        "passed": 13
+      },
+      {
+        "suite": "server.src.db.test_recovery",
+        "passed": 17
+      },
+      {
+        "suite": "server.src.online.test_realm_boundary",
+        "passed": 9
+      },
+      {
+        "suite": "server.src.online.test_account_service",
+        "passed": 22
+      },
+      {
+        "suite": "tools/engineering/test_release_evidence.py",
+        "passed": 10
+      }
+    ],
+    "totalPassed": 184,
+    "mysqlExecuted": false,
+    "productionApproved": false,
+    "creatorUiAndMobileDeviceTested": false
+  }
+}

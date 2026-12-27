@@ -1,0 +1,127 @@
+{
+  "source": "四名剧情SR 结构化配置 V1.3",
+  "approval": "development_only",
+  "important": "Kai remains ranged ranger by user override; ember_fan 0.7 is unapproved proposal",
+  "skills": {
+    "lorn": [
+      {
+        "skillId": "rh.lorn.guard",
+        "sourceName": "护卫",
+        "sourceStatus": "既定",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.lorn.bash",
+        "sourceName": "猛击",
+        "sourceStatus": "既定",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.lorn.road_sunder",
+        "sourceName": "断路重斩",
+        "sourceStatus": "补全方案",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.lorn.guard_oath",
+        "sourceName": "守路誓言",
+        "sourceStatus": "补全方案",
+        "developmentOnly": true,
+        "engineReady": true
+      }
+    ],
+    "kai": [
+      {
+        "skillId": "rh.kai.shot",
+        "sourceName": "射击",
+        "sourceStatus": "既定",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.kai.barrage",
+        "sourceName": "连珠射击",
+        "sourceStatus": "用户本次明确：每段有效伤害分别获得1点力气；3段×0.6倍、CD3及每段完整扣物防沿用既定",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.kai.block_arrow",
+        "sourceName": "截路箭",
+        "sourceStatus": "补全方案",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.kai.raven_pierce",
+        "sourceName": "暮鸦穿心",
+        "sourceStatus": "消耗3点力气、1.8倍、CD3为用户明确；射程3与释放清空力气为当前设计细则",
+        "developmentOnly": true,
+        "engineReady": true
+      }
+    ],
+    "veil": [
+      {
+        "skillId": "rh.veil.energy_blast",
+        "sourceName": "能量冲击",
+        "sourceStatus": "既定",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.veil.rust_weapon",
+        "sourceName": "锈武",
+        "sourceStatus": "既定（固定-5，后期是否需成长待定）",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.veil.ember_fan",
+        "sourceName": "余烬扇流",
+        "sourceStatus": "AOE通用倍率0.5—0.8为用户新确认原则；十字5格0.7倍为本版建议，待单项确认",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.veil.ash_melt",
+        "sourceName": "灰烬熔解",
+        "sourceStatus": "补全方案",
+        "developmentOnly": true,
+        "engineReady": true
+      }
+    ],
+    "elia": [
+      {
+        "skillId": "rh.elia.heal",
+        "sourceName": "治疗",
+        "sourceStatus": "既定",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.elia.dispel",
+        "sourceName": "驱散",
+        "sourceStatus": "用户本次明确：群疗为所有被治疗友军各驱散最多2个减益；不再限制仅一人",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.elia.travel_prayer",
+        "sourceName": "行旅祝祷",
+        "sourceStatus": "治疗/增益/CD/十字范围为用户明确确定；可指定中心射程3等细则为补全方案",
+        "developmentOnly": true,
+        "engineReady": true
+      },
+      {
+        "skillId": "rh.elia.candle_reflection",
+        "sourceName": "圣烛照影",
+        "sourceStatus": "补全方案",
+        "developmentOnly": true,
+        "engineReady": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+# Cocos Creator 导入缓存与构建产物（不入库）
+library/
+temp/
+# QA 各轮的临时编译产物也归此类（.build-fortress / .build-ui / .build-qa-* …）
+tests/.build*/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 回归基线输出由回归脚本生成，入库以便逐字节对照
+!tests/baseline_v11_regression.txt
+
+# Local Story Studio drafts/backups (not part of game assets)
+.story-studio/

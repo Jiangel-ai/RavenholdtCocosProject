@@ -1,0 +1,37 @@
+test_ambiguous_owned (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_ambiguous_owned) ... ok
+test_file_tamper_and_disabled_auth (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_file_tamper_and_disabled_auth) ... ok
+test_forfeit_no_roll (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_forfeit_no_roll) ... ok
+test_global_separate_database (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_global_separate_database) ... ok
+test_late_grant_not_mapped (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_late_grant_not_mapped) ... ok
+test_one_owned_only (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_one_owned_only) ... ok
+test_private_entropy_distinct (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_private_entropy_distinct) ... ok
+test_real_http_and_restart (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_real_http_and_restart) ... ok
+test_real_second_stage_mapping (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_real_second_stage_mapping) ... ok
+test_reject_client_seed_or_mapping (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_reject_client_seed_or_mapping) ... ok
+test_repeat_empty_roll_and_defeat (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_repeat_empty_roll_and_defeat) ... ok
+test_rollback_stable_draw_then_concurrent (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_rollback_stable_draw_then_concurrent) ... ok
+test_tampered_ticket_sha (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_tampered_ticket_sha) ... ok
+test_ticket_template_mismatch (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_ticket_template_mismatch) ... ok
+test_unowned (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_unowned) ... ok
+test_version_switch_and_old_listener_reject (server.src.battle.test_story_reward_release_v1.ReleaseRewardTests.test_version_switch_and_old_listener_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 22.335s
+
+OK
+
+..................................................................................................................................................
+----------------------------------------------------------------------
+Ran 146 tests in 28.990s
+
+OK
+
+test_http_realm_account_boundary (server.src.battle.test_story_settlement_v1.StoryTests.test_http_realm_account_boundary) ... ok
+test_http_real_first_clear (server.src.battle.test_story_settlement_v1.StoryTests.test_http_real_first_clear) ... ok
+test_defeat_draw_policy (server.src.battle.test_story_settlement_v1.StoryTests.test_defeat_draw_policy) ... ok
+test_db_boundary (server.src.battle.test_story_settlement_v1.StoryTests.test_db_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 6.429s
+
+OK

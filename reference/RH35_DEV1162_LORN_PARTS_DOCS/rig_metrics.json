@@ -1,0 +1,19 @@
+[
+  {
+    "hero": "lorn",
+    "bones": 19,
+    "parts": 18,
+    "animations": 16,
+    "atlas_size": [
+      2048,
+      1024
+    ],
+    "files": {
+      "lorn.atlas": "26f6e00fae7284bbfb64c9cb57ac42b140a7aa230c36c3c25a6cb7d326381011",
+      "lorn.json": "85f0129d65d826818a3dff1748f2100d18852896dfbc8c0a0b6411810087cab1",
+      "lorn.png": "85dce7308b52c5810ae5c6ea477cf4bf724f12382028c33c9061a03546bbfef5"
+    },
+    "source_pixels": 251242,
+    "approx_hidden_pixels": 190883
+  }
+]

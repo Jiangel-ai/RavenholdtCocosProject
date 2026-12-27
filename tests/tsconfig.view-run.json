@@ -1,0 +1,47 @@
+{
+  "//": "M1 验证补盲：把 View 层**真跑起来**（不是只类型检查）。",
+  "//2": "与 tests/tsconfig.view.json 的分工：那份只 tsc --noEmit（编得过）；这份要产出可执行 JS（跑得过）。",
+  "//3": "≠ tests/tsconfig.fortress.json：那份的 include 只有 Contracts/State/Simulation，从不编 View。",
+  "//4": "paths 把 `cc` 指向运行时桩 tests/cc-runtime-stub.ts（冻结的 cc-unified-shim.d.ts 只做类型、不改）。",
+  "//5": "注意：tsc 不会改写模块说明符，emit 出来仍是 require('cc')；运行时由 run-fortress-view.ts",
+  "//6": "     在导入产品代码之前把 cc 解析到编译后的桩文件（Module._load 打补丁，见该文件头注）。",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "outDir": ".build-view-run",
+    "rootDir": "..",
+    "baseUrl": ".",
+    "paths": {
+      "cc": [
+        "cc-runtime-stub.ts"
+      ]
+    },
+    "noEmitOnError": true,
+    "experimentalDecorators": true
+  },
+  "include": [
+    "cc-runtime-stub.ts",
+    "run-fortress-view.ts",
+    "../assets/scripts/Fortress/FortressContracts.ts",
+    "../assets/scripts/Fortress/State/**/*.ts",
+    "../assets/scripts/Fortress/Simulation/**/*.ts",
+    "../assets/scripts/Fortress/View/**/*.ts",
+    "../assets/scripts/Fortress/FortressModule.ts",
+    "../assets/scripts/Entry/GameLauncher.ts",
+    "../assets/scripts/Battle/Online/Dev113TrainingBridge.ts",
+    "../assets/scripts/Battle/Online/OnlineBattleSessionAdapter.ts",
+    "../assets/scripts/Layout/**/*.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-ui",
+    ".build-fortress",
+    ".build-qa-m1",
+    ".build-qa-ui",
+    ".build-view-run"
+  ]
+}

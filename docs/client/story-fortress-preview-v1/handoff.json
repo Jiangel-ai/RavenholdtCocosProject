@@ -1,0 +1,9 @@
+{
+  "taskId": "A03-04",
+  "status": "candidate-partial",
+  "base": "RH-DEV1220-P14-A00-G0-INTEGRATED-001 + cumulative patches through A05-02-R1",
+  "sharedReview": ["A00", "A01", "A07", "A14"],
+  "tests": {"new": 4, "selectedRegression": 47, "runtimeFiles": 62, "ledgerTasks": 58},
+  "pending": ["Creator visual and mobile", "formal fortress scene", "A06-04 hero acquisition and formation", "A08-02-R2 newbie resource protection and task execution", "production and full release gates"],
+  "formalApproval": false
+}

@@ -1,0 +1,38 @@
+{
+  "//": "M1 修复轮（QA C-04 / 风险 R-05）：把要塞 View 层纳入**门禁**的类型检查。",
+  "//2": "动机：tests/tsconfig.fortress.json 的 include 只有 Contracts / State / Simulation，",
+  "//3": "      View/** 与 FortressModule.ts 从未被任何门禁步骤编译过——S4 改的 335+389 行正好在这块盲区。",
+  "//4": "本配置只做 `tsc --noEmit`：不产出任何文件（noEmit），因此不会污染 .build-* 目录，",
+  "//5": "     也不会替 Cocos 生成运行期产物；类型桩沿用冻结的 tests/cc-unified-shim.d.ts（一个字节都不改）。",
+  "//6": "GameLauncher.ts 一并纳入：它是要塞模块的装配方（断网调试按钮的落点），",
+  "//7": "     include 它才能真正覆盖『模块句柄的调用侧』；它的依赖链（BattleView/Engine）在 shim 下同样编得干净。",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "noEmit": true
+  },
+  "include": [
+    "cc-unified-shim.d.ts",
+    "../assets/scripts/Fortress/FortressContracts.ts",
+    "../assets/scripts/Fortress/State/**/*.ts",
+    "../assets/scripts/Fortress/Simulation/**/*.ts",
+    "../assets/scripts/Fortress/View/**/*.ts",
+    "../assets/scripts/Fortress/FortressModule.ts",
+    "../assets/scripts/Entry/GameLauncher.ts",
+    "../assets/scripts/Battle/Online/Dev113TrainingBridge.ts",
+    "../assets/scripts/Battle/Online/OnlineBattleSessionAdapter.ts",
+    "../assets/scripts/Layout/**/*.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-ui",
+    ".build-fortress",
+    ".build-qa-m1",
+    ".build-qa-ui"
+  ]
+}

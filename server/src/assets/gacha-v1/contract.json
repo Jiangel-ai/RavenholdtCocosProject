@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "taskId": "A06-04",
+  "status": "candidate_local_test_only",
+  "productionEnabled": false,
+  "dependencies": ["A01-01", "A06-01", "A06-02", "A07-01", "A08-01", "A14-02"],
+  "entrypoint": "server.src.assets.gacha.GachaService",
+  "policy": {
+    "file": "server/src/assets/gacha-v1/data/test-pool.json",
+    "policyId": "a06-04-test-gacha-v1",
+    "approvalStatus": "test_only_unapproved",
+    "currencyItemId": "rh.test.gacha_ticket",
+    "drawCounts": [1, 10],
+    "fragmentsPerDraw": 10,
+    "unlockFragments": 30,
+    "weightsBasisPoints": {"lorn": 2500, "kai": 2500, "veil": 2500, "elia": 2500},
+    "pity": null,
+    "directHeroDrop": false
+  },
+  "endpoints": {
+    "catalog": "GET /v1/preview/gacha-v1/catalog",
+    "snapshot": "GET /v1/preview/gacha-v1/snapshot",
+    "draw": "POST /v1/preview/gacha-v1/draw",
+    "receipt": "POST /v1/preview/gacha-v1/receipt"
+  },
+  "drawRequest": ["requestId", "expectedRevision", "poolId", "count"],
+  "identity": "A01 verified bearer session only; never accept accountId/playerId/realmId/region from body",
+  "authority": "CSPRNG and pool selection on server; client cannot submit hero, roll, seed, rate or result",
+  "transaction": [
+    "A06 AssetLedger ticket spend",
+    "hero-specific fragment balance",
+    "permanent hero instance unlock through A06 heroGrant",
+    "player revision increments exactly once",
+    "asset receipt and gacha receipt",
+    "per-draw history"
+  ],
+  "idempotency": {
+    "key": ["realm", "player", "requestId"],
+    "samePayload": "original result receipt",
+    "changedPayload": "GACHA_IDEMPOTENCY_CONFLICT"
+  },
+  "fragmentPolicy": "After unlock, duplicate draws continue to add the same hero's fragments. Star-up spending is not enabled by this task.",
+  "boundaries": [
+    "No automatic ticket grant",
+    "No production currency, payment, pricing, pity or live pool",
+    "No direct hero ownership grant outside trusted A06 ledger transaction",
+    "No change to existing approved 28 actor visuals",
+    "No formation, skill replacement, form switching or pursuit changes"
+  ]
+}

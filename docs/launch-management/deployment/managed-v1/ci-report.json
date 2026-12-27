@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "productionApproved": false,
+  "deploymentPerformed": false,
+  "complete": true,
+  "allChecksPassed": false,
+  "checks": [
+    {
+      "id": "managed-boundary",
+      "status": "pass",
+      "exitCode": 0,
+      "seconds": 9.77,
+      "log": "managed-boundary.log"
+    },
+    {
+      "id": "account-asset-recovery",
+      "status": "pass",
+      "exitCode": 0,
+      "seconds": 11.56,
+      "log": "account-asset-recovery.log"
+    },
+    {
+      "id": "authority-archive",
+      "status": "pass",
+      "exitCode": 0,
+      "seconds": 0.77,
+      "log": "authority-archive.log"
+    },
+    {
+      "id": "governance-ledger",
+      "status": "pass",
+      "exitCode": 0,
+      "seconds": 0.87,
+      "log": "governance-ledger.log"
+    },
+    {
+      "id": "scene-source-stage",
+      "status": "pass",
+      "exitCode": 0,
+      "seconds": 2.88,
+      "log": "scene-source-stage.log"
+    },
+    {
+      "id": "strict-resource-audit",
+      "status": "fail",
+      "exitCode": 1,
+      "seconds": 1.07,
+      "log": "strict-resource-audit.log"
+    },
+    {
+      "id": "locked-compiler",
+      "status": "blocked",
+      "reason": "Install lockfile TypeScript 5.8.2 via approved CI dependency process"
+    },
+    {
+      "id": "system-compiler-evidence",
+      "status": "pass",
+      "exitCode": 0,
+      "seconds": 0.06,
+      "log": "system-compiler-evidence.log"
+    },
+    {
+      "id": "view-typecheck",
+      "status": "pass",
+      "exitCode": 0,
+      "seconds": 4.97,
+      "log": "view-typecheck.log"
+    },
+    {
+      "id": "view-compile",
+      "status": "pass",
+      "exitCode": 0,
+      "seconds": 5.76,
+      "log": "view-compile.log"
+    },
+    {
+      "id": "managed-client",
+      "status": "pass",
+      "exitCode": 0,
+      "seconds": 0.06,
+      "log": "managed-client.log"
+    },
+    {
+      "id": "production-runtime",
+      "status": "not_run",
+      "reason": "Real DB adapter, identity, TLS, independently approved deployments and keys not available"
+    },
+    {
+      "id": "signed-mobile-build",
+      "status": "not_run",
+      "reason": "Creator build, package signing, device evidence unavailable"
+    },
+    {
+      "id": "cdn-and-monitoring",
+      "status": "not_run",
+      "reason": "No actual CDN, metrics collector, alert receiver or production recovery target"
+    }
+  ]
+}

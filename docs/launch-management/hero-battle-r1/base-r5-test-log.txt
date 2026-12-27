@@ -1,0 +1,13 @@
+PASS: actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+PASS: local activation, event journal, command isolation, server replay parity
+.PASS: 3 casts, 65 events, 4 commands
+PASS: 3 casts, 65 events, 5 commands
+.PASS: local activation, event journal, command isolation, server replay parity
+PASS: PVE transport, mode guard, durable audit retry and receipt
+.PASS: local activation, event journal, command isolation, server replay parity
+....
+----------------------------------------------------------------------
+Ran 7 tests in 25.167s
+
+OK
+OPERATOR_UPGRADE_PASS 48 combinations 436 assertions

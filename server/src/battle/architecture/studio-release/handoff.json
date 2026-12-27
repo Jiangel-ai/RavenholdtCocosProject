@@ -1,0 +1,119 @@
+{
+  "taskId": "A05-01",
+  "owner": "A05",
+  "baselineId": "RH-DEV1220-P09-A00-G0-CLEAN-002",
+  "priorPatches": [
+    "A01-02",
+    "A01-03",
+    "A02-01"
+  ],
+  "statusProposal": "review",
+  "mergeAuthorization": "pending_A00_A02_A14",
+  "dependencyStatus": {
+    "A00-01": "review"
+  },
+  "writeFiles": [
+    "server/src/battle/authority_v1.py",
+    "server/src/battle/studio_release.py",
+    "server/src/battle/test_studio_release.py",
+    "old/server/src/battle/architecture/studio-release/README.md",
+    "server/src/battle/architecture/studio-release/contract.json",
+    "old/tools/story-studio/TEST_SERVER_RELEASE.md",
+    "server/src/battle/architecture/studio-release/handoff.json"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "requestedCrossOwnerFiles": [
+    "server/src/battle/authority_v1.py",
+    "server/src/battle/studio_release.py",
+    "server/src/battle/test_studio_release.py",
+    "old/server/src/battle/architecture/studio-release/README.md",
+    "server/src/battle/architecture/studio-release/contract.json",
+    "server/src/battle/architecture/studio-release/handoff.json"
+  ],
+  "approvedProtectedFiles": [],
+  "requestedProtectedFiles": [],
+  "preconditions": [
+    {
+      "path": "server/src/battle/authority_v1.py",
+      "previousSha256": "2b39ee68e28ab9e8756fb2ad589b1b18b2cf57bec5800981295b56864c4b815e",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/battle/studio_release.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/test_studio_release.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/server/src/battle/architecture/studio-release/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/studio-release/contract.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/tools/story-studio/TEST_SERVER_RELEASE.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/battle/architecture/studio-release/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputSha256": {
+    "server/src/battle/authority_v1.py": "117ed1c0d4ce0a10c1b69a1a039a6c91d5f80a7cf627695e5b0df03b76c20b59",
+    "server/src/battle/studio_release.py": "8cca0f9924d7111b998769dda29f19d1cd124a33122b968e3d50d946e81b8c68",
+    "server/src/battle/test_studio_release.py": "f18236392c97731d79d1d7e7af42ab0e452c53d502e0bc5c217b40598d80940a",
+    "old/server/src/battle/architecture/studio-release/README.md": "15ba06bf8b75d87d1d1bf101b29d9d0344c00f64360a37d13ca183e0ea222e4c",
+    "server/src/battle/architecture/studio-release/contract.json": "76d6056e44af8e222d61b80cc8d506d28a85de8c77bdd041abb45a536133743b",
+    "old/tools/story-studio/TEST_SERVER_RELEASE.md": "00cf6371b285c52c1e4d0637dfbb75164e83adf2ddd91b8fbd024156869f1852"
+  },
+  "evidence": [
+    {
+      "command": "server.src.battle.test_studio_release (12 unit/HTTP cases plus historical switch/restart and real joint release cases)",
+      "passed": 14,
+      "realJointRelease": "actual compiler output from test copy with temporary portrait substitutes, 0-1 victory round 2, 0-2 victory round 4"
+    },
+    {
+      "command": "python -B -m unittest server.src.battle.test_authority_v1 -v",
+      "passed": 15
+    },
+    {
+      "command": "node --test --test-concurrency=1 tools/story-studio/tests/dev123-release.test.js tools/story-studio/tests/dev122-preview.test.js tools/story-studio/tests/dev121-library.test.js",
+      "passed": 23,
+      "visualFixture": "temporary cache/placeholder portraits only, not delivered"
+    },
+    {
+      "command": "python -B -m unittest server.src.online.test_account_service server.src.online.test_realm_boundary server.src.assets.test_ledger -v",
+      "passed": 47
+    },
+    {
+      "command": "python -B -m server.src.battle.runtime_v1 verify",
+      "result": "pass",
+      "files": 62
+    },
+    {
+      "command": "python -B tools/launch-management/manage.py ledger",
+      "tasks": 58,
+      "errors": []
+    }
+  ],
+  "blockers": [
+    "A00 and A02 cross-owner approval, A14 publishing gate",
+    "A02 default and V3.5 studio candidate global rules differ: separate test releases only, A08/producer approval required before promotion",
+    "Original portrait PNGs absent: logic tests only, no real visual acceptance",
+    "Existing studio compiler limited to two mainline scenarios",
+    "Local-test only, separate SQLite per region/release, no real assets/rewards, production signing or live deployment",
+    "BASE-01/02/03/04/05 not closed by this patch"
+  ],
+  "rollback": "Stop A05 test listener; restore A02-01 authority_v1.py from previous patch; preserve and back up the external release store and test databases. No official assets or old archives overwritten."
+}

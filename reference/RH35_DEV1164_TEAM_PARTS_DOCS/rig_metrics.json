@@ -1,0 +1,56 @@
+[
+  {
+    "hero": "elia",
+    "parts": 12,
+    "bones": 14,
+    "animations": 16,
+    "atlas_size": [
+      1024,
+      512
+    ],
+    "source_pixels": 242208,
+    "approx_hidden_pixels": 8737,
+    "max_sampled_foot_error": 0.0006621500183747742,
+    "files": {
+      "elia.atlas": "a2adcca2a4e581642620c722e13991d53fce880b90d4060d8d7fb066da6ac2fc",
+      "elia.json": "68a0c0406001f8592f887d47e0f69f4c52f9a88ca982505d92f3cd3538ab9d1a",
+      "elia.png": "f14ca59e8d11af48963063ddfafbaf27828df74e80954c035be9d2c43c00e05d"
+    }
+  },
+  {
+    "hero": "kai",
+    "parts": 17,
+    "bones": 19,
+    "animations": 16,
+    "atlas_size": [
+      1024,
+      512
+    ],
+    "source_pixels": 177326,
+    "approx_hidden_pixels": 9934,
+    "max_sampled_foot_error": 0.00353974749177155,
+    "files": {
+      "kai.atlas": "292ddfe5779215d710196d81291f03896adf7b153685b9efca0892b0f580cc0d",
+      "kai.json": "30bcfb472d4151211bc6a92ddd40ae60a50d5a09c7a7d8e0f561d98c2a78ef1d",
+      "kai.png": "bfe47012d60d95e0f955e7db9fe2aa5cf4455d79f26c0d4e6d6ea397c159cd30"
+    }
+  },
+  {
+    "hero": "veil",
+    "parts": 12,
+    "bones": 14,
+    "animations": 16,
+    "atlas_size": [
+      1024,
+      512
+    ],
+    "source_pixels": 227246,
+    "approx_hidden_pixels": 6639,
+    "max_sampled_foot_error": 0.0006271936114785603,
+    "files": {
+      "veil.atlas": "1b1f76cc4f84a4c32c45c87ac4c1a79e382a4e603c553182a35b20418b568cef",
+      "veil.json": "9d5010bf6953f38b1e8d45901c7bc045bbf9f13a68ad1f5347a0442c44239de8",
+      "veil.png": "0d5036eaec3985bc162b189dee76a02d39e587673bf1f740883ad8b4caa5db85"
+    }
+  }
+]

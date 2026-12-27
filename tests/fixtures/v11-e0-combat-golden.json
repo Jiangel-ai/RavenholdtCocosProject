@@ -1,0 +1,127 @@
+{
+  "triple_status": {
+    "applicationEvents": [
+      "effect.applied",
+      "effect.applied",
+      "effect.applied"
+    ],
+    "before": "ab8cadc123b79ebc727fe3e33213a43cea8846d05df8688c06ac13a9441bc5a7",
+    "actionStatus": {
+      "actionId": "e0:slash",
+      "castId": "cast-13",
+      "status": "completed",
+      "committedChangeIds": [
+        "change-11",
+        "change-12",
+        "change-14",
+        "change-17",
+        "change-20",
+        "change-23",
+        "change-26",
+        "change-28",
+        "change-34",
+        "change-35",
+        "change-37",
+        "change-39",
+        "change-41",
+        "change-43",
+        "change-45",
+        "change-47"
+      ],
+      "stateRevision": 3
+    },
+    "actionEvents": [
+      "skill.cast.started",
+      "reaction.window.opened",
+      "skill.cast.released",
+      "reaction.window.opened",
+      "reaction.executed",
+      "reaction.intercepted",
+      "damage.applied",
+      "reaction.window.opened",
+      "reaction.executed",
+      "damage.applied",
+      "reaction.window.opened",
+      "reaction.window.opened",
+      "reaction.window.opened",
+      "skill.step.resolved",
+      "skill.cast.completed",
+      "damage.applied",
+      "effect.duration.changed",
+      "damage.applied",
+      "effect.duration.changed",
+      "damage.applied",
+      "effect.duration.changed",
+      "action.finished"
+    ],
+    "afterAction": "0f54a7e6c71ff8430b82d8618d75ea834b73698b2e9e31595f28f4639168aecc",
+    "activationEvents": [],
+    "afterActivation": "430e9c8267abfde9f7cd4cc1fc508f345bc07433fa7b98e8388a8a1d00e2c911",
+    "final": "8dfabdadd962e037241b804a25ba9463242a92e08c75dea59c94f5dfcd51a1e3",
+    "remaining": [
+      [
+        "e0.poison",
+        1
+      ],
+      [
+        "e0.burn",
+        1
+      ],
+      [
+        "e0.bleed",
+        1
+      ]
+    ]
+  },
+  "guarded_multi_hit": {
+    "actionStatus": {
+      "actionId": "e0:guard:triple",
+      "castId": "cast-5",
+      "status": "terminated",
+      "reasonCode": "guard_killed",
+      "committedChangeIds": [
+        "change-2",
+        "change-3",
+        "change-4",
+        "change-6",
+        "change-8",
+        "change-11",
+        "change-14",
+        "change-16",
+        "change-19"
+      ],
+      "stateRevision": 2
+    },
+    "actionEvents": [
+      "skill.cast.started",
+      "skill.cast.released",
+      "reaction.window.opened",
+      "reaction.executed",
+      "reaction.intercepted",
+      "damage.applied",
+      "unit.died",
+      "reaction.window.opened",
+      "skill.cast.terminated",
+      "action.finished"
+    ],
+    "snapshot": "a1d2ce774b8ab1dd1a504fc715bd78560416b1e5e74e34dbb4da3a25670fc19b",
+    "hp": [
+      [
+        "guardian.1",
+        145
+      ],
+      [
+        "marauder.1",
+        120
+      ],
+      [
+        "mage.1",
+        92
+      ],
+      [
+        "occultist.1",
+        0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+﻿id,priority,scope,status,observed,request_or_dependency,owners,acceptance
+ART-001,P0,全正式资源,restore_check,752 missing media in archive,完整本地工程/保留UUID；不重绘,A13/A14,提供完整PNG后审计及Creator真图
+ART-002,P0,28人,restore_check,489 missing parts; 84 portrait/avatar/static,完整原图、批准rig不变,A13/A14,28人16动作真图、死亡与倍速
+ART-003,P0,0-1/0-2,existing_review,2现有地图+共享天空背景,A04确认保留或制作专用对白背景；elia/lorn原立绘恢复,A04/A13,实际关卡及对话验收
+ART-004,P0,0-2,existing_review,D01/D04/D11效果已配置,A04确认是否需额外CG；现有配置不是CG资产,A04/A13/A14,Creator实机效果
+ART-005,P0,1-1,await_brief,空剧本/无编译地图,先取得分镜、是否战斗、地图空间和角色需求,A04/A13/A05,用户批准brief后制作
+ART-006,P0,1-2/1-3,await_brief,仅标题,同上；不假定每节有地图或CG,A04/A13,连续主线切片需求批准
+ART-007,P1,2-1至7-8,await_brief,后续节点尚无脚本,随A04批准章节滚动登记，不锁首发数量,A04/A13,逐节brief及资源验收
+ART-008,P0,主线UI,candidate,现有UI基础，正式结算/引导需求待接口,A03提供布局与图标状态,A03/A13,手机可读性和安全区
+ART-009,P0,装备道具,candidate,现有道具/装备资源需按正式ID核对,A06/A08批准清单、A03尺寸,A06/A08/A13,按ID配图、无重复或错误绑定
+ART-010,P0,0-1/0-2及主线切片,candidate,无已引用BGM/SFX,候选夜间环境、战斗、战后BGM及武器/命中/UI音效；A04给cue,A04/A13/A14,A13-02音频系统、实际播放/循环
+ART-011,P0,所有正式资源,rights_pending,未提供具体商业许可证明,权利人、来源、合同、地域、使用方式、期限,A13/A15,许可证明审核
+ART-012,P1,中文/海外语言,candidate,正式字体及翻译资源待确认,A03布局/目标语言、A15权利；字体许可,A03/A13/A15,多语言及真机字形测试

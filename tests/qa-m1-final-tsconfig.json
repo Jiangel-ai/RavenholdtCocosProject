@@ -1,0 +1,38 @@
+{
+  "//": "QA 第三轮（终验）独立探针编译配置 —— 与工程 tests/tsconfig.view-run.json 平行，互不依赖。",
+  "//2": "故意不复用工程的 tsconfig：如果我的探针跑的是工程那份配置，'配置坏了'会被一起继承。",
+  "//3": "cc → 运行时桩（与 [13]/[14] 同一份声明面）；产品代码原样编入，不改一个字节。",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "outDir": ".build-qa-m1-final",
+    "rootDir": "..",
+    "baseUrl": ".",
+    "paths": {
+      "cc": ["cc-runtime-stub.ts"]
+    },
+    "noEmitOnError": true
+  },
+  "include": [
+    "cc-runtime-stub.ts",
+    "qa-m1-final-view.ts",
+    "../assets/scripts/Fortress/FortressContracts.ts",
+    "../assets/scripts/Fortress/State/**/*.ts",
+    "../assets/scripts/Fortress/Simulation/**/*.ts",
+    "../assets/scripts/Fortress/View/**/*.ts",
+    "../assets/scripts/Fortress/FortressModule.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-ui",
+    ".build-fortress",
+    ".build-qa-m1",
+    ".build-qa-ui",
+    ".build-view-run",
+    ".build-qa-m1-final"
+  ]
+}

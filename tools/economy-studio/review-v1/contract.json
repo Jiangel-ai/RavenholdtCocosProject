@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "taskId": "A05-02-R1",
+  "status": "candidate_review",
+  "productionEnabled": false,
+  "mutationEnabled": false,
+  "taskExecutionEnabled": false,
+  "inputPurpose": "RH_ECONOMY_REVIEW_DRAFT",
+  "outputPurpose": "RH_ECONOMY_REVIEW_CANDIDATE",
+  "jointExportPurpose": "RH_JOINT_STORY_FORTRESS_CANDIDATE",
+  "exampleReviewSha256": "6b21ccfac02c6ba141e6bd1484fe3a400651216fea7af325a55748ac53632ce1",
+  "exampleManifestSha256": "d7ad4bc991be985cc4592bdd93720dfbb5ec97ff9061d0b7b58950972b6c84b4",
+  "taskLimit": 50,
+  "taskAssetLineLimit": 100,
+  "triggerTypes": [
+    "firstClear",
+    "hallAtLeast"
+  ],
+  "equipmentProposalsOnly": [
+    "rh.equipment.heavy_armor",
+    "rh.equipment.chain_armor",
+    "rh.equipment.robe",
+    "rh.equipment.earring"
+  ],
+  "itemEffectTypes": [
+    "heroXp",
+    "lornAscension"
+  ],
+  "frozen": [
+    "formation",
+    "ultimate replacement",
+    "form switching"
+  ],
+  "chaseEnabled": false
+}

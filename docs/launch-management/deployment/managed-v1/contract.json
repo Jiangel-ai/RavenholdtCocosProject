@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "task": "A14-02",
+  "productionApproved": false,
+  "protocolRealm": ["cn.local-test", "global.local-test"],
+  "managedEnvironment": ["development", "test"],
+  "nonExecutableEnvironment": ["staging", "production"],
+  "signature": "Ed25519 canonical JSON payload; independently pinned SHA-256 of raw public key",
+  "scope": "environment.region.sha256(canonical payload)",
+  "storage": "private workspace/environment/region/releaseSha256/player.sqlite3",
+  "scopeHeader": "X-RH-Deployment",
+  "databaseMarker": "rh_managed_scope",
+  "starterCandidateRegion": "cn",
+  "listenAddress": "127.0.0.1",
+  "productionAuth": false,
+  "productionDb": false,
+  "automaticRollback": false,
+  "automaticDeployment": false,
+  "cdnPublished": false,
+  "notes": ["Release signatures are byte integrity evidence only", "No automatic migration between releases or environments", "Recovery rehearsals never replace a running DB"]
+}

@@ -1,0 +1,91 @@
+{
+  "taskId": "A08-02-R1",
+  "owner": "A08",
+  "status": "candidate_review_only",
+  "base": "INTEGRATED-001 + sequential patches through A07-01-R1",
+  "preexistingFiles": 2884,
+  "productionApproved": false,
+  "changes": [
+    {
+      "path": "old/server/src/economy/starter-review-v1/README.md",
+      "beforeSha256": null,
+      "afterSha256": "7111c154e669e0bd12c0bc9938340041bc8a5eb25f9fa20880aa734806cc4bcb"
+    },
+    {
+      "path": "server/src/economy/starter-review-v1/contract.json",
+      "beforeSha256": null,
+      "afterSha256": "7ef7bee75c85b73f532cd88b2bbc12834d9956a496e290e4095629656b3e64b5"
+    },
+    {
+      "path": "server/src/economy/starter-review-v1/data/first-manifest.json",
+      "beforeSha256": null,
+      "afterSha256": "e2998ea0befa53119efafa5ef0763be5c1bf4cbb9fbbfa3d43ef9e6fa0bf64bb"
+    },
+    {
+      "path": "server/src/economy/starter-review-v1/data/full-manifest.json",
+      "beforeSha256": null,
+      "afterSha256": "0641821851085dd2f4305ad4ad36408bdefe1e252cf2dfb4254bee3cab69cb2b"
+    },
+    {
+      "path": "server/src/economy/starter-review-v1/data/lean-manifest.json",
+      "beforeSha256": null,
+      "afterSha256": "d7ad4bc991be985cc4592bdd93720dfbb5ec97ff9061d0b7b58950972b6c84b4"
+    },
+    {
+      "path": "server/src/economy/starter-review-v1/data/reserve.csv",
+      "beforeSha256": null,
+      "afterSha256": "35711167105f0f406191597ab1b1d73aa8189b75a08cdfa46dc85661092efd41"
+    },
+    {
+      "path": "server/src/economy/starter-review-v1/data/review.json",
+      "beforeSha256": null,
+      "afterSha256": "02acc286a4af2a80d880b02c4a802b39050a6c7a4f5226529a37ce4645030b92"
+    },
+    {
+      "path": "server/src/economy/starter-review-v1/data/starter.csv",
+      "beforeSha256": null,
+      "afterSha256": "e2cba4fad643334af70870150f45f3d5a5ddfa4f2f69facca202c59c39539ac1"
+    },
+    {
+      "path": "server/src/economy/starter-review-v1/data/timing.csv",
+      "beforeSha256": null,
+      "afterSha256": "415dba24f4dd6afe5254cf469e0cd1220634f387d7b07f52bebd52209c576eea"
+    },
+    {
+      "path": "server/src/economy/starter-review-v1/data/zero-manifest.json",
+      "beforeSha256": null,
+      "afterSha256": "20a095a57d2f957552b1b93a5bee4c912a0a23ae30e364afe68992b4d1f5a94f"
+    },
+    {
+      "path": "server/src/economy/starter_review.py",
+      "beforeSha256": null,
+      "afterSha256": "039f83951207283e5b77f636761a08423474e83e693b7871296b15949573d64e"
+    },
+    {
+      "path": "server/src/economy/test_starter_review.py",
+      "beforeSha256": null,
+      "afterSha256": "d2b84dd5e84c95fd4ecfd7ca7c56e4db8adafa45a81b3ca06167b775e165f765"
+    }
+  ],
+  "consult": [
+    "A00",
+    "A07",
+    "A06",
+    "A05",
+    "A14"
+  ],
+  "tests": {
+    "new": 12,
+    "regressionCore": 45,
+    "regressionJoint": 13,
+    "runtimeArchiveFiles": 62,
+    "taskLedger": 58,
+    "fullReleaseGatesRun": false
+  },
+  "limitations": [
+    "no free-spending-safe starter rule",
+    "no approval for resource grants",
+    "timing reference only",
+    "existing release blockers remain"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "task": "A14-02",
+  "status": "candidate_partial",
+  "base": "A13-02 cumulative",
+  "requires": [
+    "A00 merge review",
+    "A01 production identity and DB",
+    "A14 real CI, device package and production operational acceptance"
+  ],
+  "crossOwnerReview": [
+    "A00",
+    "A01",
+    "A03",
+    "A14"
+  ],
+  "productionApproved": false,
+  "rulesChanged": false,
+  "knownBlockers": [
+    "421 missing art files",
+    "locked TypeScript 5.8.2 not installed",
+    "no preproduction/production runtime",
+    "no external monitoring/CDN",
+    "no signed Android/iOS package",
+    "historical governance and QA blockers"
+  ],
+  "writeFiles": [
+    "assets/scripts/Entry/StoryPreviewClient.ts",
+    "old/docs/launch-management/deployment/managed-v1/README.md",
+    "docs/launch-management/deployment/managed-v1/ci-report.json",
+    "docs/launch-management/deployment/managed-v1/contract.json",
+    "docs/launch-management/deployment/managed-v1/environment-matrix.csv",
+    "docs/launch-management/deployment/managed-v1/handoff.json",
+    "docs/launch-management/deployment/managed-v1/signature-evidence.json",
+    "docs/launch-management/deployment/managed-v1/test-coverage.csv",
+    "docs/launch-management/deployment/managed-v1/test-log.txt",
+    "server/src/db/recovery.py",
+    "server/src/online/managed_release.py",
+    "server/src/online/realm_boundary.py",
+    "server/src/online/realm_server.py",
+    "server/src/online/test_managed_release.py",
+    "tests/run-a14-managed-client.js",
+    "tools/engineering/managed_ci.py"
+  ],
+  "preconditions": [
+    {
+      "path": "assets/scripts/Entry/StoryPreviewClient.ts",
+      "previousSha256": "f709bee0d134a4f33264a8e682b4a4bf112dfffb035d570f66b6f8e784d5bb3c",
+      "requireAbsent": false
+    },
+    {
+      "path": "old/docs/launch-management/deployment/managed-v1/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/deployment/managed-v1/ci-report.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/deployment/managed-v1/contract.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/deployment/managed-v1/environment-matrix.csv",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/deployment/managed-v1/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/deployment/managed-v1/signature-evidence.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/deployment/managed-v1/test-coverage.csv",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/deployment/managed-v1/test-log.txt",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/db/recovery.py",
+      "previousSha256": "e0863dc41e3221db3a14c8bd06b55cd668b9e8eac87e15395919c3ea5bc3254e",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/online/managed_release.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/realm_boundary.py",
+      "previousSha256": "5081b101df87b02ef3c1e5b373bea32a4f05bfdefb97751a3064a731c0cdddeb",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "previousSha256": "2c3693a2bc7bd84972f429afa06623a769f05071aceb9598ec441b3950cbf90d",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/online/test_managed_release.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tests/run-a14-managed-client.js",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/engineering/managed_ci.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "ciEvidence": {
+    "pythonTestsPassed": 101,
+    "ciExit": 1,
+    "allChecksPassed": false
+  }
+}

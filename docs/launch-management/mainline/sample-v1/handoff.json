@@ -1,0 +1,91 @@
+{
+  "taskId": "A04-02",
+  "owner": "A04",
+  "baselineId": "RH-DEV1220-P14-A00-G0-INTEGRATED-001",
+  "requiredPatches": [
+    "A08-01",
+    "A06-02",
+    "A02-02",
+    "A03-01",
+    "A03-02"
+  ],
+  "statusProposal": "review_partial_local_candidate",
+  "productionApproved": false,
+  "writeFiles": [
+    "old/docs/launch-management/mainline/sample-v1/README.md",
+    "docs/launch-management/mainline/sample-v1/event-coverage.csv",
+    "old/docs/launch-management/mainline/sample-v1/next-chapter-briefs.md",
+    "docs/launch-management/mainline/sample-v1/sample-evidence.json",
+    "docs/launch-management/mainline/sample-v1/scenario-coverage.csv",
+    "tools/launch-management/test_mainline_sample.py",
+    "tools/launch-management/verify_mainline_sample.py",
+    "docs/launch-management/mainline/sample-v1/handoff.json"
+  ],
+  "preconditions": [
+    {
+      "path": "old/docs/launch-management/mainline/sample-v1/README.md",
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/mainline/sample-v1/event-coverage.csv",
+      "requireAbsent": true
+    },
+    {
+      "path": "old/docs/launch-management/mainline/sample-v1/next-chapter-briefs.md",
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/mainline/sample-v1/sample-evidence.json",
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/mainline/sample-v1/scenario-coverage.csv",
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/launch-management/test_mainline_sample.py",
+      "requireAbsent": true
+    },
+    {
+      "path": "tools/launch-management/verify_mainline_sample.py",
+      "requireAbsent": true
+    },
+    {
+      "path": "docs/launch-management/mainline/sample-v1/handoff.json",
+      "requireAbsent": true
+    }
+  ],
+  "outputHashes": {
+    "old/docs/launch-management/mainline/sample-v1/README.md": "57fe438610f80f2721956eebaf94977a549d8de49bc09f3c26e6958881d2c11c",
+    "docs/launch-management/mainline/sample-v1/event-coverage.csv": "fc1763d2aead2d80d90f9c39bba1e8daab76f419088d785aa8fd60bf33c64e54",
+    "old/docs/launch-management/mainline/sample-v1/next-chapter-briefs.md": "acc329ea929d04115fbe842db50923cc8357c28810fa12f249e7e06782c0f1c7",
+    "docs/launch-management/mainline/sample-v1/sample-evidence.json": "8d5c80cd557fad617c95a5698835ff91dfb2ee0b4cdffa48ae9658fa471d4a15",
+    "docs/launch-management/mainline/sample-v1/scenario-coverage.csv": "abe3d5c32601f32fc1386d7751a6bbbd80f17315d1d153f0bae9ae647be7fa7b",
+    "tools/launch-management/test_mainline_sample.py": "3a0d6ba8f7659e77ceacb0a2a48420215a713336da1ae840e935233b940929b1",
+    "tools/launch-management/verify_mainline_sample.py": "98d97e2bf84dd2da1f3947b77960eb8522279b95aa13758fb444c7d995170c91"
+  },
+  "newPathAssignmentRequested": [
+    "tools/launch-management/verify_mainline_sample.py -> A04",
+    "tools/launch-management/test_mainline_sample.py -> A04 (A14/A02 review)"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "blockers": [
+    "BASE-03 legacy contract and copy approval",
+    "HTTP failure/retry full run timed out",
+    "0-2 timeout synthetic only",
+    "complete original resources and Creator/device acceptance",
+    "full dual-mode current stage acceptance and production dependencies pending"
+  ],
+  "validation": {
+    "unchangedPriorFiles": 2815,
+    "realReplays": 4,
+    "syntheticReplays": 1,
+    "realEvents": 5,
+    "syntheticOnlyEvents": 1,
+    "rejectedModalCommands": 3,
+    "runtimeFilesVerified": 62,
+    "ledgerTasks": 58,
+    "legacyStrictExit": 1,
+    "httpTest": "timed_out_not_passed"
+  }
+}

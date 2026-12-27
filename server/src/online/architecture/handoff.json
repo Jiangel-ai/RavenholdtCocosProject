@@ -1,0 +1,105 @@
+{
+  "taskId": "A01-01",
+  "owner": "A01",
+  "baselineId": "RH-DEV1220-P05-A00-G0-001",
+  "statusProposal": "review",
+  "mergeAuthorization": "pending_A00",
+  "dependencyStatus": {
+    "A00-01": "review"
+  },
+  "writeFiles": [
+    "server/src/online/service.py",
+    "server/src/online/realm_boundary.py",
+    "server/src/online/realm_server.py",
+    "server/src/online/test_realm_boundary.py",
+    "old/server/src/online/architecture/README.md",
+    "old/server/src/online/architecture/ADR-001.md",
+    "old/server/src/online/architecture/API-v1.md",
+    "server/src/online/architecture/realm-contract.json",
+    "server/src/online/architecture/handoff.json"
+  ],
+  "approvedCrossOwnerFiles": [],
+  "preconditions": [
+    {
+      "path": "server/src/online/service.py",
+      "previousSha256": "e649331db11fad51a8491233b923201966b2bfdd54cea82163fb069c5a84b92c",
+      "requireAbsent": false
+    },
+    {
+      "path": "server/src/online/realm_boundary.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/test_realm_boundary.py",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/server/src/online/architecture/README.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/server/src/online/architecture/ADR-001.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "old/server/src/online/architecture/API-v1.md",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/architecture/realm-contract.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    },
+    {
+      "path": "server/src/online/architecture/handoff.json",
+      "previousSha256": null,
+      "requireAbsent": true
+    }
+  ],
+  "outputSha256": {
+    "server/src/online/service.py": "718591e56b2737a1d8376762838b09e779bb97e391b52078e9b748904d7edb97",
+    "server/src/online/realm_boundary.py": "5081b101df87b02ef3c1e5b373bea32a4f05bfdefb97751a3064a731c0cdddeb",
+    "server/src/online/realm_server.py": "f380b5b4ee6412b148e43494582c6c1c298e453cce3619e18243c91d3ef3d214",
+    "server/src/online/test_realm_boundary.py": "5da8ea1a394eb9a202c3c8790c2fd15d010148e499ff8e9a9bfe18b30f0341a2",
+    "old/server/src/online/architecture/README.md": "2712bf0f2f744b8214e83c177890369c56da580998cad18521baf99891ea0e00",
+    "old/server/src/online/architecture/ADR-001.md": "32fefa8f375e270c2f7d2f2d0e5d00c1b035fc767e7ebf9fc24c03204d4cdf95",
+    "old/server/src/online/architecture/API-v1.md": "d7972045221410634e504cf06e9678330f1cfb7d13b77cdc6c59be335380eb05",
+    "server/src/online/architecture/realm-contract.json": "1020c4fc93a522a1997cb419ac4798542b2f9c6dbf1a5dccab339f68d16958a2"
+  },
+  "evidence": [
+    {
+      "command": "python -m unittest server.src.online.test_realm_boundary -v",
+      "passed": 9
+    },
+    {
+      "command": "python -m unittest discover -s tests -p 'test_online*.py' -q",
+      "passed": 14
+    },
+    {
+      "command": "python -m unittest discover -s tests -p 'test_p1b2*.py' -q",
+      "passed": 19
+    }
+  ],
+  "blockers": [
+    "A00-01 not yet accepted; write registration and merge approval required",
+    "ADR and shared API candidate not frozen",
+    "Production DB, cloud, authentication provider, compliance and disaster recovery not validated"
+  ],
+  "mergeNotes": [
+    "A00 verify baseline/previous hashes and current path absence; resolve any concurrent changes",
+    "A00 record exact writeFiles and status in_progress only after dependencies accepted; preflight on pristine baseline",
+    "Apply in isolated candidate, rerun tests, record review, check-patch on ledger; update accepted baseline only after approval",
+    "No old database migration. Rollback code using prior service.py hash and remove only newly added files after confirmation; never relabel or delete player databases."
+  ],
+  "protectedResourcesChanged": false
+}

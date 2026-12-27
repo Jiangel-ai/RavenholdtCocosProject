@@ -1,0 +1,8 @@
+table,sqlite_candidate,production_mysql_proposal,compatibility_status,notes
+rh_gacha_binding,yes,yes,proposal_only,Bind realm reward manifest joint manifest policy hash and A06 catalog; production disabled
+rh_hero_fragment_balance,yes,yes,proposal_only,Per player and hero template balance; unique composite key
+rh_gacha_receipt,yes,yes,proposal_only,Idempotency receipt links to A06 asset transaction
+rh_gacha_history,yes,yes,proposal_only,Per-draw history; MySQL inserts receipt before history; no deferred foreign keys
+player_item,existing A06,existing P1A proposal,not_revalidated,Test ticket is not a production currency
+player_hero,existing P1A,existing P1A proposal,not_revalidated,Unlock uses existing A06 heroGrant transaction
+player_hero_global,existing P3,proposal pending,not_revalidated,New hero starts at level 1 star 1 experience 0

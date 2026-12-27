@@ -1,0 +1,89 @@
+veil.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cape
+  rotate: false
+  xy: 2, 2
+  size: 213, 387
+  orig: 213, 387
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 379, 2
+  size: 112, 105
+  orig: 112, 105
+  offset: 0, 0
+  index: -1
+robe
+  rotate: false
+  xy: 219, 2
+  size: 156, 207
+  orig: 156, 207
+  offset: 0, 0
+  index: -1
+boot_r
+  rotate: false
+  xy: 782, 2
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+boot_l
+  rotate: false
+  xy: 605, 2
+  size: 33, 59
+  orig: 33, 59
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 495, 2
+  size: 106, 90
+  orig: 106, 90
+  offset: 0, 0
+  index: -1
+forearm_r
+  rotate: false
+  xy: 844, 2
+  size: 26, 42
+  orig: 26, 42
+  offset: 0, 0
+  index: -1
+upper_l
+  rotate: false
+  xy: 731, 2
+  size: 47, 52
+  orig: 47, 52
+  offset: 0, 0
+  index: -1
+forearm_l
+  rotate: false
+  xy: 874, 2
+  size: 41, 35
+  orig: 41, 35
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 642, 2
+  size: 85, 52
+  orig: 85, 52
+  offset: 0, 0
+  index: -1
+hand_l
+  rotate: false
+  xy: 946, 2
+  size: 43, 23
+  orig: 43, 23
+  offset: 0, 0
+  index: -1
+hand_r
+  rotate: false
+  xy: 919, 2
+  size: 23, 28
+  orig: 23, 28
+  offset: 0, 0
+  index: -1

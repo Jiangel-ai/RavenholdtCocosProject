@@ -1,0 +1,79 @@
+{
+  "id": "keep-level-unlock",
+  "$comment": "HL01=要塞等级载体（01 §1.1/§5）。claim 黑鸦大厅时同一事务内写回 fortress.level 并按 unlockRequires.fortressLevel 补建解锁（04 §2.3「解锁即落成」Lv1）。本脚本覆盖：起始 Lv1（PR03 需要塞 Lv2 尚未解锁）→ HL01 升 2 → 收取 → level=2 且 PR03 落成 Lv1；随后 collect 同时验证聚合收取（待收取项 + 产出结算）在双端同口径。",
+  "snapshot": {
+    "fortress": {
+      "level": 1,
+      "version": 0,
+      "lastSettledAt": 1762500000000
+    },
+    "storageCap": {
+      "wood": 5000,
+      "stone": 5000,
+      "material": 5000,
+      "soul": 5000,
+      "gold": 5000
+    },
+    "capOfflineH": 6,
+    "queueSlots": {
+      "base": 2,
+      "paidExt": 0,
+      "monthlyCard": 0,
+      "total": 2
+    },
+    "resources": {
+      "wood": 2000,
+      "stone": 2000,
+      "material": 0,
+      "soul": 0,
+      "gold": 0
+    },
+    "buildings": [
+      {
+        "buildingId": "HL01",
+        "level": 1
+      },
+      {
+        "buildingId": "HL02",
+        "level": 1
+      },
+      {
+        "buildingId": "PR01",
+        "level": 1
+      },
+      {
+        "buildingId": "PR02",
+        "level": 1
+      }
+    ],
+    "buildQueue": [],
+    "tech": {
+      "done": [],
+      "researching": []
+    }
+  },
+  "script": [
+    {
+      "op": "upgrade",
+      "buildingId": "HL01",
+      "atMs": 1762500000000
+    },
+    {
+      "op": "advance",
+      "atMs": 1762500600000
+    },
+    {
+      "op": "claim",
+      "queueId": 1,
+      "atMs": 1762500600000
+    },
+    {
+      "op": "claimProduction",
+      "atMs": 1762500700000
+    },
+    {
+      "op": "collect",
+      "atMs": 1762500800000
+    }
+  ]
+}

@@ -1,0 +1,3959 @@
+{
+  "docVersion": "v3.1.2",
+  "source": "design/fortress/02_要塞数值与曲线.md §1.1~§1.16（逐级消耗/时长）、§3.1（基础率）、§3.2（K 表）",
+  "generatedBy": "fortress-dev/tools/gen_building_tables.py（不入库：设计文档不在游戏仓库内）",
+  "note": "本文件是策划表的机器可读快照，**不是**第二份设计。content 的数值必须逐格等于本文件；两边不一致时以 02 文档为准，改法是重跑生成器，不是手改任意一侧。",
+  "productionCurve": {
+    "constantBp": 10000,
+    "linearBp": 1500,
+    "quadraticBp": 20,
+    "note": "K(Lv) = 1 + 0.15×(Lv−1) + 0.002×(Lv−1)²（02 §3.1），以 bp 整数表示"
+  },
+  "baseRatesPerHour": {
+    "PR01": 60.0,
+    "PR02": 45.0,
+    "PR03": 30.0,
+    "PR04": 20.0,
+    "PR05": 120.0
+  },
+  "totals": {
+    "buildings": 16,
+    "levels": 350
+  },
+  "buildings": [
+    {
+      "id": "HL01",
+      "name": "黑鸦大厅",
+      "maxLevel": 30,
+      "sourceSection": "§1.1",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "material": 120,
+            "soul": 60,
+            "gold": 300
+          },
+          "buildDurationMin": 15,
+          "buildDurationSec": 900
+        },
+        {
+          "level": 3,
+          "cost": {
+            "material": 150,
+            "soul": 75,
+            "gold": 375
+          },
+          "buildDurationMin": 19,
+          "buildDurationSec": 1140
+        },
+        {
+          "level": 4,
+          "cost": {
+            "material": 185,
+            "soul": 90,
+            "gold": 465
+          },
+          "buildDurationMin": 25,
+          "buildDurationSec": 1500
+        },
+        {
+          "level": 5,
+          "cost": {
+            "material": 230,
+            "soul": 115,
+            "gold": 585
+          },
+          "buildDurationMin": 31,
+          "buildDurationSec": 1860
+        },
+        {
+          "level": 6,
+          "cost": {
+            "material": 290,
+            "soul": 145,
+            "gold": 730
+          },
+          "buildDurationMin": 40,
+          "buildDurationSec": 2400
+        },
+        {
+          "level": 7,
+          "cost": {
+            "material": 365,
+            "soul": 180,
+            "gold": 915
+          },
+          "buildDurationMin": 52,
+          "buildDurationSec": 3120
+        },
+        {
+          "level": 8,
+          "cost": {
+            "material": 455,
+            "soul": 225,
+            "gold": 1140
+          },
+          "buildDurationMin": 66,
+          "buildDurationSec": 3960
+        },
+        {
+          "level": 9,
+          "cost": {
+            "material": 570,
+            "soul": 285,
+            "gold": 1430
+          },
+          "buildDurationMin": 84,
+          "buildDurationSec": 5040
+        },
+        {
+          "level": 10,
+          "cost": {
+            "material": 715,
+            "soul": 355,
+            "gold": 1785
+          },
+          "buildDurationMin": 108,
+          "buildDurationSec": 6480
+        },
+        {
+          "level": 11,
+          "cost": {
+            "material": 890,
+            "soul": 445,
+            "gold": 2235
+          },
+          "buildDurationMin": 138,
+          "buildDurationSec": 8280
+        },
+        {
+          "level": 12,
+          "cost": {
+            "material": 1115,
+            "soul": 555,
+            "gold": 2790
+          },
+          "buildDurationMin": 177,
+          "buildDurationSec": 10620
+        },
+        {
+          "level": 13,
+          "cost": {
+            "material": 1395,
+            "soul": 695,
+            "gold": 3490
+          },
+          "buildDurationMin": 227,
+          "buildDurationSec": 13620
+        },
+        {
+          "level": 14,
+          "cost": {
+            "material": 1745,
+            "soul": 870,
+            "gold": 4365
+          },
+          "buildDurationMin": 290,
+          "buildDurationSec": 17400
+        },
+        {
+          "level": 15,
+          "cost": {
+            "material": 2180,
+            "soul": 1090,
+            "gold": 5455
+          },
+          "buildDurationMin": 371,
+          "buildDurationSec": 22260
+        },
+        {
+          "level": 16,
+          "cost": {
+            "material": 2725,
+            "soul": 1360,
+            "gold": 6820
+          },
+          "buildDurationMin": 475,
+          "buildDurationSec": 28500
+        },
+        {
+          "level": 17,
+          "cost": {
+            "material": 3410,
+            "soul": 1705,
+            "gold": 8525
+          },
+          "buildDurationMin": 608,
+          "buildDurationSec": 36480
+        },
+        {
+          "level": 18,
+          "cost": {
+            "material": 4260,
+            "soul": 2130,
+            "gold": 10655
+          },
+          "buildDurationMin": 779,
+          "buildDurationSec": 46740
+        },
+        {
+          "level": 19,
+          "cost": {
+            "material": 5325,
+            "soul": 2660,
+            "gold": 13320
+          },
+          "buildDurationMin": 997,
+          "buildDurationSec": 59820
+        },
+        {
+          "level": 20,
+          "cost": {
+            "material": 6660,
+            "soul": 3330,
+            "gold": 16650
+          },
+          "buildDurationMin": 1276,
+          "buildDurationSec": 76560
+        },
+        {
+          "level": 21,
+          "cost": {
+            "material": 8325,
+            "soul": 4160,
+            "gold": 20815
+          },
+          "buildDurationMin": 1633,
+          "buildDurationSec": 97980
+        },
+        {
+          "level": 22,
+          "cost": {
+            "material": 10405,
+            "soul": 5200,
+            "gold": 26020
+          },
+          "buildDurationMin": 2091,
+          "buildDurationSec": 125460
+        },
+        {
+          "level": 23,
+          "cost": {
+            "material": 13010,
+            "soul": 6505,
+            "gold": 32525
+          },
+          "buildDurationMin": 2676,
+          "buildDurationSec": 160560
+        },
+        {
+          "level": 24,
+          "cost": {
+            "material": 16260,
+            "soul": 8130,
+            "gold": 40655
+          },
+          "buildDurationMin": 3425,
+          "buildDurationSec": 205500
+        },
+        {
+          "level": 25,
+          "cost": {
+            "material": 20325,
+            "soul": 10160,
+            "gold": 50820
+          },
+          "buildDurationMin": 4005,
+          "buildDurationSec": 240300
+        },
+        {
+          "level": 26,
+          "cost": {
+            "material": 25410,
+            "soul": 12705,
+            "gold": 63525
+          },
+          "buildDurationMin": 4280,
+          "buildDurationSec": 256800
+        },
+        {
+          "level": 27,
+          "cost": {
+            "material": 31760,
+            "soul": 15880,
+            "gold": 79405
+          },
+          "buildDurationMin": 4555,
+          "buildDurationSec": 273300
+        },
+        {
+          "level": 28,
+          "cost": {
+            "material": 39700,
+            "soul": 19850,
+            "gold": 99260
+          },
+          "buildDurationMin": 4830,
+          "buildDurationSec": 289800
+        },
+        {
+          "level": 29,
+          "cost": {
+            "material": 49630,
+            "soul": 24815,
+            "gold": 124075
+          },
+          "buildDurationMin": 5105,
+          "buildDurationSec": 306300
+        },
+        {
+          "level": 30,
+          "cost": {
+            "material": 62035,
+            "soul": 31015,
+            "gold": 155095
+          },
+          "buildDurationMin": 5375,
+          "buildDurationSec": 322500
+        }
+      ]
+    },
+    {
+      "id": "HL02",
+      "name": "裂隙之门",
+      "maxLevel": 10,
+      "sourceSection": "§1.2",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "material": 200,
+            "soul": 120,
+            "gold": 500
+          },
+          "buildDurationMin": 90,
+          "buildDurationSec": 5400
+        },
+        {
+          "level": 3,
+          "cost": {
+            "material": 250,
+            "soul": 150,
+            "gold": 625
+          },
+          "buildDurationMin": 131,
+          "buildDurationSec": 7860
+        },
+        {
+          "level": 4,
+          "cost": {
+            "material": 310,
+            "soul": 185,
+            "gold": 780
+          },
+          "buildDurationMin": 189,
+          "buildDurationSec": 11340
+        },
+        {
+          "level": 5,
+          "cost": {
+            "material": 390,
+            "soul": 230,
+            "gold": 975
+          },
+          "buildDurationMin": 274,
+          "buildDurationSec": 16440
+        },
+        {
+          "level": 6,
+          "cost": {
+            "material": 485,
+            "soul": 290,
+            "gold": 1220
+          },
+          "buildDurationMin": 398,
+          "buildDurationSec": 23880
+        },
+        {
+          "level": 7,
+          "cost": {
+            "material": 610,
+            "soul": 365,
+            "gold": 1525
+          },
+          "buildDurationMin": 577,
+          "buildDurationSec": 34620
+        },
+        {
+          "level": 8,
+          "cost": {
+            "material": 760,
+            "soul": 455,
+            "gold": 1905
+          },
+          "buildDurationMin": 836,
+          "buildDurationSec": 50160
+        },
+        {
+          "level": 9,
+          "cost": {
+            "material": 950,
+            "soul": 570,
+            "gold": 2380
+          },
+          "buildDurationMin": 1213,
+          "buildDurationSec": 72780
+        },
+        {
+          "level": 10,
+          "cost": {
+            "material": 1190,
+            "soul": 715,
+            "gold": 2980
+          },
+          "buildDurationMin": 1759,
+          "buildDurationSec": 105540
+        }
+      ]
+    },
+    {
+      "id": "PR01",
+      "name": "伐木场",
+      "maxLevel": 30,
+      "sourceSection": "§1.3",
+      "production": {
+        "wood": 60.0
+      },
+      "levels": [
+        {
+          "level": 1,
+          "produces": {
+            "wood": 60.0
+          }
+        },
+        {
+          "level": 2,
+          "cost": {
+            "wood": 80,
+            "stone": 40
+          },
+          "buildDurationMin": 5,
+          "buildDurationSec": 300,
+          "produces": {
+            "wood": 69.12
+          }
+        },
+        {
+          "level": 3,
+          "cost": {
+            "wood": 100,
+            "stone": 50
+          },
+          "buildDurationMin": 6,
+          "buildDurationSec": 360,
+          "produces": {
+            "wood": 78.48
+          }
+        },
+        {
+          "level": 4,
+          "cost": {
+            "wood": 125,
+            "stone": 60
+          },
+          "buildDurationMin": 8,
+          "buildDurationSec": 480,
+          "produces": {
+            "wood": 88.08
+          }
+        },
+        {
+          "level": 5,
+          "cost": {
+            "wood": 155,
+            "stone": 75
+          },
+          "buildDurationMin": 10,
+          "buildDurationSec": 600,
+          "produces": {
+            "wood": 97.92
+          }
+        },
+        {
+          "level": 6,
+          "cost": {
+            "wood": 195,
+            "stone": 95
+          },
+          "buildDurationMin": 13,
+          "buildDurationSec": 780,
+          "produces": {
+            "wood": 108.0
+          }
+        },
+        {
+          "level": 7,
+          "cost": {
+            "wood": 240,
+            "stone": 120
+          },
+          "buildDurationMin": 17,
+          "buildDurationSec": 1020,
+          "produces": {
+            "wood": 118.32
+          }
+        },
+        {
+          "level": 8,
+          "cost": {
+            "wood": 305,
+            "stone": 150
+          },
+          "buildDurationMin": 22,
+          "buildDurationSec": 1320,
+          "produces": {
+            "wood": 128.88
+          }
+        },
+        {
+          "level": 9,
+          "cost": {
+            "wood": 380,
+            "stone": 190
+          },
+          "buildDurationMin": 28,
+          "buildDurationSec": 1680,
+          "produces": {
+            "wood": 139.68
+          }
+        },
+        {
+          "level": 10,
+          "cost": {
+            "wood": 475,
+            "stone": 235
+          },
+          "buildDurationMin": 36,
+          "buildDurationSec": 2160,
+          "produces": {
+            "wood": 150.72
+          }
+        },
+        {
+          "level": 11,
+          "cost": {
+            "wood": 595,
+            "stone": 295
+          },
+          "buildDurationMin": 46,
+          "buildDurationSec": 2760,
+          "produces": {
+            "wood": 162.0
+          }
+        },
+        {
+          "level": 12,
+          "cost": {
+            "wood": 745,
+            "stone": 370
+          },
+          "buildDurationMin": 59,
+          "buildDurationSec": 3540,
+          "produces": {
+            "wood": 173.52
+          }
+        },
+        {
+          "level": 13,
+          "cost": {
+            "wood": 930,
+            "stone": 465
+          },
+          "buildDurationMin": 76,
+          "buildDurationSec": 4560,
+          "produces": {
+            "wood": 185.28
+          }
+        },
+        {
+          "level": 14,
+          "cost": {
+            "wood": 1160,
+            "stone": 580
+          },
+          "buildDurationMin": 97,
+          "buildDurationSec": 5820,
+          "produces": {
+            "wood": 197.28
+          }
+        },
+        {
+          "level": 15,
+          "cost": {
+            "wood": 1455,
+            "stone": 725
+          },
+          "buildDurationMin": 124,
+          "buildDurationSec": 7440,
+          "produces": {
+            "wood": 209.52
+          }
+        },
+        {
+          "level": 16,
+          "cost": {
+            "wood": 1815,
+            "stone": 905
+          },
+          "buildDurationMin": 158,
+          "buildDurationSec": 9480,
+          "produces": {
+            "wood": 222.0
+          }
+        },
+        {
+          "level": 17,
+          "cost": {
+            "wood": 2270,
+            "stone": 1135
+          },
+          "buildDurationMin": 203,
+          "buildDurationSec": 12180,
+          "produces": {
+            "wood": 234.72
+          }
+        },
+        {
+          "level": 18,
+          "cost": {
+            "wood": 2840,
+            "stone": 1420
+          },
+          "buildDurationMin": 260,
+          "buildDurationSec": 15600,
+          "produces": {
+            "wood": 247.68
+          }
+        },
+        {
+          "level": 19,
+          "cost": {
+            "wood": 3550,
+            "stone": 1775
+          },
+          "buildDurationMin": 332,
+          "buildDurationSec": 19920,
+          "produces": {
+            "wood": 260.88
+          }
+        },
+        {
+          "level": 20,
+          "cost": {
+            "wood": 4440,
+            "stone": 2220
+          },
+          "buildDurationMin": 425,
+          "buildDurationSec": 25500,
+          "produces": {
+            "wood": 274.32
+          }
+        },
+        {
+          "level": 21,
+          "cost": {
+            "wood": 5550,
+            "stone": 2775
+          },
+          "buildDurationMin": 544,
+          "buildDurationSec": 32640,
+          "produces": {
+            "wood": 288.0
+          }
+        },
+        {
+          "level": 22,
+          "cost": {
+            "wood": 6935,
+            "stone": 3465
+          },
+          "buildDurationMin": 697,
+          "buildDurationSec": 41820,
+          "produces": {
+            "wood": 301.92
+          }
+        },
+        {
+          "level": 23,
+          "cost": {
+            "wood": 8670,
+            "stone": 4335
+          },
+          "buildDurationMin": 892,
+          "buildDurationSec": 53520,
+          "produces": {
+            "wood": 316.08
+          }
+        },
+        {
+          "level": 24,
+          "cost": {
+            "wood": 10840,
+            "stone": 5420
+          },
+          "buildDurationMin": 1142,
+          "buildDurationSec": 68520,
+          "produces": {
+            "wood": 330.48
+          }
+        },
+        {
+          "level": 25,
+          "cost": {
+            "wood": 13550,
+            "stone": 6775
+          },
+          "buildDurationMin": 1335,
+          "buildDurationSec": 80100,
+          "produces": {
+            "wood": 345.12
+          }
+        },
+        {
+          "level": 26,
+          "cost": {
+            "wood": 16940,
+            "stone": 8470
+          },
+          "buildDurationMin": 1425,
+          "buildDurationSec": 85500,
+          "produces": {
+            "wood": 360.0
+          }
+        },
+        {
+          "level": 27,
+          "cost": {
+            "wood": 21175,
+            "stone": 10585
+          },
+          "buildDurationMin": 1520,
+          "buildDurationSec": 91200,
+          "produces": {
+            "wood": 375.12
+          }
+        },
+        {
+          "level": 28,
+          "cost": {
+            "wood": 26465,
+            "stone": 13230
+          },
+          "buildDurationMin": 1610,
+          "buildDurationSec": 96600,
+          "produces": {
+            "wood": 390.48
+          }
+        },
+        {
+          "level": 29,
+          "cost": {
+            "wood": 33085,
+            "stone": 16540
+          },
+          "buildDurationMin": 1700,
+          "buildDurationSec": 102000,
+          "produces": {
+            "wood": 406.08
+          }
+        },
+        {
+          "level": 30,
+          "cost": {
+            "wood": 41355,
+            "stone": 20675
+          },
+          "buildDurationMin": 1795,
+          "buildDurationSec": 107700,
+          "produces": {
+            "wood": 421.92
+          }
+        }
+      ]
+    },
+    {
+      "id": "PR02",
+      "name": "石料场",
+      "maxLevel": 30,
+      "sourceSection": "§1.4",
+      "production": {
+        "stone": 45.0
+      },
+      "levels": [
+        {
+          "level": 1,
+          "produces": {
+            "stone": 45.0
+          }
+        },
+        {
+          "level": 2,
+          "cost": {
+            "wood": 60,
+            "stone": 80
+          },
+          "buildDurationMin": 5,
+          "buildDurationSec": 300,
+          "produces": {
+            "stone": 51.84
+          }
+        },
+        {
+          "level": 3,
+          "cost": {
+            "wood": 75,
+            "stone": 100
+          },
+          "buildDurationMin": 6,
+          "buildDurationSec": 360,
+          "produces": {
+            "stone": 58.86
+          }
+        },
+        {
+          "level": 4,
+          "cost": {
+            "wood": 90,
+            "stone": 125
+          },
+          "buildDurationMin": 8,
+          "buildDurationSec": 480,
+          "produces": {
+            "stone": 66.06
+          }
+        },
+        {
+          "level": 5,
+          "cost": {
+            "wood": 115,
+            "stone": 155
+          },
+          "buildDurationMin": 10,
+          "buildDurationSec": 600,
+          "produces": {
+            "stone": 73.44
+          }
+        },
+        {
+          "level": 6,
+          "cost": {
+            "wood": 145,
+            "stone": 195
+          },
+          "buildDurationMin": 13,
+          "buildDurationSec": 780,
+          "produces": {
+            "stone": 81.0
+          }
+        },
+        {
+          "level": 7,
+          "cost": {
+            "wood": 180,
+            "stone": 240
+          },
+          "buildDurationMin": 17,
+          "buildDurationSec": 1020,
+          "produces": {
+            "stone": 88.74
+          }
+        },
+        {
+          "level": 8,
+          "cost": {
+            "wood": 225,
+            "stone": 305
+          },
+          "buildDurationMin": 22,
+          "buildDurationSec": 1320,
+          "produces": {
+            "stone": 96.66
+          }
+        },
+        {
+          "level": 9,
+          "cost": {
+            "wood": 285,
+            "stone": 380
+          },
+          "buildDurationMin": 28,
+          "buildDurationSec": 1680,
+          "produces": {
+            "stone": 104.76
+          }
+        },
+        {
+          "level": 10,
+          "cost": {
+            "wood": 355,
+            "stone": 475
+          },
+          "buildDurationMin": 36,
+          "buildDurationSec": 2160,
+          "produces": {
+            "stone": 113.04
+          }
+        },
+        {
+          "level": 11,
+          "cost": {
+            "wood": 445,
+            "stone": 595
+          },
+          "buildDurationMin": 46,
+          "buildDurationSec": 2760,
+          "produces": {
+            "stone": 121.5
+          }
+        },
+        {
+          "level": 12,
+          "cost": {
+            "wood": 555,
+            "stone": 745
+          },
+          "buildDurationMin": 59,
+          "buildDurationSec": 3540,
+          "produces": {
+            "stone": 130.14
+          }
+        },
+        {
+          "level": 13,
+          "cost": {
+            "wood": 695,
+            "stone": 930
+          },
+          "buildDurationMin": 76,
+          "buildDurationSec": 4560,
+          "produces": {
+            "stone": 138.96
+          }
+        },
+        {
+          "level": 14,
+          "cost": {
+            "wood": 870,
+            "stone": 1160
+          },
+          "buildDurationMin": 97,
+          "buildDurationSec": 5820,
+          "produces": {
+            "stone": 147.96
+          }
+        },
+        {
+          "level": 15,
+          "cost": {
+            "wood": 1090,
+            "stone": 1455
+          },
+          "buildDurationMin": 124,
+          "buildDurationSec": 7440,
+          "produces": {
+            "stone": 157.14
+          }
+        },
+        {
+          "level": 16,
+          "cost": {
+            "wood": 1360,
+            "stone": 1815
+          },
+          "buildDurationMin": 158,
+          "buildDurationSec": 9480,
+          "produces": {
+            "stone": 166.5
+          }
+        },
+        {
+          "level": 17,
+          "cost": {
+            "wood": 1705,
+            "stone": 2270
+          },
+          "buildDurationMin": 203,
+          "buildDurationSec": 12180,
+          "produces": {
+            "stone": 176.04
+          }
+        },
+        {
+          "level": 18,
+          "cost": {
+            "wood": 2130,
+            "stone": 2840
+          },
+          "buildDurationMin": 260,
+          "buildDurationSec": 15600,
+          "produces": {
+            "stone": 185.76
+          }
+        },
+        {
+          "level": 19,
+          "cost": {
+            "wood": 2660,
+            "stone": 3550
+          },
+          "buildDurationMin": 332,
+          "buildDurationSec": 19920,
+          "produces": {
+            "stone": 195.66
+          }
+        },
+        {
+          "level": 20,
+          "cost": {
+            "wood": 3330,
+            "stone": 4440
+          },
+          "buildDurationMin": 425,
+          "buildDurationSec": 25500,
+          "produces": {
+            "stone": 205.74
+          }
+        },
+        {
+          "level": 21,
+          "cost": {
+            "wood": 4160,
+            "stone": 5550
+          },
+          "buildDurationMin": 544,
+          "buildDurationSec": 32640,
+          "produces": {
+            "stone": 216.0
+          }
+        },
+        {
+          "level": 22,
+          "cost": {
+            "wood": 5200,
+            "stone": 6935
+          },
+          "buildDurationMin": 697,
+          "buildDurationSec": 41820,
+          "produces": {
+            "stone": 226.44
+          }
+        },
+        {
+          "level": 23,
+          "cost": {
+            "wood": 6505,
+            "stone": 8670
+          },
+          "buildDurationMin": 892,
+          "buildDurationSec": 53520,
+          "produces": {
+            "stone": 237.06
+          }
+        },
+        {
+          "level": 24,
+          "cost": {
+            "wood": 8130,
+            "stone": 10840
+          },
+          "buildDurationMin": 1142,
+          "buildDurationSec": 68520,
+          "produces": {
+            "stone": 247.86
+          }
+        },
+        {
+          "level": 25,
+          "cost": {
+            "wood": 10160,
+            "stone": 13550
+          },
+          "buildDurationMin": 1335,
+          "buildDurationSec": 80100,
+          "produces": {
+            "stone": 258.84
+          }
+        },
+        {
+          "level": 26,
+          "cost": {
+            "wood": 12705,
+            "stone": 16940
+          },
+          "buildDurationMin": 1425,
+          "buildDurationSec": 85500,
+          "produces": {
+            "stone": 270.0
+          }
+        },
+        {
+          "level": 27,
+          "cost": {
+            "wood": 15880,
+            "stone": 21175
+          },
+          "buildDurationMin": 1520,
+          "buildDurationSec": 91200,
+          "produces": {
+            "stone": 281.34
+          }
+        },
+        {
+          "level": 28,
+          "cost": {
+            "wood": 19850,
+            "stone": 26465
+          },
+          "buildDurationMin": 1610,
+          "buildDurationSec": 96600,
+          "produces": {
+            "stone": 292.86
+          }
+        },
+        {
+          "level": 29,
+          "cost": {
+            "wood": 24815,
+            "stone": 33085
+          },
+          "buildDurationMin": 1700,
+          "buildDurationSec": 102000,
+          "produces": {
+            "stone": 304.56
+          }
+        },
+        {
+          "level": 30,
+          "cost": {
+            "wood": 31015,
+            "stone": 41355
+          },
+          "buildDurationMin": 1795,
+          "buildDurationSec": 107700,
+          "produces": {
+            "stone": 316.44
+          }
+        }
+      ]
+    },
+    {
+      "id": "PR03",
+      "name": "锻铁炉",
+      "maxLevel": 30,
+      "sourceSection": "§1.5",
+      "production": {
+        "material": 30.0
+      },
+      "levels": [
+        {
+          "level": 1,
+          "produces": {
+            "material": 30.0
+          }
+        },
+        {
+          "level": 2,
+          "cost": {
+            "wood": 100,
+            "stone": 100,
+            "gold": 100
+          },
+          "buildDurationMin": 8,
+          "buildDurationSec": 480,
+          "produces": {
+            "material": 34.56
+          }
+        },
+        {
+          "level": 3,
+          "cost": {
+            "wood": 125,
+            "stone": 125,
+            "gold": 125
+          },
+          "buildDurationMin": 10,
+          "buildDurationSec": 600,
+          "produces": {
+            "material": 39.24
+          }
+        },
+        {
+          "level": 4,
+          "cost": {
+            "wood": 155,
+            "stone": 155,
+            "gold": 155
+          },
+          "buildDurationMin": 13,
+          "buildDurationSec": 780,
+          "produces": {
+            "material": 44.04
+          }
+        },
+        {
+          "level": 5,
+          "cost": {
+            "wood": 195,
+            "stone": 195,
+            "gold": 195
+          },
+          "buildDurationMin": 17,
+          "buildDurationSec": 1020,
+          "produces": {
+            "material": 48.96
+          }
+        },
+        {
+          "level": 6,
+          "cost": {
+            "wood": 240,
+            "stone": 240,
+            "gold": 240
+          },
+          "buildDurationMin": 21,
+          "buildDurationSec": 1260,
+          "produces": {
+            "material": 54.0
+          }
+        },
+        {
+          "level": 7,
+          "cost": {
+            "wood": 305,
+            "stone": 305,
+            "gold": 305
+          },
+          "buildDurationMin": 27,
+          "buildDurationSec": 1620,
+          "produces": {
+            "material": 59.16
+          }
+        },
+        {
+          "level": 8,
+          "cost": {
+            "wood": 380,
+            "stone": 380,
+            "gold": 380
+          },
+          "buildDurationMin": 35,
+          "buildDurationSec": 2100,
+          "produces": {
+            "material": 64.44
+          }
+        },
+        {
+          "level": 9,
+          "cost": {
+            "wood": 475,
+            "stone": 475,
+            "gold": 475
+          },
+          "buildDurationMin": 45,
+          "buildDurationSec": 2700,
+          "produces": {
+            "material": 69.84
+          }
+        },
+        {
+          "level": 10,
+          "cost": {
+            "wood": 595,
+            "stone": 595,
+            "gold": 595
+          },
+          "buildDurationMin": 58,
+          "buildDurationSec": 3480,
+          "produces": {
+            "material": 75.36
+          }
+        },
+        {
+          "level": 11,
+          "cost": {
+            "wood": 745,
+            "stone": 745,
+            "gold": 745
+          },
+          "buildDurationMin": 74,
+          "buildDurationSec": 4440,
+          "produces": {
+            "material": 81.0
+          }
+        },
+        {
+          "level": 12,
+          "cost": {
+            "wood": 930,
+            "stone": 930,
+            "gold": 930
+          },
+          "buildDurationMin": 94,
+          "buildDurationSec": 5640,
+          "produces": {
+            "material": 86.76
+          }
+        },
+        {
+          "level": 13,
+          "cost": {
+            "wood": 1160,
+            "stone": 1160,
+            "gold": 1160
+          },
+          "buildDurationMin": 121,
+          "buildDurationSec": 7260,
+          "produces": {
+            "material": 92.64
+          }
+        },
+        {
+          "level": 14,
+          "cost": {
+            "wood": 1455,
+            "stone": 1455,
+            "gold": 1455
+          },
+          "buildDurationMin": 155,
+          "buildDurationSec": 9300,
+          "produces": {
+            "material": 98.64
+          }
+        },
+        {
+          "level": 15,
+          "cost": {
+            "wood": 1815,
+            "stone": 1815,
+            "gold": 1815
+          },
+          "buildDurationMin": 198,
+          "buildDurationSec": 11880,
+          "produces": {
+            "material": 104.76
+          }
+        },
+        {
+          "level": 16,
+          "cost": {
+            "wood": 2270,
+            "stone": 2270,
+            "gold": 2270
+          },
+          "buildDurationMin": 254,
+          "buildDurationSec": 15240,
+          "produces": {
+            "material": 111.0
+          }
+        },
+        {
+          "level": 17,
+          "cost": {
+            "wood": 2840,
+            "stone": 2840,
+            "gold": 2840
+          },
+          "buildDurationMin": 325,
+          "buildDurationSec": 19500,
+          "produces": {
+            "material": 117.36
+          }
+        },
+        {
+          "level": 18,
+          "cost": {
+            "wood": 3550,
+            "stone": 3550,
+            "gold": 3550
+          },
+          "buildDurationMin": 415,
+          "buildDurationSec": 24900,
+          "produces": {
+            "material": 123.84
+          }
+        },
+        {
+          "level": 19,
+          "cost": {
+            "wood": 4440,
+            "stone": 4440,
+            "gold": 4440
+          },
+          "buildDurationMin": 532,
+          "buildDurationSec": 31920,
+          "produces": {
+            "material": 130.44
+          }
+        },
+        {
+          "level": 20,
+          "cost": {
+            "wood": 5550,
+            "stone": 5550,
+            "gold": 5550
+          },
+          "buildDurationMin": 681,
+          "buildDurationSec": 40860,
+          "produces": {
+            "material": 137.16
+          }
+        },
+        {
+          "level": 21,
+          "cost": {
+            "wood": 6935,
+            "stone": 6935,
+            "gold": 6935
+          },
+          "buildDurationMin": 871,
+          "buildDurationSec": 52260,
+          "produces": {
+            "material": 144.0
+          }
+        },
+        {
+          "level": 22,
+          "cost": {
+            "wood": 8670,
+            "stone": 8670,
+            "gold": 8670
+          },
+          "buildDurationMin": 1115,
+          "buildDurationSec": 66900,
+          "produces": {
+            "material": 150.96
+          }
+        },
+        {
+          "level": 23,
+          "cost": {
+            "wood": 10840,
+            "stone": 10840,
+            "gold": 10840
+          },
+          "buildDurationMin": 1427,
+          "buildDurationSec": 85620,
+          "produces": {
+            "material": 158.04
+          }
+        },
+        {
+          "level": 24,
+          "cost": {
+            "wood": 13550,
+            "stone": 13550,
+            "gold": 13550
+          },
+          "buildDurationMin": 1827,
+          "buildDurationSec": 109620,
+          "produces": {
+            "material": 165.24
+          }
+        },
+        {
+          "level": 25,
+          "cost": {
+            "wood": 16940,
+            "stone": 16940,
+            "gold": 16940
+          },
+          "buildDurationMin": 2135,
+          "buildDurationSec": 128100,
+          "produces": {
+            "material": 172.56
+          }
+        },
+        {
+          "level": 26,
+          "cost": {
+            "wood": 21175,
+            "stone": 21175,
+            "gold": 21175
+          },
+          "buildDurationMin": 2285,
+          "buildDurationSec": 137100,
+          "produces": {
+            "material": 180.0
+          }
+        },
+        {
+          "level": 27,
+          "cost": {
+            "wood": 26465,
+            "stone": 26465,
+            "gold": 26465
+          },
+          "buildDurationMin": 2430,
+          "buildDurationSec": 145800,
+          "produces": {
+            "material": 187.56
+          }
+        },
+        {
+          "level": 28,
+          "cost": {
+            "wood": 33085,
+            "stone": 33085,
+            "gold": 33085
+          },
+          "buildDurationMin": 2575,
+          "buildDurationSec": 154500,
+          "produces": {
+            "material": 195.24
+          }
+        },
+        {
+          "level": 29,
+          "cost": {
+            "wood": 41355,
+            "stone": 41355,
+            "gold": 41355
+          },
+          "buildDurationMin": 2720,
+          "buildDurationSec": 163200,
+          "produces": {
+            "material": 203.04
+          }
+        },
+        {
+          "level": 30,
+          "cost": {
+            "wood": 51695,
+            "stone": 51695,
+            "gold": 51695
+          },
+          "buildDurationMin": 2870,
+          "buildDurationSec": 172200,
+          "produces": {
+            "material": 210.96
+          }
+        }
+      ]
+    },
+    {
+      "id": "PR04",
+      "name": "灵魂井",
+      "maxLevel": 30,
+      "sourceSection": "§1.6",
+      "production": {
+        "soul": 20.0
+      },
+      "levels": [
+        {
+          "level": 1,
+          "produces": {
+            "soul": 20.0
+          }
+        },
+        {
+          "level": 2,
+          "cost": {
+            "stone": 60,
+            "material": 80,
+            "gold": 150
+          },
+          "buildDurationMin": 10,
+          "buildDurationSec": 600,
+          "produces": {
+            "soul": 23.04
+          }
+        },
+        {
+          "level": 3,
+          "cost": {
+            "stone": 75,
+            "material": 100,
+            "gold": 185
+          },
+          "buildDurationMin": 13,
+          "buildDurationSec": 780,
+          "produces": {
+            "soul": 26.16
+          }
+        },
+        {
+          "level": 4,
+          "cost": {
+            "stone": 90,
+            "material": 125,
+            "gold": 230
+          },
+          "buildDurationMin": 16,
+          "buildDurationSec": 960,
+          "produces": {
+            "soul": 29.36
+          }
+        },
+        {
+          "level": 5,
+          "cost": {
+            "stone": 115,
+            "material": 155,
+            "gold": 290
+          },
+          "buildDurationMin": 21,
+          "buildDurationSec": 1260,
+          "produces": {
+            "soul": 32.64
+          }
+        },
+        {
+          "level": 6,
+          "cost": {
+            "stone": 145,
+            "material": 195,
+            "gold": 365
+          },
+          "buildDurationMin": 27,
+          "buildDurationSec": 1620,
+          "produces": {
+            "soul": 36.0
+          }
+        },
+        {
+          "level": 7,
+          "cost": {
+            "stone": 180,
+            "material": 240,
+            "gold": 455
+          },
+          "buildDurationMin": 34,
+          "buildDurationSec": 2040,
+          "produces": {
+            "soul": 39.44
+          }
+        },
+        {
+          "level": 8,
+          "cost": {
+            "stone": 225,
+            "material": 305,
+            "gold": 570
+          },
+          "buildDurationMin": 44,
+          "buildDurationSec": 2640,
+          "produces": {
+            "soul": 42.96
+          }
+        },
+        {
+          "level": 9,
+          "cost": {
+            "stone": 285,
+            "material": 380,
+            "gold": 715
+          },
+          "buildDurationMin": 56,
+          "buildDurationSec": 3360,
+          "produces": {
+            "soul": 46.56
+          }
+        },
+        {
+          "level": 10,
+          "cost": {
+            "stone": 355,
+            "material": 475,
+            "gold": 890
+          },
+          "buildDurationMin": 72,
+          "buildDurationSec": 4320,
+          "produces": {
+            "soul": 50.24
+          }
+        },
+        {
+          "level": 11,
+          "cost": {
+            "stone": 445,
+            "material": 595,
+            "gold": 1115
+          },
+          "buildDurationMin": 92,
+          "buildDurationSec": 5520,
+          "produces": {
+            "soul": 54.0
+          }
+        },
+        {
+          "level": 12,
+          "cost": {
+            "stone": 555,
+            "material": 745,
+            "gold": 1395
+          },
+          "buildDurationMin": 118,
+          "buildDurationSec": 7080,
+          "produces": {
+            "soul": 57.84
+          }
+        },
+        {
+          "level": 13,
+          "cost": {
+            "stone": 695,
+            "material": 930,
+            "gold": 1745
+          },
+          "buildDurationMin": 151,
+          "buildDurationSec": 9060,
+          "produces": {
+            "soul": 61.76
+          }
+        },
+        {
+          "level": 14,
+          "cost": {
+            "stone": 870,
+            "material": 1160,
+            "gold": 2180
+          },
+          "buildDurationMin": 193,
+          "buildDurationSec": 11580,
+          "produces": {
+            "soul": 65.76
+          }
+        },
+        {
+          "level": 15,
+          "cost": {
+            "stone": 1090,
+            "material": 1455,
+            "gold": 2725
+          },
+          "buildDurationMin": 248,
+          "buildDurationSec": 14880,
+          "produces": {
+            "soul": 69.84
+          }
+        },
+        {
+          "level": 16,
+          "cost": {
+            "stone": 1360,
+            "material": 1815,
+            "gold": 3410
+          },
+          "buildDurationMin": 317,
+          "buildDurationSec": 19020,
+          "produces": {
+            "soul": 74.0
+          }
+        },
+        {
+          "level": 17,
+          "cost": {
+            "stone": 1705,
+            "material": 2270,
+            "gold": 4260
+          },
+          "buildDurationMin": 406,
+          "buildDurationSec": 24360,
+          "produces": {
+            "soul": 78.24
+          }
+        },
+        {
+          "level": 18,
+          "cost": {
+            "stone": 2130,
+            "material": 2840,
+            "gold": 5325
+          },
+          "buildDurationMin": 519,
+          "buildDurationSec": 31140,
+          "produces": {
+            "soul": 82.56
+          }
+        },
+        {
+          "level": 19,
+          "cost": {
+            "stone": 2660,
+            "material": 3550,
+            "gold": 6660
+          },
+          "buildDurationMin": 665,
+          "buildDurationSec": 39900,
+          "produces": {
+            "soul": 86.96
+          }
+        },
+        {
+          "level": 20,
+          "cost": {
+            "stone": 3330,
+            "material": 4440,
+            "gold": 8325
+          },
+          "buildDurationMin": 851,
+          "buildDurationSec": 51060,
+          "produces": {
+            "soul": 91.44
+          }
+        },
+        {
+          "level": 21,
+          "cost": {
+            "stone": 4160,
+            "material": 5550,
+            "gold": 10405
+          },
+          "buildDurationMin": 1089,
+          "buildDurationSec": 65340,
+          "produces": {
+            "soul": 96.0
+          }
+        },
+        {
+          "level": 22,
+          "cost": {
+            "stone": 5200,
+            "material": 6935,
+            "gold": 13010
+          },
+          "buildDurationMin": 1394,
+          "buildDurationSec": 83640,
+          "produces": {
+            "soul": 100.64
+          }
+        },
+        {
+          "level": 23,
+          "cost": {
+            "stone": 6505,
+            "material": 8670,
+            "gold": 16260
+          },
+          "buildDurationMin": 1784,
+          "buildDurationSec": 107040,
+          "produces": {
+            "soul": 105.36
+          }
+        },
+        {
+          "level": 24,
+          "cost": {
+            "stone": 8130,
+            "material": 10840,
+            "gold": 20325
+          },
+          "buildDurationMin": 2284,
+          "buildDurationSec": 137040,
+          "produces": {
+            "soul": 110.16
+          }
+        },
+        {
+          "level": 25,
+          "cost": {
+            "stone": 10160,
+            "material": 13550,
+            "gold": 25410
+          },
+          "buildDurationMin": 2670,
+          "buildDurationSec": 160200,
+          "produces": {
+            "soul": 115.04
+          }
+        },
+        {
+          "level": 26,
+          "cost": {
+            "stone": 12705,
+            "material": 16940,
+            "gold": 31760
+          },
+          "buildDurationMin": 2855,
+          "buildDurationSec": 171300,
+          "produces": {
+            "soul": 120.0
+          }
+        },
+        {
+          "level": 27,
+          "cost": {
+            "stone": 15880,
+            "material": 21175,
+            "gold": 39700
+          },
+          "buildDurationMin": 3040,
+          "buildDurationSec": 182400,
+          "produces": {
+            "soul": 125.04
+          }
+        },
+        {
+          "level": 28,
+          "cost": {
+            "stone": 19850,
+            "material": 26465,
+            "gold": 49630
+          },
+          "buildDurationMin": 3220,
+          "buildDurationSec": 193200,
+          "produces": {
+            "soul": 130.16
+          }
+        },
+        {
+          "level": 29,
+          "cost": {
+            "stone": 24815,
+            "material": 33085,
+            "gold": 62035
+          },
+          "buildDurationMin": 3405,
+          "buildDurationSec": 204300,
+          "produces": {
+            "soul": 135.36
+          }
+        },
+        {
+          "level": 30,
+          "cost": {
+            "stone": 31015,
+            "material": 41355,
+            "gold": 77545
+          },
+          "buildDurationMin": 3585,
+          "buildDurationSec": 215100,
+          "produces": {
+            "soul": 140.64
+          }
+        }
+      ]
+    },
+    {
+      "id": "PR05",
+      "name": "炼金花园",
+      "maxLevel": 30,
+      "sourceSection": "§1.7",
+      "production": {
+        "gold": 120.0
+      },
+      "levels": [
+        {
+          "level": 1,
+          "produces": {
+            "gold": 120.0
+          }
+        },
+        {
+          "level": 2,
+          "cost": {
+            "wood": 90,
+            "soul": 40,
+            "gold": 200
+          },
+          "buildDurationMin": 10,
+          "buildDurationSec": 600,
+          "produces": {
+            "gold": 138.24
+          }
+        },
+        {
+          "level": 3,
+          "cost": {
+            "wood": 110,
+            "soul": 50,
+            "gold": 250
+          },
+          "buildDurationMin": 13,
+          "buildDurationSec": 780,
+          "produces": {
+            "gold": 156.96
+          }
+        },
+        {
+          "level": 4,
+          "cost": {
+            "wood": 140,
+            "soul": 60,
+            "gold": 310
+          },
+          "buildDurationMin": 16,
+          "buildDurationSec": 960,
+          "produces": {
+            "gold": 176.16
+          }
+        },
+        {
+          "level": 5,
+          "cost": {
+            "wood": 175,
+            "soul": 75,
+            "gold": 390
+          },
+          "buildDurationMin": 21,
+          "buildDurationSec": 1260,
+          "produces": {
+            "gold": 195.84
+          }
+        },
+        {
+          "level": 6,
+          "cost": {
+            "wood": 215,
+            "soul": 95,
+            "gold": 485
+          },
+          "buildDurationMin": 27,
+          "buildDurationSec": 1620,
+          "produces": {
+            "gold": 216.0
+          }
+        },
+        {
+          "level": 7,
+          "cost": {
+            "wood": 270,
+            "soul": 120,
+            "gold": 610
+          },
+          "buildDurationMin": 34,
+          "buildDurationSec": 2040,
+          "produces": {
+            "gold": 236.64
+          }
+        },
+        {
+          "level": 8,
+          "cost": {
+            "wood": 340,
+            "soul": 150,
+            "gold": 760
+          },
+          "buildDurationMin": 44,
+          "buildDurationSec": 2640,
+          "produces": {
+            "gold": 257.76
+          }
+        },
+        {
+          "level": 9,
+          "cost": {
+            "wood": 425,
+            "soul": 190,
+            "gold": 950
+          },
+          "buildDurationMin": 56,
+          "buildDurationSec": 3360,
+          "produces": {
+            "gold": 279.36
+          }
+        },
+        {
+          "level": 10,
+          "cost": {
+            "wood": 535,
+            "soul": 235,
+            "gold": 1190
+          },
+          "buildDurationMin": 72,
+          "buildDurationSec": 4320,
+          "produces": {
+            "gold": 301.44
+          }
+        },
+        {
+          "level": 11,
+          "cost": {
+            "wood": 670,
+            "soul": 295,
+            "gold": 1490
+          },
+          "buildDurationMin": 92,
+          "buildDurationSec": 5520,
+          "produces": {
+            "gold": 324.0
+          }
+        },
+        {
+          "level": 12,
+          "cost": {
+            "wood": 835,
+            "soul": 370,
+            "gold": 1860
+          },
+          "buildDurationMin": 118,
+          "buildDurationSec": 7080,
+          "produces": {
+            "gold": 347.04
+          }
+        },
+        {
+          "level": 13,
+          "cost": {
+            "wood": 1045,
+            "soul": 465,
+            "gold": 2325
+          },
+          "buildDurationMin": 151,
+          "buildDurationSec": 9060,
+          "produces": {
+            "gold": 370.56
+          }
+        },
+        {
+          "level": 14,
+          "cost": {
+            "wood": 1305,
+            "soul": 580,
+            "gold": 2910
+          },
+          "buildDurationMin": 193,
+          "buildDurationSec": 11580,
+          "produces": {
+            "gold": 394.56
+          }
+        },
+        {
+          "level": 15,
+          "cost": {
+            "wood": 1635,
+            "soul": 725,
+            "gold": 3635
+          },
+          "buildDurationMin": 248,
+          "buildDurationSec": 14880,
+          "produces": {
+            "gold": 419.04
+          }
+        },
+        {
+          "level": 16,
+          "cost": {
+            "wood": 2045,
+            "soul": 905,
+            "gold": 4545
+          },
+          "buildDurationMin": 317,
+          "buildDurationSec": 19020,
+          "produces": {
+            "gold": 444.0
+          }
+        },
+        {
+          "level": 17,
+          "cost": {
+            "wood": 2555,
+            "soul": 1135,
+            "gold": 5680
+          },
+          "buildDurationMin": 406,
+          "buildDurationSec": 24360,
+          "produces": {
+            "gold": 469.44
+          }
+        },
+        {
+          "level": 18,
+          "cost": {
+            "wood": 3195,
+            "soul": 1420,
+            "gold": 7105
+          },
+          "buildDurationMin": 519,
+          "buildDurationSec": 31140,
+          "produces": {
+            "gold": 495.36
+          }
+        },
+        {
+          "level": 19,
+          "cost": {
+            "wood": 3995,
+            "soul": 1775,
+            "gold": 8880
+          },
+          "buildDurationMin": 665,
+          "buildDurationSec": 39900,
+          "produces": {
+            "gold": 521.76
+          }
+        },
+        {
+          "level": 20,
+          "cost": {
+            "wood": 4995,
+            "soul": 2220,
+            "gold": 11100
+          },
+          "buildDurationMin": 851,
+          "buildDurationSec": 51060,
+          "produces": {
+            "gold": 548.64
+          }
+        },
+        {
+          "level": 21,
+          "cost": {
+            "wood": 6245,
+            "soul": 2775,
+            "gold": 13875
+          },
+          "buildDurationMin": 1089,
+          "buildDurationSec": 65340,
+          "produces": {
+            "gold": 576.0
+          }
+        },
+        {
+          "level": 22,
+          "cost": {
+            "wood": 7805,
+            "soul": 3465,
+            "gold": 17345
+          },
+          "buildDurationMin": 1394,
+          "buildDurationSec": 83640,
+          "produces": {
+            "gold": 603.84
+          }
+        },
+        {
+          "level": 23,
+          "cost": {
+            "wood": 9755,
+            "soul": 4335,
+            "gold": 21680
+          },
+          "buildDurationMin": 1784,
+          "buildDurationSec": 107040,
+          "produces": {
+            "gold": 632.16
+          }
+        },
+        {
+          "level": 24,
+          "cost": {
+            "wood": 12195,
+            "soul": 5420,
+            "gold": 27105
+          },
+          "buildDurationMin": 2284,
+          "buildDurationSec": 137040,
+          "produces": {
+            "gold": 660.96
+          }
+        },
+        {
+          "level": 25,
+          "cost": {
+            "wood": 15245,
+            "soul": 6775,
+            "gold": 33880
+          },
+          "buildDurationMin": 2670,
+          "buildDurationSec": 160200,
+          "produces": {
+            "gold": 690.24
+          }
+        },
+        {
+          "level": 26,
+          "cost": {
+            "wood": 19055,
+            "soul": 8470,
+            "gold": 42350
+          },
+          "buildDurationMin": 2855,
+          "buildDurationSec": 171300,
+          "produces": {
+            "gold": 720.0
+          }
+        },
+        {
+          "level": 27,
+          "cost": {
+            "wood": 23820,
+            "soul": 10585,
+            "gold": 52935
+          },
+          "buildDurationMin": 3040,
+          "buildDurationSec": 182400,
+          "produces": {
+            "gold": 750.24
+          }
+        },
+        {
+          "level": 28,
+          "cost": {
+            "wood": 29775,
+            "soul": 13230,
+            "gold": 66170
+          },
+          "buildDurationMin": 3220,
+          "buildDurationSec": 193200,
+          "produces": {
+            "gold": 780.96
+          }
+        },
+        {
+          "level": 29,
+          "cost": {
+            "wood": 37220,
+            "soul": 16540,
+            "gold": 82715
+          },
+          "buildDurationMin": 3405,
+          "buildDurationSec": 204300,
+          "produces": {
+            "gold": 812.16
+          }
+        },
+        {
+          "level": 30,
+          "cost": {
+            "wood": 46525,
+            "soul": 20675,
+            "gold": 103395
+          },
+          "buildDurationMin": 3585,
+          "buildDurationSec": 215100,
+          "produces": {
+            "gold": 843.84
+          }
+        }
+      ]
+    },
+    {
+      "id": "MI01",
+      "name": "酒馆",
+      "maxLevel": 20,
+      "sourceSection": "§1.8",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "wood": 150,
+            "stone": 120,
+            "gold": 200
+          },
+          "buildDurationMin": 20,
+          "buildDurationSec": 1200
+        },
+        {
+          "level": 3,
+          "cost": {
+            "wood": 185,
+            "stone": 150,
+            "gold": 250
+          },
+          "buildDurationMin": 26,
+          "buildDurationSec": 1560
+        },
+        {
+          "level": 4,
+          "cost": {
+            "wood": 230,
+            "stone": 185,
+            "gold": 310
+          },
+          "buildDurationMin": 33,
+          "buildDurationSec": 1980
+        },
+        {
+          "level": 5,
+          "cost": {
+            "wood": 290,
+            "stone": 230,
+            "gold": 390
+          },
+          "buildDurationMin": 42,
+          "buildDurationSec": 2520
+        },
+        {
+          "level": 6,
+          "cost": {
+            "wood": 365,
+            "stone": 290,
+            "gold": 485
+          },
+          "buildDurationMin": 54,
+          "buildDurationSec": 3240
+        },
+        {
+          "level": 7,
+          "cost": {
+            "wood": 455,
+            "stone": 365,
+            "gold": 610
+          },
+          "buildDurationMin": 69,
+          "buildDurationSec": 4140
+        },
+        {
+          "level": 8,
+          "cost": {
+            "wood": 570,
+            "stone": 455,
+            "gold": 760
+          },
+          "buildDurationMin": 88,
+          "buildDurationSec": 5280
+        },
+        {
+          "level": 9,
+          "cost": {
+            "wood": 715,
+            "stone": 570,
+            "gold": 950
+          },
+          "buildDurationMin": 113,
+          "buildDurationSec": 6780
+        },
+        {
+          "level": 10,
+          "cost": {
+            "wood": 890,
+            "stone": 715,
+            "gold": 1190
+          },
+          "buildDurationMin": 144,
+          "buildDurationSec": 8640
+        },
+        {
+          "level": 11,
+          "cost": {
+            "wood": 1115,
+            "stone": 890,
+            "gold": 1490
+          },
+          "buildDurationMin": 184,
+          "buildDurationSec": 11040
+        },
+        {
+          "level": 12,
+          "cost": {
+            "wood": 1395,
+            "stone": 1115,
+            "gold": 1860
+          },
+          "buildDurationMin": 236,
+          "buildDurationSec": 14160
+        },
+        {
+          "level": 13,
+          "cost": {
+            "wood": 1745,
+            "stone": 1395,
+            "gold": 2325
+          },
+          "buildDurationMin": 302,
+          "buildDurationSec": 18120
+        },
+        {
+          "level": 14,
+          "cost": {
+            "wood": 2180,
+            "stone": 1745,
+            "gold": 2910
+          },
+          "buildDurationMin": 387,
+          "buildDurationSec": 23220
+        },
+        {
+          "level": 15,
+          "cost": {
+            "wood": 2725,
+            "stone": 2180,
+            "gold": 3635
+          },
+          "buildDurationMin": 495,
+          "buildDurationSec": 29700
+        },
+        {
+          "level": 16,
+          "cost": {
+            "wood": 3410,
+            "stone": 2725,
+            "gold": 4545
+          },
+          "buildDurationMin": 634,
+          "buildDurationSec": 38040
+        },
+        {
+          "level": 17,
+          "cost": {
+            "wood": 4260,
+            "stone": 3410,
+            "gold": 5680
+          },
+          "buildDurationMin": 811,
+          "buildDurationSec": 48660
+        },
+        {
+          "level": 18,
+          "cost": {
+            "wood": 5325,
+            "stone": 4260,
+            "gold": 7105
+          },
+          "buildDurationMin": 1038,
+          "buildDurationSec": 62280
+        },
+        {
+          "level": 19,
+          "cost": {
+            "wood": 6660,
+            "stone": 5325,
+            "gold": 8880
+          },
+          "buildDurationMin": 1329,
+          "buildDurationSec": 79740
+        },
+        {
+          "level": 20,
+          "cost": {
+            "wood": 8325,
+            "stone": 6660,
+            "gold": 11100
+          },
+          "buildDurationMin": 1440,
+          "buildDurationSec": 86400
+        }
+      ]
+    },
+    {
+      "id": "MI02",
+      "name": "医疗圣堂",
+      "maxLevel": 15,
+      "sourceSection": "§1.9",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "material": 120,
+            "soul": 80,
+            "gold": 250
+          },
+          "buildDurationMin": 20,
+          "buildDurationSec": 1200
+        },
+        {
+          "level": 3,
+          "cost": {
+            "material": 150,
+            "soul": 100,
+            "gold": 310
+          },
+          "buildDurationMin": 26,
+          "buildDurationSec": 1560
+        },
+        {
+          "level": 4,
+          "cost": {
+            "material": 185,
+            "soul": 125,
+            "gold": 390
+          },
+          "buildDurationMin": 33,
+          "buildDurationSec": 1980
+        },
+        {
+          "level": 5,
+          "cost": {
+            "material": 230,
+            "soul": 155,
+            "gold": 485
+          },
+          "buildDurationMin": 42,
+          "buildDurationSec": 2520
+        },
+        {
+          "level": 6,
+          "cost": {
+            "material": 290,
+            "soul": 195,
+            "gold": 610
+          },
+          "buildDurationMin": 54,
+          "buildDurationSec": 3240
+        },
+        {
+          "level": 7,
+          "cost": {
+            "material": 365,
+            "soul": 240,
+            "gold": 760
+          },
+          "buildDurationMin": 69,
+          "buildDurationSec": 4140
+        },
+        {
+          "level": 8,
+          "cost": {
+            "material": 455,
+            "soul": 305,
+            "gold": 950
+          },
+          "buildDurationMin": 88,
+          "buildDurationSec": 5280
+        },
+        {
+          "level": 9,
+          "cost": {
+            "material": 570,
+            "soul": 380,
+            "gold": 1190
+          },
+          "buildDurationMin": 113,
+          "buildDurationSec": 6780
+        },
+        {
+          "level": 10,
+          "cost": {
+            "material": 715,
+            "soul": 475,
+            "gold": 1490
+          },
+          "buildDurationMin": 144,
+          "buildDurationSec": 8640
+        },
+        {
+          "level": 11,
+          "cost": {
+            "material": 890,
+            "soul": 595,
+            "gold": 1860
+          },
+          "buildDurationMin": 184,
+          "buildDurationSec": 11040
+        },
+        {
+          "level": 12,
+          "cost": {
+            "material": 1115,
+            "soul": 745,
+            "gold": 2325
+          },
+          "buildDurationMin": 236,
+          "buildDurationSec": 14160
+        },
+        {
+          "level": 13,
+          "cost": {
+            "material": 1395,
+            "soul": 930,
+            "gold": 2910
+          },
+          "buildDurationMin": 302,
+          "buildDurationSec": 18120
+        },
+        {
+          "level": 14,
+          "cost": {
+            "material": 1745,
+            "soul": 1160,
+            "gold": 3635
+          },
+          "buildDurationMin": 387,
+          "buildDurationSec": 23220
+        },
+        {
+          "level": 15,
+          "cost": {
+            "material": 2180,
+            "soul": 1455,
+            "gold": 4545
+          },
+          "buildDurationMin": 495,
+          "buildDurationSec": 29700
+        }
+      ]
+    },
+    {
+      "id": "MI03",
+      "name": "锻造所",
+      "maxLevel": 15,
+      "sourceSection": "§1.10",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "wood": 140,
+            "material": 100,
+            "gold": 200
+          },
+          "buildDurationMin": 20,
+          "buildDurationSec": 1200
+        },
+        {
+          "level": 3,
+          "cost": {
+            "wood": 175,
+            "material": 125,
+            "gold": 250
+          },
+          "buildDurationMin": 26,
+          "buildDurationSec": 1560
+        },
+        {
+          "level": 4,
+          "cost": {
+            "wood": 215,
+            "material": 155,
+            "gold": 310
+          },
+          "buildDurationMin": 33,
+          "buildDurationSec": 1980
+        },
+        {
+          "level": 5,
+          "cost": {
+            "wood": 270,
+            "material": 195,
+            "gold": 390
+          },
+          "buildDurationMin": 42,
+          "buildDurationSec": 2520
+        },
+        {
+          "level": 6,
+          "cost": {
+            "wood": 340,
+            "material": 240,
+            "gold": 485
+          },
+          "buildDurationMin": 54,
+          "buildDurationSec": 3240
+        },
+        {
+          "level": 7,
+          "cost": {
+            "wood": 425,
+            "material": 305,
+            "gold": 610
+          },
+          "buildDurationMin": 69,
+          "buildDurationSec": 4140
+        },
+        {
+          "level": 8,
+          "cost": {
+            "wood": 530,
+            "material": 380,
+            "gold": 760
+          },
+          "buildDurationMin": 88,
+          "buildDurationSec": 5280
+        },
+        {
+          "level": 9,
+          "cost": {
+            "wood": 665,
+            "material": 475,
+            "gold": 950
+          },
+          "buildDurationMin": 113,
+          "buildDurationSec": 6780
+        },
+        {
+          "level": 10,
+          "cost": {
+            "wood": 830,
+            "material": 595,
+            "gold": 1190
+          },
+          "buildDurationMin": 144,
+          "buildDurationSec": 8640
+        },
+        {
+          "level": 11,
+          "cost": {
+            "wood": 1040,
+            "material": 745,
+            "gold": 1490
+          },
+          "buildDurationMin": 184,
+          "buildDurationSec": 11040
+        },
+        {
+          "level": 12,
+          "cost": {
+            "wood": 1300,
+            "material": 930,
+            "gold": 1860
+          },
+          "buildDurationMin": 236,
+          "buildDurationSec": 14160
+        },
+        {
+          "level": 13,
+          "cost": {
+            "wood": 1625,
+            "material": 1160,
+            "gold": 2325
+          },
+          "buildDurationMin": 302,
+          "buildDurationSec": 18120
+        },
+        {
+          "level": 14,
+          "cost": {
+            "wood": 2035,
+            "material": 1455,
+            "gold": 2910
+          },
+          "buildDurationMin": 387,
+          "buildDurationSec": 23220
+        },
+        {
+          "level": 15,
+          "cost": {
+            "wood": 2545,
+            "material": 1815,
+            "gold": 3635
+          },
+          "buildDurationMin": 495,
+          "buildDurationSec": 29700
+        }
+      ]
+    },
+    {
+      "id": "MI04",
+      "name": "秘法工坊",
+      "maxLevel": 15,
+      "sourceSection": "§1.11",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "material": 150,
+            "soul": 100,
+            "gold": 300
+          },
+          "buildDurationMin": 25,
+          "buildDurationSec": 1500
+        },
+        {
+          "level": 3,
+          "cost": {
+            "material": 185,
+            "soul": 125,
+            "gold": 375
+          },
+          "buildDurationMin": 32,
+          "buildDurationSec": 1920
+        },
+        {
+          "level": 4,
+          "cost": {
+            "material": 230,
+            "soul": 155,
+            "gold": 465
+          },
+          "buildDurationMin": 41,
+          "buildDurationSec": 2460
+        },
+        {
+          "level": 5,
+          "cost": {
+            "material": 290,
+            "soul": 195,
+            "gold": 585
+          },
+          "buildDurationMin": 52,
+          "buildDurationSec": 3120
+        },
+        {
+          "level": 6,
+          "cost": {
+            "material": 365,
+            "soul": 240,
+            "gold": 730
+          },
+          "buildDurationMin": 67,
+          "buildDurationSec": 4020
+        },
+        {
+          "level": 7,
+          "cost": {
+            "material": 455,
+            "soul": 305,
+            "gold": 915
+          },
+          "buildDurationMin": 86,
+          "buildDurationSec": 5160
+        },
+        {
+          "level": 8,
+          "cost": {
+            "material": 570,
+            "soul": 380,
+            "gold": 1140
+          },
+          "buildDurationMin": 110,
+          "buildDurationSec": 6600
+        },
+        {
+          "level": 9,
+          "cost": {
+            "material": 715,
+            "soul": 475,
+            "gold": 1430
+          },
+          "buildDurationMin": 141,
+          "buildDurationSec": 8460
+        },
+        {
+          "level": 10,
+          "cost": {
+            "material": 890,
+            "soul": 595,
+            "gold": 1785
+          },
+          "buildDurationMin": 180,
+          "buildDurationSec": 10800
+        },
+        {
+          "level": 11,
+          "cost": {
+            "material": 1115,
+            "soul": 745,
+            "gold": 2235
+          },
+          "buildDurationMin": 231,
+          "buildDurationSec": 13860
+        },
+        {
+          "level": 12,
+          "cost": {
+            "material": 1395,
+            "soul": 930,
+            "gold": 2790
+          },
+          "buildDurationMin": 295,
+          "buildDurationSec": 17700
+        },
+        {
+          "level": 13,
+          "cost": {
+            "material": 1745,
+            "soul": 1160,
+            "gold": 3490
+          },
+          "buildDurationMin": 378,
+          "buildDurationSec": 22680
+        },
+        {
+          "level": 14,
+          "cost": {
+            "material": 2180,
+            "soul": 1455,
+            "gold": 4365
+          },
+          "buildDurationMin": 484,
+          "buildDurationSec": 29040
+        },
+        {
+          "level": 15,
+          "cost": {
+            "material": 2725,
+            "soul": 1815,
+            "gold": 5455
+          },
+          "buildDurationMin": 619,
+          "buildDurationSec": 37140
+        }
+      ]
+    },
+    {
+      "id": "RE01",
+      "name": "图书馆",
+      "maxLevel": 20,
+      "sourceSection": "§1.12",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "wood": 120,
+            "stone": 150,
+            "gold": 250
+          },
+          "buildDurationMin": 30,
+          "buildDurationSec": 1800
+        },
+        {
+          "level": 3,
+          "cost": {
+            "wood": 150,
+            "stone": 185,
+            "gold": 310
+          },
+          "buildDurationMin": 38,
+          "buildDurationSec": 2280
+        },
+        {
+          "level": 4,
+          "cost": {
+            "wood": 185,
+            "stone": 230,
+            "gold": 390
+          },
+          "buildDurationMin": 49,
+          "buildDurationSec": 2940
+        },
+        {
+          "level": 5,
+          "cost": {
+            "wood": 230,
+            "stone": 290,
+            "gold": 485
+          },
+          "buildDurationMin": 63,
+          "buildDurationSec": 3780
+        },
+        {
+          "level": 6,
+          "cost": {
+            "wood": 290,
+            "stone": 365,
+            "gold": 610
+          },
+          "buildDurationMin": 81,
+          "buildDurationSec": 4860
+        },
+        {
+          "level": 7,
+          "cost": {
+            "wood": 365,
+            "stone": 455,
+            "gold": 760
+          },
+          "buildDurationMin": 103,
+          "buildDurationSec": 6180
+        },
+        {
+          "level": 8,
+          "cost": {
+            "wood": 455,
+            "stone": 570,
+            "gold": 950
+          },
+          "buildDurationMin": 132,
+          "buildDurationSec": 7920
+        },
+        {
+          "level": 9,
+          "cost": {
+            "wood": 570,
+            "stone": 715,
+            "gold": 1190
+          },
+          "buildDurationMin": 169,
+          "buildDurationSec": 10140
+        },
+        {
+          "level": 10,
+          "cost": {
+            "wood": 715,
+            "stone": 890,
+            "gold": 1490
+          },
+          "buildDurationMin": 216,
+          "buildDurationSec": 12960
+        },
+        {
+          "level": 11,
+          "cost": {
+            "wood": 890,
+            "stone": 1115,
+            "gold": 1860
+          },
+          "buildDurationMin": 277,
+          "buildDurationSec": 16620
+        },
+        {
+          "level": 12,
+          "cost": {
+            "wood": 1115,
+            "stone": 1395,
+            "gold": 2325
+          },
+          "buildDurationMin": 354,
+          "buildDurationSec": 21240
+        },
+        {
+          "level": 13,
+          "cost": {
+            "wood": 1395,
+            "stone": 1745,
+            "gold": 2910
+          },
+          "buildDurationMin": 453,
+          "buildDurationSec": 27180
+        },
+        {
+          "level": 14,
+          "cost": {
+            "wood": 1745,
+            "stone": 2180,
+            "gold": 3635
+          },
+          "buildDurationMin": 580,
+          "buildDurationSec": 34800
+        },
+        {
+          "level": 15,
+          "cost": {
+            "wood": 2180,
+            "stone": 2725,
+            "gold": 4545
+          },
+          "buildDurationMin": 743,
+          "buildDurationSec": 44580
+        },
+        {
+          "level": 16,
+          "cost": {
+            "wood": 2725,
+            "stone": 3410,
+            "gold": 5680
+          },
+          "buildDurationMin": 951,
+          "buildDurationSec": 57060
+        },
+        {
+          "level": 17,
+          "cost": {
+            "wood": 3410,
+            "stone": 4260,
+            "gold": 7105
+          },
+          "buildDurationMin": 1217,
+          "buildDurationSec": 73020
+        },
+        {
+          "level": 18,
+          "cost": {
+            "wood": 4260,
+            "stone": 5325,
+            "gold": 8880
+          },
+          "buildDurationMin": 1558,
+          "buildDurationSec": 93480
+        },
+        {
+          "level": 19,
+          "cost": {
+            "wood": 5325,
+            "stone": 6660,
+            "gold": 11100
+          },
+          "buildDurationMin": 1994,
+          "buildDurationSec": 119640
+        },
+        {
+          "level": 20,
+          "cost": {
+            "wood": 6660,
+            "stone": 8325,
+            "gold": 13875
+          },
+          "buildDurationMin": 2552,
+          "buildDurationSec": 153120
+        }
+      ]
+    },
+    {
+      "id": "RE02",
+      "name": "黯蚀实验室",
+      "maxLevel": 15,
+      "sourceSection": "§1.13",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "material": 180,
+            "soul": 120,
+            "gold": 350
+          },
+          "buildDurationMin": 30,
+          "buildDurationSec": 1800
+        },
+        {
+          "level": 3,
+          "cost": {
+            "material": 225,
+            "soul": 150,
+            "gold": 435
+          },
+          "buildDurationMin": 38,
+          "buildDurationSec": 2280
+        },
+        {
+          "level": 4,
+          "cost": {
+            "material": 280,
+            "soul": 185,
+            "gold": 545
+          },
+          "buildDurationMin": 49,
+          "buildDurationSec": 2940
+        },
+        {
+          "level": 5,
+          "cost": {
+            "material": 350,
+            "soul": 230,
+            "gold": 680
+          },
+          "buildDurationMin": 63,
+          "buildDurationSec": 3780
+        },
+        {
+          "level": 6,
+          "cost": {
+            "material": 435,
+            "soul": 290,
+            "gold": 850
+          },
+          "buildDurationMin": 81,
+          "buildDurationSec": 4860
+        },
+        {
+          "level": 7,
+          "cost": {
+            "material": 545,
+            "soul": 365,
+            "gold": 1065
+          },
+          "buildDurationMin": 103,
+          "buildDurationSec": 6180
+        },
+        {
+          "level": 8,
+          "cost": {
+            "material": 685,
+            "soul": 455,
+            "gold": 1335
+          },
+          "buildDurationMin": 132,
+          "buildDurationSec": 7920
+        },
+        {
+          "level": 9,
+          "cost": {
+            "material": 855,
+            "soul": 570,
+            "gold": 1665
+          },
+          "buildDurationMin": 169,
+          "buildDurationSec": 10140
+        },
+        {
+          "level": 10,
+          "cost": {
+            "material": 1070,
+            "soul": 715,
+            "gold": 2085
+          },
+          "buildDurationMin": 216,
+          "buildDurationSec": 12960
+        },
+        {
+          "level": 11,
+          "cost": {
+            "material": 1340,
+            "soul": 890,
+            "gold": 2605
+          },
+          "buildDurationMin": 277,
+          "buildDurationSec": 16620
+        },
+        {
+          "level": 12,
+          "cost": {
+            "material": 1675,
+            "soul": 1115,
+            "gold": 3255
+          },
+          "buildDurationMin": 354,
+          "buildDurationSec": 21240
+        },
+        {
+          "level": 13,
+          "cost": {
+            "material": 2095,
+            "soul": 1395,
+            "gold": 4070
+          },
+          "buildDurationMin": 453,
+          "buildDurationSec": 27180
+        },
+        {
+          "level": 14,
+          "cost": {
+            "material": 2615,
+            "soul": 1745,
+            "gold": 5090
+          },
+          "buildDurationMin": 580,
+          "buildDurationSec": 34800
+        },
+        {
+          "level": 15,
+          "cost": {
+            "material": 3270,
+            "soul": 2180,
+            "gold": 6365
+          },
+          "buildDurationMin": 743,
+          "buildDurationSec": 44580
+        }
+      ]
+    },
+    {
+      "id": "CM01",
+      "name": "远征指挥所",
+      "maxLevel": 15,
+      "sourceSection": "§1.14",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "stone": 120,
+            "material": 150,
+            "gold": 300
+          },
+          "buildDurationMin": 25,
+          "buildDurationSec": 1500
+        },
+        {
+          "level": 3,
+          "cost": {
+            "stone": 150,
+            "material": 185,
+            "gold": 375
+          },
+          "buildDurationMin": 32,
+          "buildDurationSec": 1920
+        },
+        {
+          "level": 4,
+          "cost": {
+            "stone": 185,
+            "material": 230,
+            "gold": 465
+          },
+          "buildDurationMin": 41,
+          "buildDurationSec": 2460
+        },
+        {
+          "level": 5,
+          "cost": {
+            "stone": 230,
+            "material": 290,
+            "gold": 585
+          },
+          "buildDurationMin": 52,
+          "buildDurationSec": 3120
+        },
+        {
+          "level": 6,
+          "cost": {
+            "stone": 290,
+            "material": 365,
+            "gold": 730
+          },
+          "buildDurationMin": 67,
+          "buildDurationSec": 4020
+        },
+        {
+          "level": 7,
+          "cost": {
+            "stone": 365,
+            "material": 455,
+            "gold": 915
+          },
+          "buildDurationMin": 86,
+          "buildDurationSec": 5160
+        },
+        {
+          "level": 8,
+          "cost": {
+            "stone": 455,
+            "material": 570,
+            "gold": 1140
+          },
+          "buildDurationMin": 110,
+          "buildDurationSec": 6600
+        },
+        {
+          "level": 9,
+          "cost": {
+            "stone": 570,
+            "material": 715,
+            "gold": 1430
+          },
+          "buildDurationMin": 141,
+          "buildDurationSec": 8460
+        },
+        {
+          "level": 10,
+          "cost": {
+            "stone": 715,
+            "material": 890,
+            "gold": 1785
+          },
+          "buildDurationMin": 180,
+          "buildDurationSec": 10800
+        },
+        {
+          "level": 11,
+          "cost": {
+            "stone": 890,
+            "material": 1115,
+            "gold": 2235
+          },
+          "buildDurationMin": 231,
+          "buildDurationSec": 13860
+        },
+        {
+          "level": 12,
+          "cost": {
+            "stone": 1115,
+            "material": 1395,
+            "gold": 2790
+          },
+          "buildDurationMin": 295,
+          "buildDurationSec": 17700
+        },
+        {
+          "level": 13,
+          "cost": {
+            "stone": 1395,
+            "material": 1745,
+            "gold": 3490
+          },
+          "buildDurationMin": 378,
+          "buildDurationSec": 22680
+        },
+        {
+          "level": 14,
+          "cost": {
+            "stone": 1745,
+            "material": 2180,
+            "gold": 4365
+          },
+          "buildDurationMin": 484,
+          "buildDurationSec": 29040
+        },
+        {
+          "level": 15,
+          "cost": {
+            "stone": 2180,
+            "material": 2725,
+            "gold": 5455
+          },
+          "buildDurationMin": 619,
+          "buildDurationSec": 37140
+        }
+      ]
+    },
+    {
+      "id": "CM02",
+      "name": "渡鸦塔",
+      "maxLevel": 15,
+      "sourceSection": "§1.15",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "wood": 160,
+            "soul": 90,
+            "gold": 250
+          },
+          "buildDurationMin": 20,
+          "buildDurationSec": 1200
+        },
+        {
+          "level": 3,
+          "cost": {
+            "wood": 200,
+            "soul": 110,
+            "gold": 310
+          },
+          "buildDurationMin": 26,
+          "buildDurationSec": 1560
+        },
+        {
+          "level": 4,
+          "cost": {
+            "wood": 250,
+            "soul": 140,
+            "gold": 390
+          },
+          "buildDurationMin": 33,
+          "buildDurationSec": 1980
+        },
+        {
+          "level": 5,
+          "cost": {
+            "wood": 310,
+            "soul": 175,
+            "gold": 485
+          },
+          "buildDurationMin": 42,
+          "buildDurationSec": 2520
+        },
+        {
+          "level": 6,
+          "cost": {
+            "wood": 390,
+            "soul": 215,
+            "gold": 610
+          },
+          "buildDurationMin": 54,
+          "buildDurationSec": 3240
+        },
+        {
+          "level": 7,
+          "cost": {
+            "wood": 485,
+            "soul": 270,
+            "gold": 760
+          },
+          "buildDurationMin": 69,
+          "buildDurationSec": 4140
+        },
+        {
+          "level": 8,
+          "cost": {
+            "wood": 610,
+            "soul": 340,
+            "gold": 950
+          },
+          "buildDurationMin": 88,
+          "buildDurationSec": 5280
+        },
+        {
+          "level": 9,
+          "cost": {
+            "wood": 760,
+            "soul": 425,
+            "gold": 1190
+          },
+          "buildDurationMin": 113,
+          "buildDurationSec": 6780
+        },
+        {
+          "level": 10,
+          "cost": {
+            "wood": 950,
+            "soul": 535,
+            "gold": 1490
+          },
+          "buildDurationMin": 144,
+          "buildDurationSec": 8640
+        },
+        {
+          "level": 11,
+          "cost": {
+            "wood": 1190,
+            "soul": 670,
+            "gold": 1860
+          },
+          "buildDurationMin": 184,
+          "buildDurationSec": 11040
+        },
+        {
+          "level": 12,
+          "cost": {
+            "wood": 1490,
+            "soul": 835,
+            "gold": 2325
+          },
+          "buildDurationMin": 236,
+          "buildDurationSec": 14160
+        },
+        {
+          "level": 13,
+          "cost": {
+            "wood": 1860,
+            "soul": 1045,
+            "gold": 2910
+          },
+          "buildDurationMin": 302,
+          "buildDurationSec": 18120
+        },
+        {
+          "level": 14,
+          "cost": {
+            "wood": 2325,
+            "soul": 1305,
+            "gold": 3635
+          },
+          "buildDurationMin": 387,
+          "buildDurationSec": 23220
+        },
+        {
+          "level": 15,
+          "cost": {
+            "wood": 2910,
+            "soul": 1635,
+            "gold": 4545
+          },
+          "buildDurationMin": 495,
+          "buildDurationSec": 29700
+        }
+      ]
+    },
+    {
+      "id": "PR06",
+      "name": "鸦巢粮仓",
+      "maxLevel": 30,
+      "sourceSection": "§1.16",
+      "production": null,
+      "levels": [
+        {
+          "level": 1
+        },
+        {
+          "level": 2,
+          "cost": {
+            "wood": 70,
+            "stone": 55,
+            "material": 30
+          },
+          "buildDurationMin": 6,
+          "buildDurationSec": 360
+        },
+        {
+          "level": 3,
+          "cost": {
+            "wood": 90,
+            "stone": 70,
+            "material": 40
+          },
+          "buildDurationMin": 8,
+          "buildDurationSec": 480
+        },
+        {
+          "level": 4,
+          "cost": {
+            "wood": 115,
+            "stone": 90,
+            "material": 50
+          },
+          "buildDurationMin": 10,
+          "buildDurationSec": 600
+        },
+        {
+          "level": 5,
+          "cost": {
+            "wood": 145,
+            "stone": 110,
+            "material": 65
+          },
+          "buildDurationMin": 13,
+          "buildDurationSec": 780
+        },
+        {
+          "level": 6,
+          "cost": {
+            "wood": 180,
+            "stone": 140,
+            "material": 80
+          },
+          "buildDurationMin": 16,
+          "buildDurationSec": 960
+        },
+        {
+          "level": 7,
+          "cost": {
+            "wood": 225,
+            "stone": 175,
+            "material": 100
+          },
+          "buildDurationMin": 20,
+          "buildDurationSec": 1200
+        },
+        {
+          "level": 8,
+          "cost": {
+            "wood": 280,
+            "stone": 220,
+            "material": 125
+          },
+          "buildDurationMin": 25,
+          "buildDurationSec": 1500
+        },
+        {
+          "level": 9,
+          "cost": {
+            "wood": 350,
+            "stone": 275,
+            "material": 155
+          },
+          "buildDurationMin": 31,
+          "buildDurationSec": 1860
+        },
+        {
+          "level": 10,
+          "cost": {
+            "wood": 435,
+            "stone": 340,
+            "material": 195
+          },
+          "buildDurationMin": 39,
+          "buildDurationSec": 2340
+        },
+        {
+          "level": 11,
+          "cost": {
+            "wood": 545,
+            "stone": 425,
+            "material": 240
+          },
+          "buildDurationMin": 49,
+          "buildDurationSec": 2940
+        },
+        {
+          "level": 12,
+          "cost": {
+            "wood": 680,
+            "stone": 530,
+            "material": 300
+          },
+          "buildDurationMin": 61,
+          "buildDurationSec": 3660
+        },
+        {
+          "level": 13,
+          "cost": {
+            "wood": 850,
+            "stone": 665,
+            "material": 375
+          },
+          "buildDurationMin": 76,
+          "buildDurationSec": 4560
+        },
+        {
+          "level": 14,
+          "cost": {
+            "wood": 1065,
+            "stone": 830,
+            "material": 470
+          },
+          "buildDurationMin": 95,
+          "buildDurationSec": 5700
+        },
+        {
+          "level": 15,
+          "cost": {
+            "wood": 1330,
+            "stone": 1040,
+            "material": 585
+          },
+          "buildDurationMin": 118,
+          "buildDurationSec": 7080
+        },
+        {
+          "level": 16,
+          "cost": {
+            "wood": 1665,
+            "stone": 1300,
+            "material": 730
+          },
+          "buildDurationMin": 147,
+          "buildDurationSec": 8820
+        },
+        {
+          "level": 17,
+          "cost": {
+            "wood": 2080,
+            "stone": 1625,
+            "material": 915
+          },
+          "buildDurationMin": 183,
+          "buildDurationSec": 10980
+        },
+        {
+          "level": 18,
+          "cost": {
+            "wood": 2600,
+            "stone": 2030,
+            "material": 1140
+          },
+          "buildDurationMin": 228,
+          "buildDurationSec": 13680
+        },
+        {
+          "level": 19,
+          "cost": {
+            "wood": 3250,
+            "stone": 2540,
+            "material": 1430
+          },
+          "buildDurationMin": 284,
+          "buildDurationSec": 17040
+        },
+        {
+          "level": 20,
+          "cost": {
+            "wood": 4065,
+            "stone": 3175,
+            "material": 1785
+          },
+          "buildDurationMin": 354,
+          "buildDurationSec": 21240
+        },
+        {
+          "level": 21,
+          "cost": {
+            "wood": 5080,
+            "stone": 3970,
+            "material": 2230
+          },
+          "buildDurationMin": 442,
+          "buildDurationSec": 26520
+        },
+        {
+          "level": 22,
+          "cost": {
+            "wood": 6350,
+            "stone": 4965,
+            "material": 2790
+          },
+          "buildDurationMin": 550,
+          "buildDurationSec": 33000
+        },
+        {
+          "level": 23,
+          "cost": {
+            "wood": 7940,
+            "stone": 6205,
+            "material": 3485
+          },
+          "buildDurationMin": 685,
+          "buildDurationSec": 41100
+        },
+        {
+          "level": 24,
+          "cost": {
+            "wood": 9925,
+            "stone": 7760,
+            "material": 4360
+          },
+          "buildDurationMin": 853,
+          "buildDurationSec": 51180
+        },
+        {
+          "level": 25,
+          "cost": {
+            "wood": 12400,
+            "stone": 9700,
+            "material": 5450
+          },
+          "buildDurationMin": 998,
+          "buildDurationSec": 59880
+        },
+        {
+          "level": 26,
+          "cost": {
+            "wood": 15500,
+            "stone": 12125,
+            "material": 6815
+          },
+          "buildDurationMin": 1066,
+          "buildDurationSec": 63960
+        },
+        {
+          "level": 27,
+          "cost": {
+            "wood": 19380,
+            "stone": 15155,
+            "material": 8520
+          },
+          "buildDurationMin": 1134,
+          "buildDurationSec": 68040
+        },
+        {
+          "level": 28,
+          "cost": {
+            "wood": 24225,
+            "stone": 18945,
+            "material": 10650
+          },
+          "buildDurationMin": 1203,
+          "buildDurationSec": 72180
+        },
+        {
+          "level": 29,
+          "cost": {
+            "wood": 30280,
+            "stone": 23680,
+            "material": 13310
+          },
+          "buildDurationMin": 1271,
+          "buildDurationSec": 76260
+        },
+        {
+          "level": 30,
+          "cost": {
+            "wood": 37850,
+            "stone": 29600,
+            "material": 16640
+          },
+          "buildDurationMin": 1339,
+          "buildDurationSec": 80340
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "source": "design/fortress/01_要塞系统GDD.md §4.1 / §4.2",
+  "totals": {
+    "nodes": 41,
+    "trees": 3
+  },
+  "trees": [
+    {
+      "id": "relic",
+      "name": "遗物统御"
+    },
+    {
+      "id": "economy",
+      "name": "经营效率"
+    },
+    {
+      "id": "expedition",
+      "name": "远征权限"
+    }
+  ],
+  "tierUnlock": [
+    {
+      "tier": 1,
+      "libraryLevel": 1
+    },
+    {
+      "tier": 2,
+      "libraryLevel": 4
+    },
+    {
+      "tier": 3,
+      "libraryLevel": 8
+    },
+    {
+      "tier": 4,
+      "libraryLevel": 12
+    },
+    {
+      "tier": 5,
+      "libraryLevel": 16
+    }
+  ],
+  "researchSlotsByLibraryLevel": [
+    {
+      "libraryLevel": 1,
+      "slots": 1
+    },
+    {
+      "libraryLevel": 10,
+      "slots": 2
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cl_01",
+      "designId": "CL-01",
+      "name": "遗物匣 I",
+      "tree": "relic",
+      "tier": 1,
+      "requires": [],
+      "researchDurationSec": 1800,
+      "cost": {
+        "soul": 200,
+        "gold": 300
+      },
+      "effect": "队伍遗物槽 0→1",
+      "gameplayBonus": { "relicSlots": 1 }
+    },
+    {
+      "id": "cl_02",
+      "designId": "CL-02",
+      "name": "战利品鉴识 I",
+      "tree": "relic",
+      "tier": 1,
+      "requires": [],
+      "researchDurationSec": 1800,
+      "cost": {
+        "soul": 200,
+        "gold": 300
+      },
+      "effect": "远征结算奖励 +8%",
+      "gameplayBonus": { "expeditionRewardPercentBp": 800 }
+    },
+    {
+      "id": "cl_03",
+      "designId": "CL-03",
+      "name": "遗物匣 II",
+      "tree": "relic",
+      "tier": 2,
+      "requires": [
+        "cl_01"
+      ],
+      "researchDurationSec": 7200,
+      "cost": {
+        "soul": 600,
+        "gold": 800
+      },
+      "effect": "队伍遗物槽 1→2",
+      "gameplayBonus": { "relicSlots": 1 }
+    },
+    {
+      "id": "cl_04",
+      "designId": "CL-04",
+      "name": "战利品鉴识 II",
+      "tree": "relic",
+      "tier": 2,
+      "requires": [
+        "cl_02"
+      ],
+      "researchDurationSec": 7200,
+      "cost": {
+        "soul": 600,
+        "gold": 800
+      },
+      "effect": "远征结算奖励再 +8%（累计 +16%）",
+      "gameplayBonus": { "expeditionRewardPercentBp": 800 }
+    },
+    {
+      "id": "cl_05",
+      "designId": "CL-05",
+      "name": "遗物匣 III",
+      "tree": "relic",
+      "tier": 3,
+      "requires": [
+        "cl_03",
+        "cl_04"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "队伍遗物槽 2→3（满槽）",
+      "gameplayBonus": { "relicSlots": 1 }
+    },
+    {
+      "id": "cl_06",
+      "designId": "CL-06",
+      "name": "行囊扩容",
+      "tree": "relic",
+      "tier": 3,
+      "requires": [
+        "cl_02"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "远征遗物带入上限 +1（与 EX-01~03 相加，总上限 4）",
+      "gameplayBonus": { "relicCarryLimit": 1 }
+    },
+    {
+      "id": "cl_07",
+      "designId": "CL-07",
+      "name": "战利品鉴识 III",
+      "tree": "relic",
+      "tier": 4,
+      "requires": [
+        "cl_05"
+      ],
+      "researchDurationSec": 64800,
+      "cost": {
+        "soul": 5000,
+        "gold": 6500,
+        "material": 1500
+      },
+      "effect": "远征结算奖励再 +10%（累计 +26%）",
+      "gameplayBonus": { "expeditionRewardPercentBp": 1000 },
+      "requiresBuilding": {
+        "buildingId": "RE02",
+        "level": 10
+      }
+    },
+    {
+      "id": "cl_08",
+      "designId": "CL-08",
+      "name": "残响回收",
+      "tree": "relic",
+      "tier": 4,
+      "requires": [
+        "cl_03"
+      ],
+      "researchDurationSec": 64800,
+      "cost": {
+        "soul": 5000,
+        "gold": 6500,
+        "material": 1500
+      },
+      "effect": "遗物分解产出 ×1.25",
+      "gameplayBonus": { "relicSalvagePercentBp": 2500 },
+      "requiresBuilding": {
+        "buildingId": "RE02",
+        "level": 10
+      }
+    },
+    {
+      "id": "cl_09",
+      "designId": "CL-09",
+      "name": "战利品鉴识 IV",
+      "tree": "relic",
+      "tier": 5,
+      "requires": [
+        "cl_07",
+        "cl_08"
+      ],
+      "researchDurationSec": 172800,
+      "cost": {
+        "soul": 12000,
+        "gold": 16000,
+        "material": 4000
+      },
+      "effect": "远征结算奖励再 +10%（累计 +36%）",
+      "gameplayBonus": { "expeditionRewardPercentBp": 1000 },
+      "requiresBuilding": {
+        "buildingId": "RE02",
+        "level": 10
+      }
+    },
+    {
+      "id": "ef_01",
+      "designId": "EF-01",
+      "name": "锐斧 I",
+      "tree": "economy",
+      "tier": 1,
+      "requires": [],
+      "researchDurationSec": 1800,
+      "cost": {
+        "soul": 200,
+        "gold": 300
+      },
+      "effect": "木材与石料挂机产出 +8%",
+      "productionBonus": [
+        {
+          "resourceIds": [
+            "wood",
+            "stone"
+          ],
+          "percentBp": 800
+        }
+      ]
+    },
+    {
+      "id": "ef_02",
+      "designId": "EF-02",
+      "name": "锻锤 I",
+      "tree": "economy",
+      "tier": 1,
+      "requires": [
+        "ef_01"
+      ],
+      "researchDurationSec": 1800,
+      "cost": {
+        "soul": 200,
+        "gold": 300
+      },
+      "effect": "建材挂机产出 +8%",
+      "productionBonus": [
+        {
+          "resourceIds": [
+            "material"
+          ],
+          "percentBp": 800
+        }
+      ]
+    },
+    {
+      "id": "ef_03",
+      "designId": "EF-03",
+      "name": "炼金术 I",
+      "tree": "economy",
+      "tier": 2,
+      "requires": [
+        "ef_01"
+      ],
+      "researchDurationSec": 7200,
+      "cost": {
+        "soul": 600,
+        "gold": 800
+      },
+      "effect": "灵魂结晶与金币挂机产出 +8%",
+      "productionBonus": [
+        {
+          "resourceIds": [
+            "soul",
+            "gold"
+          ],
+          "percentBp": 800
+        }
+      ]
+    },
+    {
+      "id": "ef_04",
+      "designId": "EF-04",
+      "name": "锐斧 II",
+      "tree": "economy",
+      "tier": 2,
+      "requires": [
+        "ef_01"
+      ],
+      "researchDurationSec": 7200,
+      "cost": {
+        "soul": 600,
+        "gold": 800
+      },
+      "effect": "木材与石料挂机产出再 +8%（合计 +16%）",
+      "productionBonus": [
+        {
+          "resourceIds": [
+            "wood",
+            "stone"
+          ],
+          "percentBp": 800
+        }
+      ]
+    },
+    {
+      "id": "ef_05",
+      "designId": "EF-05",
+      "name": "锻锤 II",
+      "tree": "economy",
+      "tier": 2,
+      "requires": [
+        "ef_02"
+      ],
+      "researchDurationSec": 7200,
+      "cost": {
+        "soul": 600,
+        "gold": 800
+      },
+      "effect": "建材挂机产出再 +8%（合计 +16%）",
+      "productionBonus": [
+        {
+          "resourceIds": [
+            "material"
+          ],
+          "percentBp": 800
+        }
+      ]
+    },
+    {
+      "id": "ef_06",
+      "designId": "EF-06",
+      "name": "炼金术 II",
+      "tree": "economy",
+      "tier": 3,
+      "requires": [
+        "ef_03"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "灵魂结晶与金币挂机产出再 +8%（合计 +16%）",
+      "productionBonus": [
+        {
+          "resourceIds": [
+            "soul",
+            "gold"
+          ],
+          "percentBp": 800
+        }
+      ]
+    },
+    {
+      "id": "ef_07",
+      "designId": "EF-07",
+      "name": "工匠规程",
+      "tree": "economy",
+      "tier": 3,
+      "requires": [
+        "ef_04"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "建造与研发耗时 −10%"
+    },
+    {
+      "id": "ef_08",
+      "designId": "EF-08",
+      "name": "苦修誓约",
+      "tree": "economy",
+      "tier": 4,
+      "requires": [
+        "ef_06"
+      ],
+      "researchDurationSec": 64800,
+      "cost": {
+        "soul": 5000,
+        "gold": 6500,
+        "material": 1500
+      },
+      "effect": "英雄疲惫恢复速度 +15%"
+    },
+    {
+      "id": "ef_09",
+      "designId": "EF-09",
+      "name": "秘能萃取",
+      "tree": "economy",
+      "tier": 3,
+      "requires": [
+        "ef_03"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "元素材料挂机副产 +10%（需炼金花园 Lv10）",
+      "requiresBuilding": {
+        "buildingId": "PR05",
+        "level": 10
+      }
+    },
+    {
+      "id": "ex_01",
+      "designId": "EX-01",
+      "name": "乌鸦信标 I",
+      "tree": "expedition",
+      "tier": 2,
+      "requires": [],
+      "researchDurationSec": 7200,
+      "cost": {
+        "soul": 600,
+        "gold": 800
+      },
+      "effect": "带入遗物上限 0 → 1"
+    },
+    {
+      "id": "ex_02",
+      "designId": "EX-02",
+      "name": "乌鸦信标 II",
+      "tree": "expedition",
+      "tier": 3,
+      "requires": [
+        "ex_01"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "带入遗物上限 1 → 2"
+    },
+    {
+      "id": "ex_03",
+      "designId": "EX-03",
+      "name": "乌鸦信标 III",
+      "tree": "expedition",
+      "tier": 4,
+      "requires": [
+        "ex_02"
+      ],
+      "researchDurationSec": 64800,
+      "cost": {
+        "soul": 5000,
+        "gold": 6500,
+        "material": 1500
+      },
+      "effect": "带入遗物上限 2 → 3"
+    },
+    {
+      "id": "ex_04",
+      "designId": "EX-04",
+      "name": "战利品特许 I",
+      "tree": "expedition",
+      "tier": 2,
+      "requires": [],
+      "researchDurationSec": 7200,
+      "cost": {
+        "soul": 600,
+        "gold": 800
+      },
+      "effect": "通关带出遗物上限 1 → 2"
+    },
+    {
+      "id": "ex_05",
+      "designId": "EX-05",
+      "name": "战利品特许 II",
+      "tree": "expedition",
+      "tier": 3,
+      "requires": [
+        "ex_04"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "通关带出遗物上限 2 → 3"
+    },
+    {
+      "id": "ex_06",
+      "designId": "EX-06",
+      "name": "战利品特许 III",
+      "tree": "expedition",
+      "tier": 4,
+      "requires": [
+        "ex_05"
+      ],
+      "researchDurationSec": 64800,
+      "cost": {
+        "soul": 5000,
+        "gold": 6500,
+        "material": 1500
+      },
+      "effect": "通关带出遗物上限 3 → 4"
+    },
+    {
+      "id": "ex_07",
+      "designId": "EX-07",
+      "name": "战利品特许 IV",
+      "tree": "expedition",
+      "tier": 5,
+      "requires": [
+        "ex_06"
+      ],
+      "researchDurationSec": 172800,
+      "cost": {
+        "soul": 12000,
+        "gold": 16000,
+        "material": 4000
+      },
+      "effect": "通关带出遗物上限 4 → 5"
+    },
+    {
+      "id": "ex_08",
+      "designId": "EX-08",
+      "name": "行军辎重 I",
+      "tree": "expedition",
+      "tier": 3,
+      "requires": [
+        "ex_01"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "行动力留存上限 0 → 4（中期档）"
+    },
+    {
+      "id": "ex_09",
+      "designId": "EX-09",
+      "name": "行军辎重 II",
+      "tree": "expedition",
+      "tier": 5,
+      "requires": [
+        "ex_08"
+      ],
+      "researchDurationSec": 172800,
+      "cost": {
+        "soul": 12000,
+        "gold": 16000,
+        "material": 4000
+      },
+      "effect": "行动力留存上限 4 → 8（后期档）"
+    },
+    {
+      "id": "ex_10",
+      "designId": "EX-10",
+      "name": "清剿通行权 I",
+      "tree": "expedition",
+      "tier": 3,
+      "requires": [
+        "ex_04"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "第 3 章起副本阶段 1~2 普通战斗可跳过（奖励 70%）"
+    },
+    {
+      "id": "ex_11",
+      "designId": "EX-11",
+      "name": "清剿通行权 II",
+      "tree": "expedition",
+      "tier": 5,
+      "requires": [
+        "ex_10"
+      ],
+      "researchDurationSec": 172800,
+      "cost": {
+        "soul": 12000,
+        "gold": 16000,
+        "material": 4000
+      },
+      "effect": "全阶段普通战斗可跳过（奖励 70%）"
+    },
+    {
+      "id": "ex_12",
+      "designId": "EX-12",
+      "name": "神秘嗅觉 I",
+      "tree": "expedition",
+      "tier": 3,
+      "requires": [
+        "ex_01"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "遗物出货 SR 权重 +0.5（基础 R:S:SR = 6:3:1）"
+    },
+    {
+      "id": "ex_13",
+      "designId": "EX-13",
+      "name": "神秘嗅觉 II",
+      "tree": "expedition",
+      "tier": 5,
+      "requires": [
+        "ex_12"
+      ],
+      "researchDurationSec": 172800,
+      "cost": {
+        "soul": 12000,
+        "gold": 16000,
+        "material": 4000
+      },
+      "effect": "遗物出货 SR 权重再 +1.0"
+    },
+    {
+      "id": "ef_10",
+      "designId": "EF-10",
+      "name": "工匠规程 II",
+      "tree": "economy",
+      "tier": 4,
+      "requires": [
+        "ef_07"
+      ],
+      "researchDurationSec": 64800,
+      "cost": {
+        "soul": 5000,
+        "gold": 6500,
+        "material": 1500
+      },
+      "effect": "建造与研发耗时再 −10%（累计 **−20%**，段 1 内封顶）"
+    },
+    {
+      "id": "ef_11",
+      "designId": "EF-11",
+      "name": "深窖 I",
+      "tree": "economy",
+      "tier": 4,
+      "requires": [
+        "ef_05"
+      ],
+      "researchDurationSec": 64800,
+      "cost": {
+        "soul": 5000,
+        "gold": 6500,
+        "material": 1500
+      },
+      "effect": "仓储上限 **+15%**（作用于「大厅基数 + 粮仓增量」之和）"
+    },
+    {
+      "id": "ef_12",
+      "designId": "EF-12",
+      "name": "深窖 II",
+      "tree": "economy",
+      "tier": 4,
+      "requires": [
+        "ef_11"
+      ],
+      "researchDurationSec": 86400,
+      "cost": {
+        "soul": 8000,
+        "gold": 10500,
+        "material": 2500
+      },
+      "effect": "仓储上限再 +15%（累计 +30%）"
+    },
+    {
+      "id": "ef_13",
+      "designId": "EF-13",
+      "name": "深窖 III",
+      "tree": "economy",
+      "tier": 5,
+      "requires": [
+        "ef_12"
+      ],
+      "researchDurationSec": 172800,
+      "cost": {
+        "soul": 12000,
+        "gold": 16000,
+        "material": 4000
+      },
+      "effect": "仓储上限再 +15%（累计 **+45%**，封顶 +55% 含遗物）"
+    },
+    {
+      "id": "ef_14",
+      "designId": "EF-14",
+      "name": "长夜蓄能",
+      "tree": "economy",
+      "tier": 4,
+      "requires": [
+        "ef_11"
+      ],
+      "researchDurationSec": 64800,
+      "cost": {
+        "soul": 5000,
+        "gold": 6500,
+        "material": 1500
+      },
+      "effect": "离线封顶 **+2h**（加数，不改变曲线段值）"
+    },
+    {
+      "id": "ef_15",
+      "designId": "EF-15",
+      "name": "萃取·鲜血",
+      "tree": "economy",
+      "tier": 3,
+      "requires": [
+        "ef_09"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "鲜血结晶培育速率 +20%"
+    },
+    {
+      "id": "ef_16",
+      "designId": "EF-16",
+      "name": "萃取·烈焰",
+      "tree": "economy",
+      "tier": 3,
+      "requires": [
+        "ef_09"
+      ],
+      "researchDurationSec": 21600,
+      "cost": {
+        "soul": 1800,
+        "gold": 2400,
+        "material": 500
+      },
+      "effect": "烈焰核心培育速率 +20%"
+    },
+    {
+      "id": "ef_17",
+      "designId": "EF-17",
+      "name": "萃取·圣光",
+      "tree": "economy",
+      "tier": 4,
+      "requires": [
+        "ef_15"
+      ],
+      "researchDurationSec": 64800,
+      "cost": {
+        "soul": 5000,
+        "gold": 6500,
+        "material": 1500
+      },
+      "effect": "圣光精华培育速率 +20%"
+    },
+    {
+      "id": "ef_18",
+      "designId": "EF-18",
+      "name": "萃取·深渊",
+      "tree": "economy",
+      "tier": 4,
+      "requires": [
+        "ef_16"
+      ],
+      "researchDurationSec": 64800,
+      "cost": {
+        "soul": 5000,
+        "gold": 6500,
+        "material": 1500
+      },
+      "effect": "深渊之泪培育速率 +20%"
+    },
+    {
+      "id": "ef_19",
+      "designId": "EF-19",
+      "name": "萃取·白骨",
+      "tree": "economy",
+      "tier": 5,
+      "requires": [
+        "ef_17",
+        "ef_18"
+      ],
+      "researchDurationSec": 172800,
+      "cost": {
+        "soul": 12000,
+        "gold": 16000,
+        "material": 4000
+      },
+      "effect": "白骨碎片培育速率 +20%"
+    }
+  ]
+}

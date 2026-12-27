@@ -1,0 +1,66 @@
+{
+  "$comment": "S1 建档 · S2 agent-qa 按 team-lead 裁定改注（2026-11-08）：本文件是 run-fortress-simulation.ts 内联 resolveRegionL1 用例的【文档镜像】——脚本当前不读取本文件，用例内联在脚本 §4 段；数据驱动化已记入 S3 待办（team-lead）。expect 为 05 §C.1a / hotspots.json meta.state.l1ResolveChain 的设计意图状态。",
+  "id": "l1-chain-cross",
+  "label": "resolveRegionL1 优先级链交叉组合（LOCKED > BUILDING > UPGRADABLE > MAXED > NORMAL，命中即停；CLAIMABLE 只进 L2）",
+  "chainFromContract": ["LOCKED", "BUILDING", "UPGRADABLE", "MAXED", "NORMAL"],
+  "regionId": "R02",
+  "cases": [
+    {
+      "id": "mixed-building-upgradable-claimable",
+      "label": "区内同时：施工中 + 有可升级 + 完工待收取（应只输出 BUILDING，CLAIMABLE 不进 L1）",
+      "input": {
+        "regionId": "R02",
+        "fortressLevel": 9,
+        "buildings": [
+          { "buildingId": "PR01", "level": 1, "maxLevel": 3, "unlocked": true, "upgrading": true,  "claimable": false },
+          { "buildingId": "PR02", "level": 1, "maxLevel": 3, "unlocked": true, "upgrading": false, "claimable": false },
+          { "buildingId": "PR03", "level": 1, "maxLevel": 3, "unlocked": true, "upgrading": false, "claimable": true  }
+        ]
+      },
+      "expect": "BUILDING"
+    },
+    {
+      "id": "all-maxed",
+      "label": "全部 MAXED：区内全部建筑达当前段位上限",
+      "input": {
+        "regionId": "R02",
+        "fortressLevel": 9,
+        "buildings": [
+          { "buildingId": "PR01", "level": 3, "maxLevel": 3, "unlocked": true, "upgrading": false, "claimable": false },
+          { "buildingId": "PR02", "level": 3, "maxLevel": 3, "unlocked": true, "upgrading": false, "claimable": false },
+          { "buildingId": "PR03", "level": 3, "maxLevel": 3, "unlocked": true, "upgrading": false, "claimable": false }
+        ]
+      },
+      "expect": "MAXED"
+    },
+    {
+      "id": "region-locked",
+      "label": "整区 LOCKED：首座解锁等级高于当前要塞等级（即使同时带 upgrading/claimable 标记也应命中 LOCKED）",
+      "input": {
+        "regionId": "R02",
+        "fortressLevel": 1,
+        "buildings": [
+          { "buildingId": "PR01", "level": 0, "maxLevel": 3, "unlocked": false, "upgrading": true,  "claimable": false },
+          { "buildingId": "PR02", "level": 0, "maxLevel": 3, "unlocked": false, "upgrading": false, "claimable": true  },
+          { "buildingId": "PR03", "level": 0, "maxLevel": 3, "unlocked": false, "upgrading": false, "claimable": false }
+        ]
+      },
+      "expect": "LOCKED"
+    },
+    {
+      "id": "all-normal",
+      "label": "全 NORMAL：全部已解锁、无施工、无待收取、无满级、且显式 upgradable=false（资源/前置不满足升级条件）",
+      "resolutionNote": "契约 RegionL1Input.buildings 新增可选 upgradable?:boolean 后，resolveRegionL1 按 `b.upgradable ?? (b.level < b.maxLevel)` 判定；本例显式置 false，使 NORMAL 成为可达态（修复了原先 UPGRADABLE 兜底导致 NORMAL 死枚举的问题）。缺 upgradable 时按 level<maxLevel 向后兼容兜底。",
+      "input": {
+        "regionId": "R02",
+        "fortressLevel": 9,
+        "buildings": [
+          { "buildingId": "PR01", "level": 1, "maxLevel": 3, "unlocked": true, "upgrading": false, "claimable": false, "upgradable": false },
+          { "buildingId": "PR02", "level": 1, "maxLevel": 3, "unlocked": true, "upgrading": false, "claimable": false, "upgradable": false },
+          { "buildingId": "PR03", "level": 1, "maxLevel": 3, "unlocked": true, "upgrading": false, "claimable": false, "upgradable": false }
+        ]
+      },
+      "expect": "NORMAL"
+    }
+  ]
+}

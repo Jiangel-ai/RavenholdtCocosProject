@@ -1,0 +1,9 @@
+{
+  "scope": "test.cn.4ab18b922adb81fa11dd31b10b19d26883ff59f70e997a4ade5e32de45ecc99e",
+  "signedFiles": 2747,
+  "publicKeySha256": "782424993dbbf6ef6bf3952ac3ed18385366c881f07514ca558419cd655fc23d",
+  "assetVersion": "fb10d5298acb5f632c73a3810558b350d652dd9a556348e5f9cee37d08904c39",
+  "assetFiles": 2056,
+  "productionApproved": false,
+  "evidenceOnly": true
+}

@@ -1,0 +1,1320 @@
+{
+  "version": "DEV1216",
+  "releaseAllowed": false,
+  "sourcePack": "assets/resources/v11packs/story-dev113-approved.json",
+  "sourceSHA256": "8be3f0ecd3c92d90376a1782f3d2cfef963e4d270f4493fcc2db900e08a02f59",
+  "note": "Provisional development assignments. Stats copied unchanged from source archetypes; no canonical faction, gender, element or skill approval. Staff basic attacks use existing fixed source channels for preview.",
+  "actors": [
+    {
+      "number": 1,
+      "actorId": "eli",
+      "name": "伊莱·索恩",
+      "visualRole": "轻装剑士",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.eli",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": null,
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch01",
+        "review.dev1216.batch07"
+      ]
+    },
+    {
+      "number": 2,
+      "actorId": "hector",
+      "name": "赫克托·索恩",
+      "visualRole": "研究者",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.hector",
+      "statDonor": "rh.veil",
+      "profession": "mage",
+      "element": null,
+      "gender": "male",
+      "basicAttack": "rh.basic.veil",
+      "equippedSkills": [
+        "rh.veil.energy_blast",
+        "rh.veil.rust_weapon"
+      ],
+      "stats": {
+        "maxHp": 16,
+        "atk": 11,
+        "matk": 11,
+        "mdef": 8,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 7
+      },
+      "scenarioIds": [
+        "review.dev1216.batch01",
+        "review.dev1216.batch07"
+      ]
+    },
+    {
+      "number": 3,
+      "actorId": "marena",
+      "name": "玛蕾娜·沃德",
+      "visualRole": "联盟首领",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.marena",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": null,
+      "gender": "female",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch01"
+      ]
+    },
+    {
+      "number": 4,
+      "actorId": "marlow",
+      "name": "马洛",
+      "visualRole": "剑盾守卫",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.marlow",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": null,
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch01"
+      ]
+    },
+    {
+      "number": 5,
+      "actorId": "serin",
+      "name": "瑟琳",
+      "visualRole": "档案员",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "story_display"
+    },
+    {
+      "number": 6,
+      "actorId": "severin",
+      "name": "塞弗林·维斯",
+      "visualRole": "剧情NPC",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "story_display"
+    },
+    {
+      "number": 7,
+      "actorId": "greymoor",
+      "name": "埃德蒙·格雷穆尔",
+      "visualRole": "贵族剑士",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.greymoor",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": null,
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch02"
+      ]
+    },
+    {
+      "number": 8,
+      "actorId": "morn",
+      "name": "阿德里克·莫恩",
+      "visualRole": "主祭",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.morn",
+      "statDonor": "rh.elia",
+      "profession": "priest",
+      "element": "holy",
+      "gender": "male",
+      "basicAttack": "rh.basic.elia",
+      "equippedSkills": [
+        "rh.elia.heal",
+        "rh.elia.dispel"
+      ],
+      "stats": {
+        "maxHp": 17,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 7,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch02"
+      ]
+    },
+    {
+      "number": 9,
+      "actorId": "salvager_wanderer",
+      "name": "流浪灰烬拾荒者",
+      "visualRole": "拾荒镐",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.salvager_wanderer",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": null,
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch02"
+      ]
+    },
+    {
+      "number": 10,
+      "actorId": "greycrest_guard",
+      "name": "灰脊联盟重装护卫",
+      "visualRole": "重锤盾牌",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.greycrest_guard",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": null,
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch02"
+      ]
+    },
+    {
+      "number": 11,
+      "actorId": "greycrest_surveyor",
+      "name": "灰脊联盟裂隙勘探员",
+      "visualRole": "勘探装置",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.greycrest_surveyor",
+      "statDonor": "rh.veil",
+      "profession": "mage",
+      "element": null,
+      "gender": "female",
+      "basicAttack": "rh.basic.veil",
+      "equippedSkills": [
+        "rh.veil.energy_blast",
+        "rh.veil.rust_weapon"
+      ],
+      "stats": {
+        "maxHp": 16,
+        "atk": 11,
+        "matk": 11,
+        "mdef": 8,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 7
+      },
+      "scenarioIds": [
+        "review.dev1216.batch03"
+      ]
+    },
+    {
+      "number": 12,
+      "actorId": "ravenholdt_guard",
+      "name": "鸦巢堡普通守卫",
+      "visualRole": "矛盾",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.ravenholdt_guard",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": null,
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch03"
+      ]
+    },
+    {
+      "number": 13,
+      "actorId": "greymoor_infantry",
+      "name": "格雷穆尔重装步兵",
+      "visualRole": "战斧",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.greymoor_infantry",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": null,
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch03"
+      ]
+    },
+    {
+      "number": 14,
+      "actorId": "greymoor_crossbow",
+      "name": "格雷穆尔军用弩手",
+      "visualRole": "弩",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.greymoor_crossbow",
+      "statDonor": "rh.kai",
+      "profession": "ranger",
+      "element": null,
+      "gender": "male",
+      "basicAttack": "story.s33.arrow",
+      "equippedSkills": [
+        "rh.kai.shot",
+        "rh.kai.barrage"
+      ],
+      "stats": {
+        "maxHp": 17,
+        "atk": 11,
+        "matk": 11,
+        "mdef": 6,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 8
+      },
+      "scenarioIds": [
+        "review.dev1216.batch03"
+      ]
+    },
+    {
+      "number": 15,
+      "actorId": "sanctum_knight",
+      "name": "圣庭庇护骑士",
+      "visualRole": "钉头锤盾牌",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.sanctum_knight",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": "holy",
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch04"
+      ]
+    },
+    {
+      "number": 16,
+      "actorId": "sanctum_healer",
+      "name": "圣庭巡行医师",
+      "visualRole": "治疗杖",
+      "conceptStatus": "pending",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.sanctum_healer",
+      "statDonor": "rh.elia",
+      "profession": "priest",
+      "element": "holy",
+      "gender": "female",
+      "basicAttack": "rh.basic.elia",
+      "equippedSkills": [
+        "rh.elia.heal",
+        "rh.elia.dispel"
+      ],
+      "stats": {
+        "maxHp": 17,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 7,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch04"
+      ]
+    },
+    {
+      "number": 17,
+      "actorId": "sanctum_examiner",
+      "name": "圣庭巡察审查官",
+      "visualRole": "审查杖",
+      "conceptStatus": "pending",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.sanctum_examiner",
+      "statDonor": "rh.elia",
+      "profession": "priest",
+      "element": "holy",
+      "gender": "male",
+      "basicAttack": "rh.basic.elia",
+      "equippedSkills": [
+        "rh.elia.heal",
+        "rh.elia.dispel"
+      ],
+      "stats": {
+        "maxHp": 17,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 7,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch04"
+      ]
+    },
+    {
+      "number": 18,
+      "actorId": "crimson_duelist",
+      "name": "绯血贵族剑士",
+      "visualRole": "刺剑",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.crimson_duelist",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": "blood",
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch04"
+      ]
+    },
+    {
+      "number": 19,
+      "actorId": "crimson_sealer",
+      "name": "绯血封印术士",
+      "visualRole": "封印杖",
+      "conceptStatus": "pending",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.crimson_sealer",
+      "statDonor": "rh.veil",
+      "profession": "mage",
+      "element": "blood",
+      "gender": "female",
+      "basicAttack": "rh.basic.veil",
+      "equippedSkills": [
+        "rh.veil.energy_blast",
+        "rh.veil.rust_weapon"
+      ],
+      "stats": {
+        "maxHp": 16,
+        "atk": 11,
+        "matk": 11,
+        "mdef": 8,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 7
+      },
+      "scenarioIds": [
+        "review.dev1216.batch05"
+      ]
+    },
+    {
+      "number": 20,
+      "actorId": "crimson_executor",
+      "name": "绯血契约执行者",
+      "visualRole": "契约剑士",
+      "conceptStatus": "pending",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.crimson_executor",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": "blood",
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch05"
+      ]
+    },
+    {
+      "number": 21,
+      "actorId": "ember_axe_hunter",
+      "name": "烬誓重斧猎人",
+      "visualRole": "重斧",
+      "conceptStatus": "pending",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.ember_axe_hunter",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": "fire",
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch05"
+      ]
+    },
+    {
+      "number": 22,
+      "actorId": "ember_marksman",
+      "name": "烬誓荒野猎手",
+      "visualRole": "反曲弓",
+      "conceptStatus": "pending",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.ember_marksman",
+      "statDonor": "rh.kai",
+      "profession": "ranger",
+      "element": "fire",
+      "gender": "female",
+      "basicAttack": "story.s33.arrow",
+      "equippedSkills": [
+        "rh.kai.shot",
+        "rh.kai.barrage"
+      ],
+      "stats": {
+        "maxHp": 17,
+        "atk": 11,
+        "matk": 11,
+        "mdef": 6,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 8
+      },
+      "scenarioIds": [
+        "review.dev1216.batch05"
+      ]
+    },
+    {
+      "number": 23,
+      "actorId": "ember_technician",
+      "name": "烬誓烈焰技师",
+      "visualRole": "炉芯杖",
+      "conceptStatus": "pending",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.ember_technician",
+      "statDonor": "rh.veil",
+      "profession": "mage",
+      "element": "fire",
+      "gender": "male",
+      "basicAttack": "rh.basic.veil",
+      "equippedSkills": [
+        "rh.veil.energy_blast",
+        "rh.veil.rust_weapon"
+      ],
+      "stats": {
+        "maxHp": 16,
+        "atk": 11,
+        "matk": 11,
+        "mdef": 8,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 7
+      },
+      "scenarioIds": [
+        "review.dev1216.batch06"
+      ]
+    },
+    {
+      "number": 24,
+      "actorId": "ossuary_scholar",
+      "name": "亡骸记忆学者",
+      "visualRole": "记忆杖",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.ossuary_scholar",
+      "statDonor": "rh.veil",
+      "profession": "mage",
+      "element": "bone",
+      "gender": "male",
+      "basicAttack": "rh.basic.veil",
+      "equippedSkills": [
+        "rh.veil.energy_blast",
+        "rh.veil.rust_weapon"
+      ],
+      "stats": {
+        "maxHp": 16,
+        "atk": 11,
+        "matk": 11,
+        "mdef": 8,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 7
+      },
+      "scenarioIds": [
+        "review.dev1216.batch06"
+      ]
+    },
+    {
+      "number": 25,
+      "actorId": "ossuary_physician",
+      "name": "亡骸生命研究医师",
+      "visualRole": "生命观察器",
+      "conceptStatus": "pending",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.ossuary_physician",
+      "statDonor": "rh.elia",
+      "profession": "priest",
+      "element": "bone",
+      "gender": "female",
+      "basicAttack": "rh.basic.elia",
+      "equippedSkills": [
+        "rh.elia.heal",
+        "rh.elia.dispel"
+      ],
+      "stats": {
+        "maxHp": 17,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 7,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch06"
+      ]
+    },
+    {
+      "number": 26,
+      "actorId": "ossuary_sentinel",
+      "name": "骸生者守卫",
+      "visualRole": "战戟",
+      "conceptStatus": "pending",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.ossuary_sentinel",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": "bone",
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch06"
+      ]
+    },
+    {
+      "number": 27,
+      "actorId": "abyss_researcher",
+      "name": "独立深渊研究者",
+      "visualRole": "测量杖",
+      "conceptStatus": "approved",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.abyss_researcher",
+      "statDonor": "rh.veil",
+      "profession": "mage",
+      "element": "abyss",
+      "gender": "male",
+      "basicAttack": "rh.basic.veil",
+      "equippedSkills": [
+        "rh.veil.energy_blast",
+        "rh.veil.rust_weapon"
+      ],
+      "stats": {
+        "maxHp": 16,
+        "atk": 11,
+        "matk": 11,
+        "mdef": 8,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 7
+      },
+      "scenarioIds": [
+        "review.dev1216.batch07"
+      ]
+    },
+    {
+      "number": 28,
+      "actorId": "abyss_altered",
+      "name": "深渊异化者",
+      "visualRole": "晶体手臂",
+      "conceptStatus": "pending",
+      "formalTemplateId": null,
+      "approval": "pending",
+      "useProposal": "battle_candidate",
+      "candidateTemplateId": "review.dev1216.abyss_altered",
+      "statDonor": "rh.lorn",
+      "profession": "warrior",
+      "element": "abyss",
+      "gender": "male",
+      "basicAttack": "story.bandit.slash",
+      "equippedSkills": [
+        "rh.lorn.guard",
+        "rh.lorn.bash"
+      ],
+      "stats": {
+        "maxHp": 19,
+        "atk": 9,
+        "matk": 9,
+        "mdef": 5,
+        "critBp": 0,
+        "resistances": {
+          "physical": 0,
+          "holy": 0,
+          "fire": 0,
+          "blood": 0,
+          "abyss": 0,
+          "bone": 0
+        },
+        "moveRange": 3,
+        "actionCount": 1,
+        "moveCount": 1,
+        "def": 9
+      },
+      "scenarioIds": [
+        "review.dev1216.batch07"
+      ]
+    }
+  ],
+  "previewBindings": [
+    {
+      "templateId": "review.dev1216.eli",
+      "actorId": "eli",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.hector",
+      "actorId": "hector",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.marena",
+      "actorId": "marena",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.marlow",
+      "actorId": "marlow",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.greymoor",
+      "actorId": "greymoor",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.morn",
+      "actorId": "morn",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.salvager_wanderer",
+      "actorId": "salvager_wanderer",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.greycrest_guard",
+      "actorId": "greycrest_guard",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.greycrest_surveyor",
+      "actorId": "greycrest_surveyor",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.ravenholdt_guard",
+      "actorId": "ravenholdt_guard",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.greymoor_infantry",
+      "actorId": "greymoor_infantry",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.greymoor_crossbow",
+      "actorId": "greymoor_crossbow",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.sanctum_knight",
+      "actorId": "sanctum_knight",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.sanctum_healer",
+      "actorId": "sanctum_healer",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.sanctum_examiner",
+      "actorId": "sanctum_examiner",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.crimson_duelist",
+      "actorId": "crimson_duelist",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.crimson_sealer",
+      "actorId": "crimson_sealer",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.crimson_executor",
+      "actorId": "crimson_executor",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.ember_axe_hunter",
+      "actorId": "ember_axe_hunter",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.ember_marksman",
+      "actorId": "ember_marksman",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.ember_technician",
+      "actorId": "ember_technician",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.ossuary_scholar",
+      "actorId": "ossuary_scholar",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.ossuary_physician",
+      "actorId": "ossuary_physician",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.ossuary_sentinel",
+      "actorId": "ossuary_sentinel",
+      "initialFacing": -1
+    },
+    {
+      "templateId": "review.dev1216.abyss_researcher",
+      "actorId": "abyss_researcher",
+      "initialFacing": 1
+    },
+    {
+      "templateId": "review.dev1216.abyss_altered",
+      "actorId": "abyss_altered",
+      "initialFacing": -1
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "review.dev1216.batch01",
+      "actors": [
+        "review.dev1216.eli",
+        "review.dev1216.hector",
+        "review.dev1216.marena",
+        "review.dev1216.marlow"
+      ]
+    },
+    {
+      "id": "review.dev1216.batch02",
+      "actors": [
+        "review.dev1216.greymoor",
+        "review.dev1216.morn",
+        "review.dev1216.salvager_wanderer",
+        "review.dev1216.greycrest_guard"
+      ]
+    },
+    {
+      "id": "review.dev1216.batch03",
+      "actors": [
+        "review.dev1216.greycrest_surveyor",
+        "review.dev1216.ravenholdt_guard",
+        "review.dev1216.greymoor_infantry",
+        "review.dev1216.greymoor_crossbow"
+      ]
+    },
+    {
+      "id": "review.dev1216.batch04",
+      "actors": [
+        "review.dev1216.sanctum_knight",
+        "review.dev1216.sanctum_healer",
+        "review.dev1216.sanctum_examiner",
+        "review.dev1216.crimson_duelist"
+      ]
+    },
+    {
+      "id": "review.dev1216.batch05",
+      "actors": [
+        "review.dev1216.crimson_sealer",
+        "review.dev1216.crimson_executor",
+        "review.dev1216.ember_axe_hunter",
+        "review.dev1216.ember_marksman"
+      ]
+    },
+    {
+      "id": "review.dev1216.batch06",
+      "actors": [
+        "review.dev1216.ember_technician",
+        "review.dev1216.ossuary_scholar",
+        "review.dev1216.ossuary_physician",
+        "review.dev1216.ossuary_sentinel"
+      ]
+    },
+    {
+      "id": "review.dev1216.batch07",
+      "actors": [
+        "review.dev1216.abyss_researcher",
+        "review.dev1216.abyss_altered",
+        "review.dev1216.eli",
+        "review.dev1216.hector"
+      ]
+    }
+  ]
+}

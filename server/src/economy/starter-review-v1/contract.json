@@ -1,0 +1,41 @@
+{
+  "taskId": "A08-02-R1",
+  "status": "candidate_review_only",
+  "productionEnabled": false,
+  "mutationEnabled": false,
+  "sourceHashes": {
+    "server/src/fortress/story_fortress_v1.py": "ba5e0b5c30aa5f4259ab43b73fcf819a0c36fcc9c106232b82a26e30617441e6",
+    "server/src/fortress/authority.py": "cb039229055724be416e98329e795dd21ea094f147e5cb0c064c3378e6f120d4",
+    "server/generate_golden.py": "777ffd29243dbf6d9c7f02fbb05ab5f037a0c9f79beb3e23e98f8cc51a10e13a",
+    "server/src/fortress/economy_bridge.py": "2517c23776cb725ee67745fed7c3b1f52bea9c1b87693d4a5ae42e152204f75b",
+    "server/src/economy/longitudinal.py": "194225751b38d4518d34ce616e042bfee6706d0615a4f60b35d8ae1c213ee7e5",
+    "assets/resources/fortress/fortress_content.json": "b8e1b8c9bae559ad35574549dccd2260689e1dd7471a293d48db0abf232378d2",
+    "server/src/battle/architecture/economy-studio/example-draft.json": "8716ba80b411356d2c279a63ebcb9717b3a1980f222317569233450bfa076970"
+  },
+  "manifestHashes": {
+    "first-manifest.json": "e2998ea0befa53119efafa5ef0763be5c1bf4cbb9fbbfa3d43ef9e6fa0bf64bb",
+    "full-manifest.json": "0641821851085dd2f4305ad4ad36408bdefe1e252cf2dfb4254bee3cab69cb2b",
+    "lean-manifest.json": "d7ad4bc991be985cc4592bdd93720dfbb5ec97ff9061d0b7b58950972b6c84b4",
+    "zero-manifest.json": "20a095a57d2f957552b1b93a5bee4c912a0a23ae30e364afe68992b4d1f5a94f"
+  },
+  "policies": [
+    "zero",
+    "first",
+    "full",
+    "lean"
+  ],
+  "timingReferenceOnly": true,
+  "frozenMechanisms": [
+    "formation",
+    "skillReplacement",
+    "formSwitch"
+  ],
+  "followupEnabled": false,
+  "open": [
+    "optional spending deadlock",
+    "unapproved initial grants and unlock",
+    "offline window and tech timing contract",
+    "hero/material sources",
+    "existing release gates"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "compilerOptions": { "target": "ES2020", "module": "CommonJS", "moduleResolution": "node",
+    "strict": true, "skipLibCheck": true, "outDir": ".build-v12", "rootDir": ".." },
+  "include": ["run-v12-responsive-battle-ui.ts", "../assets/scripts/BattleView/TacticalViewportV12.ts",
+    "../assets/scripts/BattleView/TacticalUILayoutV11.ts", "../assets/scripts/BattleView/TacticalCombatPresentationV11.ts",
+    "../assets/scripts/BattleView/map/TacticalMapProjection.ts"]
+}

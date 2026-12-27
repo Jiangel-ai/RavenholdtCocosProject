@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "nodeId": "2-1",
+  "map": "battle-maps/story-2-1/story-2-1.tmx",
+  "scenarioId": "story.2-1",
+  "seed": 3501,
+  "fixedUnitIds": [
+    "story.2-1.lorn",
+    "story.2-1.elia"
+  ],
+  "nonCombatantIds": [],
+  "reserve": [],
+  "maxRounds": 15,
+  "events": [
+    {
+      "id": "e21-start",
+      "when": {
+        "kind": "battleStart"
+      },
+      "priority": 30,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s21-start",
+      "mode": "modal",
+      "cameraPointId": "camera.gate"
+    },
+    {
+      "id": "e21-near",
+      "when": {
+        "kind": "unitNear",
+        "unitId": "story.2-1.bandit1",
+        "targetUnitId": "story.2-1.lorn",
+        "distance": 3
+      },
+      "priority": 20,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s21-near",
+      "mode": "bubble",
+      "bubbleUnitId": "story.2-1.lorn"
+    },
+    {
+      "id": "e21-round5",
+      "when": {
+        "kind": "roundAtLeast",
+        "round": 5
+      },
+      "priority": 10,
+      "maxTriggers": 1,
+      "actions": [],
+      "presentationId": "s21-round5",
+      "mode": "bubble",
+      "bubbleUnitId": "story.2-1.elia"
+    }
+  ],
+  "victory": [
+    {
+      "kind": "allEnemiesDefeated"
+    }
+  ],
+  "defeat": [
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.2-1.lorn"
+    },
+    {
+      "kind": "unitDefeated",
+      "unitId": "story.2-1.elia"
+    },
+    {
+      "kind": "surviveRounds",
+      "round": 15
+    }
+  ],
+  "heroBuilds": {
+    "story.2-1.lorn": {
+      "level": 5,
+      "star": 1,
+      "moveRange": 3
+    },
+    "story.2-1.elia": {
+      "level": 3,
+      "star": 1,
+      "moveRange": 2
+    }
+  },
+  "enemyAI": {
+    "story.2-1.bandit1": {
+      "kind": "guard",
+      "alertRange": 4,
+      "chaseRange": 3
+    },
+    "story.2-1.bandit2": {
+      "kind": "guard",
+      "alertRange": 4,
+      "chaseRange": 3
+    },
+    "story.2-1.leader": {
+      "kind": "guard",
+      "alertRange": 5,
+      "chaseRange": 4
+    },
+    "story.2-1.archer": {
+      "kind": "fixed"
+    }
+  },
+  "weather": "rain"
+}

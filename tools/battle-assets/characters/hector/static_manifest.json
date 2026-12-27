@@ -1,0 +1,86 @@
+{
+  "id": "hector",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 425,
+  "files": [
+    {
+      "file": "hector/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "transparent_pixels": 97934,
+      "sha256": "007bbc3be72ba4b0811097db19c79673b3d52f5736fe9fa34d340b3a91356802"
+    },
+    {
+      "file": "hector/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        316,
+        31,
+        809,
+        931
+      ],
+      "transparent_pixels": 790168,
+      "sha256": "018102e0a02033b713bc7623d020d6b09edc1940375cc9f5c3864d0327d66509"
+    },
+    {
+      "file": "hector/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        83,
+        25,
+        197,
+        233
+      ],
+      "transparent_pixels": 50383,
+      "sha256": "4c68b057eef227a904c2f5123b39b7f63c9f5005a829de9d0e7c8eda490d14b7"
+    },
+    {
+      "file": "hector/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        91,
+        0,
+        933,
+        1536
+      ],
+      "transparent_pixels": 836983,
+      "sha256": "4f896dcd9445b33ef0e90c23051a2cb784a693e732361efe16c5101dc70977ed"
+    },
+    {
+      "file": "hector/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        1010,
+        1536
+      ],
+      "transparent_pixels": 802674,
+      "sha256": "4890216495341498c01c7720adcd4e0de0fd3a7daa41a691132e215edd1a2f7c"
+    }
+  ]
+}

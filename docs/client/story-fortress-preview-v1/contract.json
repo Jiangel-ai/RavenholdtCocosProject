@@ -1,0 +1,21 @@
+{
+  "task": "A03-04",
+  "status": "development-candidate",
+  "productionEnabled": false,
+  "formationEnabled": false,
+  "read": "GET /v1/preview/story-fortress-v1/snapshot",
+  "writeRoutes": {
+    "upgrade": "/v1/fortress/upgrade",
+    "cancel": "/v1/fortress/upgrade/cancel",
+    "claim": "/v1/fortress/upgrade/claim",
+    "claimProduction": "/v1/fortress/production/claim",
+    "research": "/v1/fortress/tech/research",
+    "collect": "/v1/fortress/collect"
+  },
+  "snapshotMode": "read-only joint local-test",
+  "outboxScope": ["origin", "realmId", "playerId", "profileCreatedAt", "jointManifestSha256", "contentVersion"],
+  "outboxPayload": ["requestId", "expectedRevision", "expectedContentVersion", "cmd"],
+  "tokenPersistence": false,
+  "changesGameRules": false,
+  "realCreatorVisualVerified": false
+}

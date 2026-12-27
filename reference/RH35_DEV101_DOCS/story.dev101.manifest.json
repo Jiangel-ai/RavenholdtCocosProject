@@ -1,0 +1,24 @@
+{
+  "status": "DEVELOPMENT_CANDIDATE_ONLY",
+  "runtimeProfile": "ravenholdt-v35-dev9",
+  "contentVersion": "rh-v35-dev101-story-candidate-1",
+  "inputs": [
+    {
+      "file": "RH35_DEV9_DOCS/original16.dev9.authoring.json",
+      "sha256": "d1034eeb5c7ff6615d596b6f512544784fdadf7f02947f6e28ed0b43c66564c0"
+    },
+    {
+      "file": "assets/resources/ravenholdt/m34-training-battle.json",
+      "sha256": "3f31c9006d63658acebaecd63187d7955d0beb8a61bf5ad509f91d18ed2e1b22"
+    },
+    {
+      "file": "assets/resources/v11packs/story-battles.json",
+      "sha256": "c9c78c33e1fcd0d107e5d0adb2fa329a8a6f75316d47e69ab178c54a0494d9d3"
+    }
+  ],
+  "artifacts": {
+    "story.dev101.candidate.pack.json": "b03a9d63434df80b57019a2ec9c4f8b73b3324e16c5186f4221c9681325f6e7d",
+    "story.dev101.audit.json": "ff9347cf44a8264f5709c7b7e1aa41567782b8d694cf5cbf0628a70a572afe11"
+  },
+  "releaseEnabled": false
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "hero": "lorn",
+    "bones": 9,
+    "vertices": 289,
+    "triangles": 512,
+    "animations": 16,
+    "sampled_poses": 176,
+    "setup_max_error": 1.7825499298851355e-08,
+    "min_area_ratio": 0.6206448904354901,
+    "files": {
+      "lorn.atlas": "1779307d0a2976a08f621a6499b57180eea430abf23b64ed627ba446fc27977b",
+      "lorn.json": "014ab4aca38c49da6ca9156b032f8061816c048da0f2f2a6e2197d42c49f7824",
+      "lorn.png": "fe42be07c7f0024dd8395a25edde3c390554bd6f07598fd74076b237da3588be"
+    }
+  },
+  {
+    "hero": "elia",
+    "bones": 9,
+    "vertices": 289,
+    "triangles": 512,
+    "animations": 16,
+    "sampled_poses": 176,
+    "setup_max_error": 1.7826096154749393e-08,
+    "min_area_ratio": 0.7514437503171673,
+    "files": {
+      "elia.atlas": "f762132f1ec40e94430cc589480b5ccc564b3d8dabed82b49639f3daa8c55685",
+      "elia.json": "759d33d829fc53ee946973102ffe82d9bfe9facc2d63ab738f1f501198757194",
+      "elia.png": "a43aa372f49a3922e59a6c0816905681f9c07d16be004db59c7b25286c2337cb"
+    }
+  },
+  {
+    "hero": "kai",
+    "bones": 9,
+    "vertices": 289,
+    "triangles": 512,
+    "animations": 16,
+    "sampled_poses": 176,
+    "setup_max_error": 1.7826096154749393e-08,
+    "min_area_ratio": 0.7576609321660865,
+    "files": {
+      "kai.atlas": "9c8de1a72d2fdff77c2480b074f66c933bd7074eaedb4a75808e7d99f1a79fe4",
+      "kai.json": "9e74980824438ad9889d0475e5613eab687a9f1015322f5a4fdd382d8bc21a8d",
+      "kai.png": "9b166234db52502939efe338cc2f0d36ea08db587a9ec116a3ddbc367ec5f8d1"
+    }
+  },
+  {
+    "hero": "veil",
+    "bones": 9,
+    "vertices": 289,
+    "triangles": 512,
+    "animations": 16,
+    "sampled_poses": 176,
+    "setup_max_error": 1.7826096154749393e-08,
+    "min_area_ratio": 0.7672868266737557,
+    "files": {
+      "veil.atlas": "2dfe76487d95513b795ab73b2af195886338a33b472cee013eb6cec4c4e0972a",
+      "veil.json": "9a81c42177854cb1ae5a48ac6ef3610257eff80d24aa2cc9aab432d071a37324",
+      "veil.png": "24eb27a40f85c2235243df7c8211b06912f750be49944aa775a8a587e389f8d0"
+    }
+  }
+]

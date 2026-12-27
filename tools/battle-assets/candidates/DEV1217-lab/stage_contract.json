@@ -1,0 +1,13 @@
+{
+  "version": "DEV1217",
+  "releaseAllowed": false,
+  "inputHashes": {
+    "tools/battle-assets/candidates/DEV1217-lab/skill_plan.json": "bb815e7e9fdb1e65440b31ceb11c34fb4d841701e8cf23c2be8ea6bf3a7fe2bc",
+    "tools/battle-assets/candidates/DEV1217-lab/story_scenes.json": "a8dc9b73b161febaded4f2b356e2d5db5d7d071b67e46c494d5a972cb69aa1d6",
+    "tools/battle-assets/candidates/DEV1217-lab/Dev1217StoryLab.ts.txt": "1d964b89c8978f67fc4d1b17f55cfc64e25aeb524dfaf4fcaa47d371853e4497",
+    "assets/scripts/BattleView/presentation/BattlePresentationDirector.ts": "ee70fab736d13fa443e126399b0be81f0fdba913f2e5b8271b92290c4659d8e2",
+    "assets/resources/story/character_presentations.json": "8f188631fd600c0e67cb585ece6bf02f674a564a465432b80dab635062a69bc0",
+    "tools/battle-assets/candidates/DEV1216-lab/stage_contract.json": "502420b16ca8735879cc6b4a3f3952b7712b529953e737ad1f5864789116b166",
+    "tools/battle-assets/characters/stage_dev1216_lab.py": "149de85aeabd8ccbb9d9d766f39d4cd0e794641986c74def9e447c186ee71df6"
+  }
+}

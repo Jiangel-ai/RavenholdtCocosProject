@@ -1,0 +1,33 @@
+{
+    "builder": {},
+    "version": "1.0.0",
+    "scene": {
+        "gizmo": {
+            "is2D": false,
+            "transformToolName": "position",
+            "viewMode": "select",
+            "pivot": "pivot",
+            "coordinate": "local",
+            "snapConfigs": {
+                "position": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                },
+                "rotation": 1,
+                "scale": 1,
+                "isPositionSnapEnabled": false,
+                "isRotationSnapEnabled": false,
+                "isScaleSnapEnabled": false
+            },
+            "rectSnapConfig": {
+                "enableSnapping": true,
+                "snapThreshold": 4
+            },
+            "toolsVisibility3d": true
+        },
+        "sceneView": {
+            "sceneLightOn": true
+        }
+    }
+}

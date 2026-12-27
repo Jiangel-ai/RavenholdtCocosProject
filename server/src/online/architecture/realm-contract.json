@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_not_frozen",
+  "taskId": "A01-01",
+  "apiVersion": 1,
+  "regionIds": ["cn", "global"],
+  "realmIdFormat": "<region>.<environment>",
+  "referenceEnvironments": ["local-test"],
+  "referenceShardId": "s01",
+  "productionReady": false,
+  "identityKeys": {"account": ["realmId", "accountId"], "player": ["realmId", "shardId", "playerId"]},
+  "discovery": {"method": "GET", "path": "/v1/realm", "realmHeaderRequired": false, "fields": ["region", "environment", "realmId", "shardId", "apiVersion", "productionReady"]},
+  "realmHeader": "X-RH-Realm",
+  "routing": "fixed_server_realm_never_client_override",
+  "referenceEnvelope": {"code": "integer", "msg": "string", "data": "object_or_null", "serverTime": "unix_utc_milliseconds"},
+  "newErrors": [{"http": 400, "code": 4600, "name": "REALM_REQUIRED"}, {"http": 403, "code": 4601, "name": "REALM_MISMATCH"}],
+  "referenceSession": {"accessTtlSec": 900, "refreshTtlSec": 2592000, "refreshRotation": true, "testLoginDefault": false, "testLoginRefresh": false, "testAuthModeBoundToDatabase": true},
+  "productionDependencies": ["A00-02", "A01-02", "A01-03", "A01-04", "A01-05", "A02-01", "A06-01", "A14-02", "A15-01"],
+  "proposedMutation": {"identitySource": "verified_session", "idempotencyKey": ["realmId", "playerId", "operation", "requestId"], "payloadDigestRequired": true, "atomicBusinessAndLedger": true, "sameKeyDifferentPayload": "reject", "unknownResult": "retry_same_request_or_query_status"}
+}

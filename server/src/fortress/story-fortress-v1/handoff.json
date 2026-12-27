@@ -1,0 +1,107 @@
+{
+  "taskId": "A07-01-R1",
+  "owner": "A07",
+  "base": "INTEGRATED-001 + 13 subsequent patches through A03-03",
+  "status": "candidate_review_only",
+  "productionApproved": false,
+  "preexistingFiles": 2875,
+  "changes": [
+    {
+      "path": "assets/scripts/Entry/StoryGrowthClient.ts",
+      "beforeSha256": "fab0798238b279584281a27014a50cecc951e6346dd2bb9883a232cd95792a88",
+      "afterSha256": "e0cd52597813df525c74d6865ea3a882dbbb9ee738085593dee00ce4d5714306"
+    },
+    {
+      "path": "server/src/assets/ledger.py",
+      "beforeSha256": "954a55beeb065cd4a5b1aaa8361e94dfc567f4cc84ed727d4d61be0b7d5531a0",
+      "afterSha256": "ff8f502b0e3a30efb04ab09f65697078cc048b2c2203f16ea7ab7ab2cb886b5a"
+    },
+    {
+      "path": "server/src/assets/reward_batch.py",
+      "beforeSha256": "b3e1a831e98f958458c18ddb1eb60b4e2d2b6104a53aaa61feb675cc03df972c",
+      "afterSha256": "c96a381505eed36d09ea701274e584bbec30d2b63d57741cf64c7e129a10db7b"
+    },
+    {
+      "path": "server/src/battle/authority_v1.py",
+      "beforeSha256": "6e5051d2dd446a6e1d94d003e4d448abc1312a1700a0768a0405bd73630d271a",
+      "afterSha256": "802d3ead341bd64dbf32b80d06b7a98043c6b4a6d8b56044da6f888b6259b4c7"
+    },
+    {
+      "path": "server/src/battle/story_reward_release_v1.py",
+      "beforeSha256": "3d985e6bea76b128971d00f7ab38791cdfd293c03ef4eaf311125d5eb15dd395",
+      "afterSha256": "3f8f82569ba32b9f0e523040a59e4af78b711d07d812032417b2d3494fc402c7"
+    },
+    {
+      "path": "server/src/battle/story_settlement_v1.py",
+      "beforeSha256": "123b33864815d251da0d57cff9e160a5584cc13d32675a12f2530ef29c729ab0",
+      "afterSha256": "e814e7c16237f27a68a0192d845eacce918bc616cb28d5ed4110bc9f3422397d"
+    },
+    {
+      "path": "server/src/fortress/economy_bridge.py",
+      "beforeSha256": "e7fdf246516a87e07284f3f0ec0d059ebc592c5e61cbe71b2da3df6255deac71",
+      "afterSha256": "2517c23776cb725ee67745fed7c3b1f52bea9c1b87693d4a5ae42e152204f75b"
+    },
+    {
+      "path": "old/server/src/fortress/story-fortress-v1/README.md",
+      "beforeSha256": null,
+      "afterSha256": "c05fa1136f73f9ae94f6866ed2e9df4da3ac3eca259ebe9dfa97150a538b1b6c"
+    },
+    {
+      "path": "server/src/fortress/story-fortress-v1/contract.json",
+      "beforeSha256": null,
+      "afterSha256": "50ed0bb881ac5cf91a120001af712ef131945b738d862839826d9ba6a0a04adb"
+    },
+    {
+      "path": "server/src/fortress/story-fortress-v1/first-upgrade-manifest.json",
+      "beforeSha256": null,
+      "afterSha256": "e2998ea0befa53119efafa5ef0763be5c1bf4cbb9fbbfa3d43ef9e6fa0bf64bb"
+    },
+    {
+      "path": "server/src/fortress/story-fortress-v1/validation-log.txt",
+      "beforeSha256": null,
+      "afterSha256": "33ad006fea1a4202e21e63f4ac60ddee971c7b3e3c25593152a33ecea183b5ca"
+    },
+    {
+      "path": "server/src/fortress/story-fortress-v1/zero-manifest.json",
+      "beforeSha256": null,
+      "afterSha256": "20a095a57d2f957552b1b93a5bee4c912a0a23ae30e364afe68992b4d1f5a94f"
+    },
+    {
+      "path": "server/src/fortress/story_fortress_v1.py",
+      "beforeSha256": null,
+      "afterSha256": "ba5e0b5c30aa5f4259ab43b73fcf819a0c36fcc9c106232b82a26e30617441e6"
+    },
+    {
+      "path": "server/src/fortress/test_story_fortress_v1.py",
+      "beforeSha256": null,
+      "afterSha256": "723a3ba2160c30662b8756d9a652a022718d5e07c68ac6acd0ae9042ffcbd8c0"
+    },
+    {
+      "path": "server/src/online/realm_server.py",
+      "beforeSha256": "110ad5a9c7208dfb49ef91e03260faad57a3cbca74c7cc4e9da8c9a35de6efad",
+      "afterSha256": "c1d24b05025ec593899c89f63c6a6afd89ba823192fe37bd5031dbc0da8f59f6"
+    },
+    {
+      "path": "tests/run-a07-joint-receipt.js",
+      "beforeSha256": null,
+      "afterSha256": "8dab96286ff555f82ad9331fe3818c4e501cf889a61a2476283c212709b0a27d"
+    }
+  ],
+  "handoffPath": "server/src/fortress/story-fortress-v1/handoff.json",
+  "consult": [
+    "A00",
+    "A01",
+    "A02",
+    "A03",
+    "A06",
+    "A08",
+    "A14"
+  ],
+  "limitations": [
+    "no formal unlock/initial grant approval",
+    "no full fortress UI",
+    "no production DB migration",
+    "A08 early economic deadlock remains",
+    "previous release blockers remain"
+  ]
+}

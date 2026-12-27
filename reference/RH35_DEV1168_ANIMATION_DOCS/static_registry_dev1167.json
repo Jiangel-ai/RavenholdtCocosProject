@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "lorn",
+      "legacyPortraits": [
+        "ravenholdt/portraits/lorn"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "static"
+        }
+      }
+    },
+    {
+      "id": "kai",
+      "legacyPortraits": [
+        "ravenholdt/portraits/kai"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "static"
+        }
+      }
+    },
+    {
+      "id": "veil",
+      "legacyPortraits": [
+        "ravenholdt/portraits/veil"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "static"
+        }
+      }
+    },
+    {
+      "id": "elia",
+      "legacyPortraits": [
+        "ravenholdt/portraits/elia"
+      ],
+      "slots": {
+        "story": {
+          "kind": "static"
+        },
+        "detail": {
+          "kind": "static"
+        },
+        "battle": {
+          "kind": "static"
+        }
+      }
+    }
+  ]
+}

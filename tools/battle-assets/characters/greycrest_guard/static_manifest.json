@@ -1,0 +1,86 @@
+{
+  "id": "greycrest_guard",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 545,
+  "files": [
+    {
+      "file": "greycrest_guard/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "transparent_pixels": 79906,
+      "sha256": "101790d0d592a08d55fe4e72613d733660b641a7c5446c5d82ed389b4783a539"
+    },
+    {
+      "file": "greycrest_guard/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        208,
+        31,
+        755,
+        931
+      ],
+      "transparent_pixels": 737810,
+      "sha256": "31b4d5822a72bad5891092f3ee5ea45d7d96d58f882f4ddd2555b9dc3ccee685"
+    },
+    {
+      "file": "greycrest_guard/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        58,
+        25,
+        184,
+        233
+      ],
+      "transparent_pixels": 48082,
+      "sha256": "50a67d9f5e5f7b632534b5151132f845abde20b009defc48761f846530a955ae"
+    },
+    {
+      "file": "greycrest_guard/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        26,
+        0,
+        959,
+        1536
+      ],
+      "transparent_pixels": 679488,
+      "sha256": "62161e2549fa53f68504d29606113fc897f37fbba8077702cd67e0243d4f5768"
+    },
+    {
+      "file": "greycrest_guard/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        15,
+        0,
+        1008,
+        1536
+      ],
+      "transparent_pixels": 658420,
+      "sha256": "5170bdae35f2aab4598a61fd8cb8beefbe3d18770ad7df7073a7a65d2e507e2e"
+    }
+  ]
+}

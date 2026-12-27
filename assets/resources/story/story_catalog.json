@@ -1,0 +1,660 @@
+{
+  "version": "story-2026-11-22-v2",
+  "books": [
+    {
+      "id": "I",
+      "title": "灰烬继承者",
+      "chapters": [
+        {
+          "id": "I-0",
+          "index": 0,
+          "title": "雨夜归途（2节）",
+          "sections": [
+            {
+              "id": "0-1",
+              "title": "旧驿道的求救",
+              "scriptId": "0-1",
+              "battleScenarioId": null,
+              "accountExperience": {
+                "base": 20,
+                "firstClear": 80
+              },
+              "globalOnFirstClear": {
+                "events": [],
+                "variables": {}
+              },
+              "unlockConditions": []
+            },
+            {
+              "id": "0-2",
+              "title": "雨幕中的追踪者",
+              "scriptId": "0-2",
+              "battleScenarioId": null,
+              "accountExperience": {
+                "base": 20,
+                "firstClear": 80
+              },
+              "globalOnFirstClear": {
+                "events": [],
+                "variables": {}
+              },
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "0-1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I-1",
+          "index": 1,
+          "title": "通往鸦巢堡的路（3节）",
+          "sections": [
+            {
+              "id": "1-1",
+              "title": "焚毁的驿站",
+              "scriptId": "1-1",
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "0-2"
+                }
+              ]
+            },
+            {
+              "id": "1-2",
+              "title": "黑羽断桥",
+              "scriptId": "1-2",
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "1-1"
+                }
+              ]
+            },
+            {
+              "id": "1-3",
+              "title": "暮色关口",
+              "scriptId": "1-3",
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "1-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I-2",
+          "index": 2,
+          "title": "失落的继承人（2节）",
+          "sections": [
+            {
+              "id": "2-1",
+              "title": "城门外的难民",
+              "scriptId": "2-1",
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "1-3"
+                }
+              ]
+            },
+            {
+              "id": "2-2",
+              "title": "沉睡的血印",
+              "scriptId": "2-2",
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "2-1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I-3",
+          "index": 3,
+          "title": "残破的鸦巢（6节）",
+          "sections": [
+            {
+              "id": "3-1",
+              "title": "破碎的城墙",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "2-2"
+                }
+              ]
+            },
+            {
+              "id": "3-2",
+              "title": "废弃的兵营",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "3-1"
+                }
+              ]
+            },
+            {
+              "id": "3-3",
+              "title": "被遗弃的采石场",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "3-2"
+                }
+              ]
+            },
+            {
+              "id": "3-4",
+              "title": "封存的档案馆",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "3-3"
+                }
+              ]
+            },
+            {
+              "id": "3-5",
+              "title": "圣堂的求援",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "3-4"
+                }
+              ]
+            },
+            {
+              "id": "3-6",
+              "title": "黑鸦守夜",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "3-5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I-4",
+          "index": 4,
+          "title": "重燃的裂隙（7节）",
+          "sections": [
+            {
+              "id": "4-1",
+              "title": "荒林中的灯塔",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "3-6"
+                }
+              ]
+            },
+            {
+              "id": "4-2",
+              "title": "灰烬古道",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "4-1"
+                }
+              ]
+            },
+            {
+              "id": "4-3",
+              "title": "沉没的升降井",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "4-2"
+                }
+              ]
+            },
+            {
+              "id": "4-4",
+              "title": "最后的守火人",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "4-3"
+                }
+              ]
+            },
+            {
+              "id": "4-5",
+              "title": "无钟修道院",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "4-4"
+                }
+              ]
+            },
+            {
+              "id": "4-6",
+              "title": "灰钟执事",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "4-5"
+                }
+              ]
+            },
+            {
+              "id": "4-7",
+              "title": "归途守火",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "4-6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I-5",
+          "index": 5,
+          "title": "旧日封臣（7节）",
+          "sections": [
+            {
+              "id": "5-1",
+              "title": "被封锁的商路",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "4-7"
+                }
+              ]
+            },
+            {
+              "id": "5-2",
+              "title": "石鸦村的求援",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "5-1"
+                }
+              ]
+            },
+            {
+              "id": "5-3",
+              "title": "旧税关",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "5-2"
+                }
+              ]
+            },
+            {
+              "id": "5-4",
+              "title": "赤岩矿口",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "5-3"
+                }
+              ]
+            },
+            {
+              "id": "5-5",
+              "title": "矿井深处",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "5-4"
+                }
+              ]
+            },
+            {
+              "id": "5-6",
+              "title": "被隐藏的契约",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "5-5"
+                }
+              ]
+            },
+            {
+              "id": "5-7",
+              "title": "采石堡争夺战",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "5-6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I-6",
+          "index": 6,
+          "title": "领主的代价（7节）",
+          "sections": [
+            {
+              "id": "6-1",
+              "title": "寒夜粮仓",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "5-7"
+                }
+              ]
+            },
+            {
+              "id": "6-2",
+              "title": "流民的火光",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "6-1"
+                }
+              ]
+            },
+            {
+              "id": "6-3",
+              "title": "断裂的水渠",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "6-2"
+                }
+              ]
+            },
+            {
+              "id": "6-4",
+              "title": "渡鸦的密信",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "6-3"
+                }
+              ]
+            },
+            {
+              "id": "6-5",
+              "title": "独立的远征仓库",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "6-4"
+                }
+              ]
+            },
+            {
+              "id": "6-6",
+              "title": "夜袭军械库",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "6-5"
+                }
+              ]
+            },
+            {
+              "id": "6-7",
+              "title": "灰岩山道",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "6-6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I-7",
+          "index": 7,
+          "title": "黑鸦旗下（8节）",
+          "sections": [
+            {
+              "id": "7-1",
+              "title": "北路烽烟",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "6-7"
+                }
+              ]
+            },
+            {
+              "id": "7-2",
+              "title": "白旗下的伤者",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "7-1"
+                }
+              ]
+            },
+            {
+              "id": "7-3",
+              "title": "断水桥之战",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "7-2"
+                }
+              ]
+            },
+            {
+              "id": "7-4",
+              "title": "暮鸦侦察",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "7-3"
+                }
+              ]
+            },
+            {
+              "id": "7-5",
+              "title": "西门火线",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "7-4"
+                }
+              ]
+            },
+            {
+              "id": "7-6",
+              "title": "残兵的旗帜",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "7-5"
+                }
+              ]
+            },
+            {
+              "id": "7-7",
+              "title": "黑鸦高墙",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "7-6"
+                }
+              ]
+            },
+            {
+              "id": "7-8",
+              "title": "黎明反击",
+              "scriptId": null,
+              "battleScenarioId": null,
+              "unlockConditions": [
+                {
+                  "kind": "storyCompleted",
+                  "id": "7-7"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "无冠之主",
+      "chapters": []
+    },
+    {
+      "id": "III",
+      "title": "圣冠与血誓",
+      "chapters": []
+    },
+    {
+      "id": "IV",
+      "title": "深渊回响",
+      "chapters": []
+    },
+    {
+      "id": "V",
+      "title": "失落的纪元",
+      "chapters": []
+    }
+  ],
+  "mainlineUnlockPolicy": "LINEAR",
+  "accountVariables": [
+    {
+      "id": "ash.road.bridge",
+      "name": "灰烬之路·断桥",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ],
+  "storylines": [
+    {
+      "id": "line.ash-road",
+      "title": "支线 · 灰烬之路",
+      "contentReady": true,
+      "unlockConditions": [
+        {
+          "kind": "chapterCompleted",
+          "id": "I-1"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "SL-ash-0",
+          "index": 0,
+          "title": "断桥上的货郎",
+          "sections": [
+            {
+              "id": "side.ash-road.1",
+              "title": "断桥上的货郎",
+              "scriptId": "side.ash-road.1",
+              "battleScenarioId": null,
+              "completionKind": "battle",
+              "unlockConditions": [],
+              "globalOnFirstClear": {
+                "events": [],
+                "variables": {
+                  "ash.road.bridge": true
+                }
+              }
+            },
+            {
+              "id": "side.ash-road.2",
+              "title": "烧掉的账本",
+              "scriptId": "side.ash-road.2",
+              "battleScenarioId": null,
+              "completionKind": "dialogue",
+              "unlockConditions": [
+                {
+                  "kind": "sideQuestCompleted",
+                  "id": "side.ash-road.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

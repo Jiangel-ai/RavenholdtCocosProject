@@ -1,0 +1,5 @@
+# Required for encrypted phone numbers at rest. Use version pin / lock in production CI.
+cryptography>=42,<47
+# OPTIONAL: install exactly one official SMS SDK when enabling a cloud provider:
+# Tencent: tencentcloud-sdk-python
+# Aliyun: alibabacloud_dysmsapi20170525, alibabacloud_tea_openapi

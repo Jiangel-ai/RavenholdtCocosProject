@@ -1,0 +1,86 @@
+{
+  "id": "ossuary_scholar",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 475,
+  "files": [
+    {
+      "file": "ossuary_scholar/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "transparent_pixels": 89282,
+      "sha256": "b981da5346744c08976adf1b533bd1a6afd15aa7ace57d726b031f8b13f404cc"
+    },
+    {
+      "file": "ossuary_scholar/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        267,
+        31,
+        814,
+        931
+      ],
+      "transparent_pixels": 761769,
+      "sha256": "0ebba3aa3432b2adfe1999173e40f13fc9e410d4ede1d5801d043eebd6349c50"
+    },
+    {
+      "file": "ossuary_scholar/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        71,
+        25,
+        197,
+        233
+      ],
+      "transparent_pixels": 48950,
+      "sha256": "6338fb663b8feb73468ec493a35eadd909ad1e55ba26457f2fd12411057e6132"
+    },
+    {
+      "file": "ossuary_scholar/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        58,
+        0,
+        988,
+        1531
+      ],
+      "transparent_pixels": 759275,
+      "sha256": "393821de33140f985af3a1656a826950591f40192740fa9c620bbd5495df515a"
+    },
+    {
+      "file": "ossuary_scholar/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        1002,
+        1536
+      ],
+      "transparent_pixels": 721283,
+      "sha256": "1c1d7a82f619a403d89b8e28dfa49dc34d5dcf817a57ee687ad4165dce82c1d1"
+    }
+  ]
+}

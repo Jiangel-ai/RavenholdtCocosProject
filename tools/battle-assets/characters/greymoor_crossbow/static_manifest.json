@@ -1,0 +1,86 @@
+{
+  "id": "greymoor_crossbow",
+  "status": "static_art_prepared_not_integrated",
+  "facing": "right",
+  "static_foot_anchor_px": [
+    128,
+    232
+  ],
+  "master_foot_anchor_px": [
+    512,
+    930
+  ],
+  "source_foot_midpoint_x": 490,
+  "files": [
+    {
+      "file": "greymoor_crossbow/avatar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        6,
+        512,
+        512
+      ],
+      "transparent_pixels": 108649,
+      "sha256": "34e219277d4e8c8408f5f3f2bd48b71e51431a309a45402efc622476db33eba3"
+    },
+    {
+      "file": "greymoor_crossbow/battle_master.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        304,
+        31,
+        800,
+        931
+      ],
+      "transparent_pixels": 837784,
+      "sha256": "e0ff7dfb5e4867f4b4c9fe8bf787e8e2cff5cc14f13b83086d089808cf69d6c7"
+    },
+    {
+      "file": "greymoor_crossbow/battle_static.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        80,
+        25,
+        195,
+        233
+      ],
+      "transparent_pixels": 53223,
+      "sha256": "724494fd51d7629927d9cd954f76751081ab11e66eb392fbeacb521f8de6f832"
+    },
+    {
+      "file": "greymoor_crossbow/portrait.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        136,
+        6,
+        979,
+        1536
+      ],
+      "transparent_pixels": 974852,
+      "sha256": "c6241651a5be70c3fa952a8179afcf08e913d8aec8c897dac02684ac721c9f46"
+    },
+    {
+      "file": "greymoor_crossbow/portrait_source.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        996,
+        1536
+      ],
+      "transparent_pixels": 952434,
+      "sha256": "415012efbf1006392aeb30c3c6ce9331d67b2dba96abc4e34dabf149dd1c1587"
+    }
+  ]
+}

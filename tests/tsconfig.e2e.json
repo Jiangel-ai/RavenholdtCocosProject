@@ -1,0 +1,33 @@
+{
+  "//": "M2 前置 1 / 2D：跨语言真往返（TS client → 真 HTTP → python dev_server）。",
+  "//2": "与 tests/tsconfig.fortress.json 的分工：那份只编 State/Simulation（不碰网络），本份要跑起",
+  "//3": "      FortressHttpTransport + FortressClient + node 的 http 通道，并起一个真 python 进程。",
+  "//4": "不 include cc：整条链路（Client / Transport / Projection / Authority）本就零 cc 依赖——",
+  "//5": "      这也是一条隐性断言：真链路上不该出现任何引擎对象。",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "outDir": ".build-e2e",
+    "rootDir": "..",
+    "noEmitOnError": true
+  },
+  "include": [
+    "../assets/scripts/Fortress/FortressContracts.ts",
+    "../assets/scripts/Fortress/State/**/*.ts",
+    "../assets/scripts/Fortress/Simulation/**/*.ts",
+    "run-fortress-e2e.ts"
+  ],
+  "exclude": [
+    ".build",
+    ".build-ui",
+    ".build-fortress",
+    ".build-qa-m1",
+    ".build-qa-ui",
+    ".build-view-run",
+    ".build-e2e"
+  ]
+}

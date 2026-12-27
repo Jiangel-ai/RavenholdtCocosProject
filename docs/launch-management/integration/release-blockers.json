@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "baselineId": "RH-A00-G1-INTEGRATED-005-CANDIDATE",
+  "productionApproved": false,
+  "blockers": [
+    {
+      "id": "QA-001",
+      "title": "累计补丁漂移",
+      "owner": "A00",
+      "status": "candidate_integrity_verified",
+      "closure": "20 个原始补丁（order 15–34，tracked 191 次 / full 554 次）+ 合成治理补丁 order 35（阶段 A）/ order 36（多故事线 P1）/ order 37（多故事线 P2）重建至 tracked 2692 文件（419 次写入）/ full 3314 文件（803 次）一致；005 候选零漂移；待正式审批。"
+    },
+    {
+      "id": "QA-002",
+      "title": "DEV1143旧指纹",
+      "owner": "A02/A14",
+      "status": "open",
+      "closure": "旧指纹不得改写；正式profile审批和重放门禁。"
+    },
+    {
+      "id": "QA-003",
+      "title": "0-2旧事件",
+      "owner": "A04/A02",
+      "status": "open",
+      "closure": "现行事件与旧测试预期需确认并复验。"
+    },
+    {
+      "id": "QA-004",
+      "title": "8处立绘引用",
+      "owner": "A13/A05",
+      "status": "candidate_evidence_refreshed_pending_acceptance",
+      "closure": "P1-D 实测 audit_assets（2026-12-27）：elia / lorn 立绘引用均为 present、direct_story_missing_refs=[]，media 902/902（新增支线背景已计入）、media_missing=0、media_without_meta=0、issues=[]；原 8 处缺图引用已不再出现。正式视觉与权利验收归 QA-006，待人类验收。"
+    },
+    {
+      "id": "QA-005",
+      "title": "工坊全量回归",
+      "owner": "A05/A13",
+      "status": "open",
+      "closure": "P2 后工坊全量回归实测 88/88 全过（p1-storyline 14 项、含新增线级自引用与节级 contentReady 断言；P1 时为 86/86）；状态维持 open，不自行关闭，待 A00 / 用户确认。"
+    },
+    {
+      "id": "QA-006",
+      "title": "正式媒体完整性",
+      "owner": "A13/A14/A15",
+      "status": "open",
+      "closure": "P1-D 实测：902/902 PNG（0 缺失、0 无效、0 缺 .meta）；28 角色 portrait/avatar/static 均 present、分件 492/492、rig 合同 28/28；真实视觉与权利验收仍 visual_status=not_run，待人类实机。"
+    },
+    {
+      "id": "QA-007",
+      "title": "移动端安装包",
+      "owner": "A14",
+      "status": "open",
+      "closure": "签名安装包、真实场景和调试隔离、设备性能。"
+    },
+    {
+      "id": "QA-008",
+      "title": "生产服务",
+      "owner": "A01/A14",
+      "status": "open",
+      "closure": "真实DB、认证服务商、区服部署、监控安全及恢复。"
+    },
+    {
+      "id": "QA-009",
+      "title": "经济与主线奖励",
+      "owner": "A08/A06/A02",
+      "status": "open",
+      "closure": "本地候选联合证据已登记；正式英雄获取、经济审批、1-1内容及生产认证尚未完成。"
+    },
+    {
+      "id": "QA-010",
+      "title": "锁定TypeScript 5.8.2",
+      "owner": "A14",
+      "status": "candidate_evidence_refreshed_pending_acceptance",
+      "closure": "锁定 TypeScript 5.8.2 已安装（package.json ^5.8.2、node_modules/typescript=5.8.2）；阶段 A 实测 typecheck:view 与 build:fortress-view 由本地 5.8.2 执行通过、tests/tsconfig.core.json 重编通过，未用系统 5.8.3 替代；正式发布构建验收待正式门禁。"
+    },
+    {
+      "id": "QA-011",
+      "title": "科技时间及经济规则审批",
+      "owner": "A08/A07",
+      "status": "open",
+      "closure": "科技分段及离线窗口、任务/奖励/消费保护正式批准；不改原规则。"
+    },
+    {
+      "id": "QA-012",
+      "title": "跨所有者审批与正式G1验收",
+      "owner": "A00",
+      "status": "open",
+      "closure": "保留各交接待审批，未接受任何前置任务；Creator、设备、正式身份、后续主线内容未完成。"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "story01": {
+    "commands": [
+      {
+        "type": "act",
+        "unitId": "story.0-1.lorn",
+        "kind": "cast",
+        "options": {
+          "skillId": "rh.lorn.bash",
+          "target": {
+            "kind": "unit",
+            "unitId": "bandit.leader.1"
+          },
+          "autoApproach": true
+        }
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-1.elia",
+        "kind": "move",
+        "options": {
+          "destination": {
+            "x": 3,
+            "y": 4
+          }
+        }
+      },
+      {
+        "type": "endHero",
+        "unitId": "story.0-1.elia"
+      },
+      {
+        "type": "ackStory",
+        "presentationId": "round2"
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-1.lorn",
+        "kind": "cast",
+        "options": {
+          "skillId": "rh.basic.lorn",
+          "target": {
+            "kind": "unit",
+            "unitId": "bandit.1"
+          },
+          "autoApproach": true
+        }
+      }
+    ],
+    "round": 2
+  },
+  "story02": {
+    "commands": [
+      {
+        "type": "ackStory",
+        "presentationId": "s02-start"
+      },
+      {
+        "type": "ackStory",
+        "presentationId": "s02-start-exit"
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-2.lorn",
+        "kind": "move",
+        "options": {
+          "destination": {
+            "x": 10,
+            "y": 4
+          }
+        }
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-2.lorn",
+        "kind": "cast",
+        "options": {
+          "skillId": "rh.lorn.bash",
+          "target": {
+            "kind": "unit",
+            "unitId": "story.0-2.guard1"
+          },
+          "autoApproach": false
+        }
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-2.elia",
+        "kind": "move",
+        "options": {
+          "destination": {
+            "x": 9,
+            "y": 7
+          }
+        }
+      },
+      {
+        "type": "endHero",
+        "unitId": "story.0-2.elia"
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-2.lorn",
+        "kind": "cast",
+        "options": {
+          "skillId": "rh.basic.lorn",
+          "target": {
+            "kind": "unit",
+            "unitId": "story.0-2.guard2"
+          },
+          "autoApproach": false
+        }
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-2.lorn",
+        "kind": "move",
+        "options": {
+          "destination": {
+            "x": 12,
+            "y": 3
+          }
+        }
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-2.elia",
+        "kind": "move",
+        "options": {
+          "destination": {
+            "x": 11,
+            "y": 7
+          }
+        }
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-2.elia",
+        "kind": "cast",
+        "options": {
+          "skillId": "rh.basic.elia",
+          "target": {
+            "kind": "unit",
+            "unitId": "story.0-2.archer"
+          },
+          "autoApproach": false
+        }
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-2.lorn",
+        "kind": "move",
+        "options": {
+          "destination": {
+            "x": 14,
+            "y": 3
+          }
+        }
+      },
+      {
+        "type": "ackStory",
+        "presentationId": "s02-escape-guide"
+      },
+      {
+        "type": "endHero",
+        "unitId": "story.0-2.lorn"
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-2.elia",
+        "kind": "move",
+        "options": {
+          "destination": {
+            "x": 13,
+            "y": 7
+          }
+        }
+      },
+      {
+        "type": "endHero",
+        "unitId": "story.0-2.elia"
+      },
+      {
+        "type": "act",
+        "unitId": "story.0-2.elia",
+        "kind": "move",
+        "options": {
+          "destination": {
+            "x": 14,
+            "y": 7
+          }
+        }
+      },
+      {
+        "type": "endHero",
+        "unitId": "story.0-2.elia"
+      }
+    ],
+    "round": 4
+  },
+  "progress": {
+    "activeNodeId": "1-1",
+    "clearedNodeIds": [
+      "0-1",
+      "0-2"
+    ],
+    "featureGates": {
+      "fortress": false,
+      "repeatExpedition": false
+    }
+  },
+  "parity": "DEV113_PARITY_PASS 24 server snapshots, replay and restore",
+  "rewardPolicy": "isolated test database; authored account XP, no items, fortress resources or hero XP",
+  "accountProgress": {
+    "level": 2,
+    "experience": 100,
+    "required": 200,
+    "awarded": 100,
+    "firstClear": true
+  }
+}

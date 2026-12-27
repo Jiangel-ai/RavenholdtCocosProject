@@ -1,0 +1,26 @@
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),assert=require('assert/strict'),Module=require('module');
+const input=JSON.parse(fs.readFileSync(0,'utf8')),build=path.join(__dirname,'.build-view-run');
+const old=Module._load;Module._load=function(n,...args){return old.call(this,n==='cc'?path.join(build,'tests/cc-runtime-stub.js'):n,...args)};
+const {OnlineBattleClient}=require(path.join(build,'assets/scripts/Battle/Online/OnlineBattleClient.js'));
+const {OnlineBattleSessionAdapter,validatePresentationRecord}=require(path.join(build,'assets/scripts/Battle/Online/OnlineBattleSessionAdapter.js'));
+const packBytes=fs.readFileSync(path.join(__dirname,'../assets/resources/v11packs/story-dev113-approved.json')),pack=JSON.parse(packBytes),sha=crypto.createHash('sha256').update(packBytes).digest('hex');
+let lose=false,lost=null,retry=null,count=0;
+const eq=(a,b)=>{assert.deepEqual(a,b);count++},ok=a=>{assert.ok(a);count++};
+const wire={send:async(method,url,token,body)=>{const res=await fetch(url,{method,headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},...(body===null?{}:{body})});const text=await res.text();if(lose&&url.endsWith('/action')){lose=false;lost=body;throw Error('response lost');}if(lost&&!retry&&url.endsWith('/action'))retry=body;return {status:res.status,body:text};}};
+const client=new OnlineBattleClient({baseUrl:input.baseUrl,accessToken:input.token,wire,uuidV4:crypto.randomUUID},'/v1/dev113/battle');
+(async()=>{
+ await client.enter('story.0-1',input.revision);const adapter=await OnlineBattleSessionAdapter.open(client,pack,sha),initial=adapter.getReadModel();let batches=[],states=0;
+ adapter.subscribe(u=>{if(u.kind==='events')batches.push(u.batch);else states++});
+ const skill={kind:'cast',unitId:'story.0-1.lorn',skillId:'rh.lorn.bash',target:{kind:'unit',unitId:'bandit.leader.1'},autoApproach:true};
+ let draft=await adapter.preview(skill);ok(draft.valid);eq(adapter.getReadModel(),initial);eq(batches.length,0);ok(Object.isFrozen(draft));
+ lose=true;let result=await adapter.commit(draft.previewId);eq(result.accepted,false);ok(client.hasPendingCommand());eq(adapter.getReadModel(),initial);eq(batches.length,0);
+ await assert.rejects(adapter.preview(skill),/RECOVERY/);count++;
+ await adapter.recover();eq(retry,lost);eq(client.session.step,1);eq(batches.length,1);ok(batches[0].engineEvents.length>0);ok(adapter.getReadModel().revision>initial.revision);eq((await adapter.commit(draft.previewId)).status,'stale');
+ await adapter.recover();eq(batches.length,1);
+ const move=await adapter.preview({kind:'move',unitId:'story.0-1.elia',destination:{x:3,y:4}});ok(move.valid);const before=adapter.getReadModel();result=await adapter.commit(move.previewId);ok(result.accepted);eq(client.session.step,2);ok(batches.length>=2);ok(adapter.getReadModel().revision>=before.revision);
+ const record={fromCursor:{step:0,engineSequence:0,sessionSequence:0},toCursor:{step:2,engineSequence:0,sessionSequence:0},batch:{sessionId:adapter.sessionId,batchId:adapter.sessionId+':step:2',engineRange:null,engineEvents:[],sessionEvents:[]}};
+ assert.throws(()=>validatePresentationRecord(record,record.fromCursor,adapter.sessionId),/GAP/);count++;
+ const fresh=await OnlineBattleSessionAdapter.open(client,pack,sha);eq(fresh.getReadModel(),adapter.getReadModel());let replay=0;fresh.subscribe(u=>{if(u.kind==='events')replay++});await fresh.recover();eq(replay,0);fresh.dispose();adapter.dispose();assert.throws(()=>adapter.getReadModel(),/DISPOSED/);count++;
+ console.log(`PHASE5A1_CLIENT_PASS ${count} assertions`);
+})().catch(e=>{console.error(e);process.exitCode=1});

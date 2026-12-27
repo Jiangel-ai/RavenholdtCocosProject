@@ -1,0 +1,22 @@
+[1/4] TypeScript battle and Cocos UI compilation
+[2/4] Tactical core and historical v11 tactical regression
+V11_STAGE7_TACTICAL_TESTS_OK 136
+V11_STAGE8_LAYOUT_TESTS_OK 93
+V11_STAGE9_PRESENTATION_TESTS_OK 107
+V11_STAGE10_AREA_TERRAIN_TESTS_OK 83
+V11_STAGE10_TOUCH_COORDINATES_OK 12
+V11_DEPLOYMENT_FIX_TESTS_OK 24
+V11_TACTICAL_NEXT_CORE_OK 43
+V11_COMBAT_REACTION_UPGRADE_OK 53
+V11_E0_E4_TESTS_OK 31
+V11_E5_E6_GOLDEN_OK 7
+V11_E5_E6_UNIT_TESTS_OK 33
+V11_P0_P3_MAP_STATE_TESTS_OK 918
+[3/4] Current floating-drawer Cocos touch and 9-stage original UI geometry parity
+V11_P0_P3_CURRENT_UI_MOCK_OK 94
+V11_P0_P3_UI_PARITY_OK 9 snapshots 852 nodes across snapshots
+[4/4] Tactical-only Creator metadata and content
+.............................                                            [100%]
+29 passed in 0.13s
+
+V11_COMBAT_REACTION_REGRESSION_OK

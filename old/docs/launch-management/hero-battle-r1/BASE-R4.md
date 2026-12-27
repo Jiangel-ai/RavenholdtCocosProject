@@ -1,0 +1,1 @@
+Base-R4: PVE 2–4 heroes, six candidate tiles, ordered deployment in entry request, server validates unique legal coordinates and binds pack hash. Online remains two heroes. Single hero rejected by archived engine deployment_requires_two_heroes. UI cycles individual positions; no drag/drop. Multihero entry tested, full multihero terminal audit not tested. Creator not run.

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="6" height="4" tilewidth="32" tileheight="32" infinite="0" nextlayerid="9" nextobjectid="7">
+ <properties>
+  <property name="scenarioId" value="scenario.v11-lab"/>
+ </properties>
+ <tileset firstgid="1" source="tmw_desert_spacing.tsx"/>
+ <tileset firstgid="49" source="editor_markers.tsx"/>
+ <imagelayer id="8" name="Background">
+  <image source="background.png" width="192" height="128"/>
+ </imagelayer>
+ <layer id="1" name="Ground" width="6" height="4">
+  <data encoding="csv">
+15,15,15,15,15,15,
+15,15,15,15,15,15,
+15,15,15,15,15,15,
+15,15,15,15,15,15
+</data>
+ </layer>
+ <layer id="2" name="Decoration" width="6" height="4">
+  <data encoding="csv">
+0,0,0,0,0,0,
+48,0,48,0,0,0,
+48,0,0,0,0,48,
+48,0,0,48,0,0
+</data>
+ </layer>
+ <layer id="3" name="Obstacles" width="6" height="4">
+  <data encoding="csv">
+0,0,0,0,10,0,
+0,0,0,0,10,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="4" name="Collision" width="6" height="4" visible="0">
+  <data encoding="csv">
+0,0,0,0,49,0,
+0,0,0,0,49,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="5" name="DeploymentBlue" width="6" height="4" visible="0">
+  <properties>
+   <property name="maxUnits" type="int" value="4"/>
+   <property name="skillSlots" type="int" value="4"/>
+   <property name="teamId" value="blue"/>
+  </properties>
+  <data encoding="csv">
+0,0,0,0,0,0,
+50,50,0,0,0,0,
+50,50,0,0,0,0,
+50,50,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="6" name="UnitSpawn" visible="0">
+  <object id="1" name="guardian.1" x="48" y="48">
+   <properties>
+    <property name="teamId" value="blue"/>
+    <property name="templateId" value="guardian"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="2" name="marauder.1" x="112" y="80">
+   <properties>
+    <property name="teamId" value="red"/>
+    <property name="templateId" value="marauder"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="3" name="mage.1" x="16" y="80">
+   <properties>
+    <property name="teamId" value="blue"/>
+    <property name="templateId" value="mage"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="4" name="occultist.1" x="176" y="112">
+   <properties>
+    <property name="teamId" value="red"/>
+    <property name="templateId" value="occultist"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="7" name="Interactables" visible="0">
+  <object id="5" name="watchtower.1" x="80" y="112">
+   <properties>
+    <property name="actionsJson" value="[{&quot;id&quot;:&quot;inspect&quot;,&quot;name&quot;:&quot;调查哨塔&quot;,&quot;range&quot;:1,&quot;description&quot;:&quot;记录前线哨塔情报（仅战斗实验场状态，不发放库存或任务奖励）&quot;,&quot;once&quot;:true}]"/>
+    <property name="displayName" value="前线哨塔"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="6" name="marauder.parley" x="112" y="80">
+   <properties>
+    <property name="actionsJson" value="[{&quot;id&quot;:&quot;parley&quot;,&quot;name&quot;:&quot;交涉&quot;,&quot;range&quot;:1,&quot;description&quot;:&quot;记录交涉结果；不改变敌方阵营，不触发任务奖励&quot;,&quot;once&quot;:true}]"/>
+    <property name="attachedUnitId" value="marauder.1"/>
+    <property name="displayName" value="鲜血掠夺者·交涉"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+</map>

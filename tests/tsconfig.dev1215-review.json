@@ -1,0 +1,1 @@
+{"extends":"./tsconfig.view-run.json","include":["cc-runtime-stub.ts","../assets/scripts/BattleView/presentation/Dev1215NativeReview.ts"],"compilerOptions":{"outDir":".build-dev1215"}}

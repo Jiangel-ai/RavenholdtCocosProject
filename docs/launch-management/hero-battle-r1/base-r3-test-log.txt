@@ -1,0 +1,19 @@
+tsc -p tests/tsconfig.view-run.json --noEmit: PASS
+tsc -p tests/tsconfig.hero-battle-client.json: PASS
+python -m unittest server.src.battle.test_hero_battle_preview_v1.PreviewTests server.src.assets.test_growth
+..............................
+----------------------------------------------------------------------
+Ran 30 tests in 6.191s
+
+OK
+python -m unittest server.src.battle.test_hero_session_adapter_v1.AdapterTests server.src.battle.test_hero_session_http_v1
+PASS: actual V11 snapshots, projection, lost response recovery, checkpoint, disposal
+PASS: local activation, event journal, command isolation, server replay parity
+.PASS: local activation, event journal, command isolation, server replay parity
+PASS: PVE transport, mode guard, durable audit retry and receipt
+.PASS: local activation, event journal, command isolation, server replay parity
+....
+----------------------------------------------------------------------
+Ran 6 tests in 21.553s
+
+OK

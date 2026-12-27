@@ -1,0 +1,57 @@
+{
+  "id": "research",
+  "$comment": "M2-2B 科技研发双端对拍：与升级共表（task_type=1）、研位独立（图书馆 Lv10 = 2 槽）、到点自动生效。本脚本刻意让「建造槽 2/2 占满」发生在研发之前——若哪天有人把研发也算进建造槽（或把研位满报成 2004），第 5 步的 2013 就会变成 2004，两端都会红。第 6 步取消研发验证「返还基数按 tech.cost 取」：研发项 buildingId 为 null，按建筑取会直接抛结构性错误。",
+  "snapshot": {
+    "fortress": {
+      "level": 10,
+      "version": 0,
+      "lastSettledAt": 1762500000000
+    },
+    "storageCap": {
+      "wood": 50000,
+      "stone": 50000,
+      "material": 50000,
+      "soul": 50000,
+      "gold": 50000
+    },
+    "capOfflineH": 6,
+    "queueSlots": {
+      "base": 2,
+      "paidExt": 0,
+      "monthlyCard": 0,
+      "total": 2
+    },
+    "resources": {
+      "wood": 20000,
+      "stone": 20000,
+      "material": 20000,
+      "soul": 30000,
+      "gold": 30000
+    },
+    "buildings": [
+      { "buildingId": "HL01", "level": 10 },
+      { "buildingId": "RE01", "level": 10 },
+      { "buildingId": "PR01", "level": 1 },
+      { "buildingId": "PR02", "level": 1 }
+    ],
+    "buildQueue": [],
+    "tech": {
+      "done": [],
+      "researching": []
+    }
+  },
+  "script": [
+    { "op": "upgrade", "buildingId": "PR01", "atMs": 1762500000000 },
+    { "op": "upgrade", "buildingId": "PR02", "atMs": 1762500000000 },
+    { "op": "research", "techId": "cl_01", "atMs": 1762500000000 },
+    { "op": "research", "techId": "cl_02", "atMs": 1762500000000 },
+    { "op": "research", "techId": "ef_01", "atMs": 1762500000000 },
+    { "op": "cancel", "queueId": 4, "atMs": 1762500001000 },
+    { "op": "research", "techId": "ef_01", "atMs": 1762500001000 },
+    { "op": "advance", "atMs": 1762501800000 },
+    { "op": "research", "techId": "cl_01", "atMs": 1762501800000 },
+    { "op": "research", "techId": "ef_02", "atMs": 1762501800000 },
+    { "op": "advance", "atMs": 1762501801000 },
+    { "op": "research", "techId": "ef_02", "atMs": 1762501801000 }
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "version": "DEV1212",
+  "actors": [
+    {
+      "actor": "eli",
+      "name": "伊莱·索恩",
+      "staticBounds": [
+        -30.0,
+        -1.25,
+        29.375,
+        150.0
+      ],
+      "idleBounds": [
+        -29.375,
+        -0.625,
+        28.75,
+        150.0
+      ],
+      "staticFloor": -1.25,
+      "idleFloor": -0.625,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9959,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "hector",
+      "name": "赫克托·索恩",
+      "staticBounds": [
+        -33.125,
+        -0.625,
+        50.0,
+        150.0
+      ],
+      "idleBounds": [
+        -32.5,
+        0.0,
+        49.375,
+        150.0
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": 0.0,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9959,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "marena",
+      "name": "玛蕾娜·沃德",
+      "staticBounds": [
+        -48.125,
+        -0.625,
+        38.75,
+        149.375
+      ],
+      "idleBounds": [
+        -48.125,
+        0.0,
+        38.125,
+        149.375
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": 0.0,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9958,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "marlow",
+      "name": "马洛",
+      "staticBounds": [
+        -35.625,
+        -0.625,
+        35.0,
+        150.0
+      ],
+      "idleBounds": [
+        -34.375,
+        0.0,
+        34.375,
+        148.125
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": 0.0,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9834,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "serin",
+      "name": "瑟琳",
+      "staticBounds": [
+        -35.0,
+        -1.25,
+        30.0,
+        148.75
+      ],
+      "idleBounds": [
+        -35.0,
+        -0.625,
+        29.375,
+        147.5
+      ],
+      "staticFloor": -1.25,
+      "idleFloor": -0.625,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9875,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "severin",
+      "name": "塞弗林·维斯",
+      "staticBounds": [
+        -40.625,
+        -0.625,
+        31.875,
+        150.0
+      ],
+      "idleBounds": [
+        -40.0,
+        0.0,
+        31.25,
+        148.75
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": 0.0,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9876,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "greymoor",
+      "name": "埃德蒙·格雷穆尔",
+      "staticBounds": [
+        -36.25,
+        -1.25,
+        33.125,
+        150.0
+      ],
+      "idleBounds": [
+        -35.625,
+        0.0,
+        31.25,
+        148.75
+      ],
+      "staticFloor": -1.25,
+      "idleFloor": 0.0,
+      "floorDelta": 1.25,
+      "heightRatio": 0.9835,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "morn",
+      "name": "阿德里克·莫恩",
+      "staticBounds": [
+        -40.625,
+        -1.25,
+        42.5,
+        150.0
+      ],
+      "idleBounds": [
+        -40.0,
+        0.0,
+        42.5,
+        148.125
+      ],
+      "staticFloor": -1.25,
+      "idleFloor": 0.0,
+      "floorDelta": 1.25,
+      "heightRatio": 0.9793,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "salvager_wanderer",
+      "name": "流浪灰烬拾荒者",
+      "staticBounds": [
+        -46.875,
+        -0.625,
+        30.0,
+        150.0
+      ],
+      "idleBounds": [
+        -45.625,
+        0.0,
+        29.375,
+        147.5
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": 0.0,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9793,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "greycrest_guard",
+      "name": "灰脊联盟重装护卫",
+      "staticBounds": [
+        -51.25,
+        -0.625,
+        40.625,
+        149.375
+      ],
+      "idleBounds": [
+        -50.625,
+        0.0,
+        40.625,
+        148.75
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": 0.0,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9917,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "greycrest_surveyor",
+      "name": "灰脊联盟裂隙勘探员",
+      "staticBounds": [
+        -45.0,
+        -0.625,
+        45.0,
+        149.375
+      ],
+      "idleBounds": [
+        -44.375,
+        0.0,
+        44.375,
+        148.75
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": 0.0,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9917,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "ravenholdt_guard",
+      "name": "鸦巢堡普通守卫",
+      "staticBounds": [
+        -38.125,
+        -0.625,
+        31.875,
+        150.0
+      ],
+      "idleBounds": [
+        -37.5,
+        -0.625,
+        31.875,
+        148.75
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": -0.625,
+      "floorDelta": 0.0,
+      "heightRatio": 0.9917,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "greymoor_infantry",
+      "name": "格雷穆尔重装步兵",
+      "staticBounds": [
+        -59.375,
+        -1.25,
+        36.875,
+        150.0
+      ],
+      "idleBounds": [
+        -58.125,
+        0.0,
+        36.25,
+        148.75
+      ],
+      "staticFloor": -1.25,
+      "idleFloor": 0.0,
+      "floorDelta": 1.25,
+      "heightRatio": 0.9835,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "greymoor_crossbow",
+      "name": "格雷穆尔军用弩手",
+      "staticBounds": [
+        -35.0,
+        -0.625,
+        48.75,
+        150.0
+      ],
+      "idleBounds": [
+        -34.375,
+        0.0,
+        47.5,
+        148.75
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": 0.0,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9876,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "sanctum_knight",
+      "name": "圣庭庇护骑士",
+      "staticBounds": [
+        -47.5,
+        -0.625,
+        39.375,
+        150.0
+      ],
+      "idleBounds": [
+        -46.875,
+        -0.625,
+        39.375,
+        148.75
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": -0.625,
+      "floorDelta": 0.0,
+      "heightRatio": 0.9917,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "sanctum_healer",
+      "name": "圣庭巡行医师",
+      "staticBounds": [
+        -34.375,
+        0.0,
+        44.375,
+        150.0
+      ],
+      "idleBounds": [
+        -33.75,
+        -0.625,
+        44.375,
+        148.125
+      ],
+      "staticFloor": 0.0,
+      "idleFloor": -0.625,
+      "floorDelta": -0.625,
+      "heightRatio": 0.9917,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "sanctum_examiner",
+      "name": "圣庭巡察审查官",
+      "staticBounds": [
+        -36.875,
+        -0.625,
+        30.625,
+        150.0
+      ],
+      "idleBounds": [
+        -35.625,
+        -0.625,
+        30.0,
+        147.5
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": -0.625,
+      "floorDelta": 0.0,
+      "heightRatio": 0.9834,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "crimson_duelist",
+      "name": "绯血贵族剑士",
+      "staticBounds": [
+        -53.125,
+        -0.625,
+        33.125,
+        149.375
+      ],
+      "idleBounds": [
+        -52.5,
+        -0.625,
+        32.5,
+        148.75
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": -0.625,
+      "floorDelta": 0.0,
+      "heightRatio": 0.9958,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "crimson_sealer",
+      "name": "绯血封印术士",
+      "staticBounds": [
+        -46.25,
+        -0.625,
+        43.75,
+        150.0
+      ],
+      "idleBounds": [
+        -45.625,
+        0.0,
+        42.5,
+        148.125
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": 0.0,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9834,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "crimson_executor",
+      "name": "绯血契约执行者",
+      "staticBounds": [
+        -45.625,
+        -0.625,
+        25.625,
+        149.375
+      ],
+      "idleBounds": [
+        -45.0,
+        -0.625,
+        25.625,
+        148.125
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": -0.625,
+      "floorDelta": 0.0,
+      "heightRatio": 0.9917,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "ember_axe_hunter",
+      "name": "烬誓重斧猎人",
+      "staticBounds": [
+        -39.375,
+        -0.625,
+        60.0,
+        150.0
+      ],
+      "idleBounds": [
+        -38.75,
+        -0.625,
+        58.75,
+        148.125
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": -0.625,
+      "floorDelta": 0.0,
+      "heightRatio": 0.9876,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "ember_marksman",
+      "name": "烬誓荒野猎手",
+      "staticBounds": [
+        -43.125,
+        -0.625,
+        49.375,
+        149.375
+      ],
+      "idleBounds": [
+        -42.5,
+        -0.625,
+        48.125,
+        148.125
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": -0.625,
+      "floorDelta": 0.0,
+      "heightRatio": 0.9917,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "ember_technician",
+      "name": "烬誓烈焰技师",
+      "staticBounds": [
+        -46.875,
+        -1.25,
+        46.25,
+        150.0
+      ],
+      "idleBounds": [
+        -45.625,
+        0.0,
+        46.25,
+        149.375
+      ],
+      "staticFloor": -1.25,
+      "idleFloor": 0.0,
+      "floorDelta": 1.25,
+      "heightRatio": 0.9876,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "ossuary_scholar",
+      "name": "亡骸记忆学者",
+      "staticBounds": [
+        -41.25,
+        -0.625,
+        50.0,
+        150.0
+      ],
+      "idleBounds": [
+        -40.625,
+        0.0,
+        50.0,
+        148.75
+      ],
+      "staticFloor": -0.625,
+      "idleFloor": 0.0,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9876,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "ossuary_physician",
+      "name": "亡骸生命研究医师",
+      "staticBounds": [
+        -39.375,
+        -1.25,
+        54.375,
+        150.0
+      ],
+      "idleBounds": [
+        -39.375,
+        -0.625,
+        53.75,
+        149.375
+      ],
+      "staticFloor": -1.25,
+      "idleFloor": -0.625,
+      "floorDelta": 0.625,
+      "heightRatio": 0.9917,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "ossuary_sentinel",
+      "name": "骸生者守卫",
+      "staticBounds": [
+        -40.0,
+        -1.25,
+        49.375,
+        150.0
+      ],
+      "idleBounds": [
+        -39.375,
+        0.0,
+        48.125,
+        148.75
+      ],
+      "staticFloor": -1.25,
+      "idleFloor": 0.0,
+      "floorDelta": 1.25,
+      "heightRatio": 0.9835,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "abyss_researcher",
+      "name": "独立深渊研究者",
+      "staticBounds": [
+        -42.5,
+        -1.25,
+        29.375,
+        150.0
+      ],
+      "idleBounds": [
+        -41.25,
+        0.0,
+        28.75,
+        148.125
+      ],
+      "staticFloor": -1.25,
+      "idleFloor": 0.0,
+      "floorDelta": 1.25,
+      "heightRatio": 0.9793,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    },
+    {
+      "actor": "abyss_altered",
+      "name": "深渊异化者",
+      "staticBounds": [
+        -40.0,
+        -1.25,
+        28.75,
+        150.0
+      ],
+      "idleBounds": [
+        -39.375,
+        0.0,
+        28.75,
+        150.0
+      ],
+      "staticFloor": -1.25,
+      "idleFloor": 0.0,
+      "floorDelta": 1.25,
+      "heightRatio": 0.9917,
+      "method": "alpha>=32 raster bounds, includes equipment"
+    }
+  ],
+  "method": "Actual PNGs and idle frame 0. cell=128 static scale=150/207; Cutout scale=1. Shared foot=(128,232) in static texture. PIL raster alpha>=32, includes equipment; not Cocos or browser acceptance."
+}

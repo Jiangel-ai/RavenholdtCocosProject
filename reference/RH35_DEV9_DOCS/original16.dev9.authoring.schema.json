@@ -1,0 +1,420 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RH DEV9 original-16 preview authoring",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "enum": [
+        "RH_DEV9_1"
+      ]
+    },
+    "approval": {
+      "enum": [
+        "development_only"
+      ]
+    },
+    "sourceSha256": {
+      "enum": [
+        "303900519402f7f4d1e881d0d09c1ff18560a0ab95ef72a9e7b37bc99d24d298"
+      ]
+    },
+    "skills": {
+      "type": "array",
+      "minItems": 16,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "enum": [
+              "rh.lorn.guard",
+              "rh.lorn.bash",
+              "rh.lorn.road_sunder",
+              "rh.lorn.guard_oath",
+              "rh.kai.shot",
+              "rh.kai.barrage",
+              "rh.kai.block_arrow",
+              "rh.kai.raven_pierce",
+              "rh.veil.energy_blast",
+              "rh.veil.rust_weapon",
+              "rh.veil.ember_fan",
+              "rh.veil.ash_melt",
+              "rh.elia.heal",
+              "rh.elia.dispel",
+              "rh.elia.travel_prayer",
+              "rh.elia.candle_reflection"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceRow": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 17
+          },
+          "ownership": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "PROFESSION"
+                    ]
+                  },
+                  "professionId": {
+                    "enum": [
+                      "warrior",
+                      "ranger",
+                      "mage",
+                      "priest"
+                    ]
+                  }
+                },
+                "required": [
+                  "type",
+                  "professionId"
+                ]
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "HERO"
+                    ]
+                  },
+                  "heroId": {
+                    "enum": [
+                      "lorn",
+                      "kai",
+                      "veil",
+                      "elia"
+                    ]
+                  }
+                },
+                "required": [
+                  "type",
+                  "heroId"
+                ]
+              }
+            ]
+          },
+          "reviewStatus": {
+            "enum": [
+              "REVIEW_REQUIRED",
+              "SOURCE_DEFINED_DEVELOPMENT_ONLY"
+            ]
+          },
+          "reviewNotes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "cooldown": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 99
+          },
+          "targeting": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "mode": {
+                "enum": [
+                  "self",
+                  "unit",
+                  "tile"
+                ]
+              },
+              "team": {
+                "enum": [
+                  "self",
+                  "friendly",
+                  "enemy"
+                ]
+              },
+              "minRange": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 20
+              },
+              "maxRange": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 20
+              },
+              "lock": {
+                "enum": [
+                  "lock_unit",
+                  "resolve_area"
+                ]
+              }
+            },
+            "required": [
+              "mode",
+              "team",
+              "minRange",
+              "maxRange",
+              "lock"
+            ]
+          },
+          "capability": {
+            "enum": [
+              null,
+              "attack.weapon",
+              "skill.spell"
+            ]
+          },
+          "effects": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "op": {
+                      "enum": [
+                        "DAMAGE"
+                      ]
+                    },
+                    "target": {
+                      "enum": [
+                        "self",
+                        "selected",
+                        "area"
+                      ]
+                    },
+                    "attackKind": {
+                      "enum": [
+                        "physical",
+                        "magic"
+                      ]
+                    },
+                    "channel": {
+                      "enum": [
+                        "physical",
+                        "holy",
+                        "fire",
+                        "blood",
+                        "bone",
+                        "abyss"
+                      ]
+                    },
+                    "element": {
+                      "enum": [
+                        null,
+                        "holy",
+                        "fire",
+                        "blood",
+                        "bone",
+                        "abyss"
+                      ]
+                    },
+                    "elementMode": {
+                      "enum": [
+                        "EXPLICIT",
+                        "CASTER_EFFECTIVE"
+                      ]
+                    },
+                    "coefficientBp": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 100000
+                    }
+                  },
+                  "required": [
+                    "op",
+                    "target",
+                    "attackKind",
+                    "channel",
+                    "element",
+                    "elementMode",
+                    "coefficientBp"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "op": {
+                      "enum": [
+                        "HEAL"
+                      ]
+                    },
+                    "target": {
+                      "enum": [
+                        "self",
+                        "selected",
+                        "area"
+                      ]
+                    },
+                    "coefficientBp": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 100000
+                    }
+                  },
+                  "required": [
+                    "op",
+                    "target",
+                    "coefficientBp"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "op": {
+                      "enum": [
+                        "APPLY_STATUS"
+                      ]
+                    },
+                    "target": {
+                      "enum": [
+                        "self",
+                        "selected",
+                        "area"
+                      ]
+                    },
+                    "status": {
+                      "enum": [
+                        "GUARD",
+                        "SLOW_NEXT_ACTION",
+                        "PRAYER_ATK"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "op",
+                    "target",
+                    "status"
+                  ]
+                }
+              ]
+            },
+            "maxItems": 3
+          },
+          "areaRadius": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "strengthCost": {
+            "enum": [
+              3
+            ]
+          },
+          "passive": {
+            "enum": [
+              "GUARD_UPGRADE",
+              "RUST_ON_HIT",
+              "HEAL_CLEANSE"
+            ]
+          },
+          "maxCleanse": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 99
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "sourceRow",
+          "ownership",
+          "reviewStatus",
+          "reviewNotes",
+          "cooldown",
+          "targeting",
+          "capability",
+          "effects"
+        ]
+      }
+    },
+    "constants": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "guardRadius": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "guardDuration": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "guardUses": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "oathGuardUses": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "slowAmount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "slowActions": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "rustPenalty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "rustDuration": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "prayerAtk": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "prayerDuration": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        }
+      },
+      "required": [
+        "guardRadius",
+        "guardDuration",
+        "guardUses",
+        "oathGuardUses",
+        "slowAmount",
+        "slowActions",
+        "rustPenalty",
+        "rustDuration",
+        "prayerAtk",
+        "prayerDuration"
+      ]
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "approval",
+    "sourceSha256",
+    "skills",
+    "constants"
+  ]
+}

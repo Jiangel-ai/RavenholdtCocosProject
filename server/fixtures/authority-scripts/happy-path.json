@@ -1,0 +1,129 @@
+{
+  "id": "happy-path",
+  "$comment": "正例全链：upgrade PR01 → advance 到完工 → claim（按旧等级结算）→ upgrade 到 Lv3 → advance → claim。 生成规则（可复现）：起点 = server/src/fortress/default_snapshot.py 的 create_default_offline_snapshot(content, now_ms=T0)，T0=1762500000000 仅作 lastSettledAt/atMs 锚点（非业务数值）；R1 资源：stock[r] = min(storageCap[r], 2 × 脚本内「成功」升级步骤的目标等级 cost[r] 之和)，未出现在该 Σ 里的资源保持 0（errors 的 2003 探针正靠 material/soul/gold = 0）；R2 等级探针：errors 的 HL01 取 content 的 maxLevel（满级）、PR04 取 Lv2（Lv3 消耗探针），其余脚本不动建筑等级。所有数值均来自 fortress_content.json，无手搓魔法数。",
+  "snapshot": {
+    "fortress": {
+      "level": 9,
+      "version": 0,
+      "lastSettledAt": 1762500000000
+    },
+    "storageCap": {
+      "wood": 11400,
+      "stone": 7000,
+      "material": 4400,
+      "soul": 2200,
+      "gold": 18000
+    },
+    "capOfflineH": 6,
+    "queueSlots": {
+      "base": 2,
+      "paidExt": 0,
+      "monthlyCard": 0,
+      "total": 2
+    },
+    "resources": {
+      "wood": 1400,
+      "stone": 800,
+      "material": 240,
+      "soul": 80,
+      "gold": 400
+    },
+    "buildings": [
+      {
+        "buildingId": "HL01",
+        "level": 1
+      },
+      {
+        "buildingId": "HL02",
+        "level": 1
+      },
+      {
+        "buildingId": "PR01",
+        "level": 1
+      },
+      {
+        "buildingId": "PR02",
+        "level": 1
+      },
+      {
+        "buildingId": "PR03",
+        "level": 1
+      },
+      {
+        "buildingId": "PR04",
+        "level": 1
+      },
+      {
+        "buildingId": "PR05",
+        "level": 1
+      },
+      {
+        "buildingId": "PR06",
+        "level": 1
+      },
+      {
+        "buildingId": "MI01",
+        "level": 1
+      },
+      {
+        "buildingId": "MI02",
+        "level": 1
+      },
+      {
+        "buildingId": "MI03",
+        "level": 1
+      },
+      {
+        "buildingId": "MI04",
+        "level": 1
+      },
+      {
+        "buildingId": "RE01",
+        "level": 1
+      },
+      {
+        "buildingId": "CM01",
+        "level": 1
+      },
+      {
+        "buildingId": "CM02",
+        "level": 1
+      }
+    ],
+    "buildQueue": [],
+    "tech": {
+      "done": [],
+      "researching": []
+    }
+  },
+  "script": [
+    {
+      "op": "upgrade",
+      "buildingId": "PR01",
+      "atMs": 1762500000000
+    },
+    {
+      "op": "advance",
+      "atMs": 1762500600000
+    },
+    {
+      "op": "claim",
+      "queueId": 1,
+      "atMs": 1762500600000
+    },
+    {
+      "op": "upgrade",
+      "buildingId": "PR01",
+      "atMs": 1762500600001
+    },
+    {
+      "op": "advance",
+      "atMs": 1762502400001
+    },
+    {
+      "op": "claim",
+      "queueId": 2,
+      "atMs": 1762502400001
+    }
+  ]
+}

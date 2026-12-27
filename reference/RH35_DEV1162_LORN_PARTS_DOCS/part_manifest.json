@@ -1,0 +1,1296 @@
+{
+  "source": "RH35_DEV1158_ART_DOCS/Lorn_proportion_study.png",
+  "canvas": [
+    516,
+    800
+  ],
+  "origin": [
+    258,
+    799
+  ],
+  "world_scale": 0.18773466833541927,
+  "draw_order": [
+    "cape",
+    "upper_r",
+    "forearm_r",
+    "hand_r",
+    "torso",
+    "thigh_r",
+    "shin_r",
+    "boot_r",
+    "thigh_l",
+    "skirt",
+    "shin_l",
+    "boot_l",
+    "upper_l",
+    "forearm_l",
+    "head",
+    "sword",
+    "hand_l",
+    "shield"
+  ],
+  "polygons": {
+    "shield": [
+      [
+        434,
+        275
+      ],
+      [
+        447,
+        280
+      ],
+      [
+        464,
+        298
+      ],
+      [
+        500,
+        326
+      ],
+      [
+        515,
+        372
+      ],
+      [
+        515,
+        469
+      ],
+      [
+        504,
+        522
+      ],
+      [
+        489,
+        577
+      ],
+      [
+        470,
+        580
+      ],
+      [
+        432,
+        541
+      ],
+      [
+        404,
+        497
+      ],
+      [
+        383,
+        450
+      ],
+      [
+        369,
+        400
+      ],
+      [
+        368,
+        352
+      ],
+      [
+        393,
+        337
+      ],
+      [
+        414,
+        310
+      ]
+    ],
+    "sword": [
+      [
+        93,
+        435
+      ],
+      [
+        108,
+        433
+      ],
+      [
+        125,
+        449
+      ],
+      [
+        157,
+        478
+      ],
+      [
+        175,
+        480
+      ],
+      [
+        185,
+        469
+      ],
+      [
+        199,
+        459
+      ],
+      [
+        211,
+        466
+      ],
+      [
+        207,
+        481
+      ],
+      [
+        195,
+        497
+      ],
+      [
+        218,
+        521
+      ],
+      [
+        262,
+        561
+      ],
+      [
+        312,
+        607
+      ],
+      [
+        354,
+        646
+      ],
+      [
+        381,
+        684
+      ],
+      [
+        359,
+        670
+      ],
+      [
+        316,
+        637
+      ],
+      [
+        265,
+        598
+      ],
+      [
+        219,
+        557
+      ],
+      [
+        178,
+        524
+      ],
+      [
+        161,
+        526
+      ],
+      [
+        146,
+        535
+      ],
+      [
+        136,
+        530
+      ],
+      [
+        131,
+        519
+      ],
+      [
+        141,
+        506
+      ],
+      [
+        154,
+        496
+      ],
+      [
+        137,
+        477
+      ],
+      [
+        113,
+        455
+      ],
+      [
+        94,
+        451
+      ]
+    ],
+    "head": [
+      [
+        153,
+        151
+      ],
+      [
+        168,
+        120
+      ],
+      [
+        177,
+        69
+      ],
+      [
+        184,
+        35
+      ],
+      [
+        231,
+        0
+      ],
+      [
+        313,
+        0
+      ],
+      [
+        349,
+        19
+      ],
+      [
+        369,
+        44
+      ],
+      [
+        381,
+        75
+      ],
+      [
+        362,
+        112
+      ],
+      [
+        345,
+        153
+      ],
+      [
+        338,
+        175
+      ],
+      [
+        307,
+        182
+      ],
+      [
+        258,
+        172
+      ],
+      [
+        215,
+        161
+      ]
+    ],
+    "hand_l": [
+      [
+        116,
+        433
+      ],
+      [
+        161,
+        430
+      ],
+      [
+        177,
+        452
+      ],
+      [
+        174,
+        482
+      ],
+      [
+        159,
+        501
+      ],
+      [
+        135,
+        502
+      ],
+      [
+        119,
+        489
+      ],
+      [
+        110,
+        466
+      ]
+    ],
+    "forearm_l": [
+      [
+        114,
+        319
+      ],
+      [
+        163,
+        315
+      ],
+      [
+        184,
+        343
+      ],
+      [
+        172,
+        382
+      ],
+      [
+        166,
+        438
+      ],
+      [
+        118,
+        447
+      ],
+      [
+        106,
+        412
+      ],
+      [
+        107,
+        361
+      ]
+    ],
+    "upper_l": [
+      [
+        150,
+        208
+      ],
+      [
+        207,
+        211
+      ],
+      [
+        249,
+        225
+      ],
+      [
+        249,
+        246
+      ],
+      [
+        210,
+        272
+      ],
+      [
+        189,
+        307
+      ],
+      [
+        179,
+        333
+      ],
+      [
+        151,
+        345
+      ],
+      [
+        106,
+        334
+      ],
+      [
+        116,
+        292
+      ],
+      [
+        126,
+        260
+      ]
+    ],
+    "boot_l": [
+      [
+        128,
+        714
+      ],
+      [
+        170,
+        715
+      ],
+      [
+        182,
+        746
+      ],
+      [
+        186,
+        786
+      ],
+      [
+        181,
+        799
+      ],
+      [
+        119,
+        799
+      ],
+      [
+        117,
+        776
+      ]
+    ],
+    "shin_l": [
+      [
+        163,
+        573
+      ],
+      [
+        224,
+        576
+      ],
+      [
+        239,
+        601
+      ],
+      [
+        217,
+        650
+      ],
+      [
+        190,
+        703
+      ],
+      [
+        176,
+        739
+      ],
+      [
+        125,
+        739
+      ],
+      [
+        135,
+        704
+      ],
+      [
+        145,
+        650
+      ]
+    ],
+    "thigh_l": [
+      [
+        205,
+        445
+      ],
+      [
+        272,
+        447
+      ],
+      [
+        281,
+        490
+      ],
+      [
+        254,
+        546
+      ],
+      [
+        245,
+        586
+      ],
+      [
+        218,
+        611
+      ],
+      [
+        164,
+        604
+      ],
+      [
+        152,
+        581
+      ],
+      [
+        169,
+        538
+      ],
+      [
+        190,
+        494
+      ]
+    ],
+    "boot_r": [
+      [
+        350,
+        717
+      ],
+      [
+        395,
+        714
+      ],
+      [
+        417,
+        743
+      ],
+      [
+        451,
+        756
+      ],
+      [
+        472,
+        770
+      ],
+      [
+        474,
+        786
+      ],
+      [
+        349,
+        786
+      ],
+      [
+        345,
+        756
+      ]
+    ],
+    "shin_r": [
+      [
+        351,
+        580
+      ],
+      [
+        417,
+        570
+      ],
+      [
+        435,
+        600
+      ],
+      [
+        420,
+        644
+      ],
+      [
+        408,
+        690
+      ],
+      [
+        403,
+        739
+      ],
+      [
+        347,
+        739
+      ],
+      [
+        345,
+        696
+      ],
+      [
+        339,
+        648
+      ]
+    ],
+    "thigh_r": [
+      [
+        308,
+        444
+      ],
+      [
+        369,
+        435
+      ],
+      [
+        395,
+        472
+      ],
+      [
+        415,
+        522
+      ],
+      [
+        433,
+        577
+      ],
+      [
+        419,
+        610
+      ],
+      [
+        354,
+        612
+      ],
+      [
+        329,
+        583
+      ],
+      [
+        313,
+        525
+      ]
+    ],
+    "skirt": [
+      [
+        206,
+        355
+      ],
+      [
+        344,
+        347
+      ],
+      [
+        378,
+        368
+      ],
+      [
+        389,
+        460
+      ],
+      [
+        395,
+        524
+      ],
+      [
+        367,
+        567
+      ],
+      [
+        354,
+        598
+      ],
+      [
+        302,
+        607
+      ],
+      [
+        270,
+        576
+      ],
+      [
+        252,
+        516
+      ],
+      [
+        208,
+        506
+      ],
+      [
+        185,
+        460
+      ],
+      [
+        186,
+        402
+      ]
+    ],
+    "torso": [
+      [
+        159,
+        153
+      ],
+      [
+        215,
+        145
+      ],
+      [
+        280,
+        166
+      ],
+      [
+        338,
+        174
+      ],
+      [
+        368,
+        182
+      ],
+      [
+        395,
+        209
+      ],
+      [
+        408,
+        260
+      ],
+      [
+        402,
+        309
+      ],
+      [
+        387,
+        353
+      ],
+      [
+        367,
+        391
+      ],
+      [
+        307,
+        410
+      ],
+      [
+        240,
+        400
+      ],
+      [
+        196,
+        385
+      ],
+      [
+        178,
+        333
+      ],
+      [
+        174,
+        288
+      ],
+      [
+        128,
+        256
+      ],
+      [
+        116,
+        221
+      ],
+      [
+        125,
+        185
+      ]
+    ],
+    "cape": [
+      [
+        155,
+        152
+      ],
+      [
+        196,
+        150
+      ],
+      [
+        225,
+        171
+      ],
+      [
+        326,
+        183
+      ],
+      [
+        364,
+        180
+      ],
+      [
+        403,
+        211
+      ],
+      [
+        414,
+        281
+      ],
+      [
+        437,
+        395
+      ],
+      [
+        481,
+        571
+      ],
+      [
+        476,
+        623
+      ],
+      [
+        448,
+        651
+      ],
+      [
+        397,
+        682
+      ],
+      [
+        318,
+        702
+      ],
+      [
+        277,
+        663
+      ],
+      [
+        194,
+        702
+      ],
+      [
+        107,
+        725
+      ],
+      [
+        54,
+        735
+      ],
+      [
+        23,
+        700
+      ],
+      [
+        0,
+        646
+      ],
+      [
+        0,
+        568
+      ],
+      [
+        15,
+        493
+      ],
+      [
+        0,
+        439
+      ],
+      [
+        69,
+        359
+      ],
+      [
+        94,
+        263
+      ],
+      [
+        116,
+        202
+      ]
+    ]
+  },
+  "parts": {
+    "cape": {
+      "bbox": [
+        0,
+        0,
+        516,
+        800
+      ],
+      "bone": "cape",
+      "pivot_px": [
+        161,
+        191
+      ],
+      "atlas_xy": [
+        2,
+        2
+      ],
+      "size": [
+        516,
+        800
+      ],
+      "source_pixels": 51702,
+      "approx_hidden_pixels": 144401,
+      "blade_edge_retouch_pixels": 1717,
+      "method": "cloth patch approximation + visible residual"
+    },
+    "upper_r": {
+      "bbox": [
+        316,
+        241,
+        433,
+        349
+      ],
+      "bone": "upper_r",
+      "pivot_px": [
+        371,
+        262
+      ],
+      "atlas_xy": [
+        368,
+        806
+      ],
+      "size": [
+        117,
+        108
+      ],
+      "source_pixels": 0,
+      "approx_hidden_pixels": 8243,
+      "blade_edge_retouch_pixels": 0,
+      "method": "mirrored armor prototype; not painted hidden anatomy"
+    },
+    "forearm_r": {
+      "bbox": [
+        364,
+        299,
+        425,
+        397
+      ],
+      "bone": "forearm_r",
+      "pivot_px": [
+        391,
+        326
+      ],
+      "atlas_xy": [
+        489,
+        806
+      ],
+      "size": [
+        61,
+        98
+      ],
+      "source_pixels": 0,
+      "approx_hidden_pixels": 5138,
+      "blade_edge_retouch_pixels": 0,
+      "method": "mirrored armor prototype; not painted hidden anatomy"
+    },
+    "hand_r": {
+      "bbox": [
+        385,
+        344,
+        429,
+        391
+      ],
+      "bone": "hand_r",
+      "pivot_px": [
+        407,
+        365
+      ],
+      "atlas_xy": [
+        837,
+        806
+      ],
+      "size": [
+        44,
+        47
+      ],
+      "source_pixels": 0,
+      "approx_hidden_pixels": 1798,
+      "blade_edge_retouch_pixels": 0,
+      "method": "mirrored armor prototype; not painted hidden anatomy"
+    },
+    "torso": {
+      "bbox": [
+        115,
+        147,
+        412,
+        390
+      ],
+      "bone": "torso",
+      "pivot_px": [
+        275,
+        245
+      ],
+      "atlas_xy": [
+        1188,
+        2
+      ],
+      "size": [
+        297,
+        243
+      ],
+      "source_pixels": 37408,
+      "approx_hidden_pixels": 8050,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "thigh_r": {
+      "bbox": [
+        335,
+        460,
+        437,
+        613
+      ],
+      "bone": "thigh_r",
+      "pivot_px": [
+        345,
+        475
+      ],
+      "atlas_xy": [
+        1933,
+        2
+      ],
+      "size": [
+        102,
+        153
+      ],
+      "source_pixels": 2953,
+      "approx_hidden_pixels": 3257,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "shin_r": {
+      "bbox": [
+        336,
+        567,
+        439,
+        737
+      ],
+      "bone": "shin_r",
+      "pivot_px": [
+        385,
+        602
+      ],
+      "atlas_xy": [
+        1826,
+        2
+      ],
+      "size": [
+        103,
+        170
+      ],
+      "source_pixels": 9466,
+      "approx_hidden_pixels": 2432,
+      "blade_edge_retouch_pixels": 852,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "boot_r": {
+      "bbox": [
+        345,
+        711,
+        476,
+        788
+      ],
+      "bone": "boot_r",
+      "pivot_px": [
+        379,
+        735
+      ],
+      "atlas_xy": [
+        630,
+        806
+      ],
+      "size": [
+        131,
+        77
+      ],
+      "source_pixels": 5772,
+      "approx_hidden_pixels": 425,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "thigh_l": {
+      "bbox": [
+        149,
+        460,
+        268,
+        604
+      ],
+      "bone": "thigh_l",
+      "pivot_px": [
+        233,
+        475
+      ],
+      "atlas_xy": [
+        2,
+        806
+      ],
+      "size": [
+        119,
+        144
+      ],
+      "source_pixels": 3683,
+      "approx_hidden_pixels": 5596,
+      "blade_edge_retouch_pixels": 1157,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "skirt": {
+      "bbox": [
+        182,
+        344,
+        399,
+        611
+      ],
+      "bone": "pelvis",
+      "pivot_px": [
+        274,
+        365
+      ],
+      "atlas_xy": [
+        674,
+        2
+      ],
+      "size": [
+        217,
+        267
+      ],
+      "source_pixels": 38928,
+      "approx_hidden_pixels": 4377,
+      "blade_edge_retouch_pixels": 545,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "shin_l": {
+      "bbox": [
+        131,
+        570,
+        243,
+        743
+      ],
+      "bone": "shin_l",
+      "pivot_px": [
+        195,
+        602
+      ],
+      "atlas_xy": [
+        1710,
+        2
+      ],
+      "size": [
+        112,
+        173
+      ],
+      "source_pixels": 9919,
+      "approx_hidden_pixels": 1852,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "boot_l": {
+      "bbox": [
+        117,
+        712,
+        189,
+        800
+      ],
+      "bone": "boot_l",
+      "pivot_px": [
+        152,
+        735
+      ],
+      "atlas_xy": [
+        554,
+        806
+      ],
+      "size": [
+        72,
+        88
+      ],
+      "source_pixels": 4833,
+      "approx_hidden_pixels": 320,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "upper_l": {
+      "bbox": [
+        103,
+        205,
+        253,
+        343
+      ],
+      "bone": "upper_l",
+      "pivot_px": [
+        177,
+        251
+      ],
+      "atlas_xy": [
+        125,
+        806
+      ],
+      "size": [
+        150,
+        138
+      ],
+      "source_pixels": 10279,
+      "approx_hidden_pixels": 2343,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "forearm_l": {
+      "bbox": [
+        103,
+        312,
+        188,
+        448
+      ],
+      "bone": "forearm_l",
+      "pivot_px": [
+        143,
+        340
+      ],
+      "atlas_xy": [
+        279,
+        806
+      ],
+      "size": [
+        85,
+        136
+      ],
+      "source_pixels": 7555,
+      "approx_hidden_pixels": 1723,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "head": {
+      "bbox": [
+        159,
+        0,
+        376,
+        183
+      ],
+      "bone": "head",
+      "pivot_px": [
+        280,
+        152
+      ],
+      "atlas_xy": [
+        1489,
+        2
+      ],
+      "size": [
+        217,
+        183
+      ],
+      "source_pixels": 25781,
+      "approx_hidden_pixels": 0,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "sword": {
+      "bbox": [
+        93,
+        433,
+        382,
+        685
+      ],
+      "bone": "sword",
+      "pivot_px": [
+        142,
+        466
+      ],
+      "atlas_xy": [
+        895,
+        2
+      ],
+      "size": [
+        289,
+        252
+      ],
+      "source_pixels": 8603,
+      "approx_hidden_pixels": 928,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "hand_l": {
+      "bbox": [
+        110,
+        430,
+        178,
+        503
+      ],
+      "bone": "hand_l",
+      "pivot_px": [
+        140,
+        445
+      ],
+      "atlas_xy": [
+        765,
+        806
+      ],
+      "size": [
+        68,
+        73
+      ],
+      "source_pixels": 3936,
+      "approx_hidden_pixels": 0,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    },
+    "shield": {
+      "bbox": [
+        368,
+        275,
+        516,
+        580
+      ],
+      "bone": "shield",
+      "pivot_px": [
+        423,
+        399
+      ],
+      "atlas_xy": [
+        522,
+        2
+      ],
+      "size": [
+        148,
+        305
+      ],
+      "source_pixels": 30424,
+      "approx_hidden_pixels": 0,
+      "blade_edge_retouch_pixels": 0,
+      "method": "polygon / nearest texture seam fill + blade inpaint"
+    }
+  }
+}

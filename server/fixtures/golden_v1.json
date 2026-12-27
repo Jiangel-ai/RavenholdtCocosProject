@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "generatedBy": "server/generate_golden.py",
+  "cases": [
+    {
+      "id": "overflow",
+      "label": "溢出（大档打短任务，raw 远超仓储上限）",
+      "input": {
+        "lastSettledAt": 1747189264460,
+        "serverNow": 1747192864460,
+        "capOfflineMs": 21600000,
+        "produces": {
+          "wood": 360
+        },
+        "cap": {
+          "wood": 100
+        },
+        "percentBp": {}
+      },
+      "expect": {
+        "delta": {
+          "wood": 100
+        },
+        "capped": {
+          "wood": 260
+        },
+        "nextLastSettledAt": 1747192864460
+      }
+    },
+    {
+      "id": "cap",
+      "label": "封顶（离线时长被 capOfflineMs 钳制，仓储充足无溢出）",
+      "input": {
+        "lastSettledAt": 1752820379335,
+        "serverNow": 1752827579335,
+        "capOfflineMs": 3600000,
+        "produces": {
+          "wood": 100,
+          "stone": 50
+        },
+        "cap": {
+          "wood": 10000,
+          "stone": 10000
+        },
+        "percentBp": {}
+      },
+      "expect": {
+        "delta": {
+          "wood": 100,
+          "stone": 50
+        },
+        "capped": {
+          "wood": 0,
+          "stone": 0
+        },
+        "nextLastSettledAt": 1752827579335
+      }
+    },
+    {
+      "id": "rounding",
+      "label": "四舍五入方向（raw 非整数，验证 floor 而非 round）",
+      "input": {
+        "lastSettledAt": 1702380974395,
+        "serverNow": 1702384574395,
+        "capOfflineMs": 21600000,
+        "produces": {
+          "wood": 360
+        },
+        "cap": {
+          "wood": 100000
+        },
+        "percentBp": {
+          "wood": 333
+        }
+      },
+      "expect": {
+        "delta": {
+          "wood": 371
+        },
+        "capped": {
+          "wood": 0
+        },
+        "nextLastSettledAt": 1702384574395
+      }
+    },
+    {
+      "id": "remain_zero",
+      "label": "剩余时长=0（serverNow == lastSettledAt，elapsed=0）",
+      "input": {
+        "lastSettledAt": 1710416234166,
+        "serverNow": 1710416234166,
+        "capOfflineMs": 21600000,
+        "produces": {
+          "wood": 360
+        },
+        "cap": {
+          "wood": 100
+        },
+        "percentBp": {}
+      },
+      "expect": {
+        "delta": {
+          "wood": 0
+        },
+        "capped": {
+          "wood": 0
+        },
+        "nextLastSettledAt": 1710416234166
+      }
+    },
+    {
+      "id": "remain_negative",
+      "label": "剩余时长为负（serverNow < lastSettledAt，elapsed 钳为 0）",
+      "input": {
+        "lastSettledAt": 1759503518057,
+        "serverNow": 1759503517057,
+        "capOfflineMs": 21600000,
+        "produces": {
+          "wood": 360
+        },
+        "cap": {
+          "wood": 100
+        },
+        "percentBp": {}
+      },
+      "expect": {
+        "delta": {
+          "wood": 0
+        },
+        "capped": {
+          "wood": 0
+        },
+        "nextLastSettledAt": 1759503517057
+      }
+    },
+    {
+      "id": "cross_day",
+      "label": "跨日（elapsed 跨过 86400000ms 每日刷新点）",
+      "input": {
+        "lastSettledAt": 1700468796370,
+        "serverNow": 1700558796370,
+        "capOfflineMs": 172800000,
+        "produces": {
+          "wood": 360
+        },
+        "cap": {
+          "wood": 1000000
+        },
+        "percentBp": {}
+      },
+      "expect": {
+        "delta": {
+          "wood": 9000
+        },
+        "capped": {
+          "wood": 0
+        },
+        "nextLastSettledAt": 1700558796370
+      }
+    },
+    {
+      "id": "concurrent_claim",
+      "label": "并发收取（双份 produces 合并结算，wood 溢出）",
+      "input": {
+        "lastSettledAt": 1740258853655,
+        "serverNow": 1740262453655,
+        "capOfflineMs": 21600000,
+        "produces": {
+          "wood": 720,
+          "stone": 240
+        },
+        "cap": {
+          "wood": 500,
+          "stone": 1000
+        },
+        "percentBp": {}
+      },
+      "expect": {
+        "delta": {
+          "wood": 500,
+          "stone": 240
+        },
+        "capped": {
+          "wood": 220,
+          "stone": 0
+        },
+        "nextLastSettledAt": 1740262453655
+      }
+    }
+  ]
+}

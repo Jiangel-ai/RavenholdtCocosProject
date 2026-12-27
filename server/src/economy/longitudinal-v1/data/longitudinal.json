@@ -1,0 +1,5447 @@
+{
+  "assumptions": {
+    "days": [
+      1,
+      7,
+      14,
+      30,
+      90,
+      180
+    ],
+    "fortress": "A07 level-one fixture, fixed snapshot caps, evenly spaced visits, hall/producer/library priority then production tech; no cancel, no purchases, no external inflows after initial seed",
+    "hall5": "sum of full hall upgrades through level 5, not optimized or approved",
+    "paid": "one extra queue slot or hypothetical existing card capacity, no prices, revenue, or purchase actions",
+    "profiles": {
+      "active": [
+        4,
+        8
+      ],
+      "light": [
+        1,
+        2
+      ],
+      "regular": [
+        2,
+        4
+      ]
+    },
+    "separateDatabases": true,
+    "story": "3 wins then 1 defeat, first two wins clear existing nodes then repeat 0-2; A08 candidate policy; A05 example separate, dev XP sensitivity separate"
+  },
+  "auditId": "a08-audit-b6ed270b3a67b9da19486c82",
+  "fortress": [
+    {
+      "extraQueueSlots": 0,
+      "hallMilestonesDay": {
+        "1": 0
+      },
+      "profile": "light",
+      "rows": [
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 1,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 270,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 810,
+              "perClaimCapLoss": 0,
+              "produced": 270,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 360,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 1080,
+              "perClaimCapLoss": 0,
+              "produced": 360,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 3
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 7,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 1890,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 5670,
+              "perClaimCapLoss": 0,
+              "produced": 1890,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 2520,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 7560,
+              "perClaimCapLoss": 0,
+              "produced": 2520,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 21
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 14,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 3780,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 11340,
+              "perClaimCapLoss": 0,
+              "produced": 3780,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 5040,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 15120,
+              "perClaimCapLoss": 0,
+              "produced": 5040,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 42
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 30,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 8100,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 24300,
+              "perClaimCapLoss": 0,
+              "produced": 8100,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 10800,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 32400,
+              "perClaimCapLoss": 0,
+              "produced": 10800,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 90
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 90,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 24300,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 72900,
+              "perClaimCapLoss": 0,
+              "produced": 24300,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 32400,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 97200,
+              "perClaimCapLoss": 0,
+              "produced": 32400,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 270
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 180,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 48600,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 145800,
+              "perClaimCapLoss": 0,
+              "produced": 48600,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 64800,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 194400,
+              "perClaimCapLoss": 0,
+              "produced": 64800,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 540
+        }
+      ],
+      "seed": "zero",
+      "sessionsPerDay": 1
+    },
+    {
+      "extraQueueSlots": 0,
+      "hallMilestonesDay": {
+        "1": 0,
+        "2": 2.0
+      },
+      "profile": "light",
+      "rows": [
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 1,
+          "day": 1,
+          "hall": 1,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 270,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 810,
+              "perClaimCapLoss": 0,
+              "produced": 270,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 360,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 1080,
+              "perClaimCapLoss": 0,
+              "produced": 360,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 3
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 7,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 900,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 2700,
+              "perClaimCapLoss": 0,
+              "produced": 900,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 1934,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 6162,
+              "perClaimCapLoss": 0,
+              "produced": 2054,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 2596,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 8216,
+              "perClaimCapLoss": 0,
+              "produced": 2736,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 27
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 14,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 2160,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 6480,
+              "perClaimCapLoss": 0,
+              "produced": 2160,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 4111,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 12693,
+              "perClaimCapLoss": 0,
+              "produced": 4231,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 5494,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 16924,
+              "perClaimCapLoss": 0,
+              "produced": 5634,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 55
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 30,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 5040,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 15120,
+              "perClaimCapLoss": 0,
+              "produced": 5040,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 9087,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 27621,
+              "perClaimCapLoss": 0,
+              "produced": 9207,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 12118,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 36828,
+              "perClaimCapLoss": 0,
+              "produced": 12258,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 119
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 90,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 15840,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 47520,
+              "perClaimCapLoss": 0,
+              "produced": 15840,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 27747,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 83601,
+              "perClaimCapLoss": 0,
+              "produced": 27867,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 36958,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 111468,
+              "perClaimCapLoss": 0,
+              "produced": 37098,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 359
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 180,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 32040,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 96120,
+              "perClaimCapLoss": 0,
+              "produced": 32040,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 55737,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 167571,
+              "perClaimCapLoss": 0,
+              "produced": 55857,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 74218,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 223428,
+              "perClaimCapLoss": 0,
+              "produced": 74358,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 719
+        }
+      ],
+      "seed": "hall2",
+      "sessionsPerDay": 1
+    },
+    {
+      "extraQueueSlots": 0,
+      "hallMilestonesDay": {
+        "1": 0,
+        "2": 2.0,
+        "3": 3.0,
+        "4": 4.0,
+        "5": 5.0,
+        "6": 8.0,
+        "7": 9.0,
+        "8": 11.0,
+        "9": 15.0,
+        "10": 17.0,
+        "11": 29.0,
+        "12": 31.0,
+        "13": 42.0,
+        "14": 52.0,
+        "15": 54.0,
+        "16": 63.0,
+        "17": 73.0,
+        "18": 83.0,
+        "19": 94.0,
+        "20": 108.0,
+        "21": 125.0,
+        "22": 139.0,
+        "23": 157.0,
+        "24": 179.0
+      },
+      "profile": "light",
+      "rows": [
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 1,
+          "day": 1,
+          "hall": 1,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 1425,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 565,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 280,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 270,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 810,
+              "perClaimCapLoss": 0,
+              "produced": 270,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 360,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 1080,
+              "perClaimCapLoss": 0,
+              "produced": 360,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 3
+        },
+        {
+          "buildings": {
+            "HL01": 5,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "PR01": 5,
+            "PR02": 3,
+            "PR03": 2,
+            "PR04": 1,
+            "PR05": 1,
+            "PR06": 1,
+            "RE01": 1
+          },
+          "buildsStarted": 13,
+          "day": 7,
+          "hall": 5,
+          "pendingBuilds": 2,
+          "pendingResearch": 0,
+          "researchStarted": 1,
+          "resources": {
+            "gold": {
+              "balance": 310,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 420,
+              "offlineLoss": 4320,
+              "perClaimCapLoss": 0,
+              "produced": 1440,
+              "spent": 2855
+            },
+            "material": {
+              "balance": 610,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 2700,
+              "perClaimCapLoss": 0,
+              "produced": 900,
+              "spent": 975
+            },
+            "soul": {
+              "balance": 135,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 10,
+              "offlineLoss": 1440,
+              "perClaimCapLoss": 0,
+              "produced": 480,
+              "spent": 685
+            },
+            "stone": {
+              "balance": 1325,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 5868,
+              "perClaimCapLoss": 0,
+              "produced": 1955,
+              "spent": 630
+            },
+            "wood": {
+              "balance": 2341,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 9386,
+              "perClaimCapLoss": 0,
+              "produced": 3126,
+              "spent": 785
+            }
+          },
+          "techDone": 1,
+          "upgradeAttempts": 38
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 8,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 8,
+            "PR02": 8,
+            "PR03": 4,
+            "PR04": 2,
+            "PR05": 1,
+            "PR06": 1,
+            "RE01": 1
+          },
+          "buildsStarted": 27,
+          "day": 14,
+          "hall": 8,
+          "pendingBuilds": 2,
+          "pendingResearch": 0,
+          "researchStarted": 2,
+          "resources": {
+            "gold": {
+              "balance": 940,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 490,
+              "offlineLoss": 19440,
+              "perClaimCapLoss": 0,
+              "produced": 6480,
+              "spent": 7265
+            },
+            "material": {
+              "balance": 668,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 7295,
+              "perClaimCapLoss": 0,
+              "produced": 2428,
+              "spent": 2445
+            },
+            "soul": {
+              "balance": 85,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 200,
+              "offlineLoss": 3960,
+              "perClaimCapLoss": 0,
+              "produced": 1320,
+              "spent": 1575
+            },
+            "stone": {
+              "balance": 2967,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 16187,
+              "perClaimCapLoss": 0,
+              "produced": 5392,
+              "spent": 2425
+            },
+            "wood": {
+              "balance": 5630,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 24904,
+              "perClaimCapLoss": 0,
+              "produced": 8295,
+              "spent": 2665
+            }
+          },
+          "techDone": 2,
+          "upgradeAttempts": 87
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 11,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 11,
+            "PR02": 11,
+            "PR03": 10,
+            "PR04": 10,
+            "PR05": 7,
+            "PR06": 1,
+            "RE01": 3,
+            "RE02": 1
+          },
+          "buildsStarted": 57,
+          "day": 30,
+          "hall": 11,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 2,
+          "resources": {
+            "gold": {
+              "balance": 245,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 2545,
+              "offlineLoss": 63298,
+              "perClaimCapLoss": 0,
+              "produced": 21095,
+              "spent": 22575
+            },
+            "material": {
+              "balance": 2746,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 27636,
+              "perClaimCapLoss": 0,
+              "produced": 9201,
+              "spent": 7140
+            },
+            "soul": {
+              "balance": 1699,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 14203,
+              "perClaimCapLoss": 0,
+              "produced": 4729,
+              "spent": 3370
+            },
+            "stone": {
+              "balance": 8389,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 50383,
+              "perClaimCapLoss": 0,
+              "produced": 16784,
+              "spent": 8395
+            },
+            "wood": {
+              "balance": 15022,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 70504,
+              "perClaimCapLoss": 0,
+              "produced": 23487,
+              "spent": 8465
+            }
+          },
+          "techDone": 2,
+          "upgradeAttempts": 199
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 18,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 18,
+            "PR02": 18,
+            "PR03": 18,
+            "PR04": 18,
+            "PR05": 18,
+            "PR06": 1,
+            "RE01": 17,
+            "RE02": 1
+          },
+          "buildsStarted": 119,
+          "day": 90,
+          "hall": 18,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 4491,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 8829,
+              "offlineLoss": 544987,
+              "perClaimCapLoss": 0,
+              "produced": 181636,
+              "spent": 178870
+            },
+            "material": {
+              "balance": 16969,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 154491,
+              "perClaimCapLoss": 0,
+              "produced": 51449,
+              "spent": 35165
+            },
+            "soul": {
+              "balance": 11506,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 97464,
+              "perClaimCapLoss": 0,
+              "produced": 32456,
+              "spent": 21290
+            },
+            "stone": {
+              "balance": 6469,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 243014,
+              "perClaimCapLoss": 0,
+              "produced": 80964,
+              "spent": 74495
+            },
+            "wood": {
+              "balance": 31109,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 327352,
+              "perClaimCapLoss": 0,
+              "produced": 109074,
+              "spent": 77965
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 619
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 24,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 24,
+            "PR02": 24,
+            "PR03": 23,
+            "PR04": 23,
+            "PR05": 23,
+            "PR06": 1,
+            "RE01": 20,
+            "RE02": 1
+          },
+          "buildsStarted": 155,
+          "day": 180,
+          "hall": 24,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 1377,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 49443,
+              "offlineLoss": 1613621,
+              "perClaimCapLoss": 0,
+              "produced": 537782,
+              "spent": 538130
+            },
+            "material": {
+              "balance": 6120,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 14205,
+              "offlineLoss": 422035,
+              "perClaimCapLoss": 0,
+              "produced": 140570,
+              "spent": 135135
+            },
+            "soul": {
+              "balance": 26831,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 277171,
+              "perClaimCapLoss": 0,
+              "produced": 92336,
+              "spent": 65845
+            },
+            "stone": {
+              "balance": 618,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 649789,
+              "perClaimCapLoss": 0,
+              "produced": 216493,
+              "spent": 215875
+            },
+            "wood": {
+              "balance": 60654,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 869700,
+              "perClaimCapLoss": 0,
+              "produced": 289804,
+              "spent": 229150
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 1249
+        }
+      ],
+      "seed": "hall5",
+      "sessionsPerDay": 1
+    },
+    {
+      "extraQueueSlots": 0,
+      "hallMilestonesDay": {
+        "1": 0
+      },
+      "profile": "regular",
+      "rows": [
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 1,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 540,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 540,
+              "perClaimCapLoss": 0,
+              "produced": 540,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 720,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 720,
+              "perClaimCapLoss": 0,
+              "produced": 720,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 6
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 7,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 3780,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 3780,
+              "perClaimCapLoss": 0,
+              "produced": 3780,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 5040,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 5040,
+              "perClaimCapLoss": 0,
+              "produced": 5040,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 42
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 14,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 7560,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 7560,
+              "perClaimCapLoss": 0,
+              "produced": 7560,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 10080,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 10080,
+              "perClaimCapLoss": 0,
+              "produced": 10080,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 84
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 30,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 16200,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 16200,
+              "perClaimCapLoss": 0,
+              "produced": 16200,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 21600,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 21600,
+              "perClaimCapLoss": 0,
+              "produced": 21600,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 180
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 90,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 48600,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 48600,
+              "perClaimCapLoss": 0,
+              "produced": 48600,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 64800,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 64800,
+              "perClaimCapLoss": 0,
+              "produced": 64800,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 540
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 180,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 97200,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 97200,
+              "perClaimCapLoss": 0,
+              "produced": 97200,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 129600,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 129600,
+              "perClaimCapLoss": 0,
+              "produced": 129600,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 1080
+        }
+      ],
+      "seed": "zero",
+      "sessionsPerDay": 2
+    },
+    {
+      "extraQueueSlots": 0,
+      "hallMilestonesDay": {
+        "1": 0,
+        "2": 1.0
+      },
+      "profile": "regular",
+      "rows": [
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 1,
+          "hall": 2,
+          "pendingBuilds": 2,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 150,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 420,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 540,
+              "perClaimCapLoss": 0,
+              "produced": 540,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 580,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 720,
+              "perClaimCapLoss": 0,
+              "produced": 720,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 7
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 7,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 2160,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 2160,
+              "perClaimCapLoss": 0,
+              "produced": 2160,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 4111,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 4231,
+              "perClaimCapLoss": 0,
+              "produced": 4231,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 5494,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 5645,
+              "perClaimCapLoss": 0,
+              "produced": 5634,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 55
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 14,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 4680,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 4680,
+              "perClaimCapLoss": 0,
+              "produced": 4680,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 8465,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 8585,
+              "perClaimCapLoss": 0,
+              "produced": 8585,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 11290,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 11455,
+              "perClaimCapLoss": 0,
+              "produced": 11430,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 111
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 30,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 10440,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 10440,
+              "perClaimCapLoss": 0,
+              "produced": 10440,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 18417,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 18537,
+              "perClaimCapLoss": 0,
+              "produced": 18537,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 24538,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 24735,
+              "perClaimCapLoss": 0,
+              "produced": 24678,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 239
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 90,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 32040,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 32040,
+              "perClaimCapLoss": 0,
+              "produced": 32040,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 55737,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 55857,
+              "perClaimCapLoss": 0,
+              "produced": 55857,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 74218,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 74535,
+              "perClaimCapLoss": 0,
+              "produced": 74358,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 719
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 180,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 64440,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 64440,
+              "perClaimCapLoss": 0,
+              "produced": 64440,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 111717,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 111837,
+              "perClaimCapLoss": 0,
+              "produced": 111837,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 148738,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 149235,
+              "perClaimCapLoss": 0,
+              "produced": 148878,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 1439
+        }
+      ],
+      "seed": "hall2",
+      "sessionsPerDay": 2
+    },
+    {
+      "extraQueueSlots": 0,
+      "hallMilestonesDay": {
+        "1": 0,
+        "2": 1.0,
+        "3": 1.5,
+        "4": 2.0,
+        "5": 2.5,
+        "6": 4.0,
+        "7": 4.5,
+        "8": 5.5,
+        "9": 7.5,
+        "10": 8.5,
+        "11": 14.5,
+        "12": 15.5,
+        "13": 21.0,
+        "14": 26.0,
+        "15": 27.0,
+        "16": 31.5,
+        "17": 36.5,
+        "18": 42.0,
+        "19": 47.5,
+        "20": 54.5,
+        "21": 63.0,
+        "22": 70.0,
+        "23": 79.5,
+        "24": 90.5,
+        "25": 103.5,
+        "26": 118.5,
+        "27": 137.0,
+        "28": 160.5
+      },
+      "profile": "regular",
+      "rows": [
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 1,
+          "hall": 2,
+          "pendingBuilds": 2,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 1050,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 675
+            },
+            "material": {
+              "balance": 415,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 270
+            },
+            "soul": {
+              "balance": 205,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 135
+            },
+            "stone": {
+              "balance": 500,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 540,
+              "perClaimCapLoss": 0,
+              "produced": 540,
+              "spent": 40
+            },
+            "wood": {
+              "balance": 640,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 720,
+              "perClaimCapLoss": 0,
+              "produced": 720,
+              "spent": 80
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 7
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 8,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 8,
+            "PR02": 8,
+            "PR03": 4,
+            "PR04": 2,
+            "PR05": 1,
+            "PR06": 1,
+            "RE01": 1
+          },
+          "buildsStarted": 27,
+          "day": 7,
+          "hall": 8,
+          "pendingBuilds": 2,
+          "pendingResearch": 0,
+          "researchStarted": 2,
+          "resources": {
+            "gold": {
+              "balance": 940,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 490,
+              "offlineLoss": 6480,
+              "perClaimCapLoss": 0,
+              "produced": 6480,
+              "spent": 7265
+            },
+            "material": {
+              "balance": 668,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 2430,
+              "perClaimCapLoss": 0,
+              "produced": 2428,
+              "spent": 2445
+            },
+            "soul": {
+              "balance": 85,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 200,
+              "offlineLoss": 1320,
+              "perClaimCapLoss": 0,
+              "produced": 1320,
+              "spent": 1575
+            },
+            "stone": {
+              "balance": 2967,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 5395,
+              "perClaimCapLoss": 0,
+              "produced": 5392,
+              "spent": 2425
+            },
+            "wood": {
+              "balance": 5630,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 8303,
+              "perClaimCapLoss": 0,
+              "produced": 8295,
+              "spent": 2665
+            }
+          },
+          "techDone": 2,
+          "upgradeAttempts": 87
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 10,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 10,
+            "PR02": 10,
+            "PR03": 10,
+            "PR04": 10,
+            "PR05": 7,
+            "PR06": 1,
+            "RE01": 3,
+            "RE02": 1
+          },
+          "buildsStarted": 54,
+          "day": 14,
+          "hall": 10,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 2,
+          "resources": {
+            "gold": {
+              "balance": 197,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 2038,
+              "offlineLoss": 18259,
+              "perClaimCapLoss": 0,
+              "produced": 18257,
+              "spent": 19785
+            },
+            "material": {
+              "balance": 2885,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 8231,
+              "perClaimCapLoss": 0,
+              "produced": 8225,
+              "spent": 6025
+            },
+            "soul": {
+              "balance": 1652,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 4131,
+              "perClaimCapLoss": 0,
+              "produced": 4127,
+              "spent": 2815
+            },
+            "stone": {
+              "balance": 7815,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 15325,
+              "perClaimCapLoss": 0,
+              "produced": 15320,
+              "spent": 7505
+            },
+            "wood": {
+              "balance": 14110,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 21553,
+              "perClaimCapLoss": 0,
+              "produced": 21535,
+              "spent": 7425
+            }
+          },
+          "techDone": 2,
+          "upgradeAttempts": 185
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 15,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 15,
+            "PR02": 15,
+            "PR03": 15,
+            "PR04": 15,
+            "PR05": 15,
+            "PR06": 1,
+            "RE01": 13,
+            "RE02": 1
+          },
+          "buildsStarted": 97,
+          "day": 30,
+          "hall": 15,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 1543,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 5277,
+              "offlineLoss": 87510,
+              "perClaimCapLoss": 0,
+              "produced": 87493,
+              "spent": 87675
+            },
+            "material": {
+              "balance": 10459,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 27640,
+              "perClaimCapLoss": 0,
+              "produced": 27619,
+              "spent": 17845
+            },
+            "soul": {
+              "balance": 4271,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 16586,
+              "perClaimCapLoss": 0,
+              "produced": 16566,
+              "spent": 12635
+            },
+            "stone": {
+              "balance": 10475,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 45025,
+              "perClaimCapLoss": 0,
+              "produced": 45010,
+              "spent": 34535
+            },
+            "wood": {
+              "balance": 24309,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 61159,
+              "perClaimCapLoss": 0,
+              "produced": 61124,
+              "spent": 36815
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 409
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 23,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 23,
+            "PR02": 23,
+            "PR03": 23,
+            "PR04": 23,
+            "PR05": 23,
+            "PR06": 1,
+            "RE01": 20,
+            "RE02": 1
+          },
+          "buildsStarted": 152,
+          "day": 90,
+          "hall": 23,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 20934,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 19721,
+              "offlineLoss": 537115,
+              "perClaimCapLoss": 0,
+              "produced": 537014,
+              "spent": 517805
+            },
+            "material": {
+              "balance": 16677,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 140407,
+              "perClaimCapLoss": 0,
+              "produced": 140287,
+              "spent": 124295
+            },
+            "soul": {
+              "balance": 26575,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 92122,
+              "perClaimCapLoss": 0,
+              "produced": 92080,
+              "spent": 65845
+            },
+            "stone": {
+              "balance": 24438,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 216013,
+              "perClaimCapLoss": 0,
+              "produced": 215923,
+              "spent": 191485
+            },
+            "wood": {
+              "balance": 78862,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 289132,
+              "perClaimCapLoss": 0,
+              "produced": 289042,
+              "spent": 210180
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 1249
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 28,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 28,
+            "PR02": 28,
+            "PR03": 28,
+            "PR04": 28,
+            "PR05": 28,
+            "PR06": 1,
+            "RE01": 20,
+            "RE02": 1
+          },
+          "buildsStarted": 181,
+          "day": 180,
+          "hall": 28,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 128792,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 0,
+              "offlineLoss": 1438524,
+              "perClaimCapLoss": 0,
+              "produced": 1438362,
+              "spent": 1311295
+            },
+            "material": {
+              "balance": 35319,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 14311,
+              "offlineLoss": 365297,
+              "perClaimCapLoss": 0,
+              "produced": 365094,
+              "spent": 330460
+            },
+            "soul": {
+              "balance": 72797,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 241504,
+              "perClaimCapLoss": 0,
+              "produced": 241377,
+              "spent": 168920
+            },
+            "stone": {
+              "balance": 53671,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 556669,
+              "perClaimCapLoss": 0,
+              "produced": 556546,
+              "spent": 502875
+            },
+            "wood": {
+              "balance": 165991,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 743385,
+              "perClaimCapLoss": 0,
+              "produced": 743171,
+              "spent": 577180
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 2509
+        }
+      ],
+      "seed": "hall5",
+      "sessionsPerDay": 2
+    },
+    {
+      "extraQueueSlots": 0,
+      "hallMilestonesDay": {
+        "1": 0
+      },
+      "profile": "active",
+      "rows": [
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 1,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 1080,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 1080,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 1440,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 1440,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 12
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 7,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 7560,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 7560,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 10080,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 10080,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 84
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 14,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 15120,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 15120,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 20160,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 20160,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 168
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 30,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 32400,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 32400,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 43200,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 43200,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 360
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 90,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 97200,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 97200,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 129600,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 129600,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 1080
+        },
+        {
+          "buildings": {
+            "HL01": 1,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1
+          },
+          "buildsStarted": 0,
+          "day": 180,
+          "hall": 1,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 0,
+              "nextHallDeficit": 300,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "material": {
+              "balance": 0,
+              "cap": 2000,
+              "initial": 0,
+              "nextHallDeficit": 120,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 0,
+              "nextHallDeficit": 60,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 0
+            },
+            "stone": {
+              "balance": 194400,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 194400,
+              "spent": 0
+            },
+            "wood": {
+              "balance": 259200,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 259200,
+              "spent": 0
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 2160
+        }
+      ],
+      "seed": "zero",
+      "sessionsPerDay": 4
+    },
+    {
+      "extraQueueSlots": 0,
+      "hallMilestonesDay": {
+        "1": 0,
+        "2": 0.5
+      },
+      "profile": "active",
+      "rows": [
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 1,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 360,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 360,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 1001,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 1121,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 1354,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 1494,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 15
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 7,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 4680,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 4680,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 8465,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 8585,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 11290,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 11430,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 111
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 14,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 9720,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 9720,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 17173,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 17293,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 22882,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 23022,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 223
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 30,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 21240,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 21240,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 37077,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 37197,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 49378,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 49518,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 479
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 90,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 64440,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 64440,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 111717,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 111837,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 148738,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 148878,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 1439
+        },
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 2,
+            "PR02": 2,
+            "PR03": 1
+          },
+          "buildsStarted": 3,
+          "day": 180,
+          "hall": 2,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 300,
+              "nextHallDeficit": 375,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 300
+            },
+            "material": {
+              "balance": 129240,
+              "cap": 2000,
+              "initial": 120,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 129240,
+              "spent": 120
+            },
+            "soul": {
+              "balance": 0,
+              "cap": 1000,
+              "initial": 60,
+              "nextHallDeficit": 75,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 60
+            },
+            "stone": {
+              "balance": 223677,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 223797,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 297778,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 297918,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 2879
+        }
+      ],
+      "seed": "hall2",
+      "sessionsPerDay": 4
+    },
+    {
+      "extraQueueSlots": 0,
+      "hallMilestonesDay": {
+        "1": 0,
+        "2": 0.5,
+        "3": 0.75,
+        "4": 1.0,
+        "5": 1.25,
+        "6": 2.0,
+        "7": 2.25,
+        "8": 2.75,
+        "9": 3.75,
+        "10": 4.25,
+        "11": 7.25,
+        "12": 7.75,
+        "13": 10.5,
+        "14": 13.0,
+        "15": 13.75,
+        "16": 16.0,
+        "17": 16.75,
+        "18": 20.25,
+        "19": 23.5,
+        "20": 27.75,
+        "21": 29.5,
+        "22": 36.0,
+        "23": 38.5,
+        "24": 46.75,
+        "25": 50.75,
+        "26": 61.25,
+        "27": 70.75,
+        "28": 82.25,
+        "29": 97.0,
+        "30": 114.0
+      },
+      "profile": "active",
+      "rows": [
+        {
+          "buildings": {
+            "HL01": 4,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "PR01": 3,
+            "PR02": 1,
+            "PR03": 1,
+            "PR04": 1,
+            "PR06": 1
+          },
+          "buildsStarted": 7,
+          "day": 1,
+          "hall": 4,
+          "pendingBuilds": 2,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 0,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 585,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 1725
+            },
+            "material": {
+              "balance": 360,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 360,
+              "spent": 685
+            },
+            "soul": {
+              "balance": 120,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 120,
+              "spent": 340
+            },
+            "stone": {
+              "balance": 930,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 1080,
+              "spent": 150
+            },
+            "wood": {
+              "balance": 1189,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 1494,
+              "spent": 305
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 17
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 10,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 10,
+            "PR02": 10,
+            "PR03": 10,
+            "PR04": 10,
+            "PR05": 7,
+            "PR06": 1,
+            "RE01": 3,
+            "RE02": 1
+          },
+          "buildsStarted": 54,
+          "day": 7,
+          "hall": 10,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 2,
+          "resources": {
+            "gold": {
+              "balance": 197,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 2038,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 18257,
+              "spent": 19785
+            },
+            "material": {
+              "balance": 2885,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 8225,
+              "spent": 6025
+            },
+            "soul": {
+              "balance": 1652,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 4127,
+              "spent": 2815
+            },
+            "stone": {
+              "balance": 7815,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 15320,
+              "spent": 7505
+            },
+            "wood": {
+              "balance": 14110,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 21535,
+              "spent": 7425
+            }
+          },
+          "techDone": 2,
+          "upgradeAttempts": 185
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 15,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 15,
+            "PR02": 15,
+            "PR03": 14,
+            "PR04": 14,
+            "PR05": 13,
+            "PR06": 1,
+            "RE01": 13,
+            "RE02": 1
+          },
+          "buildsStarted": 94,
+          "day": 14,
+          "hall": 15,
+          "pendingBuilds": 2,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 1073,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 5747,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 76843,
+              "spent": 77495
+            },
+            "material": {
+              "balance": 7543,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 24703,
+              "spent": 17845
+            },
+            "soul": {
+              "balance": 3689,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 14679,
+              "spent": 11330
+            },
+            "stone": {
+              "balance": 8219,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 40574,
+              "spent": 32355
+            },
+            "wood": {
+              "balance": 23077,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 55207,
+              "spent": 32130
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 381
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 21,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 21,
+            "PR02": 20,
+            "PR03": 20,
+            "PR04": 20,
+            "PR05": 19,
+            "PR06": 1,
+            "RE01": 19,
+            "RE02": 1
+          },
+          "buildsStarted": 135,
+          "day": 30,
+          "hall": 21,
+          "pendingBuilds": 2,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 4916,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 21104,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 288206,
+              "spent": 285015
+            },
+            "material": {
+              "balance": 10284,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 121,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 78614,
+              "spent": 69015
+            },
+            "soul": {
+              "balance": 17451,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 50326,
+              "spent": 33215
+            },
+            "stone": {
+              "balance": 605,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 122210,
+              "spent": 121605
+            },
+            "wood": {
+              "balance": 43293,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 164258,
+              "spent": 120965
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 829
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 28,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 28,
+            "PR02": 28,
+            "PR03": 28,
+            "PR04": 28,
+            "PR05": 28,
+            "PR06": 1,
+            "RE01": 20,
+            "RE02": 1
+          },
+          "buildsStarted": 181,
+          "day": 90,
+          "hall": 28,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 103928,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 20147,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 1413498,
+              "spent": 1311295
+            },
+            "material": {
+              "balance": 33281,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 16349,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 363056,
+              "spent": 330460
+            },
+            "soul": {
+              "balance": 71071,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 239651,
+              "spent": 168920
+            },
+            "stone": {
+              "balance": 51024,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 553899,
+              "spent": 502875
+            },
+            "wood": {
+              "balance": 163140,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 740320,
+              "spent": 577180
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 2509
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 30,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 30,
+            "PR02": 30,
+            "PR03": 30,
+            "PR04": 30,
+            "PR05": 30,
+            "PR06": 1,
+            "RE01": 20,
+            "RE02": 1
+          },
+          "buildsStarted": 193,
+          "day": 180,
+          "hall": 30,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 1486436,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 3493916,
+              "spent": 2009205
+            },
+            "material": {
+              "balance": 367406,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 883286,
+              "spent": 516565
+            },
+            "soul": {
+              "balance": 323899,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 585524,
+              "spent": 261965
+            },
+            "stone": {
+              "balance": 572153,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 1335563,
+              "spent": 763410
+            },
+            "wood": {
+              "balance": 898328,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 1782573,
+              "spent": 884245
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 5029
+        }
+      ],
+      "seed": "hall5",
+      "sessionsPerDay": 4
+    },
+    {
+      "extraQueueSlots": 1,
+      "hallMilestonesDay": {
+        "1": 0,
+        "2": 1.0,
+        "3": 1.5,
+        "4": 2.0,
+        "5": 2.5,
+        "6": 4.0,
+        "7": 4.5,
+        "8": 5.5,
+        "9": 7.5,
+        "10": 8.5,
+        "11": 13.5,
+        "12": 16.0,
+        "13": 18.5,
+        "14": 22.5,
+        "15": 25.5,
+        "16": 28.0,
+        "17": 32.0,
+        "18": 38.5,
+        "19": 44.0,
+        "20": 49.5,
+        "21": 57.5,
+        "22": 64.5,
+        "23": 75.5,
+        "24": 86.5,
+        "25": 99.5,
+        "26": 114.0,
+        "27": 134.0,
+        "28": 158.0
+      },
+      "profile": "regular_slot_sensitivity",
+      "rows": [
+        {
+          "buildings": {
+            "HL01": 2,
+            "HL02": 1,
+            "PR01": 1,
+            "PR02": 1,
+            "PR03": 1
+          },
+          "buildsStarted": 4,
+          "day": 1,
+          "hall": 2,
+          "pendingBuilds": 3,
+          "pendingResearch": 0,
+          "researchStarted": 0,
+          "resources": {
+            "gold": {
+              "balance": 1050,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 675
+            },
+            "material": {
+              "balance": 415,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 270
+            },
+            "soul": {
+              "balance": 205,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 0,
+              "perClaimCapLoss": 0,
+              "produced": 0,
+              "spent": 135
+            },
+            "stone": {
+              "balance": 420,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 540,
+              "perClaimCapLoss": 0,
+              "produced": 540,
+              "spent": 120
+            },
+            "wood": {
+              "balance": 580,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 720,
+              "perClaimCapLoss": 0,
+              "produced": 720,
+              "spent": 140
+            }
+          },
+          "techDone": 0,
+          "upgradeAttempts": 7
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 8,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 8,
+            "PR02": 8,
+            "PR03": 7,
+            "PR04": 4,
+            "PR05": 4,
+            "PR06": 1,
+            "RE01": 1
+          },
+          "buildsStarted": 34,
+          "day": 7,
+          "hall": 8,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 2,
+          "resources": {
+            "gold": {
+              "balance": 95,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 1335,
+              "offlineLoss": 7356,
+              "perClaimCapLoss": 0,
+              "produced": 7355,
+              "spent": 8985
+            },
+            "material": {
+              "balance": 807,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 2793,
+              "perClaimCapLoss": 0,
+              "produced": 2792,
+              "spent": 2670
+            },
+            "soul": {
+              "balance": 79,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 206,
+              "offlineLoss": 1465,
+              "perClaimCapLoss": 0,
+              "produced": 1464,
+              "spent": 1725
+            },
+            "stone": {
+              "balance": 2981,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 6120,
+              "perClaimCapLoss": 0,
+              "produced": 6116,
+              "spent": 3135
+            },
+            "wood": {
+              "balance": 4604,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 8162,
+              "perClaimCapLoss": 0,
+              "produced": 8154,
+              "spent": 3550
+            }
+          },
+          "techDone": 2,
+          "upgradeAttempts": 87
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 11,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 11,
+            "PR02": 11,
+            "PR03": 11,
+            "PR04": 10,
+            "PR05": 10,
+            "PR06": 1,
+            "RE01": 6,
+            "RE02": 1
+          },
+          "buildsStarted": 65,
+          "day": 14,
+          "hall": 11,
+          "pendingBuilds": 2,
+          "pendingResearch": 0,
+          "researchStarted": 4,
+          "resources": {
+            "gold": {
+              "balance": 487,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 2303,
+              "offlineLoss": 27161,
+              "perClaimCapLoss": 0,
+              "produced": 27152,
+              "spent": 28390
+            },
+            "material": {
+              "balance": 3301,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 9240,
+              "perClaimCapLoss": 0,
+              "produced": 9236,
+              "spent": 6620
+            },
+            "soul": {
+              "balance": 553,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 2,
+              "offlineLoss": 4810,
+              "perClaimCapLoss": 0,
+              "produced": 4803,
+              "spent": 4590
+            },
+            "stone": {
+              "balance": 5173,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 16105,
+              "perClaimCapLoss": 0,
+              "produced": 16098,
+              "spent": 10925
+            },
+            "wood": {
+              "balance": 9887,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 21484,
+              "perClaimCapLoss": 0,
+              "produced": 21467,
+              "spent": 11580
+            }
+          },
+          "techDone": 4,
+          "upgradeAttempts": 185
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 16,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 16,
+            "PR02": 16,
+            "PR03": 16,
+            "PR04": 16,
+            "PR05": 16,
+            "PR06": 1,
+            "RE01": 14,
+            "RE02": 1
+          },
+          "buildsStarted": 103,
+          "day": 30,
+          "hall": 16,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 4377,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 4148,
+              "offlineLoss": 107396,
+              "perClaimCapLoss": 0,
+              "produced": 107372,
+              "spent": 104720
+            },
+            "material": {
+              "balance": 8439,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 30170,
+              "perClaimCapLoss": 0,
+              "produced": 30139,
+              "spent": 22385
+            },
+            "soul": {
+              "balance": 3759,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 18349,
+              "perClaimCapLoss": 0,
+              "produced": 18319,
+              "spent": 14900
+            },
+            "stone": {
+              "balance": 6812,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 47728,
+              "perClaimCapLoss": 0,
+              "produced": 47697,
+              "spent": 40885
+            },
+            "wood": {
+              "balance": 19307,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 63647,
+              "perClaimCapLoss": 0,
+              "produced": 63612,
+              "spent": 44305
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 409
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 24,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 24,
+            "PR02": 24,
+            "PR03": 23,
+            "PR04": 23,
+            "PR05": 24,
+            "PR06": 1,
+            "RE01": 20,
+            "RE02": 1
+          },
+          "buildsStarted": 156,
+          "day": 90,
+          "hall": 24,
+          "pendingBuilds": 1,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 15900,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 34920,
+              "offlineLoss": 572744,
+              "perClaimCapLoss": 0,
+              "produced": 572635,
+              "spent": 558460
+            },
+            "material": {
+              "balance": 22218,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 0,
+              "offlineLoss": 145963,
+              "perClaimCapLoss": 0,
+              "produced": 145828,
+              "spent": 124295
+            },
+            "soul": {
+              "balance": 24569,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 95547,
+              "perClaimCapLoss": 0,
+              "produced": 95494,
+              "spent": 71265
+            },
+            "stone": {
+              "balance": 2389,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 223780,
+              "perClaimCapLoss": 0,
+              "produced": 223684,
+              "spent": 221295
+            },
+            "wood": {
+              "balance": 43390,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 298377,
+              "perClaimCapLoss": 0,
+              "produced": 298285,
+              "spent": 254895
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 1249
+        },
+        {
+          "buildings": {
+            "CM01": 1,
+            "CM02": 1,
+            "HL01": 28,
+            "HL02": 1,
+            "MI01": 1,
+            "MI02": 1,
+            "MI03": 1,
+            "MI04": 1,
+            "PR01": 28,
+            "PR02": 28,
+            "PR03": 28,
+            "PR04": 28,
+            "PR05": 28,
+            "PR06": 1,
+            "RE01": 20,
+            "RE02": 1
+          },
+          "buildsStarted": 181,
+          "day": 180,
+          "hall": 28,
+          "pendingBuilds": 0,
+          "pendingResearch": 0,
+          "researchStarted": 6,
+          "resources": {
+            "gold": {
+              "balance": 175380,
+              "cap": 10000,
+              "initial": 1725,
+              "nextHallDeficit": 0,
+              "offlineLoss": 1485107,
+              "perClaimCapLoss": 0,
+              "produced": 1484950,
+              "spent": 1311295
+            },
+            "material": {
+              "balance": 43079,
+              "cap": 2000,
+              "initial": 685,
+              "nextHallDeficit": 6551,
+              "offlineLoss": 373065,
+              "perClaimCapLoss": 0,
+              "produced": 372854,
+              "spent": 330460
+            },
+            "soul": {
+              "balance": 76880,
+              "cap": 1000,
+              "initial": 340,
+              "nextHallDeficit": 0,
+              "offlineLoss": 245598,
+              "perClaimCapLoss": 0,
+              "produced": 245460,
+              "spent": 168920
+            },
+            "stone": {
+              "balance": 63844,
+              "cap": 3000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 566844,
+              "perClaimCapLoss": 0,
+              "produced": 566719,
+              "spent": 502875
+            },
+            "wood": {
+              "balance": 178445,
+              "cap": 5000,
+              "initial": 0,
+              "nextHallDeficit": 0,
+              "offlineLoss": 755847,
+              "perClaimCapLoss": 0,
+              "produced": 755625,
+              "spent": 577180
+            }
+          },
+          "techDone": 6,
+          "upgradeAttempts": 2509
+        }
+      ],
+      "seed": "hall5",
+      "sessionsPerDay": 2
+    }
+  ],
+  "mutationEnabled": false,
+  "policyId": "a08-preview-d615eb43bcb56f8a7cb49894",
+  "productionEnabled": false,
+  "risks": {
+    "exampleEnhancementCosts": [
+      {
+        "fromLevel": 0,
+        "materials": {
+          "rh.material.soulfeather.lorn": 2
+        },
+        "quality": "legendary",
+        "templateId": "rh.equipment.sword_1h"
+      }
+    ],
+    "firstHallCost": {
+      "gold": 300,
+      "material": 120,
+      "soul": 60
+    },
+    "fullRefundNoProfit": true,
+    "hallOnlyCostExceedancesNotHardBlocks": 85,
+    "open": [
+      "Full cross-mode economy not implemented; no proof of absence of arbitrage.",
+      "Fixed snapshot capOfflineH/storageCap are not recomputed by current A07 authority.",
+      "Tech completed between visits is advanced before production; current model follows authority, not piecewise theoretical accrual.",
+      "No approved starter grant, hero acquisition, repeat hero XP, equipment enhancement cost, monetization, expedition rewards or fortress-story shared database."
+    ],
+    "partialRefundNoProfit": true,
+    "sameTimestampRepeatDelta": {
+      "stone": 0,
+      "wood": 0
+    },
+    "singleClaimCaps": {
+      "gold": 10000,
+      "material": 2000,
+      "soul": 1000,
+      "stone": 3000,
+      "wood": 5000
+    },
+    "sixDayBalance": {
+      "gold": 0,
+      "material": 0,
+      "soul": 0,
+      "stone": 6480,
+      "wood": 8640
+    },
+    "techTimingProbe": {
+      "completionSeconds": 1800,
+      "difference": {
+        "gold": 1,
+        "material": 1,
+        "soul": 1,
+        "stone": 2,
+        "wood": 3
+      },
+      "differenceFromReference": {
+        "gold": 0,
+        "material": 0,
+        "soul": 0,
+        "stone": 2,
+        "wood": 2
+      },
+      "note": "two claims include per-claim floor and 1ms boundary; piecewise reference uses exact completion boundary and original formula, not an approved rule change",
+      "oneClaimDelta": {
+        "gold": 720,
+        "material": 180,
+        "soul": 120,
+        "stone": 291,
+        "wood": 388
+      },
+      "piecewiseReferenceDelta": {
+        "gold": 720,
+        "material": 180,
+        "soul": 120,
+        "stone": 289,
+        "wood": 386
+      },
+      "techId": "ef_01",
+      "twoClaimsDelta": {
+        "gold": 719,
+        "material": 179,
+        "soul": 119,
+        "stone": 289,
+        "wood": 385
+      }
+    },
+    "unpricedChannels": [
+      "premiumCurrency",
+      "staminaPotion"
+    ],
+    "zeroStartNonProducedCosts": {
+      "gold": 300,
+      "material": 120,
+      "soul": 60
+    }
+  },
+  "schemaVersion": 1,
+  "sources": {
+    "assets/resources/fortress/fortress_content.json": "b8e1b8c9bae559ad35574549dccd2260689e1dd7471a293d48db0abf232378d2",
+    "server/generate_golden.py": "777ffd29243dbf6d9c7f02fbb05ab5f037a0c9f79beb3e23e98f8cc51a10e13a",
+    "server/src/battle/architecture/economy-studio/example-draft.json": "8716ba80b411356d2c279a63ebcb9717b3a1980f222317569233450bfa076970",
+    "server/src/battle/economy_studio.py": "a4ae5d1e0ca0c0f1e4990fcf43d27a90134db18572940e1eeac89af0a53626dc",
+    "server/src/battle/story_settlement_v1.py": "123b33864815d251da0d57cff9e160a5584cc13d32675a12f2530ef29c729ab0",
+    "server/src/economy/data/inventory.json": "a4fa2a0deecab070e51ba7d761db5ca1bfc60800767a4b3a87af9ae400be7574",
+    "server/src/economy/data/preview-policy.json": "74af01f3a3bd967d194cbb93bac30cc95830ad0f8d556ed178f6cc1b6864f1cd",
+    "server/src/economy/policy.py": "149ebd6964f729326ba7a2826af6ab6e3ff8ab04ddd4f5edaca48855a05218f6",
+    "server/src/fortress/authority.py": "cb039229055724be416e98329e795dd21ea094f147e5cb0c064c3378e6f120d4",
+    "server/src/fortress/content_validator.py": "8f1bda835ceb94859bcc383e8e394386a355819c60273d95cee845d94cce5ea0",
+    "server/src/fortress/default_snapshot.py": "ed514e21824342f34fa71a4ad2676ef446e07f1c5c02f5c882bed9bf126938ee",
+    "server/src/fortress/economy_bridge.py": "e7fdf246516a87e07284f3f0ec0d059ebc592c5e61cbe71b2da3df6255deac71",
+    "server/src/online/fortress_repo.py": "2f1508629774ba6f1ee991e14695ddc4cb3090e8c11292883b159e80d780b999"
+  },
+  "stamina": {
+    "active": [
+      {
+        "cap": 150,
+        "cards": 0,
+        "note": "upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment",
+        "steadyDailyBattlesUpper": 57,
+        "steadyDailyPointsUpper": 288
+      },
+      {
+        "cap": 200,
+        "cards": 1,
+        "note": "upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment",
+        "steadyDailyBattlesUpper": 57,
+        "steadyDailyPointsUpper": 288
+      },
+      {
+        "cap": 250,
+        "cards": 2,
+        "note": "upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment",
+        "steadyDailyBattlesUpper": 57,
+        "steadyDailyPointsUpper": 288
+      }
+    ],
+    "light": [
+      {
+        "cap": 150,
+        "cards": 0,
+        "note": "upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment",
+        "steadyDailyBattlesUpper": 30,
+        "steadyDailyPointsUpper": 150
+      },
+      {
+        "cap": 200,
+        "cards": 1,
+        "note": "upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment",
+        "steadyDailyBattlesUpper": 40,
+        "steadyDailyPointsUpper": 200
+      },
+      {
+        "cap": 250,
+        "cards": 2,
+        "note": "upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment",
+        "steadyDailyBattlesUpper": 50,
+        "steadyDailyPointsUpper": 250
+      }
+    ],
+    "regular": [
+      {
+        "cap": 150,
+        "cards": 0,
+        "note": "upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment",
+        "steadyDailyBattlesUpper": 57,
+        "steadyDailyPointsUpper": 288
+      },
+      {
+        "cap": 200,
+        "cards": 1,
+        "note": "upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment",
+        "steadyDailyBattlesUpper": 57,
+        "steadyDailyPointsUpper": 288
+      },
+      {
+        "cap": 250,
+        "cards": 2,
+        "note": "upper bound only; excludes initial full balance, precise per-session rounding, relics and unpriced replenishment",
+        "steadyDailyBattlesUpper": 57,
+        "steadyDailyPointsUpper": 288
+      }
+    ]
+  },
+  "status": "unapproved_read_only_scenario",
+  "story": {
+    "active": [
+      {
+        "accountLevel": 2,
+        "accountRemainder": 180,
+        "accountXp": 280,
+        "attempts": 8,
+        "clears": 2,
+        "day": 1,
+        "defaultHeroXp": 0,
+        "defeats": 2,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 20,
+          "level": 5
+        },
+        "devXpSensitivityOnly": 720,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 6
+      },
+      {
+        "accountLevel": 5,
+        "accountRemainder": 0,
+        "accountXp": 1000,
+        "attempts": 56,
+        "clears": 2,
+        "day": 7,
+        "defaultHeroXp": 0,
+        "defeats": 14,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 540,
+          "level": 13
+        },
+        "devXpSensitivityOnly": 5040,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 42
+      },
+      {
+        "accountLevel": 6,
+        "accountRemainder": 340,
+        "accountXp": 1840,
+        "attempts": 112,
+        "clears": 2,
+        "day": 14,
+        "defaultHeroXp": 0,
+        "defeats": 28,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 630,
+          "level": 19
+        },
+        "devXpSensitivityOnly": 10080,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 84
+      },
+      {
+        "accountLevel": 9,
+        "accountRemainder": 160,
+        "accountXp": 3760,
+        "attempts": 240,
+        "clears": 2,
+        "day": 30,
+        "defaultHeroXp": 0,
+        "defeats": 60,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 1350,
+          "level": 28
+        },
+        "devXpSensitivityOnly": 21600,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 180
+      },
+      {
+        "accountLevel": 15,
+        "accountRemainder": 460,
+        "accountXp": 10960,
+        "attempts": 720,
+        "clears": 2,
+        "day": 90,
+        "defaultHeroXp": 0,
+        "defeats": 180,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 1100,
+          "level": 50
+        },
+        "devXpSensitivityOnly": 64800,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 540
+      },
+      {
+        "accountLevel": 21,
+        "accountRemainder": 760,
+        "accountXp": 21760,
+        "attempts": 1440,
+        "clears": 2,
+        "day": 180,
+        "defaultHeroXp": 0,
+        "defeats": 360,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 22400,
+          "experience": 0,
+          "level": 65
+        },
+        "devXpSensitivityOnly": 129600,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 1080
+      }
+    ],
+    "light": [
+      {
+        "accountLevel": 2,
+        "accountRemainder": 100,
+        "accountXp": 200,
+        "attempts": 2,
+        "clears": 2,
+        "day": 1,
+        "defaultHeroXp": 0,
+        "defeats": 0,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 140,
+          "level": 2
+        },
+        "devXpSensitivityOnly": 240,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 2
+      },
+      {
+        "accountLevel": 3,
+        "accountRemainder": 80,
+        "accountXp": 380,
+        "attempts": 14,
+        "clears": 2,
+        "day": 7,
+        "defaultHeroXp": 0,
+        "defeats": 3,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 320,
+          "level": 6
+        },
+        "devXpSensitivityOnly": 1320,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 11
+      },
+      {
+        "accountLevel": 3,
+        "accountRemainder": 280,
+        "accountXp": 580,
+        "attempts": 28,
+        "clears": 2,
+        "day": 14,
+        "defaultHeroXp": 0,
+        "defeats": 7,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 320,
+          "level": 9
+        },
+        "devXpSensitivityOnly": 2520,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 21
+      },
+      {
+        "accountLevel": 5,
+        "accountRemainder": 60,
+        "accountXp": 1060,
+        "attempts": 60,
+        "clears": 2,
+        "day": 30,
+        "defaultHeroXp": 0,
+        "defeats": 15,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 200,
+          "level": 14
+        },
+        "devXpSensitivityOnly": 5400,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 45
+      },
+      {
+        "accountLevel": 8,
+        "accountRemainder": 60,
+        "accountXp": 2860,
+        "attempts": 180,
+        "clears": 2,
+        "day": 90,
+        "defaultHeroXp": 0,
+        "defeats": 45,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 25
+        },
+        "devXpSensitivityOnly": 16200,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 135
+      },
+      {
+        "accountLevel": 11,
+        "accountRemainder": 60,
+        "accountXp": 5560,
+        "attempts": 360,
+        "clears": 2,
+        "day": 180,
+        "defaultHeroXp": 0,
+        "defeats": 90,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 950,
+          "level": 35
+        },
+        "devXpSensitivityOnly": 32400,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 270
+      }
+    ],
+    "regular": [
+      {
+        "accountLevel": 2,
+        "accountRemainder": 120,
+        "accountXp": 220,
+        "attempts": 4,
+        "clears": 2,
+        "day": 1,
+        "defaultHeroXp": 0,
+        "defeats": 1,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 110,
+          "level": 3
+        },
+        "devXpSensitivityOnly": 360,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 3
+      },
+      {
+        "accountLevel": 3,
+        "accountRemainder": 280,
+        "accountXp": 580,
+        "attempts": 28,
+        "clears": 2,
+        "day": 7,
+        "defaultHeroXp": 0,
+        "defeats": 7,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 320,
+          "level": 9
+        },
+        "devXpSensitivityOnly": 2520,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 21
+      },
+      {
+        "accountLevel": 5,
+        "accountRemainder": 0,
+        "accountXp": 1000,
+        "attempts": 56,
+        "clears": 2,
+        "day": 14,
+        "defaultHeroXp": 0,
+        "defeats": 14,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 540,
+          "level": 13
+        },
+        "devXpSensitivityOnly": 5040,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 42
+      },
+      {
+        "accountLevel": 6,
+        "accountRemainder": 460,
+        "accountXp": 1960,
+        "attempts": 120,
+        "clears": 2,
+        "day": 30,
+        "defaultHeroXp": 0,
+        "defeats": 30,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 350,
+          "level": 20
+        },
+        "devXpSensitivityOnly": 10800,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 90
+      },
+      {
+        "accountLevel": 11,
+        "accountRemainder": 60,
+        "accountXp": 5560,
+        "attempts": 360,
+        "clears": 2,
+        "day": 90,
+        "defaultHeroXp": 0,
+        "defeats": 90,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 950,
+          "level": 35
+        },
+        "devXpSensitivityOnly": 32400,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 270
+      },
+      {
+        "accountLevel": 15,
+        "accountRemainder": 460,
+        "accountXp": 10960,
+        "attempts": 720,
+        "clears": 2,
+        "day": 180,
+        "defaultHeroXp": 0,
+        "defeats": 180,
+        "devHeroSensitivityOnly": {
+          "discardedXp": 0,
+          "experience": 1100,
+          "level": 50
+        },
+        "devXpSensitivityOnly": 64800,
+        "exampleAssetExpected": {
+          "rh.consumable.ember_soul_essence_large": "2",
+          "rh.equipment.sword_1h:legendary": "1/4"
+        },
+        "exampleAssetMax": {
+          "rh.consumable.ember_soul_essence_large": 2,
+          "rh.equipment.sword_1h:legendary": 1
+        },
+        "exampleFirstEnhancementMaterialsAvailable": false,
+        "exampleHero": {
+          "discardedXp": 0,
+          "experience": 0,
+          "level": 2
+        },
+        "exampleHeroIfAllFixedEssenceUsedOnOne": {
+          "discardedXp": 0,
+          "experience": 50,
+          "level": 3
+        },
+        "exampleHeroXpEachOwnedParticipant": 100,
+        "wins": 540
+      }
+    ]
+  }
+}
